@@ -53,8 +53,11 @@ PROVIDER_PINS = {
 }
 # Relace serves the flash model for text but not for image input — OpenRouter narrows the pool to
 # vision-capable endpoints and answers 404 when the pinned one is absent (probed 2026-11-19).
-# The picture desk therefore pins separately, to an fp4 endpoint that does serve images.
-VISION_PIN = "open-inference/fp4"
+# open-inference stopped serving the flash model entirely (2026-12-01: every vision call 404'd);
+# probed 2026-12-01 — cohere/nvfp4 is the cheapest endpoint that both serves the flash model and
+# accepts image input and returns text (pareto-inference/nvfp4, darkbloom/fp4, inference-net/fp4
+# also accept images but returned empty content on a 1x1 probe).
+VISION_PIN = "cohere/nvfp4"
 
 # Every in-pipeline call is metered into context/cost_ledger.jsonl. Before this existed the desk
 # could not see a single one of its own frontier calls: Hermes records session usage, not the
