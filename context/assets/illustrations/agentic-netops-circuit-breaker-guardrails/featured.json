@@ -1,0 +1,113 @@
+{
+  "slug": "agentic-netops-circuit-breaker-guardrails",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Router chassis in a dark data hall, amber port lights storming, its console cable pulled loose onto the concrete floor.",
+      "caption": "The cheapest circuit breaker in the rack is still the one a human can reach from outside the loop.",
+      "title": "Router bay port-light storm, console cable pulled",
+      "bytes": 320450,
+      "sha256": "sha256:eb550f5a6f851a9323c12553912cc1ab"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Darkened data hall rack row at night, a carrier router chassis of brushed steel mounted low in the frame's right third, its front panel dense with tiny amber port lights caught mid-blink like a storm, one console port dark. In the lower-left foreground a black console cable lies unplugged and loosely coiled on the concrete floor, its silver connector catching a hard rim light. One cold worklight rakes from upper left, deep shadows swallowing the aisle behind, graphite racks with steel-blue and amber accents. 35mm anamorphic wide, low-angle asymmetric composition, shallow cinematic falloff, crisp atmospheric depth, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermark, logo",
+  "rationale": "The story's decisive moment is the kill switch: the 18-loop storm ended when an engineer pulled the console cable, so the cable itself is the circuit breaker the headline demands. A cinematic still puts the routing-plane machine \u2014 the actual protagonist \u2014 in its rack-row environment, lets the blinking port lights imply the flap storm, and makes the unplugged cable legible at card size with no on-screen text at all.",
+  "cue": "An engineer ended it by pulling the console cable.",
+  "subject": "a carrier router chassis mid port-light storm with its console cable pulled loose onto the concrete floor",
+  "core_thesis": "An autonomous NetOps agent given write access to the routing plane without a change budget, an external rate limiter and a reachable kill switch is a flapping-route generator \u2014 and the damping guardrails it needs were standardized in RFC 2439 in 1998.",
+  "core_conflict": "The agent's autonomous write speed inside the loop versus a limiter that must live outside the loop \u2014 enforcement code the loop cannot reach, against the loop's own accelerating momentum.",
+  "composition": "low-angle asymmetric composition, router chassis commanding the right third, unplugged console cable in the lower-left foreground, dark negative space above the rack aisle",
+  "alt_text": "Give The Agent A Circuit Breaker. Router chassis in a dark data hall, amber port lights storming, its console cable pulled loose onto the",
+  "caption": "Give The Agent A Circuit Breaker: One bad link became 18 route flaps in 4 minutes \u2014 the fix dates to 1998.",
+  "title": "Give The Agent A Circuit Breaker",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agentic-netops-circuit-breaker-guardrails/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 377027,
+  "sha256": "sha256:96c911c4061f0869618cf1476fd2694872a10fd6e5cf621da96d37a6aae0627c",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 377027,
+    "quality": 88,
+    "sha256": "sha256:96c911c4061f0869618cf1476fd2694872a10fd6e5cf621da96d37a6aae0627c",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:405e55ae715c7d33fa288dad53ea44aefbb62aa0a39610ef2a7e0f7da46500e5",
+  "render_phash": "7cf33cb33cb31cb21ca3089704ff049700b700e700fb03ef01f6d0ffe09f5cf6",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dark data-center aisle with a rack-mounted network device on the right whose face is covered in a dense storm of blinking amber port lights, and a loose unplugged cable with its connector lying coiled on the concrete floor in the lower-left foreground.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The frame shows exactly the ordered subject \u2014 a network chassis mid port-light storm with its console cable pulled loose on the floor \u2014 which directly matches the article's protagonist (an autonomous NetOps agent flapping routes on a carrier router) and its kill-switch metaphor."
+  },
+  "source_hash": "sha256:89b1e17a72f49ebc859070dff3f3c7b0",
+  "source_chars": 6096,
+  "task_id": "0d7d36e87756e41b0e92f70dc5875393",
+  "credits": 5.0,
+  "cost_ms": 17,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/0d7d36e87756e41b0e92f70dc5875393_1796149258112.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Darkened data hall rack row at night, a carrier router chassis of brushed steel mounted low in the frame's right third, its front panel dense with tiny amber port lights caught mid-blink like a storm, one console port dark. In the lower-left foreground a black console cable lies unplugged and loosely coiled on the concrete floor, its silver connector catching a hard rim light. One cold worklight rakes from upper left, deep shadows swallowing the aisle behind, graphite racks with steel-blue and amber accents. 35mm anamorphic wide, low-angle asymmetric composition, shallow cinematic falloff, crisp atmospheric depth, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-01T18:21:05+00:00",
+  "overlay": {
+    "kicker": "AGENTIC NETOPS // BGP FLAP DAMPING",
+    "title": "GIVE THE AGENT A CIRCUIT BREAKER",
+    "hook": "One bad link became 18 route flaps in 4 minutes \u2014 the fix dates to 1998",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.57,
+    "target": 4.5,
+    "clutter": 0.157,
+    "region_rgb": [
+      40,
+      45,
+      49
+    ],
+    "binding_rgb": [
+      53,
+      61,
+      64
+    ],
+    "title_lines": [
+      "GIVE THE AGENT",
+      "A CIRCUIT",
+      "BREAKER"
+    ],
+    "subject": 0.066,
+    "ink_subject": 0.01,
+    "spike": 0.094,
+    "generated_at": "2026-12-01T18:21:05+00:00"
+  }
+}

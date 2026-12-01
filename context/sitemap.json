@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T10:44:48Z",
+  "updated_at": "2026-12-01T18:22:00Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -1112,8 +1112,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-09",
-      "public": true,
-      "url": "https://wellroost.com/backup-battery-sizing-critical-loads/"
+      "public": false
     },
     {
       "slug": "2026-10-09_diesel-620-electric-freight-certificate-gap",
@@ -1376,8 +1375,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-12",
-      "public": true,
-      "url": "https://wellroost.com/cheapest-fuel-priciest-pipe/"
+      "public": false
     },
     {
       "slug": "2026-10-12_kill-switch-misses-half-your-agents",
@@ -8169,7 +8167,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-11-26",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/hvac-maintenance-plan-math/"
     },
     {
       "slug": "2026-11-26_turkiyes-150k-permit-rents-a-country",
@@ -8246,7 +8245,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-11-26",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-mape-gain-80-buys-nothing/"
     },
     {
       "slug": "2026-11-26_your-mcp-tax-2x-30x-tokens-per-turn",
@@ -8264,7 +8264,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-11-26",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-mcp-tax-2x-30x-tokens-per-turn/"
     },
     {
       "slug": "2026-11-26_your-multi-agent-fan-out-bills-3-8x",
@@ -8304,7 +8305,8 @@
       ],
       "target_persona": "enterprise_cai",
       "date": "2026-11-26",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-pilot-needs-a-scorecard/"
     },
     {
       "slug": "2026-11-26_your-remote-work-bills-your-boss",
@@ -8321,7 +8323,8 @@
       ],
       "target_persona": "cross_border_expat",
       "date": "2026-11-26",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/your-remote-work-bills-your-boss/"
     },
     {
       "slug": "2026-11-26_your-sku-cut-leaves-a-1-1b-bill",
@@ -8362,6 +8365,25 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-11-27",
+      "public": true,
+      "url": "https://wellroost.com/roofers-fight-the-15-year-roof-clock/"
+    },
+    {
+      "slug": "2026-12-01_agentic-netops-circuit-breaker-guardrails",
+      "title": "Give the Agent a Circuit Breaker",
+      "vertical": "nhil_infrastructure_ops",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "it_ops_leader",
+      "date": "2026-12-01",
       "public": false
     }
   ]

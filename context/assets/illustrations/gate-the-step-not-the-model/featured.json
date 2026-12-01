@@ -1,6 +1,6 @@
 {
   "slug": "gate-the-step-not-the-model",
-  "revision": 2,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,30 @@
       "title": "Agentic-Boundary-Containment-Gate",
       "bytes": 1667067,
       "sha256": "sha256:c9562b5cf026a56e2cb3711aec0f32c2"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Agent Failure Cascades. An interlocking modular inspection gate with a physical circuit-breaker mechanism isolating one pathw",
+      "caption": "Agent Failure Cascades: One wrong step makes the next 11x likelier to fail.",
+      "title": "Agent Failure Cascades",
+      "bytes": 1204491,
+      "sha256": "sha256:49542717879a39e25254b2144075d4d6ead1f5849ca04a511378f8a6d3fd96fe"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Agent Failure Cascades. An interlocking modular inspection gate with a physical circuit-breaker mechanism isolating one pathw",
+      "caption": "Agent Failure Cascades: One wrong step makes the next 11x likelier to fail.",
+      "title": "Agent Failure Cascades",
+      "bytes": 393606,
+      "sha256": "sha256:c2b88a20b1950c0f3ddb14437d35d4f32159ef8f90a3b2de7083d6d60a56dd1d"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Agent Failure Cascades. An interlocking modular inspection gate with a physical circuit-breaker mechanism isolating one pathw",
+      "caption": "Agent Failure Cascades: One wrong step makes the next 11x likelier to fail.",
+      "title": "Agent Failure Cascades",
+      "bytes": 393606,
+      "sha256": "sha256:c2b88a20b1950c0f3ddb14437d35d4f32159ef8f90a3b2de7083d6d60a56dd1d"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +59,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/gate-the-step-not-the-model/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1204491,
-  "sha256": "sha256:49542717879a39e25254b2144075d4d6ead1f5849ca04a511378f8a6d3fd96fe",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/gate-the-step-not-the-model/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 393606,
+  "sha256": "sha256:c2b88a20b1950c0f3ddb14437d35d4f32159ef8f90a3b2de7083d6d60a56dd1d",
   "source_hash": "sha256:0b0842f597dc5cb1aafd56f7db731d9e",
   "source_chars": 5494,
   "task_id": "3947f16a3927f986fb4d05640bca8cc8",
@@ -62,29 +86,42 @@
     "kicker": "AGENTIC AI // ERROR CASCADES",
     "title": "AGENT FAILURE CASCADES",
     "hook": "One wrong step makes the next 11x likelier to fail",
-    "anchor": "bottom-left",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 30,
-    "contrast": 4.79,
-    "target": 4.5,
-    "clutter": 0.221,
+    "scrim": 120,
+    "contrast": 6.23,
+    "target": 5.5,
+    "clutter": 0.281,
     "region_rgb": [
-      77,
-      81,
-      83
+      123,
+      126,
+      129
     ],
     "binding_rgb": [
-      115,
-      119,
-      120
+      162,
+      165,
+      170
     ],
     "title_lines": [
       "AGENT FAILURE",
       "CASCADES"
     ],
-    "subject": 0.098,
-    "ink_subject": 0.029,
-    "spike": 0.373,
+    "subject": 0.157,
+    "ink_subject": 0.075,
+    "spike": 0.25,
     "generated_at": "2026-10-14T17:40:25+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 393606,
+    "quality": 88,
+    "sha256": "sha256:c2b88a20b1950c0f3ddb14437d35d4f32159ef8f90a3b2de7083d6d60a56dd1d",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

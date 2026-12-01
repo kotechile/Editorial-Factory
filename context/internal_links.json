@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T14:21:15+00:00",
+  "generated_at": "2026-12-01T14:24:04+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,25 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "your-remote-work-bills-your-boss",
+      "title": "Your Remote Work Bills Your Boss: 183 Days",
+      "url": "https://giniloh.com/your-remote-work-bills-your-boss/",
+      "path": "/your-remote-work-bills-your-boss/",
+      "sites_live": {
+        "giniloh.com": "/your-remote-work-bills-your-boss/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "A senior engineer kept working from Spain, and the contract authority his employer gave him built the company a permanent establishment \u2014 treaty law's term\u2026",
+      "modified": "2026-11-26T19:56:07",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1818,29 +1837,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "backup-battery-sizing-critical-loads",
-      "title": "Your Home Backup Battery Is Sized Against the Wrong Number",
-      "url": "https://wellroost.com/backup-battery-sizing-critical-loads/",
-      "path": "/backup-battery-sizing-critical-loads/",
-      "sites_live": {
-        "wellroost.com": "/backup-battery-sizing-critical-loads/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "The average American home buys 899 kilowatt-hours (kWh) of power a month. Most buyers use that huge yearly total to size a backup battery.",
-      "modified": "2026-11-19T23:43:34",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "battery-payback-five-state-gap",
       "title": "Your Battery Payback: A 5-State Gap",
       "url": "https://wellroost.com/battery-payback-five-state-gap/",
@@ -2311,29 +2307,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "cheapest-fuel-priciest-pipe",
-      "title": "Cheap Gas, $20,000 Pipe: The Winter Heat Trap",
-      "url": "https://wellroost.com/cheapest-fuel-priciest-pipe/",
-      "path": "/cheapest-fuel-priciest-pipe/",
-      "sites_live": {
-        "wellroost.com": "/cheapest-fuel-priciest-pipe/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Gas is the cheapest heat this winter at $640, while heating oil runs $2,115. California just started paying homeowners to quit the gas line that makes it possible.",
-      "modified": "2026-10-31T04:49:13",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "class-4-rates-the-shingle-not-your-roof",
       "title": "Your Class 4 Roof: Ten Times Riskier",
       "url": "https://wellroost.com/class-4-rates-the-shingle-not-your-roof/",
@@ -2442,6 +2415,29 @@
       ],
       "excerpt": "Retainage is the cash a contract lets an owner hold back. A remodel deal can name 15 percent. The states that write the rule down cap it at 5%.",
       "modified": "2026-10-31T04:49:11",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "hvac-maintenance-plan-math",
+      "title": "HVAC Maintenance Plan: Your $75 or $275 Bill",
+      "url": "https://wellroost.com/hvac-maintenance-plan-math/",
+      "path": "/hvac-maintenance-plan-math/",
+      "sites_live": {
+        "wellroost.com": "/hvac-maintenance-plan-math/"
+      },
+      "categories": [
+        "Tools & Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "tools-equipment"
+      ],
+      "excerpt": "An HVAC maintenance plan runs $75\u2013$150 a year against a $275 one-off visit. The math, the four clauses that make it pay, and when to stay unenrolled.",
+      "modified": "2026-11-26T19:10:07",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -2649,6 +2645,29 @@
       ],
       "excerpt": "A replacement-cost roof claim arrives in two pieces, and the withheld second check is the money many owners leave on the table.",
       "modified": "2026-10-31T04:49:10",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "roofers-fight-the-15-year-roof-clock",
+      "title": "Your 15-Year Roof Loses Its Discount",
+      "url": "https://wellroost.com/roofers-fight-the-15-year-roof-clock/",
+      "path": "/roofers-fight-the-15-year-roof-clock/",
+      "sites_live": {
+        "wellroost.com": "/roofers-fight-the-15-year-roof-clock/"
+      },
+      "categories": [
+        "Energy & Efficiency"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "energy-efficiency"
+      ],
+      "excerpt": "The shingle makers have accused their insurers' own research arm of bad science. The Asphalt Roofing Manufacturers Association (ARMA) said the study behind a\u2026",
+      "modified": "2026-11-27T10:44:47",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -10066,6 +10085,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "your-mape-gain-80-buys-nothing",
+      "title": "Your MAPE Gain: 80% Buys Nothing",
+      "url": "https://aichieve.net/your-mape-gain-80-buys-nothing/",
+      "path": "/your-mape-gain-80-buys-nothing/",
+      "sites_live": {
+        "aichieve.net": "/your-mape-gain-80-buys-nothing/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A vendor promises two points of MAPE (mean absolute percentage error \u2014 the average size of your forecast miss), and the reflex is to price them against the\u2026",
+      "modified": "2026-11-26T20:10:28",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "your-mcp-mandate-ships-100-wrong-tool-risk",
       "title": "Your MCP Mandate: A 100% Wrong-Tool Risk",
       "url": "https://aichieve.net/your-mcp-mandate-ships-100-wrong-tool-risk/",
@@ -10082,6 +10124,29 @@
       ],
       "excerpt": "Google has set a hard date: from February 1, 2027, AI agents reach Workspace data only through the Model Context Protocol (MCP), the standard agents use to\u2026",
       "modified": "2026-11-25T11:12:12",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-mcp-tax-2x-30x-tokens-per-turn",
+      "title": "Your MCP Bill Grows 2x\u201330x Per Server",
+      "url": "https://aichieve.net/your-mcp-tax-2x-30x-tokens-per-turn/",
+      "path": "/your-mcp-tax-2x-30x-tokens-per-turn/",
+      "sites_live": {
+        "aichieve.net": "/your-mcp-tax-2x-30x-tokens-per-turn/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Every MCP server an agent mounts adds to the bill. Model Context Protocol (MCP) is the hub-and-spoke layer that connects a model's tool calls to outside\u2026",
+      "modified": "2026-11-26T17:42:35",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -10289,6 +10354,29 @@
       ],
       "excerpt": "A twelve-month peso forward already bills the slide a Mexico case counts as upside, and Customs converts the duty on a peso invoice at a separate quarterly rate.",
       "modified": "2026-11-07T18:52:43",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-pilot-needs-a-scorecard",
+      "title": "Your Pilot Needs a Scorecard: 95% Fail",
+      "url": "https://aichieve.net/your-pilot-needs-a-scorecard/",
+      "path": "/your-pilot-needs-a-scorecard/",
+      "sites_live": {
+        "aichieve.net": "/your-pilot-needs-a-scorecard/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "Your AI pilots are not dying because the model fails the demo: 95% of the companies in MIT's GenAI Divide study get no measurable return from it, while the\u2026",
+      "modified": "2026-11-26T18:09:20",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11283,6 +11371,48 @@
     }
   ],
   "not_live": [
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1898,
+      "slug": "your-mape-gain-80-buys-nothing",
+      "title": "Your MAPE Gain: 80% Buys Nothing",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-11-26T20:10:28",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1892,
+      "slug": "your-pilot-needs-a-scorecard",
+      "title": "Your Pilot Needs a Scorecard: 95% Fail",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-11-26T18:09:20",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1889,
+      "slug": "your-mcp-tax-2x-30x-tokens-per-turn",
+      "title": "Your MCP Bill Grows 2x\u201330x Per Server",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-11-26T17:42:35",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
     {
       "site": "giniloh.com",
       "kind": "article",
@@ -12390,44 +12520,16 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1492,
-      "slug": "your-10-5-cut-locks-2-1-years",
-      "title": "Your Silent 2.1-Year Contract",
+      "id": 1894,
+      "slug": "your-remote-work-bills-your-boss",
+      "title": "Your Remote Work Bills Your Boss: 183 Days",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-05T13:22:20",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1486,
-      "slug": "your-port-clears-35688-boxes-dont",
-      "title": "Your Port Clears, 35,688 Boxes Don&#8217;t",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-05T11:50:20",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1482,
-      "slug": "your-200-cap-still-buys-2-85x",
-      "title": "Your $200 Cap Still Buys 2.85x",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-05T11:42:36",
+      "modified": "2026-11-26T19:56:07",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12666,20 +12768,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-05T19:52:39",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1489,
-      "slug": "italy-bills-26-to-leave",
-      "title": "Italy Bills 26% to Leave",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-05T12:59:52",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

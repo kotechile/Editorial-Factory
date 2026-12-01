@@ -12,10 +12,10 @@ meta_title_source: "derived_from_title"
 meta_description: "Two hours before a delayed container clears the gate, the driver's day is already spent."
 meta_description_source: "derived_from_lead"
 image_path: "context/assets/illustrations/hour-14-recovery-wall/featured.jpg"
-image_style: "cinematic_still"
+image_style: "architectural_night"
 image_model: "flux"
-image_alt: "The 14-Hour Labor Wall. Heavy freight truck idling at an industrial terminal gate under amber lights during twilight."
-image_caption: "The 14-Hour Labor Wall: Pricing dock crew overtime before late fees."
+image_alt: "Dock Overtime Is The Real 14-Hour Cost. Tractor-trailer backed into a lit loading bay of a dark distribution dock at blue hour, amber"
+image_caption: "Dock Overtime Is The Real 14-Hour Cost: the 14-hour on-duty window, not the exception budget, sets what a late container costs."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 

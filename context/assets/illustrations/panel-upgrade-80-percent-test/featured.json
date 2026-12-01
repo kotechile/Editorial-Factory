@@ -1,6 +1,6 @@
 {
   "slug": "panel-upgrade-80-percent-test",
-  "revision": 2,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,46 @@
       "title": "Smart Panel Load Management",
       "bytes": 308301,
       "sha256": "sha256:dd55b6d0696477e4f68b830c44f0803b"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 176065,
+      "sha256": "sha256:e209cf5cffaa21dd46f16a074a5e5acd33306b20638c9cda8f3a97a7182d0f44"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 374801,
+      "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 374801,
+      "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0"
+    },
+    {
+      "revision": 5,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 374801,
+      "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0"
+    },
+    {
+      "revision": 6,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 374801,
+      "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0"
     }
   ],
   "style": "architectural_night",
@@ -39,8 +79,8 @@
   "local_path": "context/assets/illustrations/panel-upgrade-80-percent-test/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 176065,
-  "sha256": "sha256:e209cf5cffaa21dd46f16a074a5e5acd33306b20638c9cda8f3a97a7182d0f44",
+  "bytes": 374801,
+  "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0",
   "source_hash": "sha256:baf5f357a104489a915b7e30d03d5583",
   "source_chars": 5110,
   "task_id": "ce74136e62c448bc0a2d0f2ecbde8a06",
@@ -62,27 +102,40 @@
     "hook": "How smart subpanels bypass costly electrical upgrades",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 11.62,
+    "scrim": 120,
+    "contrast": 11.03,
     "target": 4.5,
-    "clutter": 0.058,
+    "clutter": 0.062,
     "region_rgb": [
-      24,
-      38,
-      57
+      28,
+      42,
+      63
     ],
     "binding_rgb": [
-      30,
-      47,
-      73
+      36,
+      51,
+      72
     ],
     "title_lines": [
       "SKIP THE PANEL",
       "UPGRADE"
     ],
-    "subject": 0.01,
-    "ink_subject": 0.003,
-    "spike": 0.036,
+    "subject": 0.04,
+    "ink_subject": 0.007,
+    "spike": 0.055,
     "generated_at": "2026-10-13T19:11:56+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 374801,
+    "quality": 88,
+    "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

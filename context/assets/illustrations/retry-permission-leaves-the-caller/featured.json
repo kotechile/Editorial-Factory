@@ -1,6 +1,6 @@
 {
   "slug": "retry-permission-leaves-the-caller",
-  "revision": 2,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,22 @@
       "title": "Agentic Retry Boundary Gate",
       "bytes": 2144015,
       "sha256": "sha256:31290be65d25a7cf47459f07b78850ff"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Agents Break Retry Budgets. An industrial inspection gate mechanism blocking modular routing blocks on weathered concrete.",
+      "caption": "Agents Break Retry Budgets: AI models ignore the retry limits that protect networks.",
+      "title": "Agents Break Retry Budgets",
+      "bytes": 1548503,
+      "sha256": "sha256:186d000ecef948129bb5c61855e9c8135551d77478a81d886236ff196e777221"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Agents Break Retry Budgets. An industrial inspection gate mechanism blocking modular routing blocks on weathered concrete.",
+      "caption": "Agents Break Retry Budgets: AI models ignore the retry limits that protect networks.",
+      "title": "Agents Break Retry Budgets",
+      "bytes": 397359,
+      "sha256": "sha256:aa031b76ffbd8194f738eb3fd2abc70b4a5357a5cb78d7269e1a6121fd6c2b9b"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +51,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/retry-permission-leaves-the-caller/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1548503,
-  "sha256": "sha256:186d000ecef948129bb5c61855e9c8135551d77478a81d886236ff196e777221",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/retry-permission-leaves-the-caller/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 397359,
+  "sha256": "sha256:aa031b76ffbd8194f738eb3fd2abc70b4a5357a5cb78d7269e1a6121fd6c2b9b",
   "source_hash": "sha256:b90b78aa35bb16ba28114e8f0b60fe42",
   "source_chars": 9075,
   "task_id": "0894db7a43ff5d8161d0bd99a26e7f65",
@@ -62,29 +78,42 @@
     "kicker": "AGENT RESILIENCE // RETRY STORMS",
     "title": "AGENTS BREAK RETRY BUDGETS",
     "hook": "AI models ignore the retry limits that protect networks",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 8.89,
-    "target": 4.5,
-    "clutter": 0.109,
+    "scrim": 135,
+    "contrast": 5.95,
+    "target": 5.5,
+    "clutter": 0.359,
     "region_rgb": [
-      63,
-      63,
-      58
+      149,
+      146,
+      139
     ],
     "binding_rgb": [
-      64,
-      65,
-      59
+      194,
+      191,
+      184
     ],
     "title_lines": [
       "AGENTS BREAK",
       "RETRY BUDGETS"
     ],
-    "subject": 0.063,
-    "ink_subject": 0.028,
-    "spike": 0.202,
+    "subject": 0.181,
+    "ink_subject": 0.072,
+    "spike": 0.252,
     "generated_at": "2026-10-14T10:40:52+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 397359,
+    "quality": 76,
+    "sha256": "sha256:aa031b76ffbd8194f738eb3fd2abc70b4a5357a5cb78d7269e1a6121fd6c2b9b",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "cheaper-model-pricier-task",
-  "revision": 5,
+  "revision": 6,
   "history": [
     {
       "revision": 1,
@@ -33,6 +33,14 @@
       "title": "Cheaper Models Cost More",
       "bytes": 1351065,
       "sha256": "sha256:397dca8560ff7aedc5b380e0713b0290692112d380868bf096f94721bf8f1608"
+    },
+    {
+      "revision": 5,
+      "alt_text": "Cheaper Models Cost More. A small input block tethered to a massive stack of opaque processing bays.",
+      "caption": "Cheaper Models Cost More: Why cheaper models cost 57% more per finished task.",
+      "title": "Cheaper Models Cost More",
+      "bytes": 1351065,
+      "sha256": "sha256:397dca8560ff7aedc5b380e0713b0290692112d380868bf096f94721bf8f1608"
     }
   ],
   "style": "component_assembly",
@@ -59,12 +67,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/cheaper-model-pricier-task/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1351065,
-  "sha256": "sha256:397dca8560ff7aedc5b380e0713b0290692112d380868bf096f94721bf8f1608",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/cheaper-model-pricier-task/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 402286,
+  "sha256": "sha256:2680ff8389a160981091dfafd33b195cb8ff6bd48e95022b5367d5c2b09f0759",
   "source_hash": "sha256:2cdfbe8ceab4d5a6e230598a19e2b6cd",
   "source_chars": 4610,
   "task_id": "82f39bd4045a13bfe2b3873244a3dc4d",
@@ -86,29 +94,43 @@
     "kicker": "ENTERPRISE AI // TOKEN ECONOMICS",
     "title": "CHEAPER MODELS COST MORE",
     "hook": "Why cheaper models cost 57% more per finished task",
-    "anchor": "top-left",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 45,
-    "contrast": 4.97,
-    "target": 4.5,
-    "clutter": 0.138,
+    "scrim": 120,
+    "contrast": 5.76,
+    "target": 5.5,
+    "clutter": 0.334,
     "region_rgb": [
-      106,
-      103,
-      95
+      82,
+      80,
+      75
     ],
     "binding_rgb": [
-      126,
-      124,
-      112
+      134,
+      130,
+      119
     ],
     "title_lines": [
-      "CHEAPER MODELS",
-      "COST MORE"
+      "CHEAPER",
+      "MODELS COST",
+      "MORE"
     ],
-    "subject": 0.0,
-    "ink_subject": 0.0,
-    "spike": 0.0,
+    "subject": 0.087,
+    "ink_subject": 0.03,
+    "spike": 0.181,
     "generated_at": "2026-10-15T18:13:03+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 402286,
+    "quality": 84,
+    "sha256": "sha256:2680ff8389a160981091dfafd33b195cb8ff6bd48e95022b5367d5c2b09f0759",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "build-wait-payback-threshold",
-  "revision": 2,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,46 @@
       "title": "Workstation CPU Time ROI",
       "bytes": 560250,
       "sha256": "sha256:73bd2ac733dd73c38abfbcb7159f5abb"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 354895,
+      "sha256": "sha256:878d89ea171d2069904b138145c05ddf9c575931e6ae6e06bd3946b3fb3dd276"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 387744,
+      "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 387744,
+      "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14"
+    },
+    {
+      "revision": 5,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 387744,
+      "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14"
+    },
+    {
+      "revision": 6,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 387744,
+      "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14"
     }
   ],
   "style": "editorial_macro",
@@ -39,8 +79,8 @@
   "local_path": "context/assets/illustrations/build-wait-payback-threshold/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 354895,
-  "sha256": "sha256:878d89ea171d2069904b138145c05ddf9c575931e6ae6e06bd3946b3fb3dd276",
+  "bytes": 387744,
+  "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14",
   "source_hash": "sha256:f68ef5fba68145b46b0a6aef98c39338",
   "source_chars": 4658,
   "task_id": "1d7f5c394e8f5c54a8d355f0a716857c",
@@ -60,29 +100,42 @@
     "kicker": "HARDWARE ROI // COMPUTE ECONOMICS",
     "title": "WORKSTATION UPGRADE MATH",
     "hook": "Why a $3,900 processor upgrade rarely pays off",
-    "anchor": "bottom-right",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 9.14,
-    "target": 4.5,
-    "clutter": 0.203,
+    "scrim": 120,
+    "contrast": 6.07,
+    "target": 5.5,
+    "clutter": 0.369,
     "region_rgb": [
-      33,
-      32,
-      31
+      64,
+      61,
+      57
     ],
     "binding_rgb": [
-      63,
-      62,
-      67
+      151,
+      107,
+      68
     ],
     "title_lines": [
       "WORKSTATION",
       "UPGRADE MATH"
     ],
-    "subject": 0.095,
-    "ink_subject": 0.058,
-    "spike": 0.244,
+    "subject": 0.188,
+    "ink_subject": 0.045,
+    "spike": 0.272,
     "generated_at": "2026-10-13T19:43:36+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 387744,
+    "quality": 84,
+    "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

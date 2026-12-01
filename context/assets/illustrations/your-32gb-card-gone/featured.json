@@ -1,6 +1,6 @@
 {
   "slug": "your-32gb-card-gone",
-  "revision": 2,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,25 @@
       "title": "workstation-gpu-memory-pricing",
       "bytes": 343307,
       "sha256": "sha256:caa8aaaf03a160a58748ec4cb6bb9f61"
+    },
+    {
+      "revision": 2,
+      "style": "studio_object",
+      "model": "flux-2/pro-text-to-image",
+      "prompt": "Studio product photograph, 85mm prime lens with crisp focal depth, asymmetrical three-quarter view with heavy off-centre framing. A massive, unbranded professional workstation graphics card featuring heavy brushed aluminum cooling fins and prominently exposed black memory silicon banks. The premium hardware rests heavily on a dark, textured slate studio surface. A single softbox key light throws a long, deep contact shadow across the stone, highlighting the precise metallic edges and matte polymer shrouds. Clean, high-contrast atmosphere, muted sophisticated color palette, generous editorial negative space on the left side, catalogue clarity.",
+      "task_id": "cce3ff3554307dd23cdcd9f4f025017f",
+      "sha256": "sha256:6dfebc3c20b4890b694d8bc55927f75b33b480633da95e124614ab418412cd11",
+      "generated_at": "2026-10-13T12:42:42+00:00",
+      "source_hash": "sha256:9d6f7267fec2d578d34d3683217f07e5",
+      "render_sha256": null
+    },
+    {
+      "revision": 3,
+      "alt_text": "Graphics card taken apart on a brushed-steel bench, GPU die ringed by memory modules beside its removed fan shroud",
+      "caption": "The same silicon now ships without a consumer price \u2014 memory is what the light, and the invoice, falls on.",
+      "title": "Disassembled GPU card: memory priced over compute",
+      "bytes": 328269,
+      "sha256": "sha256:d8240c6fd0c33fe7bd02efb26b6f164e"
     }
   ],
   "style": "studio_object",
@@ -19,70 +38,91 @@
   "model_note": "",
   "aspect_ratio": "16:9",
   "resolution": "1K",
-  "prompt": "Studio product photograph, 85mm prime lens with crisp focal depth, asymmetrical three-quarter view with heavy off-centre framing. A massive, unbranded professional workstation graphics card featuring heavy brushed aluminum cooling fins and prominently exposed black memory silicon banks. The premium hardware rests heavily on a dark, textured slate studio surface. A single softbox key light throws a long, deep contact shadow across the stone, highlighting the precise metallic edges and matte polymer shrouds. Clean, high-contrast atmosphere, muted sophisticated color palette, generous editorial negative space on the left side, catalogue clarity.",
-  "negative_prompt": "text, typography, letters, numbers, watermarks, garbled UI, logos",
-  "rationale": "The story revolves around a physical product (a graphics card) and its market pricing shift from consumer to professional tiers. A premium studio object shot emphasizes the physical hardware and its high-end price tag.",
-  "cue": "priced by memory content",
-  "subject": "A heavy, unbranded professional workstation graphics card with exposed memory banks",
-  "core_thesis": "Compute pricing is now entirely dictated by memory capacity, as seen in the withdrawal of consumer 32GB cards in favor of expensive 84GB professional hardware.",
-  "core_conflict": "Consumer affordability vs. enterprise memory pricing power",
-  "composition": "asymmetrical three-quarter view with heavy off-centre framing",
-  "alt_text": "The GPU Memory Squeeze. A heavy unbranded workstation graphics card resting on a dark studio surface.",
-  "caption": "The GPU Memory Squeeze: Compute is now priced by memory space, not raw speed.",
-  "title": "The GPU Memory Squeeze",
+  "prompt": "Studio product photograph, 85mm lens at f/5.6, of a disassembled high-end consumer graphics card on a brushed-steel workbench in a server room. The bare dark PCB lies at a three-quarter angle on the left third, its square GPU die ringed by black GDDR7 memory modules that gleam, gold PCIe edge fingers catching the light; the massive twin-fan cooler shroud rests behind it on the right, half in shadow. One softbox key light rakes from the left, visible falloff, long cast contact shadow across the brushed steel, faint rack hum implied by a dark rack row blurred far behind. Palette of graphite, copper and bone white, fine film grain, extreme asymmetry, generous negative space, no people.",
+  "negative_prompt": "garbled text, random lettering, printed labels, watermarks, logos, human hands",
+  "rationale": "The story turns on a thing the reader could actually buy and handle \u2014 a graphics card \u2014 and on its price, which is exactly what studio_object exists for. Photographing the card with its shroud removed puts the die and its ring of memory modules at the centre of the frame, so the scarce, repriced commodity is literally what the light falls on, while the brushed-steel bench and long contact shadow give the product shot material weight rather than a void sweep.",
+  "cue": "Your 32GB Card, Gone",
+  "subject": "A disassembled high-end graphics card, its GPU die ringed by memory modules, cooler shroud set beside it",
+  "core_thesis": "Memory capacity, not compute speed, is now the commodity that prices the market: Nvidia is pulling its only 32 GB consumer card to reserve that die for an 84 GB professional part with no published price, while the discount neocloud Nebius raised its steepest rate \u2014 41% \u2014 on memory.",
+  "core_conflict": "Consumer desk hardware vs professional rack hardware \u2014 the same GB202 silicon (21,760 cores) is being reallocated from a $1,999 consumer board to an unpriced 84 GB workstation card, so the build-vs-rent decision now turns on scarce video memory rather than raw compute.",
+  "composition": "Extreme asymmetry \u2014 bare PCB commanding the left third on a wide bench, cooler shroud and fans receding to the right, long cast shadow, generous negative space upper right",
+  "alt_text": "NVIDIA Ends Its Only 32Gb Consumer Card. Graphics card taken apart on a brushed-steel bench, GPU die ringed by memory modules beside its",
+  "caption": "NVIDIA Ends Its Only 32Gb Consumer Card: The die goes to an 84GB pro card, and memory now sets the price to build or rent.",
+  "title": "NVIDIA Ends Its Only 32Gb Consumer Card",
   "credit": "Illustration: Editorial-Factory Intelligence Unit",
   "depicts_real_brand": false,
-  "director": "gemini-3.1-pro-preview",
-  "director_attempts": 2,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
   "pinned": {},
   "file": "featured.jpg",
   "local_path": "context/assets/illustrations/your-32gb-card-gone/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 216787,
-  "sha256": "sha256:6dfebc3c20b4890b694d8bc55927f75b33b480633da95e124614ab418412cd11",
-  "source_hash": "sha256:9d6f7267fec2d578d34d3683217f07e5",
-  "source_chars": 5454,
-  "task_id": "cce3ff3554307dd23cdcd9f4f025017f",
+  "bytes": 380679,
+  "sha256": "sha256:eec8f951ea6a9d126765c9c18dcc3549fb287036872f622b068e33711f09d533",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 380679,
+    "quality": 88,
+    "sha256": "sha256:eec8f951ea6a9d126765c9c18dcc3549fb287036872f622b068e33711f09d533",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:a58db6faae1eaa8463078d30be371f7125c024a6469a1db4919899a1c7fc1cd5",
+  "render_phash": "39b639b619b659371c1312db4a6b0632725766497cf75e7f7e677e7f7c7f79ff",
+  "review": {
+    "ok": true,
+    "skipped": true,
+    "reason": "render review unavailable (render review failed: frontier call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"No allowed providers are available for the selected model. Providers serving z-ai/glm-5.3-flash-20260826: pareto-inference, wafer, darkbloom, cohere, tenstorrent, near-ai, novita, streamlake, deepinfra, siliconflow, inference-net, digitalocean, reka, coreweave, river, crusoe, pa) \u2014 the brief gate ran, the picture was not checked"
+  },
+  "source_hash": "sha256:9be6cc82e3cf6589ac40ca7dfdba8879",
+  "source_chars": 5448,
+  "task_id": "6991b12e7a151f37707ccf44e19e350a",
   "credits": 5.0,
-  "cost_ms": 54,
-  "provider_url": "https://tempfile.aiquickdraw.com/a2/cce3ff3554307dd23cdcd9f4f025017f_1791895359738.jpg",
+  "cost_ms": 25,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/6991b12e7a151f37707ccf44e19e350a_1796134887095.jpg",
   "provider_request": {
     "model": "flux-2/pro-text-to-image",
     "input": {
-      "prompt": "Studio product photograph, 85mm prime lens with crisp focal depth, asymmetrical three-quarter view with heavy off-centre framing. A massive, unbranded professional workstation graphics card featuring heavy brushed aluminum cooling fins and prominently exposed black memory silicon banks. The premium hardware rests heavily on a dark, textured slate studio surface. A single softbox key light throws a long, deep contact shadow across the stone, highlighting the precise metallic edges and matte polymer shrouds. Clean, high-contrast atmosphere, muted sophisticated color palette, generous editorial negative space on the left side, catalogue clarity.\n\nDo not include: garbled text, random lettering, numbers, watermarks, UI.",
+      "prompt": "Studio product photograph, 85mm lens at f/5.6, of a disassembled high-end consumer graphics card on a brushed-steel workbench in a server room. The bare dark PCB lies at a three-quarter angle on the left third, its square GPU die ringed by black GDDR7 memory modules that gleam, gold PCIe edge fingers catching the light; the massive twin-fan cooler shroud rests behind it on the right, half in shadow. One softbox key light rakes from the left, visible falloff, long cast contact shadow across the brushed steel, faint rack hum implied by a dark rack row blurred far behind. Palette of graphite, copper and bone white, fine film grain, extreme asymmetry, generous negative space, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
       "aspect_ratio": "16:9",
       "resolution": "1K"
     }
   },
-  "generated_at": "2026-10-13T12:42:42+00:00",
+  "generated_at": "2026-12-01T14:21:28+00:00",
   "overlay": {
-    "kicker": "GPU ECONOMICS // MEMORY SCARCITY",
-    "title": "THE GPU MEMORY SQUEEZE",
-    "hook": "Compute is now priced by memory space, not raw speed",
+    "kicker": "GPU ECONOMICS // VRAM SCARCITY",
+    "title": "NVIDIA ENDS ITS ONLY 32GB CONSUMER CARD",
+    "hook": "The die goes to an 84GB pro card, and memory now sets the price to build or rent",
     "anchor": "bottom-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 11.7,
-    "target": 4.5,
-    "clutter": 0.061,
+    "scrim": 120,
+    "contrast": 6.11,
+    "target": 5.5,
+    "clutter": 0.311,
     "region_rgb": [
-      37,
-      37,
-      42
+      85,
+      85,
+      87
     ],
     "binding_rgb": [
-      45,
-      46,
-      50
+      124,
+      125,
+      129
     ],
     "title_lines": [
-      "THE GPU MEMORY",
-      "SQUEEZE"
+      "NVIDIA ENDS ITS",
+      "ONLY 32GB",
+      "CONSUMER CARD"
     ],
-    "subject": 0.012,
-    "ink_subject": 0.005,
-    "spike": 0.044,
-    "generated_at": "2026-10-13T12:42:42+00:00"
+    "subject": 0.21,
+    "ink_subject": 0.077,
+    "spike": 0.304,
+    "generated_at": "2026-12-01T14:21:28+00:00"
   }
 }

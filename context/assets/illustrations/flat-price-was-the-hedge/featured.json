@@ -1,6 +1,6 @@
 {
   "slug": "flat-price-was-the-hedge",
-  "revision": 2,
+  "revision": 6,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,38 @@
       "title": "build-vs-buy-cost-curves-split",
       "bytes": 2409514,
       "sha256": "sha256:60744cbeed1afd270645bc48f3d87c12"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
+      "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
+      "title": "The New Cost Of Software",
+      "bytes": 1863416,
+      "sha256": "sha256:09925a507b5c72a393efd299093b99b7cea18ff96d848f2f1c63f349825b5ded"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
+      "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
+      "title": "The New Cost Of Software",
+      "bytes": 404927,
+      "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608"
+    },
+    {
+      "revision": 4,
+      "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
+      "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
+      "title": "The New Cost Of Software",
+      "bytes": 404927,
+      "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608"
+    },
+    {
+      "revision": 5,
+      "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
+      "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
+      "title": "The New Cost Of Software",
+      "bytes": 404927,
+      "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608"
     }
   ],
   "style": "clay_render",
@@ -35,12 +67,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/flat-price-was-the-hedge/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1863416,
-  "sha256": "sha256:09925a507b5c72a393efd299093b99b7cea18ff96d848f2f1c63f349825b5ded",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/flat-price-was-the-hedge/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 404927,
+  "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608",
   "source_hash": "sha256:52a496d6f84999089e062179ef17954a",
   "source_chars": 4502,
   "task_id": "5435bf3a769b813cdbcebc76de227225",
@@ -62,29 +94,42 @@
     "kicker": "BUILD VS BUY // CLOUD INFLATION",
     "title": "THE NEW COST OF SOFTWARE",
     "hook": "Flat-rate pricing ends as memory and SaaS costs jump",
-    "anchor": "bottom-right",
+    "anchor": "top-left",
     "light": true,
-    "scrim": 120,
-    "contrast": 5.76,
+    "scrim": 135,
+    "contrast": 5.95,
     "target": 5.5,
-    "clutter": 0.411,
+    "clutter": 0.41,
     "region_rgb": [
-      107,
-      99,
-      87
+      154,
+      142,
+      126
     ],
     "binding_rgb": [
-      187,
-      172,
-      151
+      212,
+      186,
+      163
     ],
     "title_lines": [
-      "THE NEW COST OF",
-      "SOFTWARE"
+      "THE NEW COST",
+      "OF SOFTWARE"
     ],
-    "subject": 0.126,
-    "ink_subject": 0.087,
-    "spike": 0.285,
+    "subject": 0.187,
+    "ink_subject": 0.073,
+    "spike": 0.207,
     "generated_at": "2026-10-14T12:13:45+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 404927,
+    "quality": 68,
+    "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

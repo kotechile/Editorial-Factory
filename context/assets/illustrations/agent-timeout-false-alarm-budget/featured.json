@@ -1,6 +1,6 @@
 {
   "slug": "agent-timeout-false-alarm-budget",
-  "revision": 7,
+  "revision": 12,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,46 @@
     },
     {
       "revision": 6,
+      "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
+      "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
+      "title": "Agent Timeout Budgets",
+      "bytes": 399882,
+      "sha256": "sha256:20977a36a131a3736c8e26d002b5c0f6a5b9cb63b44a095d373f10525fee842f"
+    },
+    {
+      "revision": 7,
+      "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
+      "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
+      "title": "Agent Timeout Budgets",
+      "bytes": 399882,
+      "sha256": "sha256:20977a36a131a3736c8e26d002b5c0f6a5b9cb63b44a095d373f10525fee842f"
+    },
+    {
+      "revision": 8,
+      "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
+      "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
+      "title": "Agent Timeout Budgets",
+      "bytes": 399882,
+      "sha256": "sha256:20977a36a131a3736c8e26d002b5c0f6a5b9cb63b44a095d373f10525fee842f"
+    },
+    {
+      "revision": 9,
+      "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
+      "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
+      "title": "Agent Timeout Budgets",
+      "bytes": 399882,
+      "sha256": "sha256:20977a36a131a3736c8e26d002b5c0f6a5b9cb63b44a095d373f10525fee842f"
+    },
+    {
+      "revision": 10,
+      "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
+      "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
+      "title": "Agent Timeout Budgets",
+      "bytes": 399882,
+      "sha256": "sha256:20977a36a131a3736c8e26d002b5c0f6a5b9cb63b44a095d373f10525fee842f"
+    },
+    {
+      "revision": 11,
       "alt_text": "Agent Timeout Budgets. An intricate brass mechanical timer and steel calipers on a slate surface.",
       "caption": "Agent Timeout Budgets: Why lazy timeout settings break agent retry loops.",
       "title": "Agent Timeout Budgets",

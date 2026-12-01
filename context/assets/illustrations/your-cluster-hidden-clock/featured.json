@@ -1,6 +1,6 @@
 {
   "slug": "your-cluster-hidden-clock",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Upgrade Calendar Flatlay",
       "bytes": 246927,
       "sha256": "sha256:761dfbb09312809ec5e4449377f8ea2c"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Hidden Upgrade Clock. An overlapping stack of maintenance ledgers and technical calendars resting on a plain desk surface",
+      "caption": "The Hidden Upgrade Clock: Why self-hosted systems hide an expensive patch calendar.",
+      "title": "The Hidden Upgrade Clock",
+      "bytes": 151328,
+      "sha256": "sha256:d09b67deda539b60026b328b7b935d5bdcf49a46791e191feaf3eaf1a365dca4"
     }
   ],
   "style": "document_flatlay",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-cluster-hidden-clock/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 151328,
-  "sha256": "sha256:d09b67deda539b60026b328b7b935d5bdcf49a46791e191feaf3eaf1a365dca4",
+  "bytes": 322509,
+  "sha256": "sha256:bf1873f85e5ca62882a08f327ce1cda82af38d60f370e530a7b168c29c846dc9",
   "source_hash": "sha256:c33e807f67d12427c6641f6d942bb01d",
   "source_chars": 4616,
   "task_id": "355f43fdd2e81bd45b25f132639e07cb",
@@ -60,29 +68,42 @@
     "kicker": "ENTERPRISE INFRA // UPGRADE CLOCKS",
     "title": "THE HIDDEN UPGRADE CLOCK",
     "hook": "Why self-hosted systems hide an expensive patch calendar",
-    "anchor": "bottom-left",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 15,
-    "contrast": 4.82,
+    "scrim": 120,
+    "contrast": 6.66,
     "target": 4.5,
-    "clutter": 0.153,
+    "clutter": 0.092,
     "region_rgb": [
-      166,
-      165,
-      161
+      194,
+      193,
+      190
     ],
     "binding_rgb": [
-      152,
-      151,
-      147
+      186,
+      185,
+      181
     ],
     "title_lines": [
       "THE HIDDEN",
       "UPGRADE CLOCK"
     ],
-    "subject": 0.091,
-    "ink_subject": 0.058,
-    "spike": 0.223,
+    "subject": 0.069,
+    "ink_subject": 0.027,
+    "spike": 0.121,
     "generated_at": "2026-10-14T19:09:57+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 322509,
+    "quality": 88,
+    "sha256": "sha256:bf1873f85e5ca62882a08f327ce1cda82af38d60f370e530a7b168c29c846dc9",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

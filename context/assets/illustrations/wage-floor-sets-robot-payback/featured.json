@@ -1,6 +1,6 @@
 {
   "slug": "wage-floor-sets-robot-payback",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "warehouse-robot-wage-floor",
       "bytes": 320313,
       "sha256": "sha256:572af597c4f9571e2657b58a799aec5e"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Automation Wage Math. Industrial robotic picking arm illuminated by a warm worklight in a quiet warehouse staging floor.",
+      "caption": "Automation Wage Math: Why national wage averages break robot ROI models.",
+      "title": "Automation Wage Math",
+      "bytes": 179014,
+      "sha256": "sha256:a5f03f31e5bb3b73e452dff0bb4c1c2ee6d32681334aba3bb87b4136f49791e6"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/wage-floor-sets-robot-payback/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 179014,
-  "sha256": "sha256:a5f03f31e5bb3b73e452dff0bb4c1c2ee6d32681334aba3bb87b4136f49791e6",
+  "bytes": 362198,
+  "sha256": "sha256:7ac7d6b2518df5d8fd16e7748019fc107541a1cc998e317e0abf138853c556e6",
   "source_hash": "sha256:fae832b09deac6b3f24aff3f0893bffe",
   "source_chars": 4798,
   "task_id": "ed4c8b89064dcb7e3efe8b3fa459c4e8",
@@ -62,10 +70,10 @@
     "hook": "Why national wage averages break robot ROI models",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
+    "scrim": 120,
     "contrast": 10.27,
     "target": 4.5,
-    "clutter": 0.178,
+    "clutter": 0.179,
     "region_rgb": [
       41,
       42,
@@ -80,9 +88,22 @@
       "AUTOMATION",
       "WAGE MATH"
     ],
-    "subject": 0.077,
-    "ink_subject": 0.051,
-    "spike": 0.181,
+    "subject": 0.115,
+    "ink_subject": 0.038,
+    "spike": 0.132,
     "generated_at": "2026-10-14T19:49:04+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 362198,
+    "quality": 88,
+    "sha256": "sha256:7ac7d6b2518df5d8fd16e7748019fc107541a1cc998e317e0abf138853c556e6",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

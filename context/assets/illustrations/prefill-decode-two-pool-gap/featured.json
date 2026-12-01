@@ -1,6 +1,6 @@
 {
   "slug": "prefill-decode-two-pool-gap",
-  "revision": 2,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,22 @@
       "title": "Split-GPU-Architecture",
       "bytes": 273746,
       "sha256": "sha256:fd7364e321c45ecb584aba0fede5297f"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Prefill Decode Split. Two distinct metallic processor modules connected by a glowing amber cable on a dark basalt surface",
+      "caption": "The Prefill Decode Split: Splitting GPU tasks into two pools doubles request rates.",
+      "title": "The Prefill Decode Split",
+      "bytes": 157659,
+      "sha256": "sha256:9443861c5062346ab110e4cf7530ecadcd06bc31477c1a9545cac9fc707a452f"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Prefill Decode Split. Two distinct metallic processor modules connected by a glowing amber cable on a dark basalt surface",
+      "caption": "The Prefill Decode Split: Splitting GPU tasks into two pools doubles request rates.",
+      "title": "The Prefill Decode Split",
+      "bytes": 315976,
+      "sha256": "sha256:88d09584d2369eac84964d5b82929d5e337a41024a1526128f4adf6844010a5a"
     }
   ],
   "style": "studio_object",
@@ -39,8 +55,8 @@
   "local_path": "context/assets/illustrations/prefill-decode-two-pool-gap/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 157659,
-  "sha256": "sha256:9443861c5062346ab110e4cf7530ecadcd06bc31477c1a9545cac9fc707a452f",
+  "bytes": 315976,
+  "sha256": "sha256:88d09584d2369eac84964d5b82929d5e337a41024a1526128f4adf6844010a5a",
   "source_hash": "sha256:153f6123a6253a28a8633c052ff26889",
   "source_chars": 4986,
   "task_id": "10280e3fcccafa423d44fe740fc8fd34",
@@ -62,27 +78,40 @@
     "hook": "Splitting GPU tasks into two pools doubles request rates",
     "anchor": "bottom-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 5.06,
+    "scrim": 120,
+    "contrast": 4.76,
     "target": 4.5,
-    "clutter": 0.17,
+    "clutter": 0.202,
     "region_rgb": [
-      81,
-      81,
-      84
+      79,
+      78,
+      81
     ],
     "binding_rgb": [
-      101,
-      100,
-      105
+      105,
+      104,
+      110
     ],
     "title_lines": [
       "THE PREFILL",
       "DECODE SPLIT"
     ],
-    "subject": 0.072,
-    "ink_subject": 0.043,
-    "spike": 0.188,
+    "subject": 0.214,
+    "ink_subject": 0.046,
+    "spike": 0.195,
     "generated_at": "2026-10-14T18:49:11+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 315976,
+    "quality": 88,
+    "sha256": "sha256:88d09584d2369eac84964d5b82929d5e337a41024a1526128f4adf6844010a5a",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

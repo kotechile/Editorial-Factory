@@ -1,6 +1,6 @@
 {
   "slug": "ai-coding-seats-measure-or-renew",
-  "revision": 3,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,46 @@
       "title": "The AI Coding Gap",
       "bytes": 1475472,
       "sha256": "sha256:96f52db3621b4288ea5650c6a9ba67dc47684949d5ca3e5f579e60e92cc7cb4c"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
+    },
+    {
+      "revision": 4,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
+    },
+    {
+      "revision": 5,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
+    },
+    {
+      "revision": 6,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
+    },
+    {
+      "revision": 7,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
     }
   ],
   "style": "clay_render",

@@ -1,6 +1,6 @@
 {
   "slug": "agent-loop-bound-not-a-budget",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "runaway-agent-loops-clay",
       "bytes": 1857352,
       "sha256": "sha256:5d9e1ff9438a7c631fd21e58d19a3b03"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Unstoppable Agent Loops. A modular looping track mechanism with an unattached barrier resting on brushed steel.",
+      "caption": "Unstoppable Agent Loops: Missing runtime bounds cause massive API billing spikes.",
+      "title": "Unstoppable Agent Loops",
+      "bytes": 1380739,
+      "sha256": "sha256:3649bdc7655f504b9020ad9c093c5396164a1bf51d80937f9fb4e4427fa5b4e7"
     }
   ],
   "style": "clay_render",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/agent-loop-bound-not-a-budget/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1380739,
-  "sha256": "sha256:3649bdc7655f504b9020ad9c093c5396164a1bf51d80937f9fb4e4427fa5b4e7",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-loop-bound-not-a-budget/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 399560,
+  "sha256": "sha256:a2323efb185a318f9f6a0f3ac49fdcaf1605f474fbc9a29e46cbb0827921f7ac",
   "source_hash": "sha256:cb6d67d97cc08d68234994c79744f807",
   "source_chars": 5269,
   "task_id": "86981c0c67135c2a4060deabd7d4c540",
@@ -62,29 +70,42 @@
     "kicker": "AGENTIC AI // RUNTIME FAILURES",
     "title": "UNSTOPPABLE AGENT LOOPS",
     "hook": "Missing runtime bounds cause massive API billing spikes",
-    "anchor": "top-right",
-    "light": false,
-    "scrim": 0,
-    "contrast": 5.8,
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.88,
     "target": 4.5,
-    "clutter": 0.096,
+    "clutter": 0.157,
     "region_rgb": [
-      176,
-      187,
-      198
+      124,
+      128,
+      134
     ],
     "binding_rgb": [
-      161,
-      174,
-      190
+      138,
+      147,
+      156
     ],
     "title_lines": [
       "UNSTOPPABLE",
       "AGENT LOOPS"
     ],
-    "subject": 0.001,
-    "ink_subject": 0.001,
-    "spike": 0.004,
+    "subject": 0.061,
+    "ink_subject": 0.002,
+    "spike": 0.012,
     "generated_at": "2026-10-15T17:39:09+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 399560,
+    "quality": 84,
+    "sha256": "sha256:a2323efb185a318f9f6a0f3ac49fdcaf1605f474fbc9a29e46cbb0827921f7ac",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

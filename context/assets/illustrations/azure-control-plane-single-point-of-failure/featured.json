@@ -1,6 +1,6 @@
 {
   "slug": "azure-control-plane-single-point-of-failure",
-  "revision": 35,
+  "revision": 40,
   "history": [
     {
       "revision": 1,
@@ -274,6 +274,46 @@
     },
     {
       "revision": 34,
+      "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
+      "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
+      "title": "Azure Control Plane Failure",
+      "bytes": 380002,
+      "sha256": "sha256:102e55b602c7dff3ccaec1f6aed952333a71cfb29f74b2201b66ea18e770e470"
+    },
+    {
+      "revision": 35,
+      "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
+      "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
+      "title": "Azure Control Plane Failure",
+      "bytes": 380002,
+      "sha256": "sha256:102e55b602c7dff3ccaec1f6aed952333a71cfb29f74b2201b66ea18e770e470"
+    },
+    {
+      "revision": 36,
+      "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
+      "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
+      "title": "Azure Control Plane Failure",
+      "bytes": 380002,
+      "sha256": "sha256:102e55b602c7dff3ccaec1f6aed952333a71cfb29f74b2201b66ea18e770e470"
+    },
+    {
+      "revision": 37,
+      "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
+      "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
+      "title": "Azure Control Plane Failure",
+      "bytes": 380002,
+      "sha256": "sha256:102e55b602c7dff3ccaec1f6aed952333a71cfb29f74b2201b66ea18e770e470"
+    },
+    {
+      "revision": 38,
+      "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
+      "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
+      "title": "Azure Control Plane Failure",
+      "bytes": 380002,
+      "sha256": "sha256:102e55b602c7dff3ccaec1f6aed952333a71cfb29f74b2201b66ea18e770e470"
+    },
+    {
+      "revision": 39,
       "alt_text": "Azure Control Plane Failure. Multiple brightly lit architectural corridors converging into a single dark, shadow-cast stone m",
       "caption": "Azure Control Plane Failure: Multi-region setups don't fix shared control plane flaws.",
       "title": "Azure Control Plane Failure",

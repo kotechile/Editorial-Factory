@@ -1,6 +1,6 @@
 {
   "slug": "shippers-stuck-in-the-gap",
-  "revision": 2,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,46 @@
       "title": "Port Terminal Buffer Bottleneck",
       "bytes": 338966,
       "sha256": "sha256:c8d5d9c42ab5bea238c147ff087bc7f7"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 190433,
+      "sha256": "sha256:2e0fdfcc57e7e64ba12a4d281380e215d146dd081f02067431c9cf74737288b0"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 396855,
+      "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 396855,
+      "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c"
+    },
+    {
+      "revision": 5,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 396855,
+      "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c"
+    },
+    {
+      "revision": 6,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 396855,
+      "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +79,8 @@
   "local_path": "context/assets/illustrations/shippers-stuck-in-the-gap/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 190433,
-  "sha256": "sha256:2e0fdfcc57e7e64ba12a4d281380e215d146dd081f02067431c9cf74737288b0",
+  "bytes": 396855,
+  "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c",
   "source_hash": "sha256:a470e2b78e4792783177b5e52c7a09ef",
   "source_chars": 5598,
   "task_id": "2e3eeec3f8efa213a775601039e04148",
@@ -60,29 +100,42 @@
     "kicker": "SUPPLY CHAIN // RAIL BOTTLENECKS",
     "title": "SHIPPERS STUCK IN THE GAP",
     "hook": "Falling on-time rates and rail dwell trap global cargo",
-    "anchor": "bottom-right",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 14.9,
+    "scrim": 120,
+    "contrast": 9.69,
     "target": 4.5,
-    "clutter": 0.088,
+    "clutter": 0.097,
     "region_rgb": [
-      21,
-      24,
-      24
+      29,
+      45,
+      46
     ],
     "binding_rgb": [
-      30,
-      26,
-      23
+      39,
+      63,
+      63
     ],
     "title_lines": [
       "SHIPPERS STUCK",
       "IN THE GAP"
     ],
-    "subject": 0.053,
-    "ink_subject": 0.025,
-    "spike": 0.163,
+    "subject": 0.037,
+    "ink_subject": 0.015,
+    "spike": 0.066,
     "generated_at": "2026-10-13T13:17:03+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 396855,
+    "quality": 88,
+    "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

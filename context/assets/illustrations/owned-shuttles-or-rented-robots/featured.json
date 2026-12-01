@@ -1,6 +1,6 @@
 {
   "slug": "owned-shuttles-or-rented-robots",
-  "revision": 2,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,22 @@
       "title": "Warehouse Automation CapEx vs OpEx",
       "bytes": 444061,
       "sha256": "sha256:0239fb035857454a44cb28e8f491a54c"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Buying Vs Renting Robots. Split-screen view of a permanent automated warehouse grid on the left and a standalone packing robo",
+      "caption": "Buying Vs Renting Robots: How automation costs land on opposite sides of the ledger.",
+      "title": "Buying Vs Renting Robots",
+      "bytes": 249598,
+      "sha256": "sha256:79fe9f87ebdd8fbcbe320f41fab88910602c7a6717437bdb35cb016ae35aafaf"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Buying Vs Renting Robots. Split-screen view of a permanent automated warehouse grid on the left and a standalone packing robo",
+      "caption": "Buying Vs Renting Robots: How automation costs land on opposite sides of the ledger.",
+      "title": "Buying Vs Renting Robots",
+      "bytes": 395646,
+      "sha256": "sha256:b9355968c152985e36ae02dc215a52b98b624e445438399e991cb91b73f767d0"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +55,8 @@
   "local_path": "context/assets/illustrations/owned-shuttles-or-rented-robots/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 249598,
-  "sha256": "sha256:79fe9f87ebdd8fbcbe320f41fab88910602c7a6717437bdb35cb016ae35aafaf",
+  "bytes": 395646,
+  "sha256": "sha256:b9355968c152985e36ae02dc215a52b98b624e445438399e991cb91b73f767d0",
   "source_hash": "sha256:ef1f7b93e9c90efc7f6095aec682c98e",
   "source_chars": 4962,
   "task_id": "f7aa335aecbbb8c2c208e537b771a7ee",
@@ -62,27 +78,40 @@
     "hook": "How automation costs land on opposite sides of the ledger",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 15,
-    "contrast": 4.53,
+    "scrim": 120,
+    "contrast": 4.78,
     "target": 4.5,
-    "clutter": 0.195,
+    "clutter": 0.212,
     "region_rgb": [
-      35,
-      92,
-      111
+      52,
+      91,
+      93
     ],
     "binding_rgb": [
-      60,
-      123,
-      140
+      141,
+      114,
+      71
     ],
     "title_lines": [
       "BUYING VS",
       "RENTING ROBOTS"
     ],
-    "subject": 0.102,
-    "ink_subject": 0.058,
-    "spike": 0.278,
+    "subject": 0.206,
+    "ink_subject": 0.046,
+    "spike": 0.201,
     "generated_at": "2026-10-14T12:53:12+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 395646,
+    "quality": 80,
+    "sha256": "sha256:b9355968c152985e36ae02dc215a52b98b624e445438399e991cb91b73f767d0",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

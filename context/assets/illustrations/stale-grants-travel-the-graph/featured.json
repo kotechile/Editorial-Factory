@@ -1,6 +1,6 @@
 {
   "slug": "stale-grants-travel-the-graph",
-  "revision": 2,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,22 @@
       "title": "Agent Fabric Topology Leakage",
       "bytes": 8609357,
       "sha256": "sha256:a0aab3cfcaad2c59b2bce7215cc90a31"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Agent Fabric Blind Spot. An isometric technical cutaway showing a central routing gate leaking amber light across a compl",
+      "caption": "The Agent Fabric Blind Spot: How agent fabric wiring leaks data past per-call checks.",
+      "title": "The Agent Fabric Blind Spot",
+      "bytes": 3461913,
+      "sha256": "sha256:9705f3711289abae0bb6f6e845119cdd6bd3110e13740d9ee8933e207f6d3321"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Agent Fabric Blind Spot. An isometric technical cutaway showing a central routing gate leaking amber light across a compl",
+      "caption": "The Agent Fabric Blind Spot: How agent fabric wiring leaks data past per-call checks.",
+      "title": "The Agent Fabric Blind Spot",
+      "bytes": 407829,
+      "sha256": "sha256:f8e2f6a5f4e5298b68a0ba9c1df99d87010ebf97e875e55192cd720b3c38e23b"
     }
   ],
   "style": "technical_isometric",
@@ -35,12 +51,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/stale-grants-travel-the-graph/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 3461913,
-  "sha256": "sha256:9705f3711289abae0bb6f6e845119cdd6bd3110e13740d9ee8933e207f6d3321",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/stale-grants-travel-the-graph/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 407829,
+  "sha256": "sha256:f8e2f6a5f4e5298b68a0ba9c1df99d87010ebf97e875e55192cd720b3c38e23b",
   "source_hash": "sha256:11079945aa2f3f45bbb34f7238cc5ba2",
   "source_chars": 7305,
   "task_id": "3b59167cf513ffbe1839a27f9b3111f9",
@@ -62,29 +78,43 @@
     "kicker": "AGENT ARCHITECTURE // PERMISSION LEAKS",
     "title": "THE AGENT FABRIC BLIND SPOT",
     "hook": "How agent fabric wiring leaks data past per-call checks",
-    "anchor": "top-right",
+    "anchor": "top-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 10.01,
+    "scrim": 120,
+    "contrast": 6.24,
     "target": 5.5,
-    "clutter": 0.265,
+    "clutter": 0.344,
     "region_rgb": [
-      60,
-      54,
-      48
+      88,
+      78,
+      70
     ],
     "binding_rgb": [
-      61,
-      56,
-      50
+      163,
+      145,
+      131
     ],
     "title_lines": [
-      "THE AGENT FABRIC",
-      "BLIND SPOT"
+      "THE AGENT",
+      "FABRIC BLIND",
+      "SPOT"
     ],
-    "subject": 0.264,
-    "ink_subject": 0.124,
-    "spike": 0.824,
+    "subject": 0.235,
+    "ink_subject": 0.089,
+    "spike": 0.481,
     "generated_at": "2026-10-14T11:13:39+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 407829,
+    "quality": 68,
+    "sha256": "sha256:f8e2f6a5f4e5298b68a0ba9c1df99d87010ebf97e875e55192cd720b3c38e23b",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

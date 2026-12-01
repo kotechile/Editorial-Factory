@@ -16,8 +16,8 @@ meta_description_source: "derived_from_lead"
 image_path: "context/assets/illustrations/your-32gb-card-gone/featured.jpg"
 image_style: "studio_object"
 image_model: "flux"
-image_alt: "The GPU Memory Squeeze. A heavy unbranded workstation graphics card resting on a dark studio surface."
-image_caption: "The GPU Memory Squeeze: Compute is now priced by memory space, not raw speed."
+image_alt: "NVIDIA Ends Its Only 32Gb Consumer Card. Graphics card taken apart on a brushed-steel bench, GPU die ringed by memory modules beside its"
+image_caption: "NVIDIA Ends Its Only 32Gb Consumer Card: The die goes to an 84GB pro card, and memory now sets the price to build or rent."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 

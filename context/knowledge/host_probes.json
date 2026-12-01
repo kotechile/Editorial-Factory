@@ -264,6 +264,14 @@
   "note": "undated and read the gap as the measured counterpart to the model); `benchmarkingsuccess.com/understanding-fill-rate-kpis-line-fill-rate` (March 2018: 96% line fill against ~82% order fill,"
  },
  {
+  "host": "bigbattery.com",
+  "url": "https://bigbattery.com/products/bigbattery-raio-residential-all-in-one-home-ess-gray",
+  "verdict": "fetchable",
+  "as_of": "2026-11-27",
+  "vertical": "resilient_home_assets",
+  "note": ""
+ },
+ {
   "host": "blog.arkieva.com",
   "url": "",
   "verdict": "fetchable",
@@ -1181,6 +1189,14 @@
   "verdict": "fetchable",
   "as_of": "2026-11-22",
   "vertical": "yard_robotics",
+  "note": ""
+ },
+ {
+  "host": "finance.yahoo.com",
+  "url": "https://finance.yahoo.com/energy/articles/bigbattery-launches-raio-ul-9540-131500713.html",
+  "verdict": "fetchable",
+  "as_of": "2026-11-27",
+  "vertical": "resilient_home_assets",
   "note": ""
  },
  {

@@ -1,6 +1,6 @@
 {
   "slug": "remediator-recovers-46-percent",
-  "revision": 2,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,46 @@
       "title": "Automated-Repair-Silent-Regression-Gate",
       "bytes": 2028559,
       "sha256": "sha256:5bf498a096e24019c3875750a539a7a7"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 1572298,
+      "sha256": "sha256:fb0a2a5b0b8c7649595a3050efc842c0f71544d2bb9d84c826744672826e86bb"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 396821,
+      "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6"
+    },
+    {
+      "revision": 4,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 396821,
+      "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6"
+    },
+    {
+      "revision": 5,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 396821,
+      "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6"
+    },
+    {
+      "revision": 6,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 396821,
+      "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6"
     }
   ],
   "style": "technical_isometric",
@@ -35,12 +75,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/remediator-recovers-46-percent/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1572298,
-  "sha256": "sha256:fb0a2a5b0b8c7649595a3050efc842c0f71544d2bb9d84c826744672826e86bb",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/remediator-recovers-46-percent/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 396821,
+  "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6",
   "source_hash": "sha256:9cc66c10cc40cab81ea9378db79612fd",
   "source_chars": 5511,
   "task_id": "36643018397bc65daf51ba7f4fa75123",
@@ -62,29 +102,42 @@
     "kicker": "IT OPERATIONS // SELF-HEALING TOOLS",
     "title": "THE AUTOMATED REPAIR CEILING",
     "hook": "Autonomous repair agents quietly break working code",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 0,
-    "contrast": 9.93,
-    "target": 4.5,
-    "clutter": 0.241,
+    "scrim": 120,
+    "contrast": 6.17,
+    "target": 5.5,
+    "clutter": 0.387,
     "region_rgb": [
-      234,
-      224,
-      203
+      220,
+      212,
+      194
     ],
     "binding_rgb": [
-      232,
-      224,
-      203
+      182,
+      178,
+      166
     ],
     "title_lines": [
       "THE AUTOMATED",
       "REPAIR CEILING"
     ],
-    "subject": 0.109,
-    "ink_subject": 0.041,
-    "spike": 0.382,
+    "subject": 0.344,
+    "ink_subject": 0.097,
+    "spike": 0.628,
     "generated_at": "2026-10-13T18:09:19+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 396821,
+    "quality": 72,
+    "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }
