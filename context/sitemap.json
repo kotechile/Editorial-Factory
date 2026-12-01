@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:22:00Z",
+  "updated_at": "2026-12-01T19:16:06Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8383,6 +8383,28 @@
         "Related reading"
       ],
       "target_persona": "it_ops_leader",
+      "date": "2026-12-01",
+      "public": false
+    },
+    {
+      "slug": "2026-12-01_your-164-watts-never-sleep",
+      "title": "Home Energy Monitor: Your 164 Watts Never Sleep",
+      "vertical": "smart_home_telemetry",
+      "primary_keyword": "home energy monitor",
+      "secondary_keywords": [
+        "CT clamp energy monitor",
+        "always-on load",
+        "idle load electricity"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The load the bill hides",
+        "By the numbers",
+        "What the spec admits",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-01",
       "public": false
     }
