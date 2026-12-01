@@ -237,6 +237,31 @@ def gate_step(vid, mode):
     )
 
 
+def token_budget_step():
+    """Efficiency law appended to every fleet prompt (owner, 2026-12-01).
+
+    Median cron fire burns ~8.8M tokens because every tool result is re-sent on every later
+    call, so large reads compound quadratically. This block is the fix: shrink reads, prefer
+    script calls, and fail loud instead of grinding.
+    """
+    return (
+        "TOKEN BUDGET — this run is metered; every tool result is re-sent on every later call, "
+        "so a big read is paid dozens of times. Rules: "
+        "(1) Never dump a whole file, sitemap, log or web page into context — read a file in "
+        "slices of at most 80 lines, grep for the line you need, and when a fetch returns more "
+        "than ~3,000 characters, write the digest to disk and keep only that in context. "
+        "(2) Prefer ONE script call over several agent turns: run_pipeline.py start | gate-brief | "
+        "review | gate | publish | finish, synthesize_topics --seed, evergreen_gate --brief, "
+        "host_probe --check — their stdout is the record; do not re-print or re-read it. "
+        "(3) Do not re-read a skill or a gate's source mid-run, and never cat the article back "
+        "after writing it — the gate is the check. "
+        "(4) HARD STOP: if the same step has failed twice, or you have passed ~45 tool calls, "
+        "write a <=900-character failure row to context/content_calendar.md (detail to "
+        "context/run_log/YYYY-MM-DD_<slug>.md) naming the failing gate, and end the run. "
+        "A short, loud failure beats a long, silent grind. "
+    )
+
+
 def prompt_for(v):
     vid = v["id"]
     label = v.get("label", vid)
@@ -266,7 +291,7 @@ def prompt_for(v):
         f"lesson with `python3 scripts/learn.py` (kind host|pitfall) — never append to a SKILL.md, which "
         f"every future run re-reads; and probe an unknown host with `python3 scripts/host_probe.py "
         f"--check <url>` before spending a fetch on it. Write "
-        f"artifacts to context/recon_proposals/ and context/drafts/."
+        f"artifacts to context/recon_proposals/ and context/drafts. " + token_budget_step()
     )
 
 
@@ -315,7 +340,7 @@ def evergreen_prompt_for(v):
         f"Record a lesson with `python3 scripts/learn.py` (kind host|pitfall) — never append to a "
         f"SKILL.md, which every future run re-reads; probe an unknown host with "
         f"`python3 scripts/host_probe.py --check <url>` before spending a fetch on it. "
-        f"Write artifacts to context/recon_proposals/ and context/drafts/."
+        f"Write artifacts to context/recon_proposals/ and context/drafts. " + token_budget_step()
     )
 
 
@@ -366,7 +391,7 @@ def review_prompt_for(v):
         f"distribution step (LinkedIn and Reddit were removed on 2026-10-06). Record a lesson with "
         f"`python3 scripts/learn.py` — never append to a SKILL.md — and probe an unknown host with "
         f"`python3 scripts/host_probe.py --check <url>` before spending a fetch on it. Write artifacts to "
-        f"context/recon_proposals/ and context/drafts/."
+        f"context/recon_proposals/ and context/drafts. " + token_budget_step()
     )
 
 

@@ -102,6 +102,16 @@ class PromptTemplate(unittest.TestCase):
         self.assertNotIn("surface the LinkedIn", prompt)
         self.assertIn("reader site (giniloh.com / wellroost.com", prompt)
 
+    def test_instruction_carries_the_token_budget(self):
+        """Owner 2026-12-01: the context diet + hard stop ride in every template."""
+        for prompt in (sc.prompt_for({"id": "agentic_ai", "label": "X"}),
+                       sc.evergreen_prompt_for({"id": "agentic_ai", "label": "X"}),
+                       sc.review_prompt_for({"id": "agentic_ai", "label": "X"})):
+            self.assertIn("TOKEN BUDGET", prompt)
+            self.assertIn("~45 tool calls", prompt)          # the hard stop
+            self.assertIn("~3,000 characters", prompt)       # the read cap
+            self.assertIn("HARD STOP", prompt)
+
     def test_instruction_is_vertical_specific(self):
         prompt = sc.prompt_for({"id": "expat_cross_border_relocation", "label": "Expat"})
         self.assertIn("YYYY-MM-DD_expat_cross_border_relocation_signals.md", prompt)
