@@ -452,6 +452,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-11-27 | resilient_home_assets | roofers-fight-the-15-year-roof-clock | Your 15-Year Roof Loses Its Discount | https://pressflow.aichieve.net/published/2026-11-27_roofers-fight-the-15-year-roof-clock.md | reader site only |
 | 2026-12-01 | nhil_infrastructure_ops | agentic-netops-circuit-breaker-guardrails | Give the Agent a Circuit Breaker | https://pressflow.aichieve.net/published/2026-12-01_agentic-netops-circuit-breaker-guardrails.md | reader site only |
 | 2026-12-01 | smart_home_telemetry | your-164-watts-never-sleep | Home Energy Monitor: Your 164 Watts Never Sleep | https://pressflow.aichieve.net/published/2026-12-01_your-164-watts-never-sleep.md | reader site only |
+| 2026-12-01 | workstation_compute_economics | fine-tune-fits-48gb | Your Fine-Tune Fits in 48GB | https://pressflow.aichieve.net/published/2026-12-01_fine-tune-fits-48gb.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

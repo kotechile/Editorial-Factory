@@ -1,0 +1,114 @@
+{
+  "slug": "fine-tune-fits-48gb",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A single graphics card seated alone in the one filled slot of a compact workstation chassis on a steel workbench.",
+      "caption": "One card is the whole buy: a 65B fine-tune fits in 48GB of memory.",
+      "title": "One Card Is the Rig: The 48GB Fine-Tuning Floor",
+      "bytes": 374576,
+      "sha256": "sha256:88599fdf95476416011b6051bff1f4e2"
+    }
+  ],
+  "style": "component_assembly",
+  "style_label": "Modular component assembly",
+  "style_when": "the story is a single number, rule, gate or shift and restraint is the point \u2014 with no scene to photograph, the frame must still be a real assembly: a modular bay, an unlatched inspection gate, a rack of blades, an interlocking connector",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte component assembly on a brushed-steel workbench in a server room: one unbranded GPU accelerator card \u2014 graphite polymer shroud, finned copper heatsink, twin fans, a row of memory chips along its edge \u2014 seated in the single open slot of a compact workstation chassis, rail latch closed, the neighbouring slot brackets left empty. A single low raking key light from the left throws one long hard cast shadow across the brushed steel and rims the copper fins. Palette: graphite, copper, slate grey. Hard clean edges, deep contact shadow. Extreme asymmetric composition: the assembly sits low in the right third, wide empty brushed-steel margin on the left for breathing room.",
+  "negative_prompt": "garbled text, random letters, numbers, watermarks, logos, embossed or printed lettering",
+  "rationale": "This story is a single number acting as a gate \u2014 48GB decides the buy \u2014 and component_assembly is the treatment built for exactly that: two or three real parts in one deliberate arrangement, restraint as the point. The lone card seated in the bay states the sizing arithmetic without a generic datacenter clich\u00e9, and the vacant slots say the whole 65B class fits on one card.",
+  "cue": "Your Fine-Tune Fits in 48GB",
+  "subject": "a single GPU accelerator card seated in the one occupied slot of a compact workstation chassis",
+  "core_thesis": "In-house fine-tuning is gated by a hard memory floor \u2014 QLoRA fine-tuned a 65B-parameter model on a single 48GB GPU \u2014 so the box should be sized to that arithmetic, not to a token price.",
+  "core_conflict": "The fixed memory floor of the model class you want to own versus sizing hardware from this month's API token bill \u2014 floor first or the box can never hold the class.",
+  "composition": "extreme asymmetry \u2014 the assembly sits low in the right third with a wide empty brushed-steel margin on the left",
+  "alt_text": "Your Fine-Tune Fits In 48Gb. A single graphics card seated alone in the one filled slot of a compact workstation chassis on a steel",
+  "caption": "Your Fine-Tune Fits In 48Gb: A 65B model fine-tunes on one 48GB card \u2014 size the box to memory, not token price.",
+  "title": "Your Fine-Tune Fits In 48Gb",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/fine-tune-fits-48gb/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 401315,
+  "sha256": "sha256:3c4741fb37240ad5be91b1c9ddf1f1b3b38d412bb9403e6d24f9dbf127004b77",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 401315,
+    "quality": 84,
+    "sha256": "sha256:3c4741fb37240ad5be91b1c9ddf1f1b3b38d412bb9403e6d24f9dbf127004b77",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:184fb23b7ece8af51562a41f835858eeb90d2e7209877cf9f86f99c62ba46aea",
+  "render_phash": "80adc133d583c023e0e6e19ce193e1b6c36dc3ba469c03d941b301e380678023",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dual-fan graphics accelerator card with a copper heatsink seated in the slot of an open, compact metal chassis lying on a brushed-steel surface, positioned in the right third of the frame with a wide empty brushed-steel margin on the left.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows a single GPU accelerator card seated in a compact chassis, which is the article's own protagonist given the story hinges on fine-tuning a 65B model on one 48GB GPU, and no legible text contradicts or distracts from that."
+  },
+  "source_hash": "sha256:3060439a65e9ee2000e73d721bfb7355",
+  "source_chars": 4943,
+  "task_id": "293fc5def304b2957becdb919ea0bfe9",
+  "credits": 18.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_d3485125e0f94c0bb380c53f4aa4dcfd.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte component assembly on a brushed-steel workbench in a server room: one unbranded GPU accelerator card \u2014 graphite polymer shroud, finned copper heatsink, twin fans, a row of memory chips along its edge \u2014 seated in the single open slot of a compact workstation chassis, rail latch closed, the neighbouring slot brackets left empty. A single low raking key light from the left throws one long hard cast shadow across the brushed steel and rims the copper fins. Palette: graphite, copper, slate grey. Hard clean edges, deep contact shadow. Extreme asymmetric composition: the assembly sits low in the right third, wide empty brushed-steel margin on the left for breathing room.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-01T19:37:57+00:00",
+  "overlay": {
+    "kicker": "IN-HOUSE FINE-TUNING // MEMORY FLOOR",
+    "title": "YOUR FINE-TUNE FITS IN 48GB",
+    "hook": "A 65B model fine-tunes on one 48GB card \u2014 size the box to memory, not token price",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.0,
+    "target": 4.5,
+    "clutter": 0.21,
+    "region_rgb": [
+      108,
+      112,
+      116
+    ],
+    "binding_rgb": [
+      138,
+      145,
+      153
+    ],
+    "title_lines": [
+      "YOUR FINE-TUNE",
+      "FITS IN 48GB"
+    ],
+    "subject": 0.074,
+    "ink_subject": 0.003,
+    "spike": 0.039,
+    "generated_at": "2026-12-01T19:37:57+00:00"
+  }
+}

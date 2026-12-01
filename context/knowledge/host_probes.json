@@ -1528,6 +1528,14 @@
   "note": "but no price anywhere, the configuration table reads \"Coming Soon\"); `heattrak.com` (the driveway-mat page's Sizing-and-Amps block is a goldmine: 24\"\u00d710' = 5.8 A at 120 V, 24\"\u00d720' = 11.7 A,"
  },
  {
+  "host": "help.emporiaenergy.com",
+  "url": "https://help.emporiaenergy.com/en/articles/9084136-how-the-vue-3-works",
+  "verdict": "fetchable",
+  "as_of": "2026-12-01",
+  "vertical": "smart_home_telemetry",
+  "note": "2026-12-01: Intercom article, exact spec strings intact (24,000 samples/sec, 2.6-30.2 MB/day, no-local-access admission)."
+ },
+ {
   "host": "help.openai.com",
   "url": "",
   "verdict": "unreachable",
@@ -3598,6 +3606,14 @@
   "as_of": "2026-11-21",
   "vertical": "outdoor_power_equipment",
   "note": "3KB text; carries the 30-90-day stabilizer window and the 90-day drain rule \u2014 stale-fuel anchor"
+ },
+ {
+  "host": "www.nrdc.org",
+  "url": "https://www.nrdc.org/resources/home-idle-load-devices-wasting-huge-amounts-electricity-when-not-active-use",
+  "verdict": "fetchable",
+  "as_of": "2026-12-01",
+  "vertical": "smart_home_telemetry",
+  "note": "2026-12-01: resources page and Delforge blog both fetch clean HTML with figures intact."
  },
  {
   "host": "www.nysenate.gov",

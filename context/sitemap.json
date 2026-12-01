@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:16:06Z",
+  "updated_at": "2026-12-01T19:38:26Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8383,6 +8383,24 @@
         "Related reading"
       ],
       "target_persona": "it_ops_leader",
+      "date": "2026-12-01",
+      "public": false
+    },
+    {
+      "slug": "2026-12-01_fine-tune-fits-48gb",
+      "title": "Your Fine-Tune Fits in 48GB",
+      "vertical": "workstation_compute_economics",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The floor decides the buy",
+        "By the numbers",
+        "Where the floor bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "infra_engineer",
       "date": "2026-12-01",
       "public": false
     },
