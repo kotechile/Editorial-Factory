@@ -52,6 +52,16 @@ foot of the piece is a defect.
   promises a count gets every item labelled in order before any analysis.
 
 ### 3.5 Diction
+- **Gloss for meaning, not just expansion (owner, 2026-12-01; `skills/story_draft.md` §3.6b).**
+  "Average guessing error (MAPE)" is not enough: the gloss must add what the term means in everyday
+  words — *"how far off the forecast is, on average, in percent"*. Acronyms and formulas get both
+  forms; a specialist concept gets the meaning clause right where it appears.
+- **Make cause and effect explicit (§3.6b B).** Where the rewrite explains how one thing leads to
+  another, the chain must be visible in the sentence ("A, which causes B, which raises C") or as a
+  short numbered breakdown — never left for the reader to infer.
+- **One earned everyday comparison per article (§3.6b C)** where a mechanism needs a picture to
+  follow — alongside the exact term, never replacing it (§3.10 C still holds: never redefine a
+  standard metric to fit the metaphor).
 - Cut passive verbs, weak adverbs ("basically", "materially") and ten-dollar jargon. Short
   visual words for **description, never for mechanism** — the named method outranks a picture of it
   ("Croston's two-part rate estimate, trimmed by the SBA bias factor").
@@ -265,6 +275,11 @@ Enforce with `scripts/check_accessibility.py` on the finished body. The piece FA
      `## Sources`.
 2. **A specialist term is left untranslated.** For any domain (legal, finance, customs, energy, security,
    ML, government program) use the plain phrase the source used or add a short gloss.
+   **Gloss for meaning (owner, 2026-12-01; `skills/story_draft.md` §3.6b A):** an expansion alone
+   ("average guessing error (MAPE)") does not satisfy this check — the gloss must add what the term
+   means in everyday words a reader with no industry background can repeat back.
+   **The mechanism may not be left implicit (§3.6b B):** where the body explains how one thing leads
+   to another, the cause-and-effect chain must be stated visibly in the sentence, not inferred.
 3. **The core mechanism is not explained.** If the story hinges on a process the reader wasn't born
    knowing (a refund flow, a permission model), add ONE half-sentence.
 4. **The body reads hard.** Target **Flesch ≥ 60**, hard floor **≥ 50** (frontmatter and `## Sources`

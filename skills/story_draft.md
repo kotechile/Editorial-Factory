@@ -130,6 +130,24 @@ the calendar and never open on an ambiguous relative day.
 last paragraph; carry a 5–10-word inline bridge instead.
 **Citation hygiene:** at most one `[n]` per sentence, `## Sources` vertical — two tags fails.
 
+### 3.6b Plain-English story law (owner, 2026-12-01) — the article reads like a story, not a report
+
+The gloss law (§3.5 C, §3.6 B) was producing parenthetical expansions that still read as jargon —
+"average guessing error (MAPE)" leaves the reader knowing the full name but not the meaning. Three
+additions, checked by hand at drafting and by the reviewer rewrite:
+
+**A. A gloss must say what the term MEANS, not just what it stands for.** At first use, one clause in
+everyday words that a reader with zero industry background can repeat back: *"its average guessing
+error ("MAPE") — how far off the forecast is, on average, in percent"*, *"Stock Keeping Unit (SKU) —
+one product line, counted individually"*. The expansion alone does not satisfy the gloss.
+**B. Make cause and effect explicit.** Where the text explains how one thing leads to another, the
+sentence must carry the chain visibly — "A, which causes B, which raises C" or a short numbered
+breakdown — so the mechanism never has to be inferred.
+**C. One earned, concrete everyday comparison per article** where it makes a mechanism tangible
+(warehouse cost as "paying for shelf space and insurance"; a forecast score as "a lottery ticket").
+It rides *alongside* the exact term, never replaces it (§3.6 A still holds — no metaphor for the
+thing itself), and only where the reader must picture a mechanism to follow the point.
+
 ### 3.6 Diction and structure law (owner, 2026-11-07, every vertical) — the reader must not translate your nouns
 
 `scripts/readability_critic.py` holds all five checks (`jargon`, `enumeration`, `matrix`, `sources`,

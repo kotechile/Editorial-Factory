@@ -188,6 +188,17 @@ PRIORITIES, in this order. A lower one never buys the higher one.
    clipping sentences. Expand every acronym once, at its first use in the body — "Automatic
    Identification System (AIS)" or "AIS (the ship-tracking signal)". Never invent an expansion for a
    product or system name; rephrase to drop the all-caps token instead.
+   * **Gloss for MEANING, not just expansion (owner, 2026-12-01).** An expansion alone is jargon
+     with a name attached: after the expansion, add one everyday clause saying what the term means —
+     "average guessing error ("MAPE") — how far off the forecast is, on average, in percent",
+     "Stock Keeping Unit (SKU) — one product line, counted individually". A reader with zero industry
+     background must be able to repeat the term's meaning back after the first use.
+   * **Show the cause and effect.** Where the text explains how one thing leads to another, the
+     chain must be visible in the sentence — "A, which causes B, which raises C" — or as a short
+     numbered breakdown. Never leave the mechanism for the reader to infer.
+   * **One earned everyday comparison per article** where a mechanism needs a picture — warehouse
+     cost as "paying for shelf space and insurance", a forecast score as "a lottery ticket" — riding
+     alongside the exact term, never replacing it.
 5. SHAPE. The five marked sections, in **this order**, each with an H2 on its own line and a blank
    line either side: {', '.join(SKELETON)}. The executive summary is the SECOND thing the reader
    sees — `<!-- lead -->` then `<!-- tldr -->` then the chronology — so a draft that carries the
@@ -217,7 +228,9 @@ PRIORITIES, in this order. A lower one never buys the higher one.
      on a relative day ("At 5 p.m. on Wednesday…") before the calendar date is established.
    * **Domain terms stay exact**, glossed in place with a short appositive. Never redefine a standard
      metric to fit a metaphor: *terminal dwell time* is how long an import box sits on the dock, not
-     "a round-trip retrieval cycle". Use the source's own method name, not a picture of it.
+     "a round-trip retrieval cycle". Use the source's own method name, not a picture of it. And the
+     gloss must carry MEANING (owner, 2026-12-01): the expansion plus one everyday clause saying what
+     the term means — the mechanism behind it, in words a reader with no industry background uses.
    * **No cold concept in the closing.** The last paragraph may not introduce a rule, billing
      mechanism or technical concept the body has not explained. If it must, carry a 5–10-word inline
      bridge ("under federal demurrage billing rules, the two 30-day dispute clocks…").
