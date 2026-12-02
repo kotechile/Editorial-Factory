@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:18:05Z",
+  "updated_at": "2026-12-02T19:45:34Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8447,7 +8447,7 @@
     },
     {
       "slug": "2026-12-02_licence-you-skip-bills-in-hours",
-      "title": "Your Skipped Licence Bills You $240,000",
+      "title": "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours",
       "vertical": "enterprise_build_vs_buy",
       "primary_keyword": "build vs buy internal tooling",
       "secondary_keywords": [
@@ -8507,6 +8507,24 @@
       "date": "2026-12-02",
       "public": true,
       "url": "https://aichieve.net/robot-payback-clock-moved-into-the-store/"
+    },
+    {
+      "slug": "2026-12-02_warehouse-amr-tco-payback",
+      "title": "Your Robot Payback Slide Is Missing Half the Cost",
+      "vertical": "warehouse_automation_robotics_capex",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
+      "date": "2026-12-02",
+      "public": false
     },
     {
       "slug": "2026-12-02_your-insurer-cant-leave-773b-pool",

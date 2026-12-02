@@ -1,5 +1,5 @@
 ---
-title: "Your Skipped Licence Bills You $240,000"
+title: "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours"
 vertical: enterprise_build_vs_buy
 kind: evergreen
 archetype: evergreen
@@ -10,7 +10,7 @@ secondary_keywords: ["internal tooling maintenance cost", "developer maintenance
 one_big_thing: "The build-vs-buy decision is priced in maintenance hours, not licence dollars: 69% of developers already lose a full working day a week to inefficiencies, an in-house tooling habit pushes a healthy team from 21% unplanned work toward 27%, and the managed platform that takes the same job starts at a published $4,000 for the first year."
 date: 2026-12-02
 slug: licence-you-skip-bills-in-hours
-meta_title: "Your Skipped Licence Bills You $240,000"
+meta_title: "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours"
 meta_title_source: "derived_from_title"
 meta_description: "A fintech skipped a $20,000-a-year licence and spent the next two years paying for that call in senior hours. The team built its own container deployment…"
 meta_description_source: "derived_from_lead"

@@ -1,5 +1,5 @@
 ---
-title: "The Licence You Skip Bills You in Hours"
+title: "Build vs Buy: The Internal Tooling Licence Bills You in Hours"
 vertical: enterprise_build_vs_buy
 kind: evergreen
 archetype: evergreen
@@ -28,7 +28,7 @@ A mid-sized fintech built its own container deployment dashboard to avoid a $20,
 
 ## Upkeep is not an edge case. It is the median week
 
-Atlassian, DX and Wakefield Research surveyed more than 2,100 developers and managers worldwide in 2024. Sixty-nine percent lose eight or more hours a week to inefficiencies: debt in the code, poor docs, no time for deep work [1]. Less than half believe their leaders even know. Eight hours is a full working day, gone every week, before the tool you built adds a single hour.
+My read on the 2024 Atlassian/DX survey of more than 2,100 developers and managers: the eight lost hours a week are where build-vs-buy decisions actually cost. Sixty-nine percent lose eight or more hours a week to inefficiencies: debt in the code, poor docs, no time for deep work [1]. Less than half believe their leaders even know. Eight hours is a full working day, gone every week, before the tool you built adds a single hour.
 
 The DevOps study group measured the same thing from the delivery side. Its 2016 survey spans 25,000+ technical professionals. High performers spent 49% of their time on new work and 21% on unplanned work or rework. Struggling teams spent 38% on new work and 27% on unplanned [2]. The top line: high performers spend 22% less time on unplanned work, and 29% more on new work, than low performers [2]. Unplanned work is the bucket your custom tool lives in. Security patches. Dependency upgrades. Sign-on breakage. Race conditions at 3 a.m.
 
@@ -68,7 +68,7 @@ The pattern is always the same. The "free" option is priced in the scarcest unit
 
 I will say this plainly: none of this argues that SaaS is free. I have watched teams sign the managed contract and still run their own glue for years. The managed service shifts the risk, not the work: you still own moving your pipelines onto it, and a renewal priced on measured adoption rewards teams that onboard widely [3]. Vendors know the build-vs-buy argument. That is partly why Octopus publishes its price calculator and caps what its sales team can push.
 
-My advice: treat the survey numbers as aggregates, not gospel. Your 21-or-27 is the only number that decides. There is a second-order effect too. The study found top teams do 29% more new work than the rest [2] — and the tool you build inside a 27% team is kept alive by the people who would have closed that gap. Skipping the licence does not buy capacity. It reallocates your best engineers to servicing the past.
+My advice, from watching too many of these arguments: the survey numbers are averages, not gospel. Your 21-or-27 is the only number that decides. There is a second-order effect too. The study found top teams do 29% more new work than the rest [2] — and the tool you build inside a 27% team is kept alive by the people who would have closed that gap. Skipping the licence does not buy capacity. It reallocates your best engineers to servicing the past.
 
 When the next "we can build that in a sprint" proposal lands, the honest unit price is not $0. It is 5.8 hours a week, for years, at $91 an hour.
 
