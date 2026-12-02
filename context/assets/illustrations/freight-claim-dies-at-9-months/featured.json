@@ -1,6 +1,6 @@
 {
   "slug": "freight-claim-dies-at-9-months",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Freight-Claim-Filing-Window",
       "bytes": 1020290,
       "sha256": "sha256:bcc29d5be3890f3d233455c6daeecd19"
+    },
+    {
+      "revision": 2,
+      "alt_text": "How Freight Claims Die. A sharply focused formal freight claim document resting on a blurred, crumpled yellow delivery",
+      "caption": "How Freight Claims Die: Why a dock note will not save your freight claim.",
+      "title": "How Freight Claims Die",
+      "bytes": 593795,
+      "sha256": "sha256:951be257481d6d7e5bb8dd56ac12480d67c30a86c67c4e15b47c818fd9c081cd"
     }
   ],
   "style": "editorial_macro",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/freight-claim-dies-at-9-months/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 593795,
-  "sha256": "sha256:951be257481d6d7e5bb8dd56ac12480d67c30a86c67c4e15b47c818fd9c081cd",
+  "bytes": 395133,
+  "sha256": "sha256:b02812863e999aa3098f38a94b75ebd075f909e68dfc0382165238ccec3824f9",
   "source_hash": "sha256:bd700315167da35a7668d2a81d44bc2b",
   "source_chars": 4660,
   "task_id": "70480d897be6d4e1b2e0d24a64199fb4",
@@ -60,29 +68,42 @@
     "kicker": "FREIGHT CLAIMS // FILING RULES",
     "title": "HOW FREIGHT CLAIMS DIE",
     "hook": "Why a dock note will not save your freight claim",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
     "scrim": 120,
-    "contrast": 6.02,
-    "target": 5.5,
-    "clutter": 0.337,
+    "contrast": 6.32,
+    "target": 4.5,
+    "clutter": 0.123,
     "region_rgb": [
-      161,
-      153,
-      149
+      198,
+      189,
+      185
     ],
     "binding_rgb": [
-      113,
-      103,
-      101
+      189,
+      178,
+      174
     ],
     "title_lines": [
       "HOW FREIGHT",
       "CLAIMS DIE"
     ],
-    "subject": 0.079,
-    "ink_subject": 0.038,
-    "spike": 0.243,
+    "subject": 0.17,
+    "ink_subject": 0.039,
+    "spike": 0.135,
     "generated_at": "2026-10-15T18:41:41+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 395133,
+    "quality": 60,
+    "sha256": "sha256:b02812863e999aa3098f38a94b75ebd075f909e68dfc0382165238ccec3824f9",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

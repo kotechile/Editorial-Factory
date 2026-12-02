@@ -1,6 +1,6 @@
 {
   "slug": "nyc-buys-night-deliveries-8-diesel-bills-you",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -45,6 +45,14 @@
       "title": "NYC-Night-Deliveries-Diesel",
       "bytes": 2087851,
       "sha256": "sha256:eb93aee16799f8b8ef8d31172ed92706"
+    },
+    {
+      "revision": 6,
+      "alt_text": "NYC Buys Night Deliveries. A matte clay assembly of a tachograph dial and a diesel pump nozzle resting on concrete.",
+      "caption": "NYC Buys Night Deliveries: City subsidies face off against soaring diesel prices.",
+      "title": "NYC Buys Night Deliveries",
+      "bytes": 1601552,
+      "sha256": "sha256:ce58081ca6d03a988f5d4d4246883bf6d1047fab4930b7da68d78617afd4b634"
     }
   ],
   "style": "clay_render",
@@ -73,12 +81,12 @@
   "pinned": {
     "style": "clay_render"
   },
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/nyc-buys-night-deliveries-8-diesel-bills-you/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1601552,
-  "sha256": "sha256:ce58081ca6d03a988f5d4d4246883bf6d1047fab4930b7da68d78617afd4b634",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/nyc-buys-night-deliveries-8-diesel-bills-you/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 391821,
+  "sha256": "sha256:5ad3dd7f5d6d781073981a72cbac2e4c15d808876ed92cfdf6a50cb0c6926b2d",
   "source_hash": "sha256:f40eb940e66e7e81ae6310482cf1b349",
   "source_chars": 4712,
   "task_id": "635325216d8ee38dbb18a1d2db440e6f",
@@ -100,29 +108,42 @@
     "kicker": "URBAN FREIGHT // NIGHT DELIVERIES",
     "title": "NYC BUYS NIGHT DELIVERIES",
     "hook": "City subsidies face off against soaring diesel prices",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 15,
-    "contrast": 4.68,
+    "scrim": 120,
+    "contrast": 4.72,
     "target": 4.5,
-    "clutter": 0.061,
+    "clutter": 0.15,
     "region_rgb": [
       163,
-      156,
-      143
+      153,
+      139
     ],
     "binding_rgb": [
-      155,
-      148,
-      132
+      146,
+      142,
+      131
     ],
     "title_lines": [
       "NYC BUYS NIGHT",
       "DELIVERIES"
     ],
-    "subject": 0.012,
-    "ink_subject": 0.005,
-    "spike": 0.037,
+    "subject": 0.212,
+    "ink_subject": 0.033,
+    "spike": 0.245,
     "generated_at": "2026-10-16T11:45:21+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 391821,
+    "quality": 76,
+    "sha256": "sha256:5ad3dd7f5d6d781073981a72cbac2e4c15d808876ed92cfdf6a50cb0c6926b2d",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

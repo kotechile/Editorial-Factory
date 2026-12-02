@@ -16,6 +16,8 @@ sources:
 
 For a decade the warehouse-robot pitch was priced like real estate. Build a big box on cheap land, fill it with robots, spread the cost over thirty years. That changed in late November, because the vendor at the center of the pitch closed the argument about whether the model even works — and then moved the model to a place it has never run: the back of a store.
 
+<!-- tldr -->
+
 ## At a glance
 
 Symbotic closed its fiscal year with $2.8B in sales, up 25%, and its first full year of profit — $133M kept [1]. Signed orders: about $22.3B. On the same call, chief executive Rick Cohen said the orders go into the back of the retailer's stores: two sites live in 2027, then about 100 a year "for many years," behind a 400-store order worth "another $5 billion plus" to backlog [2]. I would flag that cadence for operations leaders: the payoff clock is moving from the fulfillment center to the storefront.
@@ -45,6 +47,8 @@ Third, the failure mode is visible. A weak site shows up next quarter, in a way 
 - More than 40 regional centers to be filled with extra storage under the October deal
 
 Figures above: Symbotic's own results release [1] unless noted; the store-order items come from Cohen's earnings call.
+
+<!-- tactical-insight -->
 
 ## What I'd watch
 

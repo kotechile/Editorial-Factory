@@ -130,29 +130,50 @@ def _layout_of(img):
     return ink, (column + pad, total), pad
 
 
-def test_the_subject_map_ranks_the_smooth_subject_over_the_grainy_ground():
-    """The inversion that shipped the defect: bright document vs dark desk."""
-    from scripts.illustration_overlay import _subject_map
+def test_the_subject_map_weights_texture_a_smooth_sheet_is_not_a_subject():
+    """The 2026-11-06 rule: a lit, smooth ground is not a subject — texture decides.
+
+    The bright document is a *quiet surface*, the desk's grain is detail; the subject map must
+    score the textured desk above the smooth sheet, and the detail map must agree that the sheet
+    is the place where the type can sit.
+    """
+    from scripts.illustration_overlay import _detail_map, _subject_map
     img = _ground_with_a_document()
     smap = _subject_map(img)
     sh, sw = smap.shape
     doc = smap[int(120 / 768 * sh):int(400 / 768 * sh), int(150 / 1344 * sw):int(800 / 1344 * sw)]
     desk = smap[int(600 / 768 * sh):int(740 / 768 * sh), int(200 / 1344 * sw):int(1200 / 1344 * sw)]
-    assert doc.mean() > 0.6, doc.mean()          # the document is subject
-    assert desk.mean() < 0.15, desk.mean()       # the grain is not
+    assert doc.mean() < 0.35, doc.mean()         # the smooth sheet is not a subject
+    assert desk.mean() < 0.05, desk.mean()       # plain grain is not either
+    dmap = _detail_map(img)
+    dh, dw = dmap.shape
+    ddoc = dmap[int(120 / 768 * dh):int(400 / 768 * dh), int(150 / 1344 * dw):int(800 / 1344 * dw)]
+    ddesk = dmap[int(600 / 768 * dh):int(740 / 768 * dh), int(200 / 1344 * dw):int(1200 / 1344 * dw)]
+    assert ddoc.mean() <= ddesk.mean() + 0.02    # the sheet is the quiet region
 
 
-def test_type_is_placed_off_the_subject_not_on_it():
-    from scripts.illustration_overlay import plan, _subject_map, _spot_cost
+def _busy_everywhere_frame():
+    """A frame with detail in every cell — no pocket of quiet anywhere."""
+    import random
+    from PIL import Image, ImageDraw
+    img = Image.new("RGB", (1344, 768), (58, 46, 38))
+    d = ImageDraw.Draw(img)
+    rnd = random.Random(11)
+    cell = 14
+    for y in range(0, 768, cell):
+        for x in range(0, 1344, cell):
+            g = rnd.randint(40, 230)
+            d.rectangle([x, y, x + cell - 1, y + cell - 1], fill=(g, g - 10, g - 20))
+    return img
+
+
+def test_type_moves_off_the_design_spot_to_the_quietest_pocket():
+    from scripts.illustration_overlay import plan, _detail_map
     img = _ground_with_a_document()
     ink, box, pad = _layout_of(img)
-    smap = _subject_map(img)
-    default = (int(img.size[0] * 0.02) + pad, int(img.size[1] * 0.02) + int(img.size[1] * 0.035))
-    old_cost = _spot_cost(smap, ink, img.size, default, box[0], box[1], pad)[0]
     p = plan(img, None, rects=ink, box=box, pad=pad)
-    assert old_cost > 0.5, old_cost                  # the design's own spot is on the document
-    assert p["subject"] < 0.15, p                    # and the chosen spot is not
     assert p["moved"] is True
+    assert p["subject"] < 0.15, p                    # the chosen spot is quiet by the subject map
     assert p["y"] > 450 or p["x"] > 900, p           # clear of the document, not merely less bad
 
 
@@ -166,8 +187,8 @@ def test_blank_frame_keeps_the_design_default_and_does_not_drift():
     assert (p["x"], p["y"]) == (pad, int(768 * 0.055))     # the design's own gutter, unchanged
 
 
-def test_a_nearly_empty_frame_keeps_the_design_inset():
-    """Every cost within noise of zero: the block must not drift for a gain no eye can see."""
+def test_a_grainy_frame_with_no_quiet_pocket_moves_to_the_freest_one():
+    """Detail everywhere: the block takes the freest pocket instead of staying put."""
     import random
     from PIL import Image, ImageDraw
     from scripts.illustration_overlay import plan
@@ -180,8 +201,8 @@ def test_a_nearly_empty_frame_keeps_the_design_inset():
         d.point((x, y), fill=(58 + g, 46 + g, 38 + g))
     ink, box, pad = _layout_of(img)
     p = plan(img, None, rects=ink, box=box, pad=pad)
-    assert p["moved"] is False, p
-    assert (p["x"], p["y"]) == (pad, int(768 * 0.055)), p
+    assert p["moved"] is True, p                # the grain is detail; the block seeks the quietest cell
+    assert (p["x"], p["y"]) != (pad, int(768 * 0.055)), p
 
 
 def test_the_block_stays_inside_the_frame_at_every_anchor():
@@ -198,13 +219,10 @@ def test_the_block_stays_inside_the_frame_at_every_anchor():
 
 
 def test_a_frame_with_no_free_space_reports_it_instead_of_pretending():
-    """Every spot carries art: the block takes the freest one and says the render must be re-done."""
-    from PIL import Image, ImageDraw
+    """Every spot carries detail: the block takes the freest one and says the render must be re-done."""
     from scripts.illustration_overlay import plan, SUBJECT_TIGHT
-    img = Image.new("RGB", (1344, 768), (58, 46, 38))
-    d = ImageDraw.Draw(img)
-    d.rectangle([70, 70, 1290, 700], fill=(238, 234, 226))   # a bright subject filling the interior:
-    ink, box, pad = _layout_of(img)                          # no block of this size can miss it
+    img = _busy_everywhere_frame()
+    ink, box, pad = _layout_of(img)                          # no block of this size can find quiet
     p = plan(img, None, rects=ink, box=box, pad=pad)
     assert p["subject"] >= SUBJECT_TIGHT, p
     assert "re-commission" in p["note"]

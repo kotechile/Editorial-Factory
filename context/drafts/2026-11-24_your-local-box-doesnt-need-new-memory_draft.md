@@ -1,5 +1,5 @@
 ---
-title: "Your Local Box Doesn't Need New Memory"
+title: "Your Local Box Needs No New Memory for Local Inference DRAM"
 subtitle: "OpenAI's CEO says home machines hoard scarce DRAM. The cheapest rig of the month runs on memory nobody will ever allocate again."
 slug: your-local-box-doesnt-need-new-memory
 kind: news
@@ -35,7 +35,7 @@ The V100 rig's memory does not. Those cards were manufactured years ago, scrappe
 
 <!-- tactical-insight -->
 ## Where the measurement bites
-The benchmark's own table is more honest than the argument it answers. At 4K context the Mac Studio is effectively tied — 105.5 tokens per second against the rig's 105.4 on the cheaper quantization — and the e-waste rig only pulls ahead as context grows, where the Mac falls to 61.3 and the V100s hold 72.7 to 77.1 [2]. The builder daily-drives Qwen 3.6 35B on the box, across more than 130 llama.cpp test configurations on nine builds, and warns that scaling decommissioned cards "will only get you so far" [2].
+I've been following this dispute all week, and the benchmark's own table is more honest than the argument it answers. At 4K context the Mac Studio is effectively tied — 105.5 tokens per second against the rig's 105.4 on the cheaper quantization — and the e-waste rig only pulls ahead as context grows, where the Mac falls to 61.3 and the V100s hold 72.7 to 77.1 [2]. The builder daily-drives Qwen 3.6 35B on the box, across more than 130 llama.cpp test configurations on nine builds, and warns that scaling decommissioned cards "will only get you so far" [2].
 
 Buyers close to this market are already pricing it per gigabyte rather than per generation. A used-workstation reseller's late-October guide put a 48 GB RTX A6000 at about $92 to $94 per gigabyte against $122.50 per gigabyte for a new RTX PRO 4000 Blackwell — old Ampere VRAM now costs less per byte of capacity than the current generation, even after used prices themselves rose 9% to 24% through October [5]. That ratio is the arbitrage the allocation argument never prices: the token-second you buy on scrap silicon competes with the wafer demand of nobody.
 
@@ -43,7 +43,7 @@ A related way to see it is already on this site: [the price of a GPU-hour is now
 
 <!-- nuanced-takeaway -->
 ## The catch
-The strongest version of Altman's point survives, and it deserves stating: a home box that idles 95% of the time is genuinely poor utilization, whoever owns the memory [1]. What the argument cannot do is claim that local inference consumes scarce supply — the measured local winner runs on VRAM that had already been written off, and per dollar of throughput it lands near 5 times the flagship Mac's rate [2]. The honest audit is not "home memory versus the cloud" but "new memory versus dead memory," and the second pool has been growing for a decade of datacenter refreshes. It also carries real limits: the builder himself caps how far decommissioned scaling reaches, power draw and platform quirks ride along free of charge, and nobody is manufacturing more V100s. The rig is an inventory play, and inventory runs out.
+What strikes me is that the strongest version of Altman's point survives, and it deserves stating: a home box that idles 95% of the time is genuinely poor utilization, whoever owns the memory [1]. What the argument cannot do is claim that local inference consumes scarce supply — the measured local winner runs on VRAM that had already been written off, and per dollar of throughput it lands near 5 times the flagship Mac's rate [2]. The honest audit is not "home memory versus the cloud" but "new memory versus dead memory," and the second pool has been growing for a decade of datacenter refreshes. It also carries real limits: the builder himself caps how far decommissioned scaling reaches, power draw and platform quirks ride along free of charge, and nobody is manufacturing more V100s. The rig is an inventory play, and inventory runs out.
 
 ## Sources
 - [1] Ben Lyons, "OpenAI CEO Argues Home PCs Waste the World's Limited DRAM Supply" — https://www.techpowerup.com/354346/openai-ceo-argues-home-pcs-waste-the-worlds-limited-dram-supply

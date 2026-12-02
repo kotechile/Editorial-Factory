@@ -1,6 +1,6 @@
 {
   "slug": "holiday-forecasts-miss-what-shoppers-count",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -13,6 +13,14 @@
     {
       "revision": 2,
       "alt_text": "Holiday Dollars Vs Units. Telephoto view of a heavy industrial logistics yard with sparse shipping containers under dramatic ",
+      "caption": "Holiday Dollars Vs Units: Record spending masks a drop in physical items shipped.",
+      "title": "Holiday Dollars Vs Units",
+      "bytes": 269643,
+      "sha256": "sha256:c233615ed247290257a96962ae02729e78480042d9fe2c9d91c459f8e187cdb3"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Holiday Dollars Vs Units. Telephoto view of a heavy industrial logistics yard with sparse shipping containers under dramatic",
       "caption": "Holiday Dollars Vs Units: Record spending masks a drop in physical items shipped.",
       "title": "Holiday Dollars Vs Units",
       "bytes": 269643,
@@ -47,8 +55,8 @@
   "local_path": "context/assets/illustrations/holiday-forecasts-miss-what-shoppers-count/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 269643,
-  "sha256": "sha256:c233615ed247290257a96962ae02729e78480042d9fe2c9d91c459f8e187cdb3",
+  "bytes": 393521,
+  "sha256": "sha256:3716ea490cbf09ca654a857df3b365123a74e983b58043dfb8d57fe8d10b9573",
   "source_hash": "sha256:2ac30bc114512a75a3987dd470b8b2fe",
   "source_chars": 5805,
   "task_id": "cc829eb3ffb22caea4424561d69d3fd7",
@@ -68,29 +76,43 @@
     "kicker": "RETAIL PLANNING // HOLIDAY FORECAST",
     "title": "HOLIDAY DOLLARS VS UNITS",
     "hook": "Record spending masks a drop in physical items shipped",
-    "anchor": "bottom-left",
+    "anchor": "bottom-right",
     "light": true,
-    "scrim": 90,
-    "contrast": 5.85,
+    "scrim": 120,
+    "contrast": 5.67,
     "target": 5.5,
-    "clutter": 0.337,
+    "clutter": 0.433,
     "region_rgb": [
-      85,
-      67,
+      74,
+      66,
       54
     ],
     "binding_rgb": [
-      193,
-      125,
-      78
+      181,
+      156,
+      92
     ],
     "title_lines": [
-      "HOLIDAY DOLLARS",
-      "VS UNITS"
+      "HOLIDAY",
+      "DOLLARS VS",
+      "UNITS"
     ],
-    "subject": 0.148,
-    "ink_subject": 0.103,
-    "spike": 0.327,
+    "subject": 0.283,
+    "ink_subject": 0.113,
+    "spike": 0.458,
     "generated_at": "2026-10-15T13:16:27+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 393521,
+    "quality": 76,
+    "sha256": "sha256:3716ea490cbf09ca654a857df3b365123a74e983b58043dfb8d57fe8d10b9573",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

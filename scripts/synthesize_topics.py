@@ -157,7 +157,7 @@ STOPWORDS = {
 }
 
 # A URL only counts as a citation when a host follows immediately — "https://`" in prose is not one.
-URL_RE = r"https://[A-Za-z0-9][^\s)>\]]*"
+URL_RE = r"https://[A-Za-z0-9][^\s)>\],;]*"
 
 # The synthesis flag contract (verify.sh §8): a brief that declares `Angle Type: Synthesis` must be
 # carried through to the draft/published artifact it produced as `synthesis: true`, matched on the

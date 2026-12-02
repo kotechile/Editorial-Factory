@@ -34,3 +34,10 @@
 - #1: token_coverage=0.5 intensity=0.86 angle_fit=1.0 contrast=1.0 → 0.79 (economics_x_architecture)
 - #2: token_coverage=0.5 intensity=0.78 angle_fit=1.0 contrast=1.0 → 0.77 (economics_x_architecture)
 <!-- synthesis-seed:end -->
+| S1 | Corroboration rows added at article verification 2026-12-02 (draft-stage finds for signal #2, the Fireworks/Notion incident) | https://onthewire.ai/article/fireworks-ai-breach-exposed-some-notion-ai-chat-transcripts-notion-says | 2026-12-02 | Relay/onthewire and HackTrack corroborate the Notion disclosure: transcripts (including API keys) exposed via the third-party Fireworks integration, disconnect 11-03, keys revoked 11-11/12. | api ingestion and third-party service redundancy costs and fallback layers | corroboration |
+| S2 | Internal corpus anchor (reader site) used as the article's internal link | https://aichieve.net/23-of-26-builds-saved-nothing/ | standing | Giniloh desk archive: AI build-vs-buy analysis finding 23 of 26 builds saved nothing — backs the self-host caution leg. | economics_x_architecture | internal |
+
+
+
+| S3 | Corroboration row added at article verification 2026-12-02 (draft-stage find for signal #2) | https://hacktrack.io/blog/fireworks-ai-breach-exposed-some-notion-ai-chat-transcripts | 2026-12-02 | HackTrack corroborates the Notion/Fireworks incident: chat transcripts exposed via the third-party integration. | api ingestion and third-party service redundancy costs and fallback layers | corroboration |
+

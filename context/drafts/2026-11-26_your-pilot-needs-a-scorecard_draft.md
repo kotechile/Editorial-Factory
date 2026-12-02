@@ -19,7 +19,7 @@ Enterprise teams keep launching GenAI pilots that never earn their keep. MIT fou
 
 <!-- tension -->
 ## The demo never got a bill
-The sequence is recent. In August 2025, the Massachusetts Institute of Technology (MIT) Media Lab research group behind the "GenAI Divide" study published its findings. Its finding was not a model problem but a "learning gap" in how organizations use the tools [1]. The study's lead author found the exceptions shared one habit: pick one pain point, execute well, and partner with the companies that use the tools [4].
+I've been following the pilot-failure numbers since the MIT study dropped. The sequence is recent. In August 2025, the Massachusetts Institute of Technology (MIT) Media Lab research group behind the "GenAI Divide" study published its findings. Its finding was not a model problem but a "learning gap" in how organizations use the tools [1]. The study's lead author found the exceptions shared one habit: pick one pain point, execute well, and partner with the companies that use the tools [4].
 
 Since then, adoption has only widened. Overall AI use among U.S. businesses sat between 17% and 20% across the December 2025 to May 2026 window [2]. A fifth to a quarter of firms expected to start within six months.
 
@@ -45,7 +45,7 @@ The teams that skip the page do not get better pilots. They get the same demo re
 
 <!-- nuanced-takeaway -->
 ## The catch
-A hard threshold kills good pilots too. The five-times rule is built for steady work with a countable baseline. It starves the slow pilots whose value shows up after the first year, as reviewers get faster, the same way it kills the novelties. The scorecard is a decision rule, not a verdict: use it to force a price onto every renewal. Where a pilot looks promising but sits under the threshold, fund it on purpose as a measured bet, and never let it drift on demo excitement.
+A hard threshold kills good pilots too. The five-times rule is built for steady work with a countable baseline. It starves the slow pilots whose value shows up after the first year, as reviewers get faster, the same way it kills the novelties. I'd put the scorecard to work as a decision rule, not a verdict: it forces a price onto every renewal. Where a pilot looks promising but sits under the threshold, fund it on purpose as a measured bet, and never let it drift on demo excitement.
 
 ## Sources
 - [1] Fortune, "MIT report: 95% of generative AI pilots at companies are failing", 2025-08-18 — https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo

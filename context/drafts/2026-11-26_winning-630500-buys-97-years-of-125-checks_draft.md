@@ -12,7 +12,7 @@ image_path: ""
 ---
 
 <!-- lead -->
-A Maine judge ordered a builder to pay a homeowner $630,500 back. The checks come at $125 a week, which pays the debt off in 97 years, before any interest [1]. The family won the case and still saw the payments stop for more than six months; the first check since then arrived this week [1]. If you hire a builder, the lesson is blunt: a court order is not money in your hand. The only cash you can truly hold is the cash you have not paid yet.
+A Maine judge ordered a builder to pay a homeowner $630,500 back. The checks come at $125 a week, which pays the debt off in 97 years, before any interest [1]. The family won the case and still saw the payments stop for more than six months; the first check since then arrived this week [1]. If you hire a builder, the blunt fact is that a court order is not money in your hand. The only cash you can truly hold is the cash you have not paid yet.
 
 <!-- tldr -->
 
@@ -38,7 +38,7 @@ The mechanism is the part that matters, and I can only call it structural. Maine
 
 ## Where the leverage actually sits
 
-The state's own offices point at the same answer, and they act on it. The attorney general's office will tell anyone whether a given builder has drawn complaints — a call or an online form away — and urges you to check a builder's record before work starts [2]. State law already builds the escrow shape into every deal over $3,000: the deal must be written, the deposit capped at a third, start and end dates set down, and every change order signed by both sides on paper [2]. A homeowner who keeps the unpaid balance large — last payment held until a second set of eyes checks the work — does on purpose what the Goode family could only do after the fact: hold money while they still hold leverage. The bond and insurance lines on a bid are a smaller backstop than most assume; a bond's ceiling — $25,000 flat in California — and its claim clocks are [fixed no matter what the job costs](/your-contractors-bond-dies-at-25000/) [3]. The complaint check is free. The registry search for the signing company is public record.
+I keep coming back to the state's own offices, because they point at the same answer and act on it. The attorney general's office will tell anyone whether a given builder has drawn complaints — a call or an online form away — and urges you to check a builder's record before work starts [2]. State law already builds the escrow shape into every deal over $3,000: the deal must be written, the deposit capped at a third, start and end dates set down, and every change order signed by both sides on paper [2]. A homeowner who keeps the unpaid balance large — last payment held until a second set of eyes checks the work — does on purpose what the Goode family could only do after the fact: hold money while they still hold leverage. The bond and insurance lines on a bid are a smaller backstop than most assume; a bond's ceiling — $25,000 flat in California — and its claim clocks are [fixed no matter what the job costs](/your-contractors-bond-dies-at-25000/) [3]. The complaint check is free. The registry search for the signing company is public record.
 
 <!-- nuanced-takeaway -->
 

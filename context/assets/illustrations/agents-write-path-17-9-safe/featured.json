@@ -1,0 +1,115 @@
+{
+  "slug": "agents-write-path-17-9-safe",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A cut-paper toll-gate arm lowered between a torn paper write slip and a charcoal ledger silhouette on a drafting table.",
+      "caption": "The agent drafts the write; only the gate decides whether it lands in the ledger.",
+      "title": "Paper Gate Before the Ledger",
+      "bytes": 319048,
+      "sha256": "sha256:097d8d2507528fe2acc0acb5fbfaa259"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage laid on the brushed-steel top of a drafting table in a dim control room. Three crisp silhouettes with physical cast shadows read left to right: a small hand-torn paper write slip waiting at left; just right of centre a lowered toll-gate barrier arm in muted safety yellow, the fixed gate; at the right edge a thick bound ledger silhouette in charcoal, the system of record, its pages ruled but blank. One raking light from the left throws long shadows across the steel; hand-torn rag paper with visible fibre and halftone newsprint texture; palette of bone white, charcoal and safety yellow. Wide asymmetric 16:9 framing, generous negative space above the layers.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermark",
+  "rationale": "This is a conceptual architecture argument \u2014 propose, never commit \u2014 with no physical facility to photograph, so a crisp cut-paper triptych of write, gate and ledger states the mechanism cleanly. The layered depth and cast shadows give the abstract write path physical tension, and the treatment rotates the desk away from its recent photographic and constructed looks.",
+  "cue": "the write path needs a code-side gate",
+  "subject": "a lowered cut-paper toll-gate barrier arm in safety yellow standing between a torn paper write slip and a charcoal bound-ledger silhouette",
+  "core_thesis": "A probabilistic agent must never be the process that commits to a system of record \u2014 a fixed code-side gate must stand between every agent-drafted write and the live database.",
+  "core_conflict": "The chance-writer nature of probabilistic agents (17.9% safe completions) versus the deterministic integrity a system of record demands (93.4% for a human) \u2014 reliability breaks on the write path, and the same gate that protects the ledger also cuts token cost 98.7%.",
+  "composition": "Wide asymmetric left-to-right layered composition: slip on the left third, gate just right of centre, ledger at the right edge, long shadows, generous negative space above.",
+  "alt_text": "Agents Must Not Write To The Record. A cut-paper toll-gate arm lowered between a torn paper write slip and a charcoal ledger silhouette on",
+  "caption": "Agents Must Not Write To The Record: Agents pass 17.9% of live-data incidents vs 93.4% for humans \u2014 a code gate must commit.",
+  "title": "Agents Must Not Write To The Record",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agents-write-path-17-9-safe/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 391957,
+  "sha256": "sha256:9f32928c23c3ebab8e45ace279555a7f4e76e2acb3072ca515798b32ff4548cc",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 391957,
+    "quality": 88,
+    "sha256": "sha256:9f32928c23c3ebab8e45ace279555a7f4e76e2acb3072ca515798b32ff4548cc",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:df3445e92838d88ea568b1b9dc1197f23b8e1f02df46f0f7fa20054948a39462",
+  "render_phash": "86e907992213318421a521a3fff3fff3fff39feb8fcb9fdbfddfbcefddfbfdf7",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A torn blank paper slip on the left, a lowered yellow-and-black striped cut-paper toll-gate barrier arm on a yellow post just right of centre, and a charcoal cut-paper open bound ledger at the right edge, all standing on a brushed metal surface with long shadows and a dark blurred background.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally depicts the article's own mechanism \u2014 a safety gate blocking a write slip from reaching a ledger (system of record) \u2014 matching the ordered composition, and the blank slip carries no contradicting text."
+  },
+  "source_hash": "sha256:3b88bbbad3c34e7e0a2127792637cf65",
+  "source_chars": 5276,
+  "task_id": "428dfed790aa6c53fef06c46c9afb241",
+  "credits": 18.0,
+  "cost_ms": 21,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_94df9f3140625cfdc11e32f40257ce64.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage laid on the brushed-steel top of a drafting table in a dim control room. Three crisp silhouettes with physical cast shadows read left to right: a small hand-torn paper write slip waiting at left; just right of centre a lowered toll-gate barrier arm in muted safety yellow, the fixed gate; at the right edge a thick bound ledger silhouette in charcoal, the system of record, its pages ruled but blank. One raking light from the left throws long shadows across the steel; hand-torn rag paper with visible fibre and halftone newsprint texture; palette of bone white, charcoal and safety yellow. Wide asymmetric 16:9 framing, generous negative space above the layers.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-02T18:12:42+00:00",
+  "overlay": {
+    "kicker": "AGENT SAFETY // SYSTEMS OF RECORD",
+    "title": "AGENTS MUST NOT WRITE TO THE RECORD",
+    "hook": "Agents pass 17.9% of live-data incidents vs 93.4% for humans \u2014 a code gate must commit",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 13.62,
+    "target": 4.5,
+    "clutter": 0.147,
+    "region_rgb": [
+      21,
+      24,
+      20
+    ],
+    "binding_rgb": [
+      31,
+      36,
+      30
+    ],
+    "title_lines": [
+      "AGENTS MUST",
+      "NOT WRITE TO",
+      "THE RECORD"
+    ],
+    "subject": 0.126,
+    "ink_subject": 0.025,
+    "spike": 0.143,
+    "generated_at": "2026-12-02T18:12:42+00:00"
+  }
+}

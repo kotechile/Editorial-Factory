@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:24:04+00:00",
+  "generated_at": "2026-12-02T14:26:21+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -1835,29 +1835,6 @@
     },
     {
       "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "battery-payback-five-state-gap",
-      "title": "Your Battery Payback: A 5-State Gap",
-      "url": "https://wellroost.com/battery-payback-five-state-gap/",
-      "path": "/battery-payback-five-state-gap/",
-      "sites_live": {
-        "wellroost.com": "/battery-payback-five-state-gap/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Two-thirds of U.S. homeowners lost power in 2026, yet home battery sales are set to shrink 4% and five states take 88% of them. Where the payback now comes from.",
-      "modified": "2026-10-31T04:49:13",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
       "kind": "tool",
       "id": null,
       "slug": "capital-sinking-fund",
@@ -2698,29 +2675,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "silent-15400-home-loss",
-      "title": "Water Damage: Your $15,400 Silent Loss",
-      "url": "https://wellroost.com/silent-15400-home-loss/",
-      "path": "/silent-15400-home-loss/",
-      "sites_live": {
-        "wellroost.com": "/silent-15400-home-loss/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Water damage and freezing hits 1.50% of insured homes a year at an average $15,400 a claim, while the parts that cause it carry published service lives.",
-      "modified": "2026-10-31T04:49:12",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "slab-leak-listener-misses-one-in-six",
       "title": "Your Slab Leak: 15% Blind Spot",
       "url": "https://wellroost.com/slab-leak-listener-misses-one-in-six/",
@@ -3220,6 +3174,29 @@
       ],
       "excerpt": "A two-car driveway in the second week of November comes down to what the hardware store has on the shelf, and this year that shelf holds a 12-inch machine\u2026",
       "modified": "2026-11-08T15:00:22",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "your-164-watts-never-sleep",
+      "title": "Home Energy Monitor: Your 164 Watts Never Sleep",
+      "url": "https://wellroost.com/your-164-watts-never-sleep/",
+      "path": "/your-164-watts-never-sleep/",
+      "sites_live": {
+        "wellroost.com": "/your-164-watts-never-sleep/"
+      },
+      "categories": [
+        "Smart Home & Security"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "smart-home-security"
+      ],
+      "excerpt": "Your house is drawing 164 watts right now, and nothing in it is doing anything \u2014 a load that stayed invisible for decades because idle draw is never an\u2026",
+      "modified": "2026-12-01T19:16:05",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3841,6 +3818,29 @@
       ],
       "excerpt": "This November your Home Assistant hub adds 4,292 unaudited projects to a menu it now owns, and the blind spot is written into the release notes.",
       "modified": "2026-10-31T04:48:57",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "your-insurer-cant-leave-773b-pool",
+      "title": "Your Insurer Can't Leave: The $773B Pool Behind You",
+      "url": "https://wellroost.com/your-insurer-cant-leave-773b-pool/",
+      "path": "/your-insurer-cant-leave-773b-pool/",
+      "sites_live": {
+        "wellroost.com": "/your-insurer-cant-leave-773b-pool/"
+      },
+      "categories": [
+        "Home Cost Decisions"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-cost-decisions"
+      ],
+      "excerpt": "On November 25, after a summer fire and a state emergency declaration, California told insurance companies they cannot drop roughly 2,000 homeowners.",
+      "modified": "2026-12-02T13:18:44",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5044,6 +5044,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "agentic-netops-circuit-breaker-guardrails",
+      "title": "Give the Agent a Circuit Breaker",
+      "url": "https://aichieve.net/agentic-netops-circuit-breaker-guardrails/",
+      "path": "/agentic-netops-circuit-breaker-guardrails/",
+      "sites_live": {
+        "aichieve.net": "/agentic-netops-circuit-breaker-guardrails/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "An agentic NetOps remediator saw packet loss on an upstream link, and because rerouting is what it was built to do, it rerouted.",
+      "modified": "2026-12-01T18:21:59",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "agents-names-not-brakes",
       "title": "Named, Not Stopped: Your Agent's Missing Brake",
       "url": "https://aichieve.net/agents-names-not-brakes/",
@@ -5740,6 +5763,29 @@
       ],
       "excerpt": "The Federal Reserve raised its main interest rate by a quarter point to a range of 3-3/4 to 4 percent, its first hike in three years.",
       "modified": "2026-10-31T04:48:48",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "fine-tune-fits-48gb",
+      "title": "Your Fine-Tune Fits in 48GB",
+      "url": "https://aichieve.net/fine-tune-fits-48gb/",
+      "path": "/fine-tune-fits-48gb/",
+      "sites_live": {
+        "aichieve.net": "/fine-tune-fits-48gb/"
+      },
+      "categories": [
+        "Major Purchases & Assets"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "major-purchases-assets"
+      ],
+      "excerpt": "In-house fine-tuning \u2014 retraining an open-weights model on your own data \u2014 is gated by one number most buyers never price: memory.",
+      "modified": "2026-12-01T19:38:25",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6598,6 +6644,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "one-tenth-the-bill-vendor-breach-your-keys",
+      "title": "One-Tenth the Bill: Your Vendor's Breach, Your Keys",
+      "url": "https://aichieve.net/one-tenth-the-bill-vendor-breach-your-keys/",
+      "path": "/one-tenth-the-bill-vendor-breach-your-keys/",
+      "sites_live": {
+        "aichieve.net": "/one-tenth-the-bill-vendor-breach-your-keys/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "On 3 November, two companies made opposite versions of the same bet. Revolut, the fintech, told a conference that its AI coding bill had fallen to about a\u2026",
+      "modified": "2026-12-02T12:26:19",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "openai-just-made-the-agent-loop-a-commodity",
       "title": "OpenAI just made the agent loop a commodity",
       "url": "https://aichieve.net/openai-just-made-the-agent-loop-a-commodity/",
@@ -7051,6 +7120,29 @@
       ],
       "excerpt": "Eighteen cents of tokens per agreement, then 25 minutes of a senior partner's time at $160 an hour. Your 25-minute review costs $66.67, pushing the total\u2026",
       "modified": "2026-10-31T04:48:22",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "robot-payback-clock-moved-into-the-store",
+      "title": "The $22.3 Billion Payback Clock Just Moved Into the Store",
+      "url": "https://aichieve.net/robot-payback-clock-moved-into-the-store/",
+      "path": "/robot-payback-clock-moved-into-the-store/",
+      "sites_live": {
+        "aichieve.net": "/robot-payback-clock-moved-into-the-store/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "For a decade the warehouse-robot pitch was priced like real estate. Build a big box on cheap land at the edge of the network, fill it with robots, spread the\u2026",
+      "modified": "2026-12-02T12:53:39",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11374,6 +11466,62 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 1910,
+      "slug": "robot-payback-clock-moved-into-the-store",
+      "title": "The $22.3 Billion Payback Clock Just Moved Into the Store",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-02T12:53:39",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1906,
+      "slug": "one-tenth-the-bill-vendor-breach-your-keys",
+      "title": "One-Tenth the Bill: Your Vendor&#8217;s Breach, Your Keys",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-02T12:26:19",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1904,
+      "slug": "fine-tune-fits-48gb",
+      "title": "Your Fine-Tune Fits in 48GB",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-01T19:38:25",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1901,
+      "slug": "agentic-netops-circuit-breaker-guardrails",
+      "title": "Give the Agent a Circuit Breaker",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-01T18:21:59",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 1898,
       "slug": "your-mape-gain-80-buys-nothing",
       "title": "Your MAPE Gain: 80% Buys Nothing",
@@ -12478,48 +12626,6 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1500,
-      "slug": "your-trailers-last-foot-costs-2500",
-      "title": "Your Trailer&#8217;s Last Foot Costs 2,500",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-05T18:51:13",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1498,
-      "slug": "your-99-cent-resolution-bills-the-handoff",
-      "title": "Your $0.99 Resolution Bills the Handoff",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T07:49:40",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1495,
-      "slug": "your-task-protocol-costs-643-lines",
-      "title": "Your Task Protocol Costs 643 Lines",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-07T01:18:20",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
       "site": "aichieve.net",
       "kind": "article",
       "id": 1894,
@@ -12754,20 +12860,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-06T11:24:55",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1505,
-      "slug": "your-brokers-fund-bills-37",
-      "title": "Your Broker&#8217;s Fund Bills 37%",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-05T19:52:39",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

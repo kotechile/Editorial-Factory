@@ -30,5 +30,7 @@
 > and the >= 8 publish gate. `emergence_heuristic` is a hint, not a score; it cannot clear any gate.
 > Seeded mechanically from this file's own rows by `python3 scripts/synthesize_topics.py --seed <this file>`; re-run it after adding or removing a signal row. The Judge scores the rows and writes the collision vector per `skills/virality_judge.md` §2.5.
 
+
+| S1 | Internal corpus anchor (reader site), added at draft verification 2026-11-24 — not a radar signal | https://aichieve.net/gpu-hour-price-set-by-memory/ | standing | Giniloh desk archive: the price of a GPU-hour is now set by memory, not compute — backs the DRAM-scarcity leg. | local inference DRAM | internal |
 _No mechanically valid pair. That is a legitimate answer, not a failure: the Judge may still find a synthesis this token layer cannot see._
 <!-- synthesis-seed:end -->

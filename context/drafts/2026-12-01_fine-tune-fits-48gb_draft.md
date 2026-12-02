@@ -40,7 +40,7 @@ What I'd watch is the gap between the floor and the spec sheet. The 48GB result 
 
 <!-- nuanced-takeaway -->
 ## The catch
-A memory floor is not a workload forecast. The paper claims the fine-tuning fits and that task performance survives — not that one 48GB card suits inference traffic, sustained agent loops or serving several models at once. A team that buys purely on this floor can still be wrong about the box. But it would be wrong for a measurable reason, not a quoted one. The arithmetic also prices the class you own today: if your largest owned model is a 14B, the 48GB class is capex you can defer, because the floor says so as plainly as it says when you cannot.
+My read: a memory floor is not a workload forecast. The paper claims the fine-tuning fits and that task performance survives — not that one 48GB card suits inference traffic, sustained agent loops or serving several models at once. A team that buys purely on this floor can still be wrong about the box. But it would be wrong for a measurable reason, not a quoted one. The arithmetic also prices the class you own today: if your largest owned model is a 14B, the 48GB class is capex you can defer, because the floor says so as plainly as it says when you cannot.
 
 ## Sources
 - [1] Dettmers, Pagnoni, Holtzman, Zettlemoyer, "QLoRA: Efficient Finetuning of Quantized LLMs" — https://arxiv.org/abs/2305.14314

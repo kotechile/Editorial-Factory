@@ -1,5 +1,5 @@
 ---
-title: "Your 164 Watts Never Sleep"
+title: "Your 164 Watts Never Sleep: Picking a Home Energy Monitor"
 vertical: smart_home_telemetry
 kind: evergreen
 archetype: evergreen
@@ -51,7 +51,7 @@ The clamp also changes what people do. In a Wisconsin utility pilot, homes with 
 
 <!-- nuanced-takeaway -->
 ## The catch
-The clamp does not save the money; it only finds it. The 2015 study's own savings scenario asked every U.S. home to match its most efficient quarter — and even then the gain is bounded. Some always-on load is load you want: the network gear that keeps your local-first home automation running, the recorder you leave powered on purpose [1]. And the clamp reads whole circuits, not devices. Finding which of the 65 culprits lives behind a given breaker still takes the breaker-by-breaker audit, one circuit at a time. A meter that reports inside the house is the right tool if you intend to keep reasoning about your home — but at ±2 percent against the utility meter, it stays a diagnostic, never a settlement document.
+My read: the clamp does not save the money; it only finds it. The 2015 study's own savings scenario asked every U.S. home to match its most efficient quarter — and even then the gain is bounded. Some always-on load is load you want: the network gear that keeps your local-first home automation running, the recorder you leave powered on purpose [1]. And the clamp reads whole circuits, not devices. Finding which of the 65 culprits lives behind a given breaker still takes the breaker-by-breaker audit, one circuit at a time. A meter that reports inside the house is the right tool if you intend to keep reasoning about your home — but at ±2 percent against the utility meter, it stays a diagnostic, never a settlement document.
 
 ## Sources
 - [1] NRDC, "Home Idle Load: Devices Wasting Huge Amounts of Electricity When Not in Active Use", May 2015 — https://www.nrdc.org/resources/home-idle-load-devices-wasting-huge-amounts-electricity-when-not-active-use

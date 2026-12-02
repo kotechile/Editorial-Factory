@@ -26,7 +26,7 @@ Loss-of-use coverage, also called additional living expenses (ALE), pays what li
 <!-- tension -->
 ## The dollar cap, then the calendar
 
-When a displacement claim opens, the policy first checks the dollar cap. The Texas Department of Insurance tells owners the line "might be limited to 10 to 20% of the amount of the dwelling coverage" [1]. Washington's insurance commissioner prints the usual range as 20 to 30 percent [2]. On a $100,000 dwelling limit, Washington's own example puts the cap at $20,000 [2]. Virginia's consumer guide lands on the typical figure: "up to 20% of the policy limit on your dwelling" [3].
+I've been working through the state guides on this one. When a displacement claim opens, the policy first checks the dollar cap. The Texas Department of Insurance tells owners the line "might be limited to 10 to 20% of the amount of the dwelling coverage" [1]. Washington's insurance commissioner prints the usual range as 20 to 30 percent [2]. On a $100,000 dwelling limit, Washington's own example puts the cap at $20,000 [2]. Virginia's consumer guide lands on the typical figure: "up to 20% of the policy limit on your dwelling" [3].
 
 The second cap is a calendar. The same Washington guidance says "the time limit is usually 12 to 24 months" [2]. It names what pushes a rebuild past that window: contractor shortages, debris removal, permitting, environmental testing [2]. Colorado wrote the calendar into law. The Division of Insurance tells owners that many policies carry only 12 months, "but State law requires that the companies offer you 24 months of coverage" [4].
 
@@ -41,7 +41,7 @@ Together the caps describe one number, not two abstractions. Coverage D dollars 
 <!-- tactical-insight -->
 ## Where the math bites
 
-Fire is the claim that turns this into a lease. The industry's loss table puts fire at a 0.13 claim frequency per 100 house-years in 2024 [5]. That is roughly one home in 770 in a year. The severity is what prices the risk. A fire claim paid an average $173,111 in 2024, up 74 percent from 2020's $99,613 [5].
+The part I keep circling is that fire, more than any other peril, turns this into a lease. The industry's loss table puts fire at a 0.13 claim frequency per 100 house-years in 2024 [5]. That is roughly one home in 770 in a year. The severity is what prices the risk. A fire claim paid an average $173,111 in 2024, up 74 percent from 2020's $99,613 [5].
 
 The people closest to this claim already run the division. Washington's guidance tells owners to "check your ALE limit against typical rental prices nearby" before any loss happens [2]. Colorado's toolkit makes the 24-month offer an explicit checkbox at renewal [4].
 

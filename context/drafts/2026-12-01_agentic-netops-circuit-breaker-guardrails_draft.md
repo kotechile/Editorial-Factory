@@ -61,3 +61,10 @@ Damping done badly is its own outage. My read on the trade-off is blunt: over-tu
 Change budgets, damping timers, and out-of-band kill paths are decades-old plumbing. An autonomous agent is exactly the kind of machine they were built for, now writing configs instead of withdrawing routes. The question for IT leaders is not whether the model is smart enough to run NetOps. It is whether the ceiling above the model exists — and who can reach it at 2 a.m., when the ceiling is the only thing that works.
 
 <!-- internal-links -->
+
+## Sources
+
+- [1] IETF, "RFC 2439: BGP Route Flap Damping" (1998) — https://www.rfc-editor.org/rfc/rfc2439.html
+- [2] IETF, "RFC 7196: The Purpose of Route Flap Damping" (2014) — https://www.rfc-editor.org/info/rfc7196
+- [3] RIPE, "RIPE-580: Routing Error — BGP Route Flap Damping Revisited" (2012) — https://www.ripe.net/publications/docs/ripe-580
+- [4] Uptime Institute via OutageCost, "Cost of Data Center Downtime" — https://outagecost.com/cost-of-data-center-downtime

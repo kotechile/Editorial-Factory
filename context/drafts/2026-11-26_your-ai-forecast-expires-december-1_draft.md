@@ -21,7 +21,7 @@ This piece is for the finance and platform teams who own an AI budget: a public 
 
 <!-- tension -->
 ## A price on a calendar
-The timeline is short and public. Google opened Gemini 4 Carbon to all paying customers on November 10 with a starting rate and a printed expiry [1]. The card states that input runs $2.00 per million tokens through November 30, then $4.00 [1]. Output moves to $20.00 the same day. Cached input moves to $0.20. The family's cheaper sibling, Gemini 4 Hydrogen, costs $1.50 per million input tokens with no end date on its row [1]. One model has a clock on its price; the other does not.
+I've been watching that rate card since November 10. The timeline is short and public. Google opened Gemini 4 Carbon to all paying customers on November 10 with a starting rate and a printed expiry [1]. The card states that input runs $2.00 per million tokens through November 30, then $4.00 [1]. Output moves to $20.00 the same day. Cached input moves to $0.20. The family's cheaper sibling, Gemini 4 Hydrogen, costs $1.50 per million input tokens with no end date on its row [1]. One model has a clock on its price; the other does not.
 
 Two years of falling inference prices taught finance teams to wait. The usual move is to revalidate rates at the next refresh and bank another saving. A scheduled increase breaks that habit, and the FinOps Foundation — the industry body for technology cost management — explains why the break lands so hard [2]. Its paper on token costs, dated October 28, states that a model-provider bill shows token use "at most by API key, project, or workspace, with no concept of business unit, cost center, or application" [2]. The budget can be repriced quickly only if the spend can be traced to workloads. The paper's point is that the bill does not carry that grain unless the team built the tracking itself.
 
@@ -42,7 +42,7 @@ The paper also names another answer. Teams that run open-weight models on rented
 
 <!-- nuanced-takeaway -->
 ## The catch
-This should not read as a complaint about Google's pricing. A starting rate that steps up is a normal commercial device, and the change carried a month of public notice. The real limit is the one the FinOps paper states itself: the fix is not a sharper forecast, it is cost tracking at the workload level, built before the next card moves. A published date only helps a company that has assigned someone to read rate cards on a set schedule.
+I don't read this as a complaint about Google's pricing. A starting rate that steps up is a normal commercial device, and the change carried a month of public notice. The real limit is the one the FinOps paper states itself: the fix is not a sharper forecast, it is cost tracking at the workload level, built before the next card moves. A published date only helps a company that has assigned someone to read rate cards on a set schedule.
 
 ## Sources
 - [1] Google, "Gemini Developer API pricing" (rate card, observed 2026-11-26) — https://ai.google.dev/gemini-api/docs/pricing

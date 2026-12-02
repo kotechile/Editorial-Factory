@@ -21,7 +21,7 @@ Google's MCP deadline moves agent access onto one protocol by early 2027. A Nove
 
 <!-- tension -->
 ## The gate stops at the name
-The dates run one way. On November 16, researchers at the Canadian Institute for Cybersecurity published their study and wrote that tool metadata "is not, by itself, necessarily bound to a verified provider identity" [2]. On November 24, Google announced the MCP rule and set its date [1]. The weakness was measured first. The mandate came second.
+I've been tracking these two publications as one calendar. The dates run one way. On November 16, researchers at the Canadian Institute for Cybersecurity published their study and wrote that tool metadata "is not, by itself, necessarily bound to a verified provider identity" [2]. On November 24, Google announced the MCP rule and set its date [1]. The weakness was measured first. The mandate came second.
 
 MCP lets one agent client pull tools from many servers at once, and the standard does not tie a tool name to who runs it [2]. Google's post is clear about its own scope: managed servers, a new flag on OAuth sign-in, admin controls, human confirmations and audit logs [1]. All of that is Google's work. Your side — the third-party tool list — carries no rule and no gate, and that is where the study found its failures.
 
@@ -40,7 +40,7 @@ Two signals are worth tracking here, and the first is at the protocol itself: wh
 
 <!-- nuanced-takeaway -->
 ## The catch
-The mandate and the study test different parts of one stack. Google governs who may sign in, what gets logged and what needs human sign-off [1]. The study measures which server a name points to. Its worst case needed the attacker to run their own server, with a copied name and a lifted description [2]. A team that connects only through Google's managed servers, and adds no third-party tool lists, stands outside the measured failure. The risk is not MCP itself; it is the open catalog the mandate will tempt you to build beside it — a rewrite with a real deadline that still proves nothing about whose tool is whose.
+My read is that the mandate and the study test different parts of one stack. Google governs who may sign in, what gets logged and what needs human sign-off [1]. The study measures which server a name points to. Its worst case needed the attacker to run their own server, with a copied name and a lifted description [2]. A team that connects only through Google's managed servers, and adds no third-party tool lists, stands outside the measured failure. The risk is not MCP itself; it is the open catalog the mandate will tempt you to build beside it — a rewrite with a real deadline that still proves nothing about whose tool is whose.
 
 ## Sources
 - [1] Google Workspace Updates, "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies", 2026-11-24 — https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html

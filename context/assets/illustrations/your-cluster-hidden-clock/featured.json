@@ -1,6 +1,6 @@
 {
   "slug": "your-cluster-hidden-clock",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The Hidden Upgrade Clock",
       "bytes": 151328,
       "sha256": "sha256:d09b67deda539b60026b328b7b935d5bdcf49a46791e191feaf3eaf1a365dca4"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Hidden Upgrade Clock. An overlapping stack of maintenance ledgers and technical calendars resting on a plain desk surface",
+      "caption": "The Hidden Upgrade Clock: Why self-hosted systems hide an expensive patch calendar.",
+      "title": "The Hidden Upgrade Clock",
+      "bytes": 322509,
+      "sha256": "sha256:bf1873f85e5ca62882a08f327ce1cda82af38d60f370e530a7b168c29c846dc9"
     }
   ],
   "style": "document_flatlay",

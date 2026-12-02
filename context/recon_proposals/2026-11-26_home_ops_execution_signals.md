@@ -24,5 +24,7 @@
 > and the >= 8 publish gate. `emergence_heuristic` is a hint, not a score; it cannot clear any gate.
 > Seeded mechanically from this file's own rows by `python3 scripts/synthesize_topics.py --seed <this file>`; re-run it after adding or removing a signal row. The Judge scores the rows and writes the collision vector per `skills/virality_judge.md` §2.5.
 
+| S1 | Standing primary, Maine AG (added at brief verification 2026-11-26, not a radar signal) | https://www.maine.gov/ag/consumer-protection/consumer-help-topics/housing/home-construction-contracts | standing | Maine does not license or regulate home contractors; AG mediation gets more contractor complaints than any other category; written contracts over $3,000, deposit cap 1/3, written change orders; court-ordered payments often uncollectible (builders bankrupt or judgment-proof). | contractor scope of work SOW and retainage escrow | standing |
+
 _No mechanically valid pair. That is a legitimate answer, not a failure: the Judge may still find a synthesis this token layer cannot see._
 <!-- synthesis-seed:end -->

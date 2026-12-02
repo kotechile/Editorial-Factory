@@ -28,7 +28,7 @@ Long unattended agent runs drift away from procedures stated once at the start. 
 
 ## Step Count Drives the Drift
 
-The evidence arrived in a fixed order. In March 2025, METR (Model Evaluation and Threat Research, an independent lab) showed the length of tasks agents complete doubling about every 7 months [4]. That meant production horizons were heading into the zone where this behavior lives. Two months later, a study of more than 200,000 simulated conversations measured the same model on the same tasks. Delivered across turns instead of one prompt, performance fell by an average of 39% [3].
+I've been following this research thread since the spring. The evidence arrived in a fixed order. In March 2025, METR (Model Evaluation and Threat Research, an independent lab) showed the length of tasks agents complete doubling about every 7 months [4]. That meant production horizons were heading into the zone where this behavior lives. Two months later, a study of more than 200,000 simulated conversations measured the same model on the same tasks. Delivered across turns instead of one prompt, performance fell by an average of 39% [3].
 
 In September 2026, a fleet-scale study of long-run decay pinned the mechanism [1].
 

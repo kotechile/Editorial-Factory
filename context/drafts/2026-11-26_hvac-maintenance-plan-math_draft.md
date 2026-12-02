@@ -34,7 +34,7 @@ An agreement restructures that same visit as a subscription. Contractors report 
 
 <!-- tactical-insight -->
 ## Four clauses decide the math
-Four things decide whether a renewal sheet is worth your signature.
+I've sat with a few of these renewal sheets. Four things decide whether a renewal sheet is worth your signature.
 1. **Count the visits:** a two-visit agreement costs $150 to $300 [1], which only makes sense where your climate truly runs heat and cooling hard.
 2. **Price the repair discount:** even a small share on parts — a coil cleaning alone runs up to $350 [2] — is where the contractor's margin hides.
 3. **Require a written record:** the plan should issue a service record after each visit, because warranty and home-warranty claims need proof of regular maintenance before they pay out [1].

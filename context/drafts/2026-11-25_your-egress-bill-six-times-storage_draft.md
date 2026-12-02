@@ -1,5 +1,5 @@
 ---
-title: "Your Egress Bill: Six Times the Storage Line"
+title: "Your Egress Pricing Bill: Six Times the Storage Line"
 vertical: enterprise_build_vs_buy
 kind: evergreen
 archetype: evergreen
@@ -50,15 +50,17 @@ Free egress is not a discount; it is a repricing. R2 charges 75% more per GB-mon
 
 ## The crossover test
 
-Do the division before the contract. Store 2 TB and move 4 TB out each month — a common serving shape, one copy in, two copies out. On Google Cloud the storage line is about $41 (2,048 GB at $0.020) and the transfer line is about $492 (4,096 GB at $0.12): twelve times the storage [2]. On AWS the transfer line alone is about $369 (4,096 GB at $0.09) [1]. On R2 the same workload is $31 storage, $0 transfer, and the request meter — two million Class B reads — adds $0.72 [3]. On B2 the 4 TB sits inside the 3x allowance of 6 TB, so the month costs about $14 total [4].
+I've priced this crossover across four rate cards this month. Do the division before the contract. Store 2 TB and move 4 TB out each month — a common serving shape, one copy in, two copies out. On Google Cloud the storage line is about $41 (2,048 GB at $0.020) and the transfer line is about $492 (4,096 GB at $0.12): twelve times the storage [2]. On AWS the transfer line alone is about $369 (4,096 GB at $0.09) [1]. On R2 the same workload is $31 storage, $0 transfer, and the request meter — two million Class B reads — adds $0.72 [3]. On B2 the 4 TB sits inside the 3x allowance of 6 TB, so the month costs about $14 total [4].
 
 The ranking that matters is the exit multiple, and it does not follow the storage price. B2 has the cheapest storage and the cheapest serving. Google sits mid-table at rest and last at the exit. A workload that emits little — backups, cold archives, replicated copies nobody reads — should ignore all of this and pick on storage price and duration penalties, because the exit meter never spins. A workload that serves, exports or syncs should rank offers by what a gigabyte out costs, and only then compare storage.
 
-Check the shape first, not the rates: pull last month's transfer-out from the bill, divide it by stored GB, and that single number — the egress-to-storage ratio — decides the shortlist. A ratio under one favors whatever storage is cheapest. A ratio over four makes the egress line the whole decision.
+The shape to check first is not the rates but the traffic: last month's transfer-out from the bill, divided by stored GB, is the single number — the egress-to-storage ratio — decides the shortlist. A ratio under one favors whatever storage is cheapest. A ratio over four makes the egress line the whole decision.
 
 ## The catch
 
-The free-egress offer is also a statement about where your data lives. Exit fees are small per gigabyte and enormous as lock-in: moving 50 TB between clouds at $0.09 per GB costs $4,600 before anyone plans the migration [1]. The vendors charging it are pricing the difficulty of leaving; the vendors not charging it are competing for the migration. Neither is charity.
+<!-- nuanced-takeaway -->
+
+I read the free-egress offer as also a statement about where your data lives. Exit fees are small per gigabyte and enormous as lock-in: moving 50 TB between clouds at $0.09 per GB costs $4,600 before anyone plans the migration [1]. The vendors charging it are pricing the difficulty of leaving; the vendors not charging it are competing for the migration. Neither is charity.
 
 R2's zero applies to bandwidth only — Infrequent Access storage carries a $0.01 per GB retrieval processing fee [3], and B2's allowance is a ceiling, so a sync job that bursts past 3x stored pays $0.01 per GB for the overflow [4]. And no rate card removes the other trap this desk has priced before: the [cloud bill break-even](/the-cloud-bill-break-even-when-renting-servers-stops-paying/) still turns on utilization, and an exit meter on top of it can flip a settled answer. Price the movement first, then re-check the storage.
 

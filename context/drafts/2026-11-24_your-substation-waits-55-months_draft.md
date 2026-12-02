@@ -17,7 +17,7 @@ sources:
   - https://www.latitudemedia.com/news/the-us-interconnection-queue-is-twice-its-installed-capacity
 ---
 
-Your Substation Waits 55 Months
+<!-- lead -->
 
 The clock on your next build is not the chip roadmap — it is the queue for a grid feed, where the median wait has doubled from under two years to over four [1]. A feed bigger than 200 megawatts took 55 months to go live [3]. By the time racks are ordered, the power call was supposed to be settled years earlier. It rarely is. The queue's own math is why.
 
@@ -49,7 +49,7 @@ I read the two reports back to back before the pattern was plain to me: the queu
 
 ## Where this bites
 
-The cost lands on sequencing. The largest US regional grid operator now takes about eight years to bring a new plant online, while it runs its own power auctions on a two-to-three-year horizon [2]. A team that orders servers first and asks for the feed second has simply scheduled the wait after the spend — the worst possible ordering. From what the teams closest to the queue have chosen to do: apply earlier than feels right, treat the deposit as money spent buying an option with known drop-out odds, and pair the queue entry with power made on site, so the site can run while the feed matures. That bridge has its own rules to clear — see [The 40 kW Line: Why the AI Rack Is a Building Project](/rack-power-density-ceiling-build-before-you-buy/) for why the cooling and feed work is a dated build in its own right. The signal that answers the open question for your region is the grid operator's own study calendar, not a vendor's ship date.
+I've been watching these queue numbers build for months now. The cost lands on sequencing. The largest US regional grid operator now takes about eight years to bring a new plant online, while it runs its own power auctions on a two-to-three-year horizon [2]. A team that orders servers first and asks for the feed second has simply scheduled the wait after the spend — the worst possible ordering. From what the teams closest to the queue have chosen to do: apply earlier than feels right, treat the deposit as money spent buying an option with known drop-out odds, and pair the queue entry with power made on site, so the site can run while the feed matures. That bridge has its own rules to clear — see [The 40 kW Line: Why the AI Rack Is a Building Project](/rack-power-density-ceiling-build-before-you-buy/) for why the cooling and feed work is a dated build in its own right. The signal that answers the open question for your region is the grid operator's own study calendar, not a vendor's ship date.
 
 <!-- /tactical-insight -->
 

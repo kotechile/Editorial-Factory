@@ -26,7 +26,7 @@ For supply chain leaders building an automation case: the industry's separation 
 
 <!-- tension -->
 ## The Floor Empties Every Year
-The wage line looks calm, and the churn hides behind it. Warehousing paid an average of $26.76 an hour in April 2026, about $54,500 a year [2]. The same data family also counts people leaving, and it reads roughly 40% a year [1]. So a budget built on wages sees a stable floor and misses the refill.
+I've been watching churn hide behind the wage line for a couple of budget cycles now. The wage line looks calm, and the churn hides behind it. Warehousing paid an average of $26.76 an hour in April 2026, about $54,500 a year [2]. The same data family also counts people leaving, and it reads roughly 40% a year [1]. So a budget built on wages sees a stable floor and misses the refill.
 
 Refilling a seat costs more than the wage printed on it. Hiring and screening alone run $800 to $1,500 per hire [1]. A new associate works at 60–70% of standard in month one, and trainers stop picking to train [1]. Overtime covers the open seat at time-and-a-half. CognitOps prices a full warehouse exit at 50–150% of yearly pay once all of that is counted [1]. Its own example is blunt: a mid-size DC with 200 people and 40% churn absorbs $1.5 million a year or more [1]. A fleet is budgeted against the wage. The leakage sits in that churn.
 
@@ -41,7 +41,7 @@ The teams closest to this math split the exits by type first. A seasonal spike t
 
 <!-- nuanced-takeaway -->
 ## The Catch
-The two published exit-cost rules disagree, and they sit on different bases. Gallup's rule charges 40% of pay, about $21,800 at warehousing's average [2]. A Center for American Progress estimate charges about 20% of pay for a worker earning under $50,000 [1]. One share rides an industry average, the other a lower wage band. So the spread is honest, and no single number is the exit cost. A retention program also does not delete the line a fleet targets; it steadies the churn, which is a smaller claim than a robot pitch makes. The net cost of a labor line is the real baseline. Price both levers against it, and buy whichever moves it for less.
+The two published exit-cost rules disagree, and they sit on different bases. Gallup's rule charges 40% of pay, about $21,800 at warehousing's average [2]. A Center for American Progress estimate charges about 20% of pay for a worker earning under $50,000 [1]. One share rides an industry average, the other a lower wage band. My read: the spread is honest, and no single number is the exit cost. A retention program also does not delete the line a fleet targets; it steadies the churn, which is a smaller claim than a robot pitch makes. The net cost of a labor line is the real baseline. Price both levers against it, and buy whichever moves it for less.
 
 ## Sources
 - [1] CognitOps, "The Real Cost of Warehouse Employee Turnover" — https://cognitops.com/warehouse-employee-turnover-costs

@@ -1,6 +1,6 @@
 {
   "slug": "hold-back-capped-at-5-percent",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Retainage-Contract-Flatlay",
       "bytes": 379849,
       "sha256": "sha256:349c07d83ee8ad253fdc27b609dcce0d"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The 5 Percent Retainage Cap. A construction contract on a wooden desk held down by a heavy brass architect's scale.",
+      "caption": "The 5 Percent Retainage Cap: How states limit the cash owners hold back from builders.",
+      "title": "The 5 Percent Retainage Cap",
+      "bytes": 224523,
+      "sha256": "sha256:2a9bd53716ddc95d6e773a692bf76598a7b79515614781ef0a2e432a709bba07"
     }
   ],
   "style": "document_flatlay",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/hold-back-capped-at-5-percent/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 224523,
-  "sha256": "sha256:2a9bd53716ddc95d6e773a692bf76598a7b79515614781ef0a2e432a709bba07",
+  "bytes": 384951,
+  "sha256": "sha256:6c01d541b1eae941dac82a426de9fb19a42df3dc0d916db655ccb09f3727e49c",
   "source_hash": "sha256:79a2a3d946e53afc43d6aeb4cbb778e9",
   "source_chars": 4267,
   "task_id": "43368652f14f755debad0585ce76eb78",
@@ -62,27 +70,40 @@
     "hook": "How states limit the cash owners hold back from builders",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 8.14,
+    "scrim": 120,
+    "contrast": 5.64,
     "target": 5.5,
-    "clutter": 0.405,
+    "clutter": 0.453,
     "region_rgb": [
+      78,
       62,
-      48,
-      40
+      53
     ],
     "binding_rgb": [
-      94,
-      63,
-      45
+      124,
+      92,
+      77
     ],
     "title_lines": [
       "THE 5 PERCENT",
       "RETAINAGE CAP"
     ],
-    "subject": 0.22,
-    "ink_subject": 0.06,
-    "spike": 0.859,
+    "subject": 0.167,
+    "ink_subject": 0.044,
+    "spike": 0.452,
     "generated_at": "2026-10-15T19:14:27+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 384951,
+    "quality": 84,
+    "sha256": "sha256:6c01d541b1eae941dac82a426de9fb19a42df3dc0d916db655ccb09f3727e49c",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

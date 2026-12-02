@@ -24,7 +24,7 @@ Teams that run model-written workflows on durable runtimes face a repair call th
 <!-- tension -->
 ## Replay remembers events, not intent
 
-Durable execution is a pattern. The runtime saves its state after each task, and on resume it serves the saved results instead of calling the provider again. Amazon Web Services (AWS) documents the bargain plainly. Standard Workflows are exactly-once: a task never runs twice unless Retry is specified, and the full run history stays retrievable for 90 days [5]. Temporal states the same idea as a size, not a promise: the event history is capped at 51,200 events or 50 megabytes, with a warning at 10,240 [6].
+I've been following this study since it posted. Durable execution is a pattern. The runtime saves its state after each task, and on resume it serves the saved results instead of calling the provider again. Amazon Web Services (AWS) documents the bargain plainly. Standard Workflows are exactly-once: a task never runs twice unless Retry is specified, and the full run history stays retrievable for 90 days [5]. Temporal states the same idea as a size, not a promise: the event history is capped at 51,200 events or 50 megabytes, with a warning at 10,240 [6].
 
 Both failure modes appear when the code itself needs fixing, and a study by Chenyang Jiang, Benyang Pan and Puqu Wu names them [1]. In the first, five of six image calls are paid for and the sixth fails. The natural fix is to show the model the error and let it rewrite the script. The rewritten script then re-issues calls one through five, because it cannot prove those calls are the same ones. In the second mode, the model edits a paid payload in place — a prompt, a seed. The replay engine returns the recorded result. The run then succeeds with the replaced artifact, and nobody notices.
 
@@ -46,7 +46,7 @@ The same idea, half-built, is what I see closest to the field. Temporal's suppor
 <!-- nuanced-takeaway -->
 ## The catch
 
-The evidence is one study, not a census. Its repairs run on media workflows and a twelve-task support set. The platform itself has a broker that approves every call. Twenty-two repairs and one live fanout establish the direction, not a fleet-wide saving. The guarantee also holds only under the paper's three stated assumptions. Identity has a floor. No identity can both survive moving a call and avoid wrong reuse, so moving a call to a new place in the code stops the run before any spend [5]. The move is caught, but it waits for a human — which is the honest price of never paying twice.
+The limit I keep in view is that the evidence is one study, not a census. Its repairs run on media workflows and a twelve-task support set. The platform itself has a broker that approves every call. Twenty-two repairs and one live fanout establish the direction, not a fleet-wide saving. The guarantee also holds only under the paper's three stated assumptions. Identity has a floor. No identity can both survive moving a call and avoid wrong reuse, so moving a call to a new place in the code stops the run before any spend [5]. The move is caught, but it waits for a human — which is the honest price of never paying twice.
 
 ## Sources
 

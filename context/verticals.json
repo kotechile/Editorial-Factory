@@ -242,7 +242,7 @@
       "cadence": "30 11 * * 4",
       "news_enabled": true,
       "evergreen_cadence": "30 18 * * 4",
-      "evergreen_enabled": true,
+      "evergreen_enabled": false,
       "sources": [
         "supply_chain_intel",
         "freightwaves",

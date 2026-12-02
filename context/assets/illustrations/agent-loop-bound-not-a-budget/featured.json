@@ -1,6 +1,6 @@
 {
   "slug": "agent-loop-bound-not-a-budget",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Unstoppable Agent Loops",
       "bytes": 1380739,
       "sha256": "sha256:3649bdc7655f504b9020ad9c093c5396164a1bf51d80937f9fb4e4427fa5b4e7"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Unstoppable Agent Loops. A modular looping track mechanism with an unattached barrier resting on brushed steel.",
+      "caption": "Unstoppable Agent Loops: Missing runtime bounds cause massive API billing spikes.",
+      "title": "Unstoppable Agent Loops",
+      "bytes": 399560,
+      "sha256": "sha256:a2323efb185a318f9f6a0f3ac49fdcaf1605f474fbc9a29e46cbb0827921f7ac"
     }
   ],
   "style": "clay_render",

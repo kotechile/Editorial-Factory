@@ -53,8 +53,11 @@ def live_news():
 
 
 def live_evergreen():
+    # A vertical whose mode is switched off in the registry (e.g. supply_chain, owner's
+    # PressFlow switch 2026-11-17) has its cron removed by sync_crons — the in-sync state
+    # for it is NO live job, so the fixture must not fabricate one.
     return [live_entry(v["id"], v["evergreen_cadence"], fleet="evergreen")
-            for v in REGISTRY if v.get("evergreen_cadence")]
+            for v in REGISTRY if v.get("evergreen_cadence") and v.get("evergreen_enabled", True)]
 
 
 def live_review():
@@ -298,10 +301,16 @@ class EnabledFlags(unittest.TestCase):
         self.assertEqual([missing, drifted, paused, disabled], [[], [], [], []])
 
     def test_evergreen_disabled_reports_the_live_job_as_disabled(self):
-        registry = [dict(v, evergreen_enabled=False) if v["id"] == "supply_chain" else v
+        # supply_chain is off in the real registry (owner switch 2026-11-17), so exercise the
+        # flag on a vertical that is on: fabricate its job, flip the flag, expect the drift.
+        registry = [dict(v, evergreen_enabled=False) if v["id"] == "home_ops_execution" else v
                     for v in REGISTRY]
-        _m, _d, _o, _p, _stale, disabled = plan_evergreen(live_evergreen(), registry=registry)
-        self.assertEqual([v["id"] for v, _j in disabled], ["supply_chain"])
+        live = [live_entry(v["id"], v["evergreen_cadence"], fleet="evergreen")
+                for v in registry if v.get("evergreen_cadence") and v.get("evergreen_enabled", True)]
+        live.append(live_entry("home_ops_execution", BY_ID["home_ops_execution"]["evergreen_cadence"],
+                               fleet="evergreen"))
+        _m, _d, _o, _p, _stale, disabled = plan_evergreen(live, registry=registry)
+        self.assertEqual([v["id"] for v, _j in disabled], ["home_ops_execution"])
 
     def test_a_disabled_vertical_still_runs_its_other_mode(self):
         registry = [dict(v, evergreen_enabled=False) if v["id"] == "home_ops_execution" else v

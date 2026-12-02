@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:18:46Z",
+  "updated_at": "2026-12-02T18:14:22Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -1356,8 +1356,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-12",
-      "public": true,
-      "url": "https://wellroost.com/battery-payback-five-state-gap/"
+      "public": false
     },
     {
       "slug": "2026-10-12_cheapest-fuel-priciest-pipe",
@@ -1431,8 +1430,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-12",
-      "public": true,
-      "url": "https://wellroost.com/silent-15400-home-loss/"
+      "public": false
     },
     {
       "slug": "2026-10-12_slow-movers-hold-your-stock",
@@ -8384,7 +8382,8 @@
       ],
       "target_persona": "it_ops_leader",
       "date": "2026-12-01",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/agentic-netops-circuit-breaker-guardrails/"
     },
     {
       "slug": "2026-12-01_fine-tune-fits-48gb",
@@ -8402,7 +8401,8 @@
       ],
       "target_persona": "infra_engineer",
       "date": "2026-12-01",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/fine-tune-fits-48gb/"
     },
     {
       "slug": "2026-12-01_your-164-watts-never-sleep",
@@ -8424,6 +8424,25 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-01",
+      "public": true,
+      "url": "https://wellroost.com/your-164-watts-never-sleep/"
+    },
+    {
+      "slug": "2026-12-02_agents-write-path-17-9-safe",
+      "title": "75.5 Points: Why Your Agent Can't Touch Live Data",
+      "vertical": "multi_agent_enterprise_fabric",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The write path is where reliability breaks",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ai_architect",
+      "date": "2026-12-02",
       "public": false
     },
     {
@@ -8443,7 +8462,8 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-02",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/one-tenth-the-bill-vendor-breach-your-keys/"
     },
     {
       "slug": "2026-12-02_robot-payback-clock-moved-into-the-store",
@@ -8461,7 +8481,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-02",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/robot-payback-clock-moved-into-the-store/"
     },
     {
       "slug": "2026-12-02_your-insurer-cant-leave-773b-pool",
@@ -8479,7 +8500,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-02",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/your-insurer-cant-leave-773b-pool/"
     }
   ]
 }

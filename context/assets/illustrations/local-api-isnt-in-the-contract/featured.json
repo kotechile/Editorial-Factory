@@ -1,6 +1,6 @@
 {
   "slug": "local-api-isnt-in-the-contract",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "The \u20ac1.2 Billion Shelly Buyout. A smart home relay module sitting on top of a thick stack of corporate legal documents on a d",
+      "caption": "The \u20ac1.2 Billion Shelly Buyout: Schneider's takeover leaves the local API unprotected.",
+      "title": "The \u20ac1.2 Billion Shelly Buyout",
+      "bytes": 394690,
+      "sha256": "sha256:dc2a74faa43238ca296f507fd6e3e328d3906d34caadb23db516193a6effa8a7"
+    },
+    {
+      "revision": 7,
       "alt_text": "The \u20ac1.2 Billion Shelly Buyout. A smart home relay module sitting on top of a thick stack of corporate legal documents on a d",
       "caption": "The \u20ac1.2 Billion Shelly Buyout: Schneider's takeover leaves the local API unprotected.",
       "title": "The \u20ac1.2 Billion Shelly Buyout",

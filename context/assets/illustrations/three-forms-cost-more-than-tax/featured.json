@@ -1,6 +1,6 @@
 {
   "slug": "three-forms-cost-more-than-tax",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "expat-filing-penalties-ledgers",
       "bytes": 297640,
       "sha256": "sha256:1075c5820b200a95c14dc05a66354197"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The $10,000 Expat Filing Trap. Three thick leather ledgers and a brass time clock on a dark oak desk under a single focused",
+      "caption": "The $10,000 Expat Filing Trap: Unfiled foreign asset forms carry a $10,000 annual fee.",
+      "title": "The $10,000 Expat Filing Trap",
+      "bytes": 167972,
+      "sha256": "sha256:aa07248093e56399b04eba957d33c132da7871d5392796d484d4588fd6cb9fea"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/three-forms-cost-more-than-tax/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 167972,
-  "sha256": "sha256:aa07248093e56399b04eba957d33c132da7871d5392796d484d4588fd6cb9fea",
+  "bytes": 338635,
+  "sha256": "sha256:539c3e0c7f35208f5cec0ba4d88f4dfde28a98107af7bf73ea802e213ed703f2",
   "source_hash": "sha256:d154f90ff4c29beb663cdf0b5067752d",
   "source_chars": 4394,
   "task_id": "3861ae0b1bfa81402966ab7880f0c169",
@@ -60,29 +68,43 @@
     "kicker": "EXPAT TAX // REPORTING PENALTIES",
     "title": "THE $10,000 EXPAT FILING TRAP",
     "hook": "Unfiled foreign asset forms carry a $10,000 annual fee",
-    "anchor": "top-right",
+    "anchor": "top-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 10.11,
+    "scrim": 120,
+    "contrast": 6.85,
     "target": 5.5,
-    "clutter": 0.253,
+    "clutter": 0.349,
     "region_rgb": [
-      26,
-      38,
-      34
+      51,
+      50,
+      42
     ],
     "binding_rgb": [
-      41,
-      59,
-      63
+      77,
+      83,
+      71
     ],
     "title_lines": [
-      "THE $10,000 EXPAT",
-      "FILING TRAP"
+      "THE $10,000",
+      "EXPAT FILING",
+      "TRAP"
     ],
-    "subject": 0.164,
-    "ink_subject": 0.086,
-    "spike": 0.477,
+    "subject": 0.285,
+    "ink_subject": 0.075,
+    "spike": 0.713,
     "generated_at": "2026-10-15T19:44:17+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 338635,
+    "quality": 88,
+    "sha256": "sha256:539c3e0c7f35208f5cec0ba4d88f4dfde28a98107af7bf73ea802e213ed703f2",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }
