@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:45:34Z",
+  "updated_at": "2026-12-02T20:25:18Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8544,6 +8544,24 @@
       "date": "2026-12-02",
       "public": true,
       "url": "https://wellroost.com/your-insurer-cant-leave-773b-pool/"
+    },
+    {
+      "slug": "2026-12-02_your-valve-credit-pays-52",
+      "title": "Your Valve Credit Pays $52",
+      "vertical": "property_loss_insurance_mitigation",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: price the valve against the claim, not the coupon",
+        "By the numbers",
+        "What I'd watch: the three situations that sharpen a maybe",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
+      "date": "2026-12-02",
+      "public": false
     }
   ]
 }

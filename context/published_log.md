@@ -459,6 +459,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-02 | multi_agent_enterprise_fabric | agents-write-path-17-9-safe | Your Agent's Direct Write: 17.9% Safe | https://pressflow.aichieve.net/published/2026-12-02_agents-write-path-17-9-safe.md | reader site only |
 | 2026-12-02 | enterprise_build_vs_buy | licence-you-skip-bills-in-hours | Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours | https://pressflow.aichieve.net/published/2026-12-02_licence-you-skip-bills-in-hours.md | reader site only |
 | 2026-12-02 | warehouse_automation_robotics_capex | warehouse-amr-tco-payback | Your Robot Payback Slide Is Missing Half the Cost | https://pressflow.aichieve.net/published/2026-12-02_warehouse-amr-tco-payback.md | reader site only |
+| 2026-12-02 | property_loss_insurance_mitigation | your-valve-credit-pays-52 | Your Valve Credit Pays $52 | https://pressflow.aichieve.net/published/2026-12-02_your-valve-credit-pays-52.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
