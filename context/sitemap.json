@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:14:22Z",
+  "updated_at": "2026-12-02T19:18:05Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8442,6 +8442,30 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-02",
+      "public": false
+    },
+    {
+      "slug": "2026-12-02_licence-you-skip-bills-in-hours",
+      "title": "Your Skipped Licence Bills You $240,000",
+      "vertical": "enterprise_build_vs_buy",
+      "primary_keyword": "build vs buy internal tooling",
+      "secondary_keywords": [
+        "internal tooling maintenance cost",
+        "developer maintenance time",
+        "unplanned work percentage",
+        "platform licence vs build"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The median week is upkeep",
+        "The math the fee hides",
+        "By the numbers",
+        "What I'd watch on Monday",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
       "date": "2026-12-02",
       "public": false
     },

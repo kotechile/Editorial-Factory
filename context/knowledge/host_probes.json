@@ -888,6 +888,14 @@
   "note": "uly 1 inflation rule, and the federal $7.25 floor in the same body); `dol.ny.gov/minimum-wage-0` (rates for a *future* date \u2014 $17.00 / $16.00 from 01/01/2027 \u2014 with the statutory off-ramp th"
  },
  {
+  "host": "dora.dev",
+  "url": "https://dora.dev/research/2016/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-02",
+  "vertical": "enterprise_build_vs_buy",
+  "note": "research archive pages carry key figures in plain text (2016: '22% less time on unplanned work', '29% more time on new work'); use archive pages, not report PDFs \u2014 evergreen_gate has no PDF extractor"
+ },
+ {
   "host": "doss.com",
   "url": "",
   "verdict": "fetchable",
@@ -3368,12 +3376,28 @@
   "note": "403 to plain curl"
  },
  {
+  "host": "www.anthropic.com",
+  "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+  "verdict": "fetchable",
+  "as_of": "2026-12-02",
+  "vertical": "multi_agent_enterprise_fabric",
+  "note": "Anthropic engineering blog fetches first try with the EditorialFactorySourceVerifier UA; carries its figures (150,000 -> 2,000 tokens, 98.7%) in plain text."
+ },
+ {
   "host": "www.apple.com",
   "url": "https://www.apple.com/legal/sales-support/applecare/applecareplus/2509/250909_applecareplus_us_tl_disclosures_non-ny.pdf",
   "verdict": "unreachable",
   "as_of": "2026-11-20",
   "vertical": "consumer_asset_repair_replace_tco",
   "note": "AppleCare disclosure PDFs return 0 bytes to the fetcher; the per-device US AppleCare+ price tables render model names without dollars. Machine-readable sources: apple.com/support/products/ (AppleCare One tiers + service "
+ },
+ {
+  "host": "www.atlassian.com",
+  "url": "https://www.atlassian.com/blog/development/developer-experience-report-2024",
+  "verdict": "fetchable",
+  "as_of": "2026-12-02",
+  "vertical": "enterprise_build_vs_buy",
+  "note": "blog posts print survey figures verbatim ('69 percent... eight hours or more', DevEx 2024); safe gate row 2026-12-02"
  },
  {
   "host": "www.automate.org",
@@ -3630,6 +3654,14 @@
   "as_of": "2026-10-15",
   "vertical": "",
   "note": "arry a row: `leginfo.legislature.ca.gov` and `law.justia.com` (403), `www.nysenate.gov/legislation/laws/...` (403), `le.utah.gov` per-section guesses (404), `cga.ct.gov` (SSL certificate fai"
+ },
+ {
+  "host": "www.octopusdeploy.com",
+  "url": "https://www.octopusdeploy.com/pricing/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-02",
+  "vertical": "enterprise_build_vs_buy",
+  "note": "pricing prints 'flat $4,000 first year' + adoption renewal in plain text 2026-12-02; safe gate row"
  },
  {
   "host": "www.opencompute.org",
