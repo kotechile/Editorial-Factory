@@ -455,6 +455,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-01 | workstation_compute_economics | fine-tune-fits-48gb | Your Fine-Tune Fits in 48GB | https://pressflow.aichieve.net/published/2026-12-01_fine-tune-fits-48gb.md | reader site only |
 | 2026-12-02 | enterprise_build_vs_buy | one-tenth-the-bill-vendor-breach-your-keys | One-Tenth the Bill: Your Vendor's Breach, Your Keys | https://pressflow.aichieve.net/published/2026-12-02_one-tenth-the-bill-vendor-breach-your-keys.md | reader site only |
 | 2026-12-02 | warehouse_automation_robotics_capex | robot-payback-clock-moved-into-the-store | The $22.3 Billion Payback Clock Just Moved Into the Store | https://pressflow.aichieve.net/published/2026-12-02_robot-payback-clock-moved-into-the-store.md | reader site only |
+| 2026-12-02 | property_loss_insurance_mitigation | your-insurer-cant-leave-773b-pool | Your Insurer Can't Leave: The $773B Pool Behind You | https://pressflow.aichieve.net/published/2026-12-02_your-insurer-cant-leave-773b-pool.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

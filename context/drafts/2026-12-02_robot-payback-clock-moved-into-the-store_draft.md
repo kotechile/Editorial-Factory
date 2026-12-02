@@ -57,7 +57,7 @@ The profitable year makes the store bet credible. It does not make it safe. My r
 
 <!-- takeaway -->
 
-The pragmatic move for 2027: stop carrying in-store robots as a line on the warehouse budget. Price them as store costs — retail lease terms, store-level sales, store-level review — and expect quotes to arrive that way once the hundred-a-year cadence becomes the market default. The big box is not going away. It is just no longer the only place the robots live — the [supply-chain operations hub](/categories/supply-chain-operations/) now has a store chapter to track. And a payback clock that ticks in storefronts can be reset one store at a time. That is either the flexibility the big-box model never had, or a monthly interrogation of 400 small profit lines it always feared.
+The pragmatic move for 2027 is to stop carrying in-store robots as a line on the warehouse budget. Price them as store costs — retail lease terms, store-level sales, store-level review — and expect quotes to arrive that way once the hundred-a-year cadence becomes the market default. The big box is not going away. It is just no longer the only place the robots live — the [supply-chain operations hub](/categories/supply-chain-operations/) now has a store chapter to track. And a payback clock that ticks in storefronts can be reset one store at a time. That is either the flexibility the big-box model never had, or a monthly interrogation of 400 small profit lines it always feared.
 
 ## Related reading
 <!-- internal-links -->

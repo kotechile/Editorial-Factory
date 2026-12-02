@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:53:41Z",
+  "updated_at": "2026-12-02T13:18:46Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8460,6 +8460,24 @@
         "Related reading"
       ],
       "target_persona": "ops_leader",
+      "date": "2026-12-02",
+      "public": false
+    },
+    {
+      "slug": "2026-12-02_your-insurer-cant-leave-773b-pool",
+      "title": "Your Insurer Can't Leave: The $773B Pool Behind You",
+      "vertical": "property_loss_insurance_mitigation",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-02",
       "public": false
     }
