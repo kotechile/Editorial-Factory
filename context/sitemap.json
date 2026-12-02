@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:38:26Z",
+  "updated_at": "2026-12-02T12:20:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8424,6 +8424,25 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-01",
+      "public": false
+    },
+    {
+      "slug": "2026-12-02_one-tenth-the-bill-vendor-breach-your-keys",
+      "title": "One-Tenth the Bill: Your Vendor's Breach, Your Keys",
+      "vertical": "enterprise_build_vs_buy",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The cheap option flipped sides",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
+      "date": "2026-12-02",
       "public": false
     }
   ]

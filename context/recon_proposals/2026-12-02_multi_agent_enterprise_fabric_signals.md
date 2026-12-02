@@ -1,0 +1,36 @@
+# Signals: multi_agent_enterprise_fabric — 2026-12-02
+**Window:** 2026-11-02 → 2026-12-02
+**Queries run:** 8 (HN Algolia dated ×4: multi-agent orchestration / A2A protocol / agent enterprise / MCP enterprise; web_search ×4: SAP/Workday agents, agent identity, framework production lessons, ERP weekly watch — publisher pages fetched to date/verify)
+
+| # | Signal | Source URL | Date | Figure/Claim | Angle | Intensity |
+|---|--------|-----------|------|--------------|-------|-----------|
+| 1 | "Two Dogmas of Agent Communication" — A2A is a delegation protocol, not agent infrastructure | https://masr.gitlab.io/blog/a2a-think-not/ | 2026-11-15 (HN submission; post dated 2026-11-01) | Amit K. Chopra & Munindar P. Singh: A2A supports only one interaction type — task delegation ("built for delegation") — while enterprise interactions (RFQ, quote, reject, order, shipment, payment, refund) are first-class communicative acts that change the social/normative state; "a fixed vocabulary is not enough". A2A's own landing page claims it "provides the definitive common language for agent interoperability"; the authors say "Not really. Not even close." | model context protocol MCP anti-corruption layer / agent-to-agent protocols | 85 |
+| 2 | Workday to acquire Honeydew — compiling business logic into deterministic queries, not prompts | https://www.erpimplementation.eu/en/erp-weekly-watch-17-21-november-2026-acquisition-sovereign-cloud-ai-agents (Workday press release 2026-11-18) | 2026-11-18 | At Workday Rising EMEA, Workday announced intent to acquire Honeydew, a semantic layer for AI/BI; no price disclosed; close expected Q4 FY2027 (ends 31 Jan 2027). Stated purpose: define business metrics once and apply them identically across every tool and agent, by compiling business logic into deterministic queries rather than writing it into prompts — because two agents querying the same ERP can return two different "revenue"/"margin" figures. | ERP SAP Workday event-driven integration bus | 80 |
+| 3 | Workday completes C1.ai acquisition — a unified identity graph for humans, non-human identities and AI agents | https://rpabotsworld.com/workday-c1ai-acquisition-agentic-identity-platform-agent-governance-2026 (Workday Newsroom, Nov 2026) | 2026-11-23 | Acquisition of agentic-identity platform C1.ai closed 23 Nov 2026; it unifies human, non-human (service accounts, API keys) and AI-agent identities in a single graph, bolted onto Workday's Agent System of Record (ASOR) — "HR for AI agents" — adding identity management, credential governance and real-time authorization to agent registration/monitoring/compliance/retirement. | ERP SAP Workday event-driven integration bus / agent identity | 80 |
+| 4 | Infor–Anthropic partnership: Claude drives actions inside Infor ERP; Microsoft opens Azure Workload Center for SAP with an SAP operations agent | https://www.erpimplementation.eu/en/erp-weekly-watch-17-21-november-2026-acquisition-sovereign-cloud-ai-agents | 2026-11-17 | Infor and Anthropic partnered 17 Nov 2026: Claude drives actions inside Infor systems for selected customers. Same day Microsoft opened the limited preview of Azure Workload Center for SAP (private preview since June 2026): each SAP workload represented as a virtual workload instance (architecture, dependencies, operating context), checked against SAP best practices, with an Azure Copilot Run SAP Agent; 10 Azure regions incl. Germany West Central, Italy North, North Europe. | ERP SAP Workday event-driven integration bus | 75 |
+| 5 | PharmA2A — an open A2A application protocol for pharmacy-to-supplier orders, shipped with schemas and tests | https://github.com/pharma2a/pharma2a (HN submission 2026-11-13, 14 points) | 2026-11-13 | An Apache-2.0 open protocol implementing pharmacy→supplier direct ordering on top of A2A (Google's agent-to-agent protocol, now an Agentic AI Foundation / Linux Foundation project), with schema, examples and a sample supplier — evidence that regulated verticals are building domain-specific interaction protocols on top of A2A's delegation layer rather than waiting for a general agent language. | model context protocol MCP anti-corruption layer | 70 |
+
+**Dating note:** Row 1 dated from its HN submission (hn.algolia.com created_at 2026-11-15; post carries its own date 2026-11-01 — one day before window start, admitted via its dated in-window HN surfacing). Rows 2–4 dated from the publisher's own date fields (erpimplementation.eu "Written on 21 November 2026" with per-item vendor press-release dates 17/18 Nov; rpabotsworld states closed 23 Nov 2026 per Workday Newsroom). Row 5 dated from the HN submission (2026-11-13) with the repo's own commit history as corroboration.
+
+## Candidate Synthesis Pairs
+
+<!-- synthesis-seed:start -->
+<!-- pair-seeding: helper=synthesize_topics.py rows=5 candidates=2 heuristic=0.85-0.87 window=2026-11-02..2026-12-02 -->
+> Advisory: mechanical pre-filter only. The Judge (`skills/virality_judge.md` §2.5) owns the collision vector
+> and the >= 8 publish gate. `emergence_heuristic` is a hint, not a score; it cannot clear any gate.
+> Seeded mechanically from this file's own rows by `python3 scripts/synthesize_topics.py --seed <this file>`; re-run it after adding or removing a signal row. The Judge scores the rows and writes the collision vector per `skills/virality_judge.md` §2.5.
+
+| Pair | Signals | Shared axis | Contrasting axis | Anchor URLs | Heuristic | Flags |
+|---|---|---|---|---|---|---|
+| 1 | #1 ⨂ #3 | governance_x_runtime | A: model context protocol MCP anti-corruption layer / agent-to-agent protocols | B: ERP SAP Workday event-driven integration bus / agent identity | https://masr.gitlab.io/blog/a2a-think-not/ https://rpabotsworld.com/workday-c1ai-acquisition-agentic-identity-platform-agent-governance-2026 (Workday Newsroom, Nov 2026) | 0.87 | - |
+| 2 | #3 ⨂ #5 | governance_x_runtime | A: ERP SAP Workday event-driven integration bus / agent identity | B: model context protocol MCP anti-corruption layer | https://rpabotsworld.com/workday-c1ai-acquisition-agentic-identity-platform-agent-governance-2026 (Workday Newsroom, Nov 2026) https://github.com/pharma2a/pharma2a (HN submission 2026-11-13, 14 points) | 0.85 | - |
+
+**Heuristic terms (advisory):**
+- #1: token_coverage=0.75 intensity=0.82 angle_fit=1.0 contrast=1.0 → 0.87 (governance_x_runtime)
+- #2: token_coverage=0.75 intensity=0.75 angle_fit=1.0 contrast=1.0 → 0.85 (governance_x_runtime)
+<!-- synthesis-seed:end -->
+
+## Dated background
+- MAST taxonomy (Why Do Multi-Agent LLM Systems Fail?, arXiv:2503.13657): 14 failure modes, 3 categories — published 2025, out of window; background for orchestration failure modes. https://arxiv.org/abs/2503.13657
+- Microsoft Entra Agent ID reached GA April 2026 — agent-first identity via OAuth 2.0/MCP/A2A standards; out of window, background for Row 3. https://anhtu.dev/ai-agent-identity-2026-authentication-and-authorization-2262
+- Workday Trusted Agent Platform made headless at Workday Rising 2026 (agents from any framework under the same permissions/approvals/audit) — earlier in 2026, background for Rows 2–4. https://hrtechedge.com/hr/workday-opens-ai-agent-platform-with-enterprise-guardrails

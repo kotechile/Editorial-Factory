@@ -1416,6 +1416,14 @@
   "note": "at row leads on the `90 days` sentence it is measured from. (3) *The `github.com/.../blob/...` render of the same BR file is a 2.5 KB stub* while the raw path fetches the whole document \u2014 ci"
  },
  {
+  "host": "github.com",
+  "url": "https://github.com/artidoro/qlora",
+  "verdict": "fetchable",
+  "as_of": "2026-12-01",
+  "vertical": "workstation_compute_economics",
+  "note": "first try 2026-12-01; README carries the paper abstract verbatim \u2014 good second host for arXiv abstract figures"
+ },
+ {
   "host": "github.io",
   "url": "",
   "verdict": "unreachable",
