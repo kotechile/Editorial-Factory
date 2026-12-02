@@ -1,0 +1,113 @@
+{
+  "slug": "robot-payback-clock-moved-into-the-store",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Robotic storage racking glowing inside a big-box store's open loading bay at blue hour, split against a dark distribution center.",
+      "caption": "The automation vendor's first profitable year bought the credibility to move its robots out of the edge-of-town big box and into the back of the store.",
+      "title": "Robot racking glowing in a store loading bay at blue hour",
+      "bytes": 363296,
+      "sha256": "sha256:14adbe876a9a83f82aca716c08efeb2e"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Blue-hour architectural photograph, split-screen diptych with a clean vertical seam. Left half: a monumental dark fulfillment distribution center at the edge of town, corrugated steel silhouette under a steel-blue dusk sky, one cold floodlight, empty concrete field, long-exposure calm. Right half: a modest big-box retail store with a blank unbranded fascia, its receiving loading bay roll-up doors raised, revealing a compact warehouse automation system glowing amber \u2014 tall galvanised-steel racking bays on rails with small safety-yellow shuttle robots, warm worklight spilling from the open bay across wet asphalt. 35mm anamorphic wide, deep focus, crisp night air, fine film grain. Palette of steel blue, amber and safety yellow. No people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, signage, watermarks, logos",
+  "rationale": "The story's decisive moment is a machine relocating \u2014 the automation system taking up residence at the store \u2014 and architectural_night is the treatment of change arriving after hours, with the lit backroom dock as the only warm light in a blue-hour world. A split-screen diptych encodes the migration the headline names: cold dark big box on the edge of town left, small warm store with the robot racking glowing right, one unified dusk palette binding both halves.",
+  "cue": "into a Walmart store backroom",
+  "subject": "a compact robotic warehouse racking system with shuttle bots glowing inside a big-box store's open loading bay, split against a dark edge-of-town distribution center",
+  "core_thesis": "After its first full profitable year and a $22.3B order book, warehouse automation's flagship vendor has moved its robotic systems \u2014 and the payback math they justify \u2014 out of decades-scale distribution centers and into Walmart store backrooms, resetting the clock from real-estate time to retail-lease time.",
+  "core_conflict": "Thirty-year big-box capex amortization and slow multi-year builds versus small, fast, store-backroom installs that start earning on day one and get judged site by site, next quarter.",
+  "composition": "split-screen diptych with left-right scenario contrast: the dark distribution monolith holds the left half in cold negative space, the lit store loading bay with the robot racking commands the right half, divided by a clean vertical seam",
+  "alt_text": "Symbiotic Moves The $22.3B Payback In-Store. Robotic storage racking glowing inside a big-box store's open loading bay at blue hour, split",
+  "caption": "Symbiotic Moves The $22.3B Payback In-Store: A first profitable year buys the credibility to price robots against a lease, judged.",
+  "title": "Symbiotic Moves The $22.3B Payback In-Store",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/robot-payback-clock-moved-into-the-store/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 404070,
+  "sha256": "sha256:b18d72d32ae79474a150de8e07acbb7cedee99dedeeb9ff3d698d752015f6a62",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 404070,
+    "quality": 80,
+    "sha256": "sha256:b18d72d32ae79474a150de8e07acbb7cedee99dedeeb9ff3d698d752015f6a62",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:5a83453e3bb0744db0c08208e432fec5edafd20872963bddd208cc16a174ccf8",
+  "render_phash": "027f025f025f065f1e4f0e5e4a5a4e430e468a440a6606c70ecf1ec70ec70e87",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: the left half shows a dark, mostly unlit big-box distribution center exterior at dusk with a single floodlight over an empty lot, and the right half shows a brightly lit industrial loading bay with tall storage racking and rows of small yellow shuttle robots lined up on rails inside.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.88,
+    "reason": "The image literally depicts the article's own mechanism \u2014 warehouse automation moving from a dark edge-of-town distribution monolith into a lit, robot-filled loading bay \u2014 matching the ordered split-screen contrast of old vs. new payback locations."
+  },
+  "source_hash": "sha256:2f016050e3470d307a3e1f0aaa4e462c",
+  "source_chars": 4554,
+  "task_id": "902e063fd7934b966a4f5e2924568340",
+  "credits": 5.0,
+  "cost_ms": 21,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/902e063fd7934b966a4f5e2924568340_1796215958532.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Blue-hour architectural photograph, split-screen diptych with a clean vertical seam. Left half: a monumental dark fulfillment distribution center at the edge of town, corrugated steel silhouette under a steel-blue dusk sky, one cold floodlight, empty concrete field, long-exposure calm. Right half: a modest big-box retail store with a blank unbranded fascia, its receiving loading bay roll-up doors raised, revealing a compact warehouse automation system glowing amber \u2014 tall galvanised-steel racking bays on rails with small safety-yellow shuttle robots, warm worklight spilling from the open bay across wet asphalt. 35mm anamorphic wide, deep focus, crisp night air, fine film grain. Palette of steel blue, amber and safety yellow. No people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-02T12:52:45+00:00",
+  "overlay": {
+    "kicker": "WAREHOUSE AUTOMATION // STORE-BACKROOM",
+    "title": "SYMBIOTIC MOVES THE $22.3B PAYBACK IN-STORE",
+    "hook": "A first profitable year buys the credibility to price robots against a lease, judged",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 10.07,
+    "target": 4.5,
+    "clutter": 0.15,
+    "region_rgb": [
+      15,
+      43,
+      60
+    ],
+    "binding_rgb": [
+      13,
+      60,
+      86
+    ],
+    "title_lines": [
+      "SYMBIOTIC MOVES",
+      "THE $22.3B",
+      "PAYBACK IN-STORE"
+    ],
+    "subject": 0.107,
+    "ink_subject": 0.032,
+    "spike": 0.251,
+    "generated_at": "2026-12-02T12:52:45+00:00"
+  }
+}

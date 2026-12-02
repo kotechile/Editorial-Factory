@@ -2,7 +2,7 @@
 
 **Headline (working):** The Vendor Breach You Didn't Sign For: Self-Hosting Is Now the Cheap Option
 **Angle Type:** Synthesis
-**Synthesis anchors:** #1 Revolut makes self-hosted GLM the default coding model (https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345, 2026-11-03) ⨂ #2 Notion's Fireworks AI third-party vendor disclosure (https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor, observed 2026-12-02; events 2026-11-03/04)
+**Synthesis anchors:** #1 Revolut makes self-hosted GLM the default coding model (2026-11-03) https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345 ⨂ #2 Notion's Fireworks AI third-party vendor disclosure (observed 2026-12-02; events 2026-11-03/04) https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor
 
 **Judge scoring (§2.5):**
 - Seed result: `rows=3 candidates=2` (heuristic 0.79 on this pair). Judge scores the seeded pair.
@@ -13,7 +13,7 @@
 
 **Thesis:** The build-vs-buy ledger has grown a third column: who owns the failure. Self-hosting is no longer the expensive control-freak option — Revolut runs it for a tenth of the bill and calls the frontier model the exception. Buying is no longer the safe delegation — Notion's customers are rotating credentials because an inference vendor they never contracted leaked their chat transcripts. The right question in 2026 is not "build or buy?" but "for this dependency, whose 3 a.m. is it?" — and every AI feature a team buys without asking it inherits an outage, a breach, or a rotate-everything notice authored by someone else's procurement.
 
-**Corroboration row:** #3 Dmitry Kudryavtsev's self-hosted agentic software factory (https://kudmitry.com/articles/self-hosted-software-development-factory/, 2026-11-29, 331 HN points) — the same who-owns-the-failure calculation made by a single engineer, replacing cloud dev-tool subscriptions with owned hardware and a home GPU box behind a VPN.
+**Corroboration row:** #3 Dmitry Kudryavtsev's self-hosted agentic software factory (2026-11-29, 331 HN points) https://kudmitry.com/articles/self-hosted-software-development-factory/ — the same who-owns-the-failure calculation made by a single engineer, replacing cloud dev-tool subscriptions with owned hardware and a home GPU box behind a VPN.
 
 **Runner-ups (answered):** Pair #2 ⨂ #3 (vendor chain vs. solo self-hosting) seeded at 0.77 — scored lower because the solo-engineer leg is anecdotal against the enterprise legs; kept as corroboration. Background (out of window, recorded as inputs): McKinsey State of AI 2026's 32% purchase-skip figure and the hissingkitty October build-vs-buy edition (host timed out twice on 2026-12-02; treated as unfetchable background).
 

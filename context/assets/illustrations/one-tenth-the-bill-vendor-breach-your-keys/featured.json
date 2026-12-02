@@ -1,0 +1,113 @@
+{
+  "slug": "one-tenth-the-bill-vendor-breach-your-keys",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Owned GPU rack row beside a vendor-caged inference rack with cables fanning out to customer systems",
+      "caption": "One hall runs its own GPUs at a tenth the cost; the other shows why a vendor's breach lands on your keys.",
+      "title": "Build vs Buy: Owned GPU Row vs the Vendor Cage",
+      "bytes": 372286,
+      "sha256": "sha256:09d0bac65293f04244616c59a340d66f"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic split-screen diptych, 200mm telephoto compression inside a data hall, divided by a dark vertical structural seam. LEFT: a dense row of owned graphics-processor server racks, brushed-steel chassis stacked in tight layers, perforated-metal doors, warm amber status LEDs, dressed cable sheathing, cool steel-blue work light raking in from the far left. RIGHT: the same style inference rack behind an ajar chain-link vendor cage, a wide fan of fibre patch cables radiating outward across the frame toward many unseen customers, two bays dark. Graphite floor with concrete-grey expansion joints, unified teal-and-amber palette, flat compressed perspective, crisp air, no people, no text, fine film grain.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, logos, watermarks",
+  "rationale": "The story is a build-versus-buy duality staged at compute scale \u2014 56 GPUs serving 2,000 engineers against one inference vendor pooling many buyers' risk \u2014 so 200mm telephoto compression stacking rack layers in a split-screen diptych makes the two columns of the decision legible in one frame. Editorial macro is banned for systemic topics and paper collage for hardware stories, so telephoto industry is the only allowed treatment that carries the data-hall environment and the fan-out blast radius.",
+  "cue": "Buying software no longer delegates the risk",
+  "subject": "An owned graphics-processor rack row versus a vendor-caged inference rack whose patch cables fan out to many buyers",
+  "core_thesis": "Self-hosting open-weight models on owned chips is now the cheap option, while buying AI features chains you to a vendor's breach \u2014 the risk lands on your keys, not theirs.",
+  "core_conflict": "cloud/vendor inference convenience vs owned-chip control: pooled vendor cost against scattered buyer blast radius \u2014 whose pager fires at 3 a.m.",
+  "composition": "Split-screen diptych with left-right build-versus-buy contrast, divided by a dark vertical structural seam, racks off-centre with compressed telephoto layers",
+  "alt_text": "Self-Hosting Flips The AI Build-Buy Math. Owned GPU rack row beside a vendor-caged inference rack with cables fanning out to customer",
+  "caption": "Self-Hosting Flips The AI Build-Buy Math: Revolut proved it's one-tenth the cost; Notion proved buying ships someone else's breach.",
+  "title": "Self-Hosting Flips The AI Build-Buy Math",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/one-tenth-the-bill-vendor-breach-your-keys/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 399310,
+  "sha256": "sha256:4edf3ebb3acfb21d63925cc8185b62a4c7e76f070b7c913e8fb67e289fc4acd4",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 399310,
+    "quality": 72,
+    "sha256": "sha256:4edf3ebb3acfb21d63925cc8185b62a4c7e76f070b7c913e8fb67e289fc4acd4",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:7a98ddf03a5894c11b12c464e97a7580fc81320b13308c1fe5f571d0d8a8d438",
+  "render_phash": "fe59fe1efe337f71fb32ff71ff71ff317f31ff31ff30ff31fe41ff07ff0fef13",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych divided by a dark vertical seam: on the left, a clean row of enclosed server racks in a data-centre aisle; on the right, a mesh-fronted cage rack with a dense fan of orange and grey patch cables bursting outward toward other racks.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The owned-rack-versus-caged-vendor-rack-with-cables-fanning-to-many-buyers contrast directly visualises the article's build-versus-buy mechanism of self-hosted GPUs versus a shared inference vendor, matching the ordered frame and the headline's chained-risk story."
+  },
+  "source_hash": "sha256:45c5450296f67d4872baf7ad059b0887",
+  "source_chars": 5001,
+  "task_id": "51a4f1a93fd6ff9f1e87078910991fcc",
+  "credits": 5.0,
+  "cost_ms": 66,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/51a4f1a93fd6ff9f1e87078910991fcc_1796214304494.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic split-screen diptych, 200mm telephoto compression inside a data hall, divided by a dark vertical structural seam. LEFT: a dense row of owned graphics-processor server racks, brushed-steel chassis stacked in tight layers, perforated-metal doors, warm amber status LEDs, dressed cable sheathing, cool steel-blue work light raking in from the far left. RIGHT: the same style inference rack behind an ajar chain-link vendor cage, a wide fan of fibre patch cables radiating outward across the frame toward many unseen customers, two bays dark. Graphite floor with concrete-grey expansion joints, unified teal-and-amber palette, flat compressed perspective, crisp air, no people, no text, fine film grain.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-02T12:25:13+00:00",
+  "overlay": {
+    "kicker": "AI INFRASTRUCTURE // BUILD VS BUY",
+    "title": "SELF-HOSTING FLIPS THE AI BUILD-BUY MATH",
+    "hook": "Revolut proved it's one-tenth the cost; Notion proved buying ships someone else's breach",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 8.2,
+    "target": 4.5,
+    "clutter": 0.16,
+    "region_rgb": [
+      35,
+      43,
+      41
+    ],
+    "binding_rgb": [
+      61,
+      72,
+      68
+    ],
+    "title_lines": [
+      "SELF-HOSTING",
+      "FLIPS THE AI",
+      "BUILD-BUY MATH"
+    ],
+    "subject": 0.129,
+    "ink_subject": 0.017,
+    "spike": 0.118,
+    "generated_at": "2026-12-02T12:25:13+00:00"
+  }
+}

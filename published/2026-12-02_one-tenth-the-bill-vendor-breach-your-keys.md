@@ -14,6 +14,12 @@ meta_title: "One-Tenth the Bill: Your Vendor's Breach, Your Keys"
 meta_title_source: "derived_from_title"
 meta_description: "On 3 November, two companies made opposite versions of the same bet. Revolut, the fintech, told a conference that its AI coding bill had fallen to about a…"
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/one-tenth-the-bill-vendor-breach-your-keys/featured.jpg"
+image_style: "long_lens_industry"
+image_model: "flux"
+image_alt: "Self-Hosting Flips The AI Build-Buy Math. Owned GPU rack row beside a vendor-caged inference rack with cables fanning out to customer"
+image_caption: "Self-Hosting Flips The AI Build-Buy Math: Revolut proved it's one-tenth the cost; Notion proved buying ships someone else's breach."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

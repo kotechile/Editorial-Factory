@@ -601,3 +601,5 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-01 | `your-32gb-card-gone` | workstation_compute_economics | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-32gb-card-gone/featured.jpg` |
 | 2026-12-01 | `agentic-netops-circuit-breaker-guardrails` | nhil_infrastructure_ops | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/agentic-netops-circuit-breaker-guardrails/featured.jpg` |
 | 2026-12-01 | `fine-tune-fits-48gb` | workstation_compute_economics | `component_assembly` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/fine-tune-fits-48gb/featured.jpg` |
+| 2026-12-02 | `one-tenth-the-bill-vendor-breach-your-keys` | enterprise_build_vs_buy | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/one-tenth-the-bill-vendor-breach-your-keys/featured.jpg` |
+| 2026-12-02 | `robot-payback-clock-moved-into-the-store` | warehouse_automation_robotics_capex | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/robot-payback-clock-moved-into-the-store/featured.jpg` |
