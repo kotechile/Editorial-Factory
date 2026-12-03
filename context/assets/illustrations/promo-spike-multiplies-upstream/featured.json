@@ -1,0 +1,113 @@
+{
+  "slug": "promo-spike-multiplies-upstream",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Stacked container tiers multiplying into a towering wall behind one small container stack at a sunlit terminal quay.",
+      "caption": "One order at the shelf becomes a wall of orders at the factory \u2014 size the build-ahead for the wall, not the shelf.",
+      "title": "Container tiers multiplying at a terminal quay (promo spike planning)",
+      "bytes": 395567,
+      "sha256": "sha256:214d4ca848e572412c5174a39d71b70e"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "200mm telephoto compression photograph of a container terminal quay at golden hour: one small stack of two unmarked corrugated steel containers low-left in the foreground, dwarfed by towering stacked container tiers that multiply behind it into a flat compressed wall, an intermodal gantry crane silhouetted on the right third. Low sun rakes from the left, throwing long hard shadows across cracked asphalt and rim-lighting every box edge; weathered orange and oxidised red containers against steel-blue shadow, charcoal steelwork, bone-white sky, crystal-clear distance clarity, deep focus, fine film grain. No people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks, labels",
+  "rationale": "Scale is the story \u2014 427\u00d7 is a magnitude, and 200mm telephoto compression is the optic that flattens receding tiers into an overlapping, multiplying wall, making the one-small-stack-versus-towering-tiers contrast legible with zero lettering. The terminal is a physical node of the four-tier chain the article describes, and the all-steel, unmarked subject removes the labels that sank the previous frame.",
+  "cue": "Your Spike Multiplies 427\u00d7 Upstream",
+  "subject": "one small container stack dwarfed by towering stacked container tiers multiplying across a container terminal quay",
+  "core_thesis": "One retail promotion spike never stays one demand \u2014 each upstream tier re-sizes its order on the shocked demand it sees, compounding a 427\u00d7 swing by the factory, so the S&OP sign-off must size the build-ahead against real shelf burn, not forecast error.",
+  "core_conflict": "one modest shelf-level demand spike versus the 427\u00d7 amplified order swing it becomes as four supply-chain tiers each add their own safety margin",
+  "composition": "extreme asymmetric low telephoto framing: small foreground stack low-left, container tiers rising into a compressed multiplying wall across the middle ground, gantry crane on the right third, open sky as editorial negative space along the top",
+  "alt_text": "One Promo Spike, 427X Upstream. Stacked container tiers multiplying into a towering wall behind one small container stack at a sunlit",
+  "caption": "One Promo Spike, 427X Upstream: One spike never stays one \u2014 size the pre-build against shelf burn, not forecast MAPE.",
+  "title": "One Promo Spike, 427X Upstream",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/promo-spike-multiplies-upstream/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 386295,
+  "sha256": "sha256:222c78217a120658a8d4d3748ff172500235940ef8e4fc420de0b003accc3067",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 386295,
+    "quality": 72,
+    "sha256": "sha256:222c78217a120658a8d4d3748ff172500235940ef8e4fc420de0b003accc3067",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:b0a4b33ca392bae004fd3dc939aa5941dee65dbdf07768ee111658b8d5071d4c",
+  "render_phash": "0bf7e37b1cd90637f318bf80bda5bdb58dbc8db49dbc9db21dbf6c7f00ff007f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A small two-container stack low-left on a cracked quay, dwarfed by towering multi-tier walls of rust-red shipping containers rising across the middle ground, with a dark gantry crane on the right third and open pale sky filling the top of the frame.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.82,
+    "reason": "The image literally realizes the ordered frame \u2014 a small foreground stack dwarfed by multiplying container tiers and a right-third gantry crane under open sky \u2014 and the container-terminal supply-chain setting is a fitting visual metaphor for upstream order amplification, though the containers depict logistics rather than the article's specific multi-tier ordering mechanism."
+  },
+  "source_hash": "sha256:c5cffd1fd1fc17e35fd1143639e90e11",
+  "source_chars": 4040,
+  "task_id": "84aa2340fdcebffef6dcd0f0d8cecb33",
+  "credits": 5.0,
+  "cost_ms": 70,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/84aa2340fdcebffef6dcd0f0d8cecb33_1796328968299.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "200mm telephoto compression photograph of a container terminal quay at golden hour: one small stack of two unmarked corrugated steel containers low-left in the foreground, dwarfed by towering stacked container tiers that multiply behind it into a flat compressed wall, an intermodal gantry crane silhouetted on the right third. Low sun rakes from the left, throwing long hard shadows across cracked asphalt and rim-lighting every box edge; weathered orange and oxidised red containers against steel-blue shadow, charcoal steelwork, bone-white sky, crystal-clear distance clarity, deep focus, fine film grain. No people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-03T20:16:16+00:00",
+  "overlay": {
+    "kicker": "DEMAND SENSING // PROMO BULLWHIP",
+    "title": "ONE PROMO SPIKE, 427X UPSTREAM",
+    "hook": "One spike never stays one \u2014 size the pre-build against shelf burn, not forecast MAPE",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.63,
+    "target": 4.5,
+    "clutter": 0.151,
+    "region_rgb": [
+      44,
+      38,
+      36
+    ],
+    "binding_rgb": [
+      55,
+      60,
+      63
+    ],
+    "title_lines": [
+      "ONE PROMO",
+      "SPIKE, 427X",
+      "UPSTREAM"
+    ],
+    "subject": 0.112,
+    "ink_subject": 0.026,
+    "spike": 0.105,
+    "generated_at": "2026-12-03T20:16:16+00:00"
+  }
+}

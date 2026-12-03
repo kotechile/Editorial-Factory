@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:11:48Z",
+  "updated_at": "2026-12-03T20:17:13Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8669,6 +8669,23 @@
       "date": "2026-12-03",
       "public": true,
       "url": "https://giniloh.com/hungary-kills-golden-visa-portugal-bought-the-queue/"
+    },
+    {
+      "slug": "2026-12-03_promo-spike-multiplies-upstream",
+      "title": "Promo Spike Planning: Your Spike Multiplies 427\u00d7 Upstream",
+      "vertical": "demand_sensing_advanced_sop",
+      "primary_keyword": "promo spike planning",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "How I would split the reservation:",
+        "The catch:"
+      ],
+      "target_persona": "ops_leader",
+      "date": "2026-12-03",
+      "public": false
     },
     {
       "slug": "2026-12-03_prompt-caching-layout-economics",

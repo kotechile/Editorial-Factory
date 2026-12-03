@@ -609,3 +609,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-03 | `demand-sensing-roi-diesel-bill` | demand_sensing_advanced_sop | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/demand-sensing-roi-diesel-bill/featured.jpg` |
 | 2026-12-03 | `your-chip-stopped-deciding` | gpu_hardware | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-chip-stopped-deciding/featured.jpg` |
 | 2026-12-03 | `winter-water-claim-costs-17240` | home_ops_execution | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/winter-water-claim-costs-17240/featured.jpg` |
+| 2026-12-03 | `promo-spike-multiplies-upstream` | demand_sensing_advanced_sop | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/promo-spike-multiplies-upstream/featured.jpg` |

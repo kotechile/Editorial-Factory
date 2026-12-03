@@ -1657,6 +1657,14 @@
  },
  {
   "host": "ibhs.org",
+  "url": "https://ibhs.org/ibhs-news-releases/ibhs-winter-weather-ready-guide-provides-easy-to-do-actions-to-help-prevent-property-damage-from-colder-temperatures",
+  "verdict": "fetchable",
+  "as_of": "2026-12-03",
+  "vertical": "home_ops_execution",
+  "note": "ibhs.org news-release pages fetch (~9 KB) and carry the winter-prep numbers as prose (55 F, 10-yr hose age, pre-2010 sillcocks)."
+ },
+ {
+  "host": "ibhs.org",
   "url": "",
   "verdict": "mentioned",
   "as_of": "2026-10-23",
@@ -3718,6 +3726,14 @@
   "as_of": "2026-11-21",
   "vertical": "home_diagnostics_tech",
   "note": "release dateline in body ('HONG KONG, Nov. 19, 2026, 09:00 ET'); page nav-heavy, extract middle"
+ },
+ {
+  "host": "www.redcross.org",
+  "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html",
+  "verdict": "fetchable",
+  "as_of": "2026-12-03",
+  "vertical": "home_ops_execution",
+  "note": "redcross.org guide pages fetch (~11 KB) and carry guidance figures as plain text (55 F away setpoint)."
  },
  {
   "host": "www.rfc-editor.org",
