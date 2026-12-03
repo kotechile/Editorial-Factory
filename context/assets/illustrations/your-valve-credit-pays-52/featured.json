@@ -1,0 +1,112 @@
+{
+  "slug": "your-valve-credit-pays-52",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "An automatic water shutoff valve on a basement water main, amber status ring glowing in cool window light.",
+      "caption": "The $52 credit is a coupon \u2014 the valve is a claim instrument standing guard on the main.",
+      "title": "Automatic shutoff valve on a basement water main",
+      "bytes": 330172,
+      "sha256": "sha256:a84de6ece086ce5d6be77753b74b3fdc"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "An unbranded automatic water shutoff valve mid-run on the copper main water line in a dim residential basement, its compact actuator's thin amber status ring the only warm light. A single soft cool dusk light enters from a small ground-level window at the upper left, raking across sealed concrete and painted drywall, carving long graphite shadows behind the pipe; a single water bead clings to the copper downstream. Palette of charcoal grey, warm copper, bone white. 35mm anamorphic wide, moderate depth of field, crisp falloff, fine film grain. Wide 16:9 asymmetry, valve on the right third, open shadowed negative space left; no people, no logos, no markings.",
+  "negative_prompt": "garbled text, random letters and numbers, cast or embossed lettering, logos, watermarks",
+  "rationale": "The protagonist is a specific machine in a specific place \u2014 the home's main \u2014 and the tension is a quiet standoff, not a product reveal. Cinematic still gives the valve its environmental storytelling (basement, pipe run, dusk window light) that a macro would strip away, and a decisive-moment atmosphere after four constructed or industrial treatments in a row.",
+  "cue": "price the valve against the claim, not the coupon",
+  "subject": "an unbranded automatic water shutoff valve installed mid-run on the copper main water line in a residential basement",
+  "core_thesis": "The carrier's $52\u2013$174 annual credit for an automatic shutoff valve can never pay back a $1,500\u2013$3,500 installed device \u2014 the valve earns its keep on the $17,240 claim it stops and on renewal letters that turn a discount into a coverage condition.",
+  "core_conflict": "Coupon math versus claim math \u2014 a 3\u201310% premium credit (a rounding error) against a $245 expected annual loss and a $17,240 catastrophic claim the valve is the only instrument standing guard over.",
+  "composition": "Wide 16:9 asymmetry \u2014 the valve rides the right third on its vertical copper pipe run, a single cool window light from the upper left carving open graphite negative space across the left two-thirds of the frame.",
+  "alt_text": "Your Valve Credit Pays $52. An automatic water shutoff valve on a basement water main, amber status ring glowing in cool window light.",
+  "caption": "Your Valve Credit Pays $52: The $52 credit never covers the valve \u2014 the $17,240 claim does, in four to nine years.",
+  "title": "Your Valve Credit Pays $52",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-valve-credit-pays-52/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 384912,
+  "sha256": "sha256:ff800f4dd65553558343234cd7648b18599d63cca331b5c0b310c6266aaa31b3",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 384912,
+    "quality": 88,
+    "sha256": "sha256:ff800f4dd65553558343234cd7648b18599d63cca331b5c0b310c6266aaa31b3",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:8c0b5102c6bae487537e6f2f2be5277cbd29bbe8e0b0c1cea7e8ab7f9ca550f0",
+  "render_phash": "3c091e1b0e1b021b0a230633061b0311031b06130007000708230e380dbe05bf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dim residential basement with a horizontal copper water pipe running along the wall, fitted with an automatic shutoff valve device (black-capped, metallic body) on the right third of the frame, a water droplet falling from the valve and a small puddle on the concrete floor, lit by a small window upper left.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image shows exactly the article's protagonist \u2014 an unbranded automatic water shutoff valve installed on a copper main line in a basement \u2014 matching the art director's frame, with no contradicting or off-topic elements."
+  },
+  "source_hash": "sha256:9e49f6c650e84894d9e75eda576b5b3d",
+  "source_chars": 4526,
+  "task_id": "b3d6c602efbe21946e0b78de7c232d1f",
+  "credits": 5.0,
+  "cost_ms": 49,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/b3d6c602efbe21946e0b78de7c232d1f_1796243735846.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "An unbranded automatic water shutoff valve mid-run on the copper main water line in a dim residential basement, its compact actuator's thin amber status ring the only warm light. A single soft cool dusk light enters from a small ground-level window at the upper left, raking across sealed concrete and painted drywall, carving long graphite shadows behind the pipe; a single water bead clings to the copper downstream. Palette of charcoal grey, warm copper, bone white. 35mm anamorphic wide, moderate depth of field, crisp falloff, fine film grain. Wide 16:9 asymmetry, valve on the right third, open shadowed negative space left; no people, no logos, no markings.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-02T20:35:41+00:00",
+  "overlay": {
+    "kicker": "WATER SHUTOFF VALVES // PREMIUM CREDITS",
+    "title": "YOUR VALVE CREDIT PAYS $52",
+    "hook": "The $52 credit never covers the valve \u2014 the $17,240 claim does, in four to nine years",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.53,
+    "target": 4.5,
+    "clutter": 0.094,
+    "region_rgb": [
+      49,
+      50,
+      52
+    ],
+    "binding_rgb": [
+      64,
+      59,
+      56
+    ],
+    "title_lines": [
+      "YOUR VALVE",
+      "CREDIT PAYS $52"
+    ],
+    "subject": 0.035,
+    "ink_subject": 0.001,
+    "spike": 0.004,
+    "generated_at": "2026-12-02T20:35:41+00:00"
+  }
+}

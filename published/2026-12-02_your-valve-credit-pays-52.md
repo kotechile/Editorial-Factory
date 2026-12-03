@@ -12,10 +12,10 @@ date_source: run_date
 meta_title: "Your Valve Credit Pays $52"
 meta_description: "A shutoff valve earns a 3–10% premium credit — $52 to $174 a year. The valve costs $1,500–$3,500 installed. Run the payback math before you buy, and see when it actually clears."
 image_path: "context/assets/illustrations/your-valve-credit-pays-52/featured.jpg"
-image_style: "macro"
+image_style: "cinematic_still"
 image_model: "flux"
-image_alt: "Automatic Water Shutoff Valve. Close-up of a brass motorized valve body plumbed into a home water main beside a copper supply line"
-image_caption: "Automatic Water Shutoff Valve: the credit is a coupon; the claim math is the case."
+image_alt: "Your Valve Credit Pays $52. An automatic water shutoff valve on a basement water main, amber status ring glowing in cool window light."
+image_caption: "Your Valve Credit Pays $52: The $52 credit never covers the valve — the $17,240 claim does, in four to nine years."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 

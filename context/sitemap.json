@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:25:18Z",
+  "updated_at": "2026-12-03T11:18:41Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8561,6 +8561,27 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-02",
+      "public": false
+    },
+    {
+      "slug": "2026-12-03_finops-meters-ai-33-percent-proved-it-paid",
+      "title": "AI FinOps: 98% of FinOps Teams Now Meter AI. Only 33% Proved It Paid.",
+      "vertical": "enterprise_ai_finops",
+      "primary_keyword": "AI FinOps",
+      "secondary_keywords": [
+        "state of finops 2026",
+        "AI business case"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "enterprise_cai",
+      "date": "2026-12-03",
       "public": false
     }
   ]
