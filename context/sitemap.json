@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:18:54Z",
+  "updated_at": "2026-12-03T12:50:57Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8598,6 +8598,27 @@
         "Related reading"
       ],
       "target_persona": "enterprise_cai",
+      "date": "2026-12-03",
+      "public": false
+    },
+    {
+      "slug": "2026-12-03_hungary-kills-golden-visa-portugal-bought-the-queue",
+      "title": "Hungary Kills Its Golden Visa. Portugal Bought the Queue.",
+      "vertical": "expat_cross_border_relocation",
+      "primary_keyword": "Hungary golden visa",
+      "secondary_keywords": [
+        "guest investor permit",
+        "Portugal permit backlog",
+        "residence by investment"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: how the exit gets built",
+        "By the numbers",
+        "What I'd watch: the vote, the fee window, the print contract",
+        "The catch"
+      ],
+      "target_persona": "cross_border_expat",
       "date": "2026-12-03",
       "public": false
     }

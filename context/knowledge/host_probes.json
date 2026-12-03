@@ -696,6 +696,14 @@
   "note": "er/cb003.html`, `tdi.texas.gov/consumer/*`, `uphelp.org`, `njm.com`, `dfs.ny.gov`, `insurance.wa.gov`, `content.naic.org`, `floridabuilding.org`, `miamidade.gov`, and every `insurance.ca.gov"
  },
  {
+  "host": "diariodarepublica.pt",
+  "url": "https://diariodarepublica.pt",
+  "verdict": "fetchable",
+  "as_of": "2026-12-03",
+  "vertical": "expat_cross_border_relocation",
+  "note": "web_extract returns empty and archive.today captcha-walled; DRE detail pages load in browser tool - use browser to read"
+ },
+ {
   "host": "digicert.com",
   "url": "",
   "verdict": "fetchable",
@@ -3678,6 +3686,14 @@
   "as_of": "2026-11-17",
   "vertical": "nhil_infrastructure_ops",
   "note": "OCP document PDFs answered unreachable to the verifier on 2026-11-17 (an OCP PDF did fetch on 2026-10-13), so probe before building an ORV3 / rack-power row on opencompute.org."
+ },
+ {
+  "host": "www.parlament.hu",
+  "url": "https://www.parlament.hu",
+  "verdict": "unreachable",
+  "as_of": "2026-12-03",
+  "vertical": "expat_cross_border_relocation",
+  "note": "direct PDF curl returns CAPTCHA HTML; kormany.hu /application/documents/<uuid>/download serves ministry consultation PDFs unwalled"
  },
  {
   "host": "www.pierpoint.com",
