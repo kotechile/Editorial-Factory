@@ -1,0 +1,113 @@
+{
+  "slug": "winter-water-claim-costs-17240",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A garden hose still connected to an aging outdoor faucet, rimed with first frost on a garage wall.",
+      "caption": "A hose left on the sillcock through the first hard freeze traps water that splits the faucet inside the wall \u2014 one of three checks with a date on it.",
+      "title": "Winter water checks: hose still on the sillcock at first frost",
+      "bytes": 330992,
+      "sha256": "sha256:44a1408c2eccdbfb32f85209248b2d9a"
+    }
+  ],
+  "style": "editorial_macro",
+  "style_label": "Editorial macro",
+  "style_when": "the story turns on one physical thing \u2014 a part, a material, a component, a document \u2014 and what that thing costs, contains or crosses a border is the news",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "100mm macro photograph of an aging brass sillcock on the garage exterior wall beside the driveway, a rubber garden hose still threaded onto the spout. Razor-thin focal plane on the hose-to-faucet coupling; first-frost crystals rim the brass, rust streaks bleed down slate-grey painted wood siding. Low cold morning sun rakes in from the left, hard rim light on the frost, background siding falling away in soft falloff. Palette of slate grey, rust and bone white. Extreme asymmetric thirds framing, the faucet off-centre left with generous negative space of frosted siding to the right. Fine film grain, shallow depth of field, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermark, logos",
+  "rationale": "The article's spine is 'parts you own, can inspect, and can date' \u2014 it literally turns on one physical artifact with a failure age, which is the exact case the 100mm macro is reserved for. The razor-sharp focal plane puts the reader's eye on the hose-to-faucet coupling the article warns about, and the frost makes the calendar visible; a wide systemic frame would dissolve the component into scenery.",
+  "cue": "an age problem, not a luck problem",
+  "subject": "a rubber garden hose still connected to an aging outdoor sillcock faucet",
+  "core_thesis": "Winter water damage is an age problem, not a luck problem \u2014 supply hoses past ten years, a sillcock on a pre-2010 house, and any away setpoint below 55\u00b0F are dated parts on a calendar, and replacing them on a date is what stands between a homeowner and a $17,240 claim.",
+  "core_conflict": "Components with a known aging mechanism and a printed replacement interval versus the habit of inspecting only after failure \u2014 a $150 service call on a schedule against a $17,240 event claim (1.42 claims per 100 house-years, roughly one home in seventy, versus 0.21 for fire).",
+  "composition": "extreme asymmetric thirds framing \u2014 faucet-and-hose coupling off-centre left, frosted siding falling away into negative space right",
+  "alt_text": "Winter Water Damage Is An Age Problem. A garden hose still connected to an aging outdoor faucet, rimed with first frost on a garage wall.",
+  "caption": "Winter Water Damage Is An Age Problem: Hose age, faucet vintage, and a 55\u00b0F setpoint decide whether you take the $17,240 claim.",
+  "title": "Winter Water Damage Is An Age Problem",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/winter-water-claim-costs-17240/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 392626,
+  "sha256": "sha256:d6461484ca08baa4a61d46cfd811e2a5bc07501907dd95109dc8672eeb6d0c82",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 392626,
+    "quality": 88,
+    "sha256": "sha256:d6461484ca08baa4a61d46cfd811e2a5bc07501907dd95109dc8672eeb6d0c82",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:926a9520081b322df200c8614c7773f724829845982cc3daf4525a6379026f9d",
+  "render_phash": "3fff3fff3dfe1fc9287f097b0d3f1e1f130f336626776a374a77470f43c7d3f1",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A brass outdoor sillcock faucet with a dark rubber garden hose still attached, both coated in frost, mounted on frosted blue-grey wood siding with the faucet positioned off-centre left and empty siding filling the right of the frame.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.95,
+    "reason": "The image shows exactly the article's protagonist mechanism \u2014 a garden hose left connected to an outdoor sillcock in freezing conditions \u2014 matching the art director's ordered frame and the headline's first dated check."
+  },
+  "source_hash": "sha256:2dac09ce2ab4d8327e0016fa5786d9e3",
+  "source_chars": 5555,
+  "task_id": "45bc6a4269482ab265c28d82c62dd456",
+  "credits": 5.0,
+  "cost_ms": 14,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/45bc6a4269482ab265c28d82c62dd456_1796325050990.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "100mm macro photograph of an aging brass sillcock on the garage exterior wall beside the driveway, a rubber garden hose still threaded onto the spout. Razor-thin focal plane on the hose-to-faucet coupling; first-frost crystals rim the brass, rust streaks bleed down slate-grey painted wood siding. Low cold morning sun rakes in from the left, hard rim light on the frost, background siding falling away in soft falloff. Palette of slate grey, rust and bone white. Extreme asymmetric thirds framing, the faucet off-centre left with generous negative space of frosted siding to the right. Fine film grain, shallow depth of field, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-03T19:10:55+00:00",
+  "overlay": {
+    "kicker": "FREEZE PREP // DATED MAINTENANCE",
+    "title": "WINTER WATER DAMAGE IS AN AGE PROBLEM",
+    "hook": "Hose age, faucet vintage, and a 55\u00b0F setpoint decide whether you take the $17,240 claim",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.75,
+    "target": 4.5,
+    "clutter": 0.173,
+    "region_rgb": [
+      124,
+      125,
+      129
+    ],
+    "binding_rgb": [
+      150,
+      148,
+      153
+    ],
+    "title_lines": [
+      "WINTER WATER",
+      "DAMAGE IS AN",
+      "AGE PROBLEM"
+    ],
+    "subject": 0.17,
+    "ink_subject": 0.037,
+    "spike": 0.203,
+    "generated_at": "2026-12-03T19:10:55+00:00"
+  }
+}

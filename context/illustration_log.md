@@ -608,3 +608,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-03 | `ac-replacement-sits-between-two-maps` | home_ops_execution | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/ac-replacement-sits-between-two-maps/featured.jpg` |
 | 2026-12-03 | `demand-sensing-roi-diesel-bill` | demand_sensing_advanced_sop | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/demand-sensing-roi-diesel-bill/featured.jpg` |
 | 2026-12-03 | `your-chip-stopped-deciding` | gpu_hardware | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-chip-stopped-deciding/featured.jpg` |
+| 2026-12-03 | `winter-water-claim-costs-17240` | home_ops_execution | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/winter-water-claim-costs-17240/featured.jpg` |

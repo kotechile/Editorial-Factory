@@ -466,6 +466,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-03 | demand_sensing_advanced_sop | demand-sensing-roi-diesel-bill | Demand Sensing Payback Stops at Your Diesel Bill | https://pressflow.aichieve.net/published/2026-12-03_demand-sensing-roi-diesel-bill.md | reader site only |
 | 2026-12-03 | agentic_ai | exactly-once-is-not-the-models-job | Exactly-Once Is Not the Model's Job: 56% → 4% | https://pressflow.aichieve.net/published/2026-12-03_exactly-once-is-not-the-models-job.md | reader site only |
 | 2026-12-03 | enterprise_ai_finops | prompt-caching-layout-economics | Prompt Caching: Your Prompt Layout Costs 30x More | https://pressflow.aichieve.net/published/2026-12-03_prompt-caching-layout-economics.md | reader site only |
+| 2026-12-03 | home_ops_execution | winter-water-claim-costs-17240 | Winter Home Maintenance: Your Winter Water Claim Costs $17,240: Three Dated Checks | https://pressflow.aichieve.net/published/2026-12-03_winter-water-claim-costs-17240.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
