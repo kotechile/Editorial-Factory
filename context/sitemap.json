@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:43:21Z",
+  "updated_at": "2026-12-03T18:12:05Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8669,6 +8669,27 @@
       "date": "2026-12-03",
       "public": true,
       "url": "https://giniloh.com/hungary-kills-golden-visa-portugal-bought-the-queue/"
+    },
+    {
+      "slug": "2026-12-03_prompt-caching-layout-economics",
+      "title": "Prompt Caching: Your Prompt Layout Costs 30x More",
+      "vertical": "enterprise_ai_finops",
+      "primary_keyword": "prompt caching",
+      "secondary_keywords": [
+        "prompt prefix caching",
+        "cached input tokens"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: caching became a line on the invoice",
+        "By the numbers",
+        "What I'd watch: the contract you can actually satisfy",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "enterprise_cai",
+      "date": "2026-12-03",
+      "public": false
     }
   ]
 }
