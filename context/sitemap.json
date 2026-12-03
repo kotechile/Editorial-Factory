@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:21:25Z",
+  "updated_at": "2026-12-03T11:24:32Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8565,7 +8565,7 @@
     },
     {
       "slug": "2026-12-03_finops-meters-ai-33-percent-proved-it-paid",
-      "title": "AI FinOps: 98% of FinOps Teams Now Meter AI. Only 33% Proved It Paid.",
+      "title": "AI FinOps: 98% Meter AI. What About the Value",
       "vertical": "enterprise_ai_finops",
       "primary_keyword": "AI FinOps",
       "secondary_keywords": [
