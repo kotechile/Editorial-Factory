@@ -480,6 +480,14 @@
   "note": "tches, but the 290.01 body carries no 183-day text), `medicare.gov`, `cms.gov`, `ssa.gov`. `malegislature.gov` MGL c.62 \u00a7 1 fetches but spells its count as \"one hundred eighty-three days\", w"
  },
  {
+  "host": "cms.wellroost.com",
+  "url": "https://cms.wellroost.com",
+  "verdict": "fetchable",
+  "as_of": "2026-12-03",
+  "vertical": "home_ops_execution",
+  "note": "Re-running publish.py skips a live post by design; to push a regenerated header/body to the live post use: python3 scripts/wp_draft.py --slug <slug> --refresh-live (verified: post 503, featured media 505)"
+ },
+ {
   "host": "codes.iccsafe.org",
   "url": "https://codes.iccsafe.org/content/IFC2024P1/chapter-12-energy-systems",
   "verdict": "unreachable",

@@ -49,7 +49,7 @@ For an owner-occupied primary home with good plumbing, the math says maybe: a 4-
 
 ## The rule
 
-Treat the credit as a coupon and the valve as a claim instrument. If your home is occupied and ordinary, price the device at $1,500–$2,500 and expect a 4-to-9-year payback from the loss math alone — take it if you travel, defer it if the plumbing is new and someone is home most weeks. If the home is seasonal, high-value, or already under a carrier's shutoff requirement, the question is no longer the payback; it is which system your carrier accepts, and the device's event log is part of what the claim pays for.
+The credit works like a coupon and the valve works like a claim instrument. If your home is occupied and ordinary, price the device at $1,500–$2,500 and expect a 4-to-9-year payback from the loss math alone — take it if you travel, defer it if the plumbing is new and someone is home most weeks. If the home is seasonal, high-value, or already under a carrier's shutoff requirement, the question is no longer the payback; it is which system your carrier accepts, and the device's event log is part of what the claim pays for.
 
 The credit is $52 on the average premium [2][3]. The claim it prevents averages $17,240 [1]. Price the valve against the second number, not the first.
 
