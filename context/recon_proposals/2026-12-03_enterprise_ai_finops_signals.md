@@ -26,7 +26,7 @@ Window: 2026-11-03 → 2026-12-03. Sources: web sweep over vertical angles (cost
 - Signal intensity: 88 (large-N survey published this month; the governance-ownership flip is the vertical's core beat)
 
 ### S3 — Only 33% of large enterprises met the business case for their most significant AI program
-- URL: HFS Research/Rackspace survey of 502 senior AI decision-makers at companies ≥$100M revenue, reported 2026-11-12 (secondary: https://anshar.ai/insights/the-accountability-gap-why-enterprise-ai-roi-in-2026-comes-down-to-management)
+- URL: https://rackspace.com/news/hfs-research-and-rackspace-study-finds-only-one-third-of-enterprises-realize-expected-ai-value (HFS Research/Rackspace press release, 2026-11-12; secondary: https://anshar.ai/insights/the-accountability-gap-why-enterprise-ai-roi-in-2026-comes-down-to-management)
 - Date: 2026-11-12
 - Claims (from the page, 2026-12-03):
   - Just 33% had met or exceeded the business case for their most significant AI program; most respondents were already in production — "this is not a pilot problem."
@@ -39,7 +39,7 @@ Window: 2026-11-03 → 2026-12-03. Sources: web sweep over vertical angles (cost
 |---|---|---|---|---|---|---|
 | 1 | Gartner renames CFM Magic Quadrant to Cloud and AI Financial Management (CAIFM) Tools — AI-workload cost management becomes a weighted evaluation criterion | https://www.doit.com/blog/ai-cost-management | 2026-12-01..03 | Gartner Dec 2026 Tokyo I&O session already titled "Magic Quadrant for Cloud and AI Financial Management Tools"; criteria: financial risk, forecast, efficiency, accountability; DoiT re:Invent 2026 workshop (Nov 30–Dec 4) on the criteria shift | CRW economics / cost-tooling architecture | 85 |
 | 2 | State of FinOps 2026: 98% of FinOps teams manage AI spend, up from 31% two years ago | FinOps Foundation (primary, pending fetch); coverage: infotechlead.com, shattered.io | 2026-12 | 1,192 respondents, >$83B annual cloud spend; 78% of FinOps teams report to CTO/CIO (+18 pts); scope expands to SaaS 90%, licensing 64%, private cloud 57%, data centers 48% | CRW economics / ownership of AI cost | 88 |
-| 3 | Only 33% of large enterprises met the business case for their most significant AI program | HFS Research/Rackspace (502 decision-makers, ≥$100M revenue) via anshar.ai analysis | 2026-11-12 | 33% met/exceeded business case; respondents mostly in production ("not a pilot problem"); differentiator = named owner + leadership targets tied to AI results, not technology | pilot-to-production audit scorecards | 82 |
+| 3 | Only 33% of large enterprises met the business case for their most significant AI program | HFS Research/Rackspace press release (502 decision-makers, ≥$100M revenue) | 2026-11-12 | 33% met/exceeded business case; respondents mostly in production ("not a pilot problem"); differentiator = named owner + leadership targets tied to AI results, not technology | pilot-to-production audit scorecards | 82 |
 
 ## Candidate Synthesis Pairs
 
