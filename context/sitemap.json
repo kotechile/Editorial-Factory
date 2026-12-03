@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:50:57Z",
+  "updated_at": "2026-12-03T13:10:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8577,6 +8577,27 @@
         "The catch"
       ],
       "target_persona": "pro_homeowner",
+      "date": "2026-12-03",
+      "public": false
+    },
+    {
+      "slug": "2026-12-03_demand-sensing-roi-diesel-bill",
+      "title": "$1.72 a Gallon: Where Demand Sensing ROI Dies",
+      "vertical": "demand_sensing_advanced_sop",
+      "primary_keyword": "demand sensing payback",
+      "secondary_keywords": [
+        "AI-native supply chain",
+        "freight cost planning"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "Where this bites first",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
       "date": "2026-12-03",
       "public": false
     },
