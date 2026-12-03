@@ -14,12 +14,12 @@ sources:
   - https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban
   - https://www.usatoday.com/story/news/nation/2026/02/21/wind-solar-clean-energy-ban-trump/85952042007/
   - https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress
-image_path: ""
-image_style: ""
-image_model: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/ac-replacement-sits-between-two-maps/featured.jpg"
+image_style: "studio_object"
+image_model: "flux"
+image_alt: "Two Maps Now Price Your Next Ac. A rusted dead air-conditioner condenser beside a new bone-white heat-pump unit on concrete pads against a"
+image_caption: "Two Maps Now Price Your Next Ac: A $2,260 heat pump rule meets you at breakdown, and one in four counties now gates."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 meta_title: "Your Air Conditioner Breaks: $2,260, Two Maps"
 meta_title_source: "derived_from_title"
 meta_description: "When your air conditioner breaks, two different maps now price the decision you make next. On Monday, Nov. 30, Washington's code council voted to push owners…"

@@ -1,0 +1,121 @@
+{
+  "slug": "ac-replacement-sits-between-two-maps",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A rusted dead air-conditioner condenser beside a new bone-white heat-pump unit on concrete pads against a house wall in dawn light.",
+      "caption": "When the compressor dies, the pad beside the driveway now prices two paths \u2014 and state code quietly tips the quote toward the heat pump.",
+      "title": "Dead AC condenser beside heat-pump successor at dawn",
+      "bytes": 409140,
+      "sha256": "sha256:9fc68732b16c1b5cc5f7584917c52311"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Two Maps Now Price Your Next Ac. A rusted dead air-conditioner condenser beside a new bone-white heat-pump unit on concrete pads against a",
+      "caption": "Two Maps Now Price Your Next Ac: A $2,260 heat pump rule meets you at breakdown, and one in four counties now gates.",
+      "title": "Two Maps Now Price Your Next Ac",
+      "bytes": 400688,
+      "sha256": "sha256:0daf03239fb4c61ef5df6e77c88864e60e4d0420e9026817d0efa358346ffe13"
+    }
+  ],
+  "style": "studio_object",
+  "style_label": "Studio product shot",
+  "style_when": "the story is a product, a device, a price or a market for a thing the reader could buy \u2014 an appliance, a panel, a router, a robot arm",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Studio product photograph staged beside a driveway at the foot of a house: a split-screen diptych with a weathered, rust-streaked air-conditioner condenser, fan grille dead and clogged, occupying the left half on its cracked concrete pad, and a pristine unbranded bone-white heat-pump condenser, clean louvered panels, on a fresh pad in the right half, divided by a clean vertical seam of painted-wood wall between them. 85mm lens at f/5.6, moderate depth of field, three-quarter angle, catalogue clarity. Low dawn sun raking from the left throws long cast contact shadows across the concrete; palette of bone white, graphite and rust. Fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos, embossed lettering",
+  "rationale": "The story turns on a purchasable appliance at a priced decision point \u2014 exactly what studio_object is catalogued for \u2014 and the two-path fork (plain AC swap versus heat-pump premium) triggers the split-screen duality rule. Staged in the home's own world rather than a studio sweep, the dead unit and its successor give the $2,260 figure a body the reader names at a glance.",
+  "cue": "the next time the compressor dies",
+  "subject": "a dead air-conditioner condenser beside its new unbranded heat-pump replacement",
+  "core_thesis": "Washington just tipped the dead-compressor moment toward heat pumps \u2014 a $2,260 premium with an escape valve \u2014 in the same week county siting politics flipped on a map where one in four U.S. counties restricts energy projects: the equipment decision and the map moved together.",
+  "core_conflict": "The state code tipping the homeowner's equipment choice at the exact failure moment versus the county siting map setting the pace for everything built around it \u2014 with the $2,260 heat-pump premium on one side and the plain air-conditioner swap (plus duct and attic sealing) as the escape valve on the other.",
+  "composition": "Split-screen diptych: the weathered dead AC condenser commands the left half on its cracked pad, the pristine bone-white heat-pump condenser holds the right half, divided by a clean vertical seam of wall, unified low dawn light raking across both, generous negative space above the pad line.",
+  "alt_text": "Two Maps Now Price Your Next Ac. A rusted dead air-conditioner condenser beside a new bone-white heat-pump unit on concrete pads against a",
+  "caption": "Two Maps Now Price Your Next Ac: A $2,260 heat pump rule meets you at breakdown, and one in four counties now gates.",
+  "title": "Two Maps Now Price Your Next Ac",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/ac-replacement-sits-between-two-maps/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400688,
+  "sha256": "sha256:0daf03239fb4c61ef5df6e77c88864e60e4d0420e9026817d0efa358346ffe13",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400688,
+    "quality": 72,
+    "sha256": "sha256:0daf03239fb4c61ef5df6e77c88864e60e4d0420e9026817d0efa358346ffe13",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:f1ba9067abd9111b41ed9d35c0d39a3ca1b81c0ce004043b3a88168e78095db3",
+  "render_phash": "198520ba80c07a5f2647361ba209b0997199721b7268f83cda5fd65b0a454241",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: on the left, a heavily rusted and weathered dead air-conditioner condenser unit on a cracked concrete pad; on the right, a pristine bone-white new condenser/heat-pump unit on a clean pad, both outdoors on a sidewalk with low raking light.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally shows the article's protagonist moment \u2014 a dead AC condenser beside its new heat-pump replacement \u2014 matching the ordered frame and the headline's equipment-decision subject, with no contradicting or off-topic elements."
+  },
+  "source_hash": "sha256:c4052fbb204c69df77b21dd696e5f1c2",
+  "source_chars": 4393,
+  "task_id": "3b6f0cac9d87c18847fece5241b98aa4",
+  "credits": 5.0,
+  "cost_ms": 24,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/3b6f0cac9d87c18847fece5241b98aa4_1796300268545.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Studio product photograph staged beside a driveway at the foot of a house: a split-screen diptych with a weathered, rust-streaked air-conditioner condenser, fan grille dead and clogged, occupying the left half on its cracked concrete pad, and a pristine unbranded bone-white heat-pump condenser, clean louvered panels, on a fresh pad in the right half, divided by a clean vertical seam of painted-wood wall between them. 85mm lens at f/5.6, moderate depth of field, three-quarter angle, catalogue clarity. Low dawn sun raking from the left throws long cast contact shadows across the concrete; palette of bone white, graphite and rust. Fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-03T12:17:55+00:00",
+  "overlay": {
+    "kicker": "HEAT PUMP RULES // COUNTY SITING BANS",
+    "title": "TWO MAPS NOW PRICE YOUR NEXT AC",
+    "hook": "A $2,260 heat pump rule meets you at breakdown, and one in four counties now gates",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 135,
+    "contrast": 5.63,
+    "target": 5.5,
+    "clutter": 0.471,
+    "region_rgb": [
+      126,
+      120,
+      110
+    ],
+    "binding_rgb": [
+      206,
+      197,
+      188
+    ],
+    "title_lines": [
+      "TWO MAPS NOW",
+      "PRICE YOUR NEXT",
+      "AC"
+    ],
+    "subject": 0.207,
+    "ink_subject": 0.067,
+    "spike": 0.302,
+    "generated_at": "2026-12-03T12:17:55+00:00"
+  }
+}

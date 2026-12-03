@@ -605,3 +605,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-02 | `robot-payback-clock-moved-into-the-store` | warehouse_automation_robotics_capex | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/robot-payback-clock-moved-into-the-store/featured.jpg` |
 | 2026-12-02 | `agents-write-path-17-9-safe` | multi_agent_enterprise_fabric | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/agents-write-path-17-9-safe/featured.jpg` |
 | 2026-12-02 | `your-valve-credit-pays-52` | property_loss_insurance_mitigation | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-valve-credit-pays-52/featured.jpg` |
+| 2026-12-03 | `ac-replacement-sits-between-two-maps` | home_ops_execution | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/ac-replacement-sits-between-two-maps/featured.jpg` |
