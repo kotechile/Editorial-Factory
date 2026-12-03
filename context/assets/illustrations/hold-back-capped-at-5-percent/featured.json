@@ -1,6 +1,6 @@
 {
   "slug": "hold-back-capped-at-5-percent",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The 5 Percent Retainage Cap",
       "bytes": 224523,
       "sha256": "sha256:2a9bd53716ddc95d6e773a692bf76598a7b79515614781ef0a2e432a709bba07"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The 5 Percent Retainage Cap. A construction contract on a wooden desk held down by a heavy brass architect's scale.",
+      "caption": "The 5 Percent Retainage Cap: How states limit the cash owners hold back from builders.",
+      "title": "The 5 Percent Retainage Cap",
+      "bytes": 384951,
+      "sha256": "sha256:6c01d541b1eae941dac82a426de9fb19a42df3dc0d916db655ccb09f3727e49c"
     }
   ],
   "style": "document_flatlay",

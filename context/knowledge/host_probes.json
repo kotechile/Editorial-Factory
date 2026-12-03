@@ -672,6 +672,14 @@
   "note": "hub-level inventory reductions while spokes \u2026 contributed only 2%\"); `demand-planning.com/<date>/<slug>` (13 KB, the practitioner case: 60 locations, 13 echelons, \"a EUR 20 million saving\","
  },
  {
+  "host": "demandforecast.ai",
+  "url": "https://demandforecast.ai/resources/forecast-accuracy-report",
+  "verdict": "fetchable",
+  "as_of": "2026-12-03",
+  "vertical": "demand_sensing_advanced_sop",
+  "note": "serves full report page to plain fetch; in-page date line 'First annual edition, October 2026'"
+ },
+ {
   "host": "developers.cloudflare.com",
   "url": "https://developers.cloudflare.com/r2/pricing/",
   "verdict": "fetchable",

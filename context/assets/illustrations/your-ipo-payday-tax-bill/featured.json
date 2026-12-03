@@ -1,6 +1,6 @@
 {
   "slug": "your-ipo-payday-tax-bill",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "IPO Tax Withholding Assembly",
       "bytes": 2063710,
       "sha256": "sha256:a32cb41bf351c2b917200539779e5862"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The 47.7 Percent IPO Tax. A machined aluminum block cleanly split into two modules, with a heavy latch securing one half.",
+      "caption": "The 47.7 Percent IPO Tax: Why half your equity vanishes at a liquidity event.",
+      "title": "The 47.7 Percent IPO Tax",
+      "bytes": 1493519,
+      "sha256": "sha256:8cea61185c0f8f5687365633ae143bd1e4621bd9543b7bf1afa1ffb8c7e47223"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-ipo-payday-tax-bill/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1493519,
-  "sha256": "sha256:8cea61185c0f8f5687365633ae143bd1e4621bd9543b7bf1afa1ffb8c7e47223",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-ipo-payday-tax-bill/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 399390,
+  "sha256": "sha256:4c4dc9e0609710725d2d0952bcbe83cb283f70b69dda1ae939c9e644d2876674",
   "source_hash": "sha256:24c965c094e3f7f093e3dd8e264bb1cb",
   "source_chars": 6302,
   "task_id": "0253a71e6e3c8f75df569741552c0514",
@@ -62,29 +70,42 @@
     "kicker": "EQUITY COMPENSATION // RSU TAXES",
     "title": "THE 47.7 PERCENT IPO TAX",
     "hook": "Why half your equity vanishes at a liquidity event",
-    "anchor": "top-left",
+    "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 5.13,
+    "scrim": 120,
+    "contrast": 4.78,
     "target": 4.5,
-    "clutter": 0.129,
+    "clutter": 0.124,
     "region_rgb": [
-      84,
-      81,
-      74
+      95,
+      91,
+      84
     ],
     "binding_rgb": [
-      104,
-      99,
-      93
+      115,
+      111,
+      102
     ],
     "title_lines": [
       "THE 47.7 PERCENT",
       "IPO TAX"
     ],
-    "subject": 0.017,
-    "ink_subject": 0.007,
-    "spike": 0.057,
+    "subject": 0.066,
+    "ink_subject": 0.006,
+    "spike": 0.046,
     "generated_at": "2026-10-16T11:10:05+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 399390,
+    "quality": 80,
+    "sha256": "sha256:4c4dc9e0609710725d2d0952bcbe83cb283f70b69dda1ae939c9e644d2876674",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "roof-claim-hidden-second-check-12-months",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "roof-claim-withheld-depreciation",
       "bytes": 905101,
       "sha256": "sha256:8a606853b8c6ba1062e3e4fdf73e4a43"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Roof Claim Second Check. An insurance settlement document and a bank check resting on a dark walnut desk.",
+      "caption": "Roof Claim Second Check: Claiming the withheld depreciation on a roof replacement.",
+      "title": "Roof Claim Second Check",
+      "bytes": 534940,
+      "sha256": "sha256:bab1fbd05d474a9bcd8f54b13792857847433cace9a0a53f0f58d86d5dda04b3"
     }
   ],
   "style": "document_flatlay",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/roof-claim-hidden-second-check-12-months/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 534940,
-  "sha256": "sha256:bab1fbd05d474a9bcd8f54b13792857847433cace9a0a53f0f58d86d5dda04b3",
+  "bytes": 402938,
+  "sha256": "sha256:7dd00e258586b66233e95bf7d1048d32815125921621d626c18283d9632cd0db",
   "source_hash": "sha256:536f688b48f3c0109a32bbc5739bf629",
   "source_chars": 5489,
   "task_id": "b0f8b95537d7238b0d2170839e1e9bfa",
@@ -63,26 +71,39 @@
     "anchor": "bottom-left",
     "light": true,
     "scrim": 150,
-    "contrast": 6.32,
+    "contrast": 6.15,
     "target": 5.5,
-    "clutter": 0.537,
+    "clutter": 0.581,
     "region_rgb": [
-      96,
-      78,
-      65
+      109,
+      93,
+      80
     ],
     "binding_rgb": [
+      217,
       213,
-      209,
-      200
+      201
     ],
     "title_lines": [
       "ROOF CLAIM",
       "SECOND CHECK"
     ],
-    "subject": 0.295,
-    "ink_subject": 0.137,
-    "spike": 0.926,
+    "subject": 0.266,
+    "ink_subject": 0.103,
+    "spike": 0.6,
     "generated_at": "2026-10-16T18:16:59+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 402938,
+    "quality": 76,
+    "sha256": "sha256:7dd00e258586b66233e95bf7d1048d32815125921621d626c18283d9632cd0db",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

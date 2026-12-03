@@ -1,0 +1,117 @@
+{
+  "slug": "demand-sensing-roi-diesel-bill",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "An unbranded semi truck stopped at a lowered safety-yellow lane gate, a sensing module bolted to its trailer roof.",
+      "caption": "The forecast got smarter; the diesel bill still clears only when the network is allowed to re-decide.",
+      "title": "Bolt-on sensing truck at a closed lane gate",
+      "bytes": 327661,
+      "sha256": "sha256:5100ef970eda390524069e4faa26eb86"
+    }
+  ],
+  "style": "clay_render",
+  "style_label": "Matte 3D render",
+  "style_when": "the news is structural and abstract \u2014 a stack reordered, a layer added, a flow rerouted \u2014 and there is no literal object that carries it, so the idea is stated as a small physical assembly of recognisable parts rather than as bare shapes",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte clay 3D render on the weathered concrete floor of a loading bay. An unbranded semi truck with trailer sits low in the left third, halted before a lane barrier gate whose safety-yellow arm is latched flat across its path; a small puck-shaped sensing module with a stub antenna is bolted to the trailer roof, bolt heads visible. Matte moulded clay surfaces with seams and soft contact shadows, long hard shadows raking to the lower right from a single key light high on the left; palette of charcoal graphite, bone white and safety yellow, faint painted lane stripe beneath the wheels. Extreme asymmetric composition, the gate on the right third, wide empty concrete margin above, no text or lettering.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, embossed lettering",
+  "rationale": "The story is structural \u2014 a smart layer bolted onto an unchanged decision network \u2014 so clay_render states the article's own verb literally: visible bolt heads fixing a sensing puck to a truck that is still stopped at a latched lane gate. The muted matte assembly keeps the executive register, the safety-yellow gate carries the conflict of who may re-decide, and it rotates the desk away from the last four treatments.",
+  "cue": "bolting smart tools onto old processes",
+  "subject": "an unbranded semi truck with a bolted-on sensing module, halted at a latched-down lane gate",
+  "core_thesis": "A CFO put a $40M-a-year price on one dollar of diesel the same week a supply chain chief explained that bolting smart tools onto old processes caps demand-sensing payback where the network cannot re-decide.",
+  "core_conflict": "Smarter demand-side forecasts (a 32% error cut in 15 rollouts) versus a physical network that cannot re-route a lane or re-time a refill without the monthly meeting \u2014 fuel, surge capacity and contract rates the forecast does not decide.",
+  "composition": "extreme asymmetric layout \u2014 truck low in the left third facing a lowered gate on the right third, wide concrete negative space above",
+  "alt_text": "Where Demand Sensing Payback Dies. An unbranded semi truck stopped at a lowered safety-yellow lane gate, a sensing module bolted to its",
+  "caption": "Where Demand Sensing Payback Dies: Payback stops where the network cannot re-decide \u2014 a diesel dollar costs $40M a year.",
+  "title": "Where Demand Sensing Payback Dies",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "clay_render"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/demand-sensing-roi-diesel-bill/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 387658,
+  "sha256": "sha256:67420976c58b11b2126ff57e71028f3eeb17ab7b9bf90a186d16c8fcc9270f83",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 387658,
+    "quality": 88,
+    "sha256": "sha256:67420976c58b11b2126ff57e71028f3eeb17ab7b9bf90a186d16c8fcc9270f83",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:1775814ba0dc01b181542aa1a4969265830f669d051d0fa4a50347f74a73f9bd",
+  "render_phash": "51001a00c54008809400720169803896e88ac8602a201c6331c162e4c5669813",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A matte 3D-rendered unbranded grey semi truck with a small sensor-like module on its trailer roof, halted on a concrete lot before a lowered yellow boom-barrier gate with a yellow fence section on the right.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.88,
+    "reason": "The image literally shows the article's protagonist \u2014 an unbranded semi truck fitted with a sensing module \u2014 stopped at a latched-down lane gate, matching the ordered metaphor that demand-sensing payback stops where the network cannot re-decide."
+  },
+  "source_hash": "sha256:1bb2108b194d95f76234ebde0887d42b",
+  "source_chars": 4194,
+  "task_id": "4babca973511c02d0651cd3e18f5b1bd",
+  "credits": 18.0,
+  "cost_ms": 30,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_9b0087f5ba7c85c8fed94e138134d289.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte clay 3D render on the weathered concrete floor of a loading bay. An unbranded semi truck with trailer sits low in the left third, halted before a lane barrier gate whose safety-yellow arm is latched flat across its path; a small puck-shaped sensing module with a stub antenna is bolted to the trailer roof, bolt heads visible. Matte moulded clay surfaces with seams and soft contact shadows, long hard shadows raking to the lower right from a single key light high on the left; palette of charcoal graphite, bone white and safety yellow, faint painted lane stripe beneath the wheels. Extreme asymmetric composition, the gate on the right third, wide empty concrete margin above, no text or lettering.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-03T13:52:38+00:00",
+  "overlay": {
+    "kicker": "DEMAND SENSING // AI-ENABLED VS AI-NATIVE",
+    "title": "WHERE DEMAND SENSING PAYBACK DIES",
+    "hook": "Payback stops where the network cannot re-decide \u2014 a diesel dollar costs $40M a year",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.88,
+    "target": 4.5,
+    "clutter": 0.042,
+    "region_rgb": [
+      119,
+      110,
+      99
+    ],
+    "binding_rgb": [
+      124,
+      116,
+      105
+    ],
+    "title_lines": [
+      "WHERE DEMAND",
+      "SENSING",
+      "PAYBACK DIES"
+    ],
+    "subject": 0.028,
+    "ink_subject": 0.0,
+    "spike": 0.0,
+    "generated_at": "2026-12-03T13:52:38+00:00"
+  }
+}

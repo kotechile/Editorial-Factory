@@ -1,8 +1,8 @@
-# Internal-link candidates — 2026-12-02T14:26:21+00:00
+# Internal-link candidates — 2026-12-03T14:27:31+00:00
 
 Source of sites: context/frontends.json, CMS base per domain from public.vertical_sites. Candidates are the pages each front end publishes (its own sitemap), described by the page itself; liveness is the sitemap plus the page's own canonical URL, never an HTTP status.
 
-## giniloh.com — 68 live article(s), 16 other target(s)
+## giniloh.com — 69 live article(s), 16 other target(s)
 
 Category hubs this front serves: —
 
@@ -15,6 +15,7 @@ Category hubs this front serves: —
 - [Expats: Evaluating the True Value of a Job-Driven Move overseas](https://giniloh.com/expats-evaluating-the-true-value-of-a-job-driven-move-overseas/) — —
 - [Homelab Heat Rebate: 45 Cents, Not Free](https://giniloh.com/your-homelab-heat-pays-back-45-cents/) — —
 - [How to Build a Frictionless Wealth Waterfall (And Stop Stressing Over Money)](https://giniloh.com/the-giniloh-money-flow-simulator-explained/) — —
+- [Hungary Kills Its Golden Visa. Portugal Bought the Queue.](https://giniloh.com/hungary-kills-golden-visa-portugal-bought-the-queue/) — —
 - [Is a $3,000 Espresso Maker Machine Worth It?](https://giniloh.com/is-a-3000-espresso-maker-machine-worth-it/) — —
 - [Italy Bills 26% to Leave](https://giniloh.com/italy-bills-26-to-leave/) — —
 - [Jobs Switch Calculator: Step-by-Step Profit Guide](https://giniloh.com/jobs-switch-calculator-step-by-step-profit-guide/) — —
@@ -118,7 +119,6 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Why 37,667 Snow Throwers Failed Winter](https://wellroost.com/why-37667-snow-throwers-failed-winter/) — Outdoor Power & Snow Equipment
 - [Why Your $49.97 Meter Reads 78%](https://wellroost.com/your-50-meter-reads-78-its-metal/) — Home Diagnostic Tools
 - [Why Your Mower Needs 4 Approvals](https://wellroost.com/your-mower-needs-4-approvals/) — Yard Robots & Automation
-- [Windows: 13% Is the Best Case, Not Average](https://wellroost.com/windows-13-percent-best-case/) — Energy & Efficiency
 - [Winning $630,500 Buys You 97 Years of $125 Checks](https://wellroost.com/winning-630500-buys-97-years-of-125-checks/) — Tools & Equipment
 - [Your $109 Camera's Missing Verdict](https://wellroost.com/your-109-cameras-missing-verdict/) — Home Diagnostic Tools
 - [Your $149.99 Scope Blinds Past 3.94](https://wellroost.com/your-149-99-scope-blinds-at-3-94/) — Home Diagnostic Tools
@@ -146,6 +146,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your 8.48% Remodel: The Exits That Funded It Closed](https://wellroost.com/your-8-48-remodel-exits-closed/) — Energy & Efficiency
 - [Your 80 PSI Trap: A Valve and a Tank](https://wellroost.com/your-80-psi-trap/) — Smart Home & Security
 - [Your Adjuster Hides a 25% Gap](https://wellroost.com/your-adjuster-hides-a-25-gap/) — Home Cost Decisions
+- [Your Air Conditioner Breaks: $2,260, Two Maps](https://wellroost.com/ac-replacement-sits-between-two-maps/) — Tools & Equipment
 - [Your Basement Lease Risks $500,000](https://wellroost.com/your-basement-lease-risks-500000/) — Energy & Efficiency
 - [Your Battery Gap Is 85%](https://wellroost.com/85-percent-of-batteries-cant-save-you/) — Energy & Efficiency
 - [Your Battery Snow Blower's $1,650 Depth Gap](https://wellroost.com/your-battery-snow-blowers-1650-depth-gap/) — Outdoor Power & Snow Equipment
@@ -192,9 +193,9 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your Tank's Class Costs $55](https://wellroost.com/you-are-pricing-the-fuel-not-the-tank/) — Energy & Efficiency
 - [Your Two Backyard Homes, $1,000 Risk](https://wellroost.com/second-backyard-home-1000-deposit/) — Tools & Equipment
 - [Your Upgrade's $9 Silent Reset](https://wellroost.com/your-upgrades-9-silent-reset/) — Energy & Efficiency
+- [Your Valve Credit Pays $52](https://wellroost.com/your-valve-credit-pays-52/) — Home Cost Decisions
 - [Your Washer Now Costs 100,000 Calls](https://wellroost.com/your-washer-100000-calls/) — Smart Home & Security
 - [Your Zigbee Hub's Silent 32-Device Cap](https://wellroost.com/your-zigbee-hub-32-device-ceiling/) — Smart Home & Security
-- [€1.2 Billion for Shelly: Your Local API Unwritten](https://wellroost.com/local-api-isnt-in-the-contract/) — Smart Home & Security
 - [Capital Sinking Fund Calculator (tool)](https://wellroost.com/calculators/capital-sinking-fund/) — —
 - [Claim or Self-Pay Calculator (tool)](https://wellroost.com/calculators/claim-or-self-pay/) — —
 - [Down Payment and PMI Calculator (tool)](https://wellroost.com/calculators/down-payment/) — —
@@ -218,7 +219,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Unpermitted Work Calculator (tool)](https://wellroost.com/calculators/unpermitted-work/) — —
 - [Yard Robots & Automation (category)](https://wellroost.com/categories/yard-robotics/) — Yard Robots & Automation
 
-## aichieve.net — 295 live article(s), 13 other target(s)
+## aichieve.net — 300 live article(s), 13 other target(s)
 
 Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-future-of-work, autonomous-agentic-workflows, business-automation-operations, supply-chain-operations
 
@@ -253,6 +254,7 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - [A Late Container's Bill Carries Two 30-Day Clocks](https://aichieve.net/demurrage-invoice-30-day-clocks/) — Supply Chain & Operations
 - [AI Build vs Buy: 23 of 26 Builds Saved Nothing](https://aichieve.net/23-of-26-builds-saved-nothing/) — Mental Models & Strategy
 - [AI Coding Seats: The 75-Point Gap](https://aichieve.net/ai-coding-seats-measure-or-renew/) — Mental Models & Strategy
+- [AI FinOps: 98% Meter AI. What About the Value](https://aichieve.net/finops-meters-ai-33-percent-proved-it-paid/) — AI Stack & Tool TCO
 - [AWS Cannot Restore Bahrain: 144 Services Lost](https://aichieve.net/aws-cannot-restore-bahrain/) — Mental Models & Strategy
 - [Agent Identity: The Wrong Layer](https://aichieve.net/agent-identity-missed-the-real-breach/) — Mental Models & Strategy
 - [Agent Memory Management: Your Memory Tier Is Solved: 29 of 199](https://aichieve.net/your-memory-tier-is-solved-29-of-199/) — Autonomous & Agentic Workflows
@@ -265,11 +267,13 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - [Azure's Bad 40 Hours: The Control Plane Is the Single Point of Failure](https://aichieve.net/azure-control-plane-single-point-of-failure/) — Mental Models & Strategy
 - [Batch 32 Kills Your 4-Bit Win](https://aichieve.net/batch-32-kills-your-4-bit-win/) — Major Purchases & Assets
 - [Batch Runs Cap What Sensing Buys](https://aichieve.net/your-sensing-tool-lands-once-a-day/) — Supply Chain & Operations
+- [Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours](https://aichieve.net/licence-you-skip-bills-in-hours/) — AI Stack & Tool TCO
 - [CFOs Are Pricing In the Tariff Cliff](https://aichieve.net/tariff-cliff-already-priced-in/) — Supply Chain & Operations
 - [Carbon Data Stops at 6 Minutes](https://aichieve.net/carbon-data-stops-at-6-minutes/) — Supply Chain & Operations
 - [CaseProof: Stop Signing $3M Warehouse Automation Deals on a Vendor’s Spreadsheet:](https://aichieve.net/caseproof-stop-signing-3m-warehouse-automation-deals-on-a-vendors/) — Business Automation & Operations
 - [Cloud Support Costs: An Engineer at $190K](https://aichieve.net/your-support-bill-an-engineer-at-190k/) — AI Stack & Tool TCO
 - [Coast-to-Coast Rail Merger Clears First Big Test](https://aichieve.net/up-ns-rail-merger-clears-summary-denial/) — Supply Chain & Operations
+- [Demand Sensing Payback Stops at Your Diesel Bill](https://aichieve.net/demand-sensing-roi-diesel-bill/) — Supply Chain & Operations
 - [Diesel Hits $6.20: Why Shippers Still Pay Extra for Electric Freight](https://aichieve.net/diesel-620-electric-freight-certificate-gap/) — Supply Chain & Operations
 - [Dock Overtime: Your Real 14-Hour Cost](https://aichieve.net/hour-14-recovery-wall/) — Supply Chain & Operations
 - [Double Orders, Cut 13.4%: Not 30%](https://aichieve.net/your-30-inventory-cut-is-13-4/) — Supply Chain & Operations
@@ -418,6 +422,7 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - [Your Agent Team Loses 28 Points: The 188x Bill](https://aichieve.net/your-agent-team-loses-28-points/) — Autonomous & Agentic Workflows
 - [Your Agent's 84,000-Write Mistake](https://aichieve.net/agent-writes-stale-basis/) — Autonomous & Agentic Workflows
 - [Your Agent's Contract Gap: 63% Unmet](https://aichieve.net/your-agent-contract-gap-63-unmet/) — Autonomous & Agentic Workflows
+- [Your Agent's Direct Write: 17.9% Safe](https://aichieve.net/agents-write-path-17-9-safe/) — Autonomous & Agentic Workflows
 - [Your Agent's Fix Fails: 39.5% of the Time](https://aichieve.net/your-agent-fix-fails-39-of-right-calls/) — Autonomous & Agentic Workflows
 - [Your Agent's Next Step: 11-14x Likelier to Fail](https://aichieve.net/gate-the-step-not-the-model/) — Autonomous & Agentic Workflows
 - [Your Approval Gate Kills 20%: The Bill Moved Into Margin](https://aichieve.net/your-approval-gate-kills-20/) — Mental Models & Strategy
@@ -491,6 +496,7 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - [Your Retrieval Fails at 5.7%](https://aichieve.net/your-retrieval-misses-57/) — Autonomous & Agentic Workflows
 - [Your Robot Adds a $12,260 Trap](https://aichieve.net/your-robot-adds-a-12260-premium/) — Supply Chain & Operations
 - [Your Robot Budget's 39-Year Gap](https://aichieve.net/your-robot-budget-39-year-gap/) — Supply Chain & Operations
+- [Your Robot Payback Slide Is Missing Half the Cost](https://aichieve.net/warehouse-amr-tco-payback/) — Supply Chain & Operations
 - [Your Route's 5x Stop Gap: Density Beats Routing](https://aichieve.net/your-routes-5x-stop-gap/) — Supply Chain & Operations
 - [Your Router Breaks 275 Rules](https://aichieve.net/your-router-breaks-275-constraints/) — Autonomous & Agentic Workflows
 - [Your Runtime: The 6-Month Exit Gap](https://aichieve.net/your-runtime-has-six-months/) — AI Stack & Tool TCO
@@ -533,6 +539,11 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 
 ## Published in a CMS but NOT live on its site (never suggested as a link target)
 
+- giniloh.com #1924 `demand-sensing-roi-diesel-bill` — published in the CMS but absent from the frontend sitemap
+- giniloh.com #1919 `finops-meters-ai-33-percent-proved-it-paid` — published in the CMS but absent from the frontend sitemap
+- giniloh.com #1917 `warehouse-amr-tco-payback` — published in the CMS but absent from the frontend sitemap
+- giniloh.com #1915 `licence-you-skip-bills-in-hours` — published in the CMS but absent from the frontend sitemap
+- giniloh.com #1913 `agents-write-path-17-9-safe` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1910 `robot-payback-clock-moved-into-the-store` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1906 `one-tenth-the-bill-vendor-breach-your-keys` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1904 `fine-tune-fits-48gb` — published in the CMS but absent from the frontend sitemap
@@ -614,8 +625,7 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - giniloh.com #1560 `your-413-files-cost-four-badges` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1555 `your-peso-upside-is-priced` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1549 `51-test-traps-your-plant` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1536 `carbon-data-stops-at-6-minutes` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1508 `your-planning-cycle-costs-7-managers` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1922 `hungary-kills-golden-visa-portugal-bought-the-queue` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1894 `your-remote-work-bills-your-boss` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1882 `turkiyes-150k-permit-rents-a-country` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1816 `your-2-minute-task-never-pays-back-a-script` — published in the CMS but absent from the frontend sitemap
@@ -629,7 +639,3 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - aichieve.net #1660 `your-bequest-carries-40-tax` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1552 `your-annual-plan-is-a-10-month-loan` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1545 `your-cheap-board-costs-385` — published in the CMS but absent from the frontend sitemap
-- aichieve.net #1540 `your-battery-expires-at-500-cycles` — published in the CMS but absent from the frontend sitemap
-- aichieve.net #1532 `your-iso-ceiling-fixed-at-vesting` — published in the CMS but absent from the frontend sitemap
-- aichieve.net #1529 `your-espp-clock-is-18-months-not-12` — published in the CMS but absent from the frontend sitemap
-- aichieve.net #1527 `your-grant-grew-25-4-directors-grew-3-9` — published in the CMS but absent from the frontend sitemap

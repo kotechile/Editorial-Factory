@@ -1,6 +1,6 @@
 {
   "slug": "cheaper-model-pricier-task",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "Cheaper Models Cost More. A small input block tethered to a massive stack of opaque processing bays.",
+      "caption": "Cheaper Models Cost More: Why cheaper models cost 57% more per finished task.",
+      "title": "Cheaper Models Cost More",
+      "bytes": 402286,
+      "sha256": "sha256:2680ff8389a160981091dfafd33b195cb8ff6bd48e95022b5367d5c2b09f0759"
+    },
+    {
+      "revision": 7,
       "alt_text": "Cheaper Models Cost More. A small input block tethered to a massive stack of opaque processing bays.",
       "caption": "Cheaper Models Cost More: Why cheaper models cost 57% more per finished task.",
       "title": "Cheaper Models Cost More",

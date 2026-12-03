@@ -606,3 +606,5 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-02 | `agents-write-path-17-9-safe` | multi_agent_enterprise_fabric | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/agents-write-path-17-9-safe/featured.jpg` |
 | 2026-12-02 | `your-valve-credit-pays-52` | property_loss_insurance_mitigation | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-valve-credit-pays-52/featured.jpg` |
 | 2026-12-03 | `ac-replacement-sits-between-two-maps` | home_ops_execution | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/ac-replacement-sits-between-two-maps/featured.jpg` |
+| 2026-12-03 | `demand-sensing-roi-diesel-bill` | demand_sensing_advanced_sop | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/demand-sensing-roi-diesel-bill/featured.jpg` |
+| 2026-12-03 | `your-chip-stopped-deciding` | gpu_hardware | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-chip-stopped-deciding/featured.jpg` |

@@ -1,6 +1,6 @@
 {
   "slug": "three-forms-cost-more-than-tax",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The $10,000 Expat Filing Trap",
       "bytes": 167972,
       "sha256": "sha256:aa07248093e56399b04eba957d33c132da7871d5392796d484d4588fd6cb9fea"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The $10,000 Expat Filing Trap. Three thick leather ledgers and a brass time clock on a dark oak desk under a single focused",
+      "caption": "The $10,000 Expat Filing Trap: Unfiled foreign asset forms carry a $10,000 annual fee.",
+      "title": "The $10,000 Expat Filing Trap",
+      "bytes": 338635,
+      "sha256": "sha256:539c3e0c7f35208f5cec0ba4d88f4dfde28a98107af7bf73ea802e213ed703f2"
     }
   ],
   "style": "cinematic_still",

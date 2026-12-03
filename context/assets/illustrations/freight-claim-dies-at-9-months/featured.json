@@ -1,6 +1,6 @@
 {
   "slug": "freight-claim-dies-at-9-months",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "How Freight Claims Die",
       "bytes": 593795,
       "sha256": "sha256:951be257481d6d7e5bb8dd56ac12480d67c30a86c67c4e15b47c818fd9c081cd"
+    },
+    {
+      "revision": 3,
+      "alt_text": "How Freight Claims Die. A sharply focused formal freight claim document resting on a blurred, crumpled yellow delivery",
+      "caption": "How Freight Claims Die: Why a dock note will not save your freight claim.",
+      "title": "How Freight Claims Die",
+      "bytes": 395133,
+      "sha256": "sha256:b02812863e999aa3098f38a94b75ebd075f909e68dfc0382165238ccec3824f9"
     }
   ],
   "style": "editorial_macro",

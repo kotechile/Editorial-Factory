@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:26:21+00:00",
+  "generated_at": "2026-12-03T14:27:31+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,25 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "hungary-kills-golden-visa-portugal-bought-the-queue",
+      "title": "Hungary Kills Its Golden Visa. Portugal Bought the Queue.",
+      "url": "https://giniloh.com/hungary-kills-golden-visa-portugal-bought-the-queue/",
+      "path": "/hungary-kills-golden-visa-portugal-bought-the-queue/",
+      "sites_live": {
+        "giniloh.com": "/hungary-kills-golden-visa-portugal-bought-the-queue/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Hungary's bill T/1123 would end the guest investor permit on 1 January 2027 \u2014 with one protection: a fee paid by 31 December. Portugal just spent \u20ac31.35M printing\u2026",
+      "modified": "2026-12-03T12:50:56",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1835,6 +1854,29 @@
     },
     {
       "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "ac-replacement-sits-between-two-maps",
+      "title": "Your Air Conditioner Breaks: $2,260, Two Maps",
+      "url": "https://wellroost.com/ac-replacement-sits-between-two-maps/",
+      "path": "/ac-replacement-sits-between-two-maps/",
+      "sites_live": {
+        "wellroost.com": "/ac-replacement-sits-between-two-maps/"
+      },
+      "categories": [
+        "Tools & Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "tools-equipment"
+      ],
+      "excerpt": "When your air conditioner breaks, two different maps now price the decision you make next. On Monday, Nov. 30, Washington's code council voted to push owners\u2026",
+      "modified": "2026-12-03T12:19:25",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
       "kind": "tool",
       "id": null,
       "slug": "capital-sinking-fund",
@@ -2468,29 +2510,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "local-api-isnt-in-the-contract",
-      "title": "\u20ac1.2 Billion for Shelly: Your Local API Unwritten",
-      "url": "https://wellroost.com/local-api-isnt-in-the-contract/",
-      "path": "/local-api-isnt-in-the-contract/",
-      "sites_live": {
-        "wellroost.com": "/local-api-isnt-in-the-contract/"
-      },
-      "categories": [
-        "Smart Home & Security"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "smart-home-security"
-      ],
-      "excerpt": "Shelly Group agreed to a \u20ac1.2 billion buyout on 24 September.",
-      "modified": "2026-10-31T04:49:12",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "monitor-77-percent-guess-where-it-fails",
       "title": "Your Monitor's 77% Guess: Where It Fails",
       "url": "https://wellroost.com/monitor-77-percent-guess-where-it-fails/",
@@ -2737,29 +2756,6 @@
       ],
       "excerpt": "The outdoor power maker STIHL (of Virginia Beach) put a number on winter on 2026-10-21. Its first snow thrower, the company said, is rated for use in outdoor\u2026",
       "modified": "2026-10-31T11:23:26",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "windows-13-percent-best-case",
-      "title": "Windows: 13% Is the Best Case, Not Average",
-      "url": "https://wellroost.com/windows-13-percent-best-case/",
-      "path": "/windows-13-percent-best-case/",
-      "sites_live": {
-        "wellroost.com": "/windows-13-percent-best-case/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Windows: the 13 percent saving on a replacement label is the best case, not an average.",
-      "modified": "2026-10-31T04:49:12",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4377,6 +4373,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "your-valve-credit-pays-52",
+      "title": "Your Valve Credit Pays $52",
+      "url": "https://wellroost.com/your-valve-credit-pays-52/",
+      "path": "/your-valve-credit-pays-52/",
+      "sites_live": {
+        "wellroost.com": "/your-valve-credit-pays-52/"
+      },
+      "categories": [
+        "Home Cost Decisions"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-cost-decisions"
+      ],
+      "excerpt": "A shutoff valve earns a 3\u201310% premium credit \u2014 $52 to $174 a year. The valve costs $1,500\u2013$3,500 installed. Run the payback math before you buy, and see when it\u2026",
+      "modified": "2026-12-02T20:36:58",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "your-washer-100000-calls",
       "title": "Your Washer Now Costs 100,000 Calls",
       "url": "https://wellroost.com/your-washer-100000-calls/",
@@ -5090,6 +5109,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "agents-write-path-17-9-safe",
+      "title": "Your Agent's Direct Write: 17.9% Safe",
+      "url": "https://aichieve.net/agents-write-path-17-9-safe/",
+      "path": "/agents-write-path-17-9-safe/",
+      "sites_live": {
+        "aichieve.net": "/agents-write-path-17-9-safe/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Agents with direct control of live data systems safely complete 17.9% of incidents against 93.4% for a human. Why the write path needs a code-side gate.",
+      "modified": "2026-12-02T18:14:20",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "ai-coding-seats-measure-or-renew",
       "title": "AI Coding Seats: The 75-Point Gap",
       "url": "https://aichieve.net/ai-coding-seats-measure-or-renew/",
@@ -5586,6 +5628,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "demand-sensing-roi-diesel-bill",
+      "title": "Demand Sensing Payback Stops at Your Diesel Bill",
+      "url": "https://aichieve.net/demand-sensing-roi-diesel-bill/",
+      "path": "/demand-sensing-roi-diesel-bill/",
+      "sites_live": {
+        "aichieve.net": "/demand-sensing-roi-diesel-bill/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Dollar Tree puts a $40M yearly price on one dollar of diesel while its planning stack stays AI-enabled \u2014 demand sensing payback is capped by who may re-decide the\u2026",
+      "modified": "2026-12-03T13:10:10",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "demurrage-invoice-30-day-clocks",
       "title": "A Late Container's Bill Carries Two 30-Day Clocks",
       "url": "https://aichieve.net/demurrage-invoice-30-day-clocks/",
@@ -5809,6 +5874,29 @@
       ],
       "excerpt": "Hugging Face's guide says you can fine-tune a 33-billion-parameter model on one 24-gigabyte graphics card.",
       "modified": "2026-10-31T04:48:47",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "finops-meters-ai-33-percent-proved-it-paid",
+      "title": "AI FinOps: 98% Meter AI. What About the Value",
+      "url": "https://aichieve.net/finops-meters-ai-33-percent-proved-it-paid/",
+      "path": "/finops-meters-ai-33-percent-proved-it-paid/",
+      "sites_live": {
+        "aichieve.net": "/finops-meters-ai-33-percent-proved-it-paid/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "The State of FinOps 2026 put AI spend on 98% of FinOps teams. A Rackspace study put the AI business-case hit rate at 33%. The metering layer outran the value layer.",
+      "modified": "2026-12-03T11:24:32",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6315,6 +6403,29 @@
       ],
       "excerpt": "A last-mile carbon claim is activity times a published factor, and two federal agencies publish two different grid factors for the same kilowatt-hour.",
       "modified": "2026-11-19T23:43:41",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "licence-you-skip-bills-in-hours",
+      "title": "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours",
+      "url": "https://aichieve.net/licence-you-skip-bills-in-hours/",
+      "path": "/licence-you-skip-bills-in-hours/",
+      "sites_live": {
+        "aichieve.net": "/licence-you-skip-bills-in-hours/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "A fintech skipped a $20,000-a-year licence and spent the next two years paying for that call in senior hours. The team built its own container deployment\u2026",
+      "modified": "2026-12-02T19:25:19",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -7870,6 +7981,29 @@
       ],
       "excerpt": "New York's minimum wage reaches $17.00 an hour on January 1, 2027, in the city, on Long Island and in Westchester County.",
       "modified": "2026-10-31T04:48:36",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "warehouse-amr-tco-payback",
+      "title": "Your Robot Payback Slide Is Missing Half the Cost",
+      "url": "https://aichieve.net/warehouse-amr-tco-payback/",
+      "path": "/warehouse-amr-tco-payback/",
+      "sites_live": {
+        "aichieve.net": "/warehouse-amr-tco-payback/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "The slide says payback in 18 months: fleet cost divided by labor saved. Then someone in the room asks the second question \u2014 what does it cost to run?",
+      "modified": "2026-12-02T19:45:32",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11466,6 +11600,76 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 1924,
+      "slug": "demand-sensing-roi-diesel-bill",
+      "title": "Demand Sensing Payback Stops at Your Diesel Bill",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-03T13:54:09",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1919,
+      "slug": "finops-meters-ai-33-percent-proved-it-paid",
+      "title": "AI FinOps: 98% Meter AI. What About the Value",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-03T11:24:32",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1917,
+      "slug": "warehouse-amr-tco-payback",
+      "title": "Your Robot Payback Slide Is Missing Half the Cost",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-02T19:45:32",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1915,
+      "slug": "licence-you-skip-bills-in-hours",
+      "title": "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Hours",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-02T19:25:19",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1913,
+      "slug": "agents-write-path-17-9-safe",
+      "title": "Your Agent&#8217;s Direct Write: 17.9% Safe",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-02T18:14:20",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 1910,
       "slug": "robot-payback-clock-moved-into-the-store",
       "title": "The $22.3 Billion Payback Clock Just Moved Into the Store",
@@ -12598,30 +12802,16 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1536,
-      "slug": "carbon-data-stops-at-6-minutes",
-      "title": "Carbon Data Stops at 6 Minutes",
+      "id": 1922,
+      "slug": "hungary-kills-golden-visa-portugal-bought-the-queue",
+      "title": "Hungary Kills Its Golden Visa. Portugal Bought the Queue.",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-06T19:23:40",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1508,
-      "slug": "your-planning-cycle-costs-7-managers",
-      "title": "Your Planning Cycle Costs 7 Managers",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T07:59:46",
+      "modified": "2026-12-03T12:50:56",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12804,62 +12994,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-07T06:34:08",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1540,
-      "slug": "your-battery-expires-at-500-cycles",
-      "title": "Your Battery Dies at 500 Cycles",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T19:46:19",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1532,
-      "slug": "your-iso-ceiling-fixed-at-vesting",
-      "title": "Your ISO Ceiling: $100,000, Dead Before Exercise",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T19:13:46",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1529,
-      "slug": "your-espp-clock-is-18-months-not-12",
-      "title": "Your ESPP Clock: 18 Months, Not 12",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T17:51:03",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1527,
-      "slug": "your-grant-grew-25-4-directors-grew-3-9",
-      "title": "Your Grant Grew 25.4%: It Stops at Director",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-06T11:24:55",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

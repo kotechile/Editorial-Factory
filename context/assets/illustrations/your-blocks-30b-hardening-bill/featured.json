@@ -1,6 +1,6 @@
 {
   "slug": "your-blocks-30b-hardening-bill",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "unfunded-home-hardening-gap",
       "bytes": 417421,
       "sha256": "sha256:6541f5589f3947b2f202181af95d674b"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The $30B Home Hardening Bill. A fire-hardened modern house exterior illuminated by a single warm worklight against a dark",
+      "caption": "The $30B Home Hardening Bill: The $30B retrofit bill lands entirely on homeowners.",
+      "title": "The $30B Home Hardening Bill",
+      "bytes": 228120,
+      "sha256": "sha256:e0fad0bf8b47542623f60a4e496240f4f85c7e51d2dad24ef8c9f40ee3078cae"
     }
   ],
   "style": "architectural_night",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-blocks-30b-hardening-bill/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 228120,
-  "sha256": "sha256:e0fad0bf8b47542623f60a4e496240f4f85c7e51d2dad24ef8c9f40ee3078cae",
+  "bytes": 406510,
+  "sha256": "sha256:e847f4b2382a2d57bb36763dfca43d7cd2d19333d9a4f437ba5b96d9e783487f",
   "source_hash": "sha256:bb6b475c12cc921cf4385860c444c82f",
   "source_chars": 5986,
   "task_id": "dcbef17f939b5747f634c26a1ded8729",
@@ -62,27 +70,40 @@
     "hook": "The $30B retrofit bill lands entirely on homeowners",
     "anchor": "top-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 6.37,
+    "scrim": 120,
+    "contrast": 5.82,
     "target": 4.5,
-    "clutter": 0.077,
+    "clutter": 0.084,
     "region_rgb": [
-      10,
-      72,
-      127
+      12,
+      79,
+      134
     ],
     "binding_rgb": [
-      12,
-      89,
-      143
+      13,
+      95,
+      153
     ],
     "title_lines": [
       "THE $30B HOME",
       "HARDENING BILL"
     ],
-    "subject": 0.0,
+    "subject": 0.009,
     "ink_subject": 0.0,
     "spike": 0.0,
     "generated_at": "2026-10-16T10:40:18+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 406510,
+    "quality": 84,
+    "sha256": "sha256:e847f4b2382a2d57bb36763dfca43d7cd2d19333d9a4f437ba5b96d9e783487f",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

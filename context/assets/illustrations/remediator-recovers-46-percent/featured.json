@@ -1,6 +1,6 @@
 {
   "slug": "remediator-recovers-46-percent",
-  "revision": 8,
+  "revision": 9,
   "history": [
     {
       "revision": 1,
@@ -52,6 +52,14 @@
     },
     {
       "revision": 7,
+      "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
+      "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
+      "title": "The Automated Repair Ceiling",
+      "bytes": 396821,
+      "sha256": "sha256:69255e5ac109da5a6985246244bff9c0758c2b0a920e495eb0613cbf7e748be6"
+    },
+    {
+      "revision": 8,
       "alt_text": "The Automated Repair Ceiling. Isometric cutaway of a routing bay showing a patched module breaking a parallel connection at a",
       "caption": "The Automated Repair Ceiling: Autonomous repair agents quietly break working code.",
       "title": "The Automated Repair Ceiling",

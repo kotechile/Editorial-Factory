@@ -36,7 +36,7 @@ Demand sensing makes the forecast sharper, and a 2026 vendor study claims a 32% 
 <!-- tension -->
 ## The big picture
 
-Dollar Tree's cost is not a forecasting problem. It buys trucking rates by lane. When a carrier runs short of drivers, the chain buys surge capacity at a premium [1]. The CFO's answer list is structural: renegotiate with suppliers, rework pack sizes, buy from more countries, drop items that miss margin, reprice [1]. Imports — a third of transport spend — are the hard part, with shifting contract rates and surcharges [1]. Not one item on that list is a better forecast.
+Dollar Tree's cost is not a forecasting problem. My read of the call: it buys trucking rates by lane. When a carrier runs short of drivers, the chain buys surge capacity at a premium [1]. The CFO's answer list is structural: renegotiate with suppliers, rework pack sizes, buy from more countries, drop items that miss margin, reprice [1]. Imports — a third of transport spend — are the hard part, with shifting contract rates and surcharges [1]. Not one item on that list is a better forecast.
 
 The AI-enabled to AI-native split explains the stall. Supply Chain Now frames it plainly: adding new technology to old processes is not enough; the work, the calls and the roles have to be rethought [2]. Bayer's Marc Weissenfeld says his team is moving to autonomous planning and AI-driven calls inside a more flexible operating model, so teams can act faster [2]. He warns that pilots without measurable business outcomes are not progress [2]. Glendinning's $40M line is what that standard looks like in dollars.
 
@@ -58,7 +58,7 @@ The teams making this move share a habit, and in my reading the order is the who
 <!-- nuanced-takeaway -->
 ## The catch
 
-Limits first. The $40M figure is one CFO's price tag for one retail system — not an industry constant — and Dollar Tree's own forecast hit rate was never stated; the two facts sit side by side, they do not cause each other. Bayer's framing comes from a podcast talk, not a published study [2]. And the 32% benchmark is vendor-compiled: one engine, 15 rollouts, row tables by email [3]. So hold the claim narrow: sharper forecasts are real but bounded, and Dollar Tree just priced the bound at $40M per dollar.
+Limits first, and what I'd watch next: the $40M figure is one CFO's price tag for one retail system — not an industry constant — and Dollar Tree's own forecast hit rate was never stated; the two facts sit side by side, they do not cause each other. Bayer's framing comes from a podcast talk, not a published study [2]. And the 32% benchmark is vendor-compiled: one engine, 15 rollouts, row tables by email [3]. So hold the claim narrow: sharper forecasts are real but bounded, and Dollar Tree just priced the bound at $40M per dollar.
 
 ## Sources
 

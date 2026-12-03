@@ -1,6 +1,6 @@
 ---
 vertical: demand_sensing_advanced_sop
-meta_title: "$1.72 a Gallon: Where Demand Sensing ROI Dies"
+meta_title: "$1.72 a Gallon: Where Demand Sensing Payback Dies"
 meta_description: "Dollar Tree puts a $40M yearly price on one dollar of diesel while its planning stack stays AI-enabled — demand sensing payback is capped by who may re-decide the network, not by forecast hit rates."
 primary_keyword: "demand sensing payback"
 secondary_keywords: [AI-native supply chain, freight cost planning]
@@ -15,12 +15,12 @@ sources:
   - https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/
   - https://supplychainnow.com/shift-ai-enables-ai-native-supply-chains-1668
   - https://demandforecast.ai/resources/forecast-accuracy-report
-image_path: ""
-image_style: ""
-image_model: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/demand-sensing-roi-diesel-bill/featured.jpg"
+image_style: "clay_render"
+image_model: "nanobanana"
+image_alt: "Where Demand Sensing Payback Dies. An unbranded semi truck stopped at a lowered safety-yellow lane gate, a sensing module bolted to its"
+image_caption: "Where Demand Sensing Payback Dies: Payback stops where the network cannot re-decide — a diesel dollar costs $40M a year."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
