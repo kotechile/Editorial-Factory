@@ -1,0 +1,121 @@
+{
+  "slug": "canva-put-a-price-on-the-vesting-cliff",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A blank severance letter on an oak desk with a clause strip cut cleanly out, the removed strip laid beside it.",
+      "caption": "Canva paid to delete the cliff, and the cut clause left on the desk is the receipt that proves the term was priced all along.",
+      "title": "Severance letter with the vesting-cliff clause cut out",
+      "bytes": 353399,
+      "sha256": "sha256:829353267acf3e80ade70639f5dde9b8"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Canva Priced The Cliff Waiver. A blank severance letter on an oak desk with a clause strip cut cleanly out, the removed strip laid beside",
+      "caption": "Canva Priced The Cliff Waiver: Canva paid to waive the one-year cliff \u2014 the term in your grant has a price.",
+      "title": "Canva Priced The Cliff Waiver",
+      "bytes": 384471,
+      "sha256": "sha256:d9c52e37bcd5df444525f98a29573e4fc5924efedb89ce56d42a3a70a825a7af"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Overhead 90-degree flat-lay photograph on a warm oak desk in a home office. A blank severance letter on heavy unmarked cream stock lies off-centre on the left third, one neat horizontal strip cut cleanly out of its body; the removed paper strip is laid apart on the timber to the right, casting a thin shadow. The corner of a second blank sheet and a brass paperclip anchor the lower edge. Soft, even window daylight comes from the left, gently raking so the cut edges catch a bright rim. Palette of bone white, graphite and warm oak. 50mm lens, crisp focal plane across the paper, fine film grain, generous blank negative space on the right.",
+  "negative_prompt": "garbled text, random lettering, printed words, numbers, logos, watermarks",
+  "rationale": "The story turns on a written concession \u2014 a sentence in a letter that functions as a receipt \u2014 so the contractual artefact itself is the hero, staged top-down on a desk in the site's world. The cut strip states the economics without a single word: the clause removed from the page, the proof left behind. Keeping every sheet completely blank answers the desk's lettering ban while the paper, timber and shadow carry the material weight.",
+  "cue": "Canva paid to delete it",
+  "subject": "a severance letter with a clause strip cut out, the removed strip laid beside it",
+  "core_thesis": "Canva's written waiver of the one-year vesting cliff is a receipt proving the forfeiture term carries a real price \u2014 proof the departing employee must keep as the second copy of the cap-table record goes dark.",
+  "core_conflict": "Severance letters presenting the one-year cliff forfeiture as a free, zero-cost term versus Canva's written concession that the clause is a priced, negotiable line item \u2014 just as Pulley's cap-table records shut down and consolidate into a single vendor.",
+  "composition": "Top-down 90-degree flat-lay, letter off-centre on the left third with the cut strip trailing toward the lower right, generous blank oak negative space on the right",
+  "alt_text": "Canva Priced The Cliff Waiver. A blank severance letter on an oak desk with a clause strip cut cleanly out, the removed strip laid beside",
+  "caption": "Canva Priced The Cliff Waiver: Canva paid to waive the one-year cliff \u2014 the term in your grant has a price.",
+  "title": "Canva Priced The Cliff Waiver",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/canva-put-a-price-on-the-vesting-cliff/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 384471,
+  "sha256": "sha256:d9c52e37bcd5df444525f98a29573e4fc5924efedb89ce56d42a3a70a825a7af",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 384471,
+    "quality": 80,
+    "sha256": "sha256:d9c52e37bcd5df444525f98a29573e4fc5924efedb89ce56d42a3a70a825a7af",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:7d5ec2dc4659ffb8029366329fbdd4a0cb0d9ff38f9793dda75d7a5e746df1d8",
+  "render_phash": "fbffcbffcfffcfffcfffcfffcfbfcfffcfffcfffcfffcfffcdffdbff99ff91ff",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A top-down flat-lay on a wood surface: a blank cream-colored letter sheet on the left with a horizontal strip cut out of its middle, the removed strip laid across the gap and extending slightly past the sheet's right edge, a second blank sheet partially visible at the bottom attached with a brass paperclip, and empty wood grain filling the right side of the frame.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.72,
+    "reason": "The image literally shows the article's own mechanism \u2014 a severance letter with a clause strip cut out and laid beside it \u2014 matching the ordered treatment and composition, though the blank paper carries none of the legible clause text that would make the metaphor unmistakable."
+  },
+  "source_hash": "sha256:9b69114cc3193c940d36ae885904f5c7",
+  "source_chars": 4607,
+  "task_id": "afc76f499c6fa6b3517b76cbdf99dc3c",
+  "credits": 5.0,
+  "cost_ms": 81,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/afc76f499c6fa6b3517b76cbdf99dc3c_1796382662619.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Overhead 90-degree flat-lay photograph on a warm oak desk in a home office. A blank severance letter on heavy unmarked cream stock lies off-centre on the left third, one neat horizontal strip cut cleanly out of its body; the removed paper strip is laid apart on the timber to the right, casting a thin shadow. The corner of a second blank sheet and a brass paperclip anchor the lower edge. Soft, even window daylight comes from the left, gently raking so the cut edges catch a bright rim. Palette of bone white, graphite and warm oak. 50mm lens, crisp focal plane across the paper, fine film grain, generous blank negative space on the right.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T11:11:06+00:00",
+  "overlay": {
+    "kicker": "STARTUP EQUITY // VESTING CLIFFS",
+    "title": "CANVA PRICED THE CLIFF WAIVER",
+    "hook": "Canva paid to waive the one-year cliff \u2014 the term in your grant has a price",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.65,
+    "target": 4.5,
+    "clutter": 0.146,
+    "region_rgb": [
+      101,
+      79,
+      59
+    ],
+    "binding_rgb": [
+      126,
+      102,
+      76
+    ],
+    "title_lines": [
+      "CANVA PRICED",
+      "THE CLIFF",
+      "WAIVER"
+    ],
+    "subject": 0.097,
+    "ink_subject": 0.005,
+    "spike": 0.035,
+    "generated_at": "2026-12-04T11:11:06+00:00"
+  }
+}

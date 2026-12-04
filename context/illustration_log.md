@@ -616,3 +616,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-04 | `licence-you-skip-bills-in-hours` | enterprise_build_vs_buy | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/licence-you-skip-bills-in-hours/featured.jpg` |
 | 2026-12-04 | `warehouse-amr-tco-payback` | warehouse_automation_robotics_capex | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/warehouse-amr-tco-payback/featured.jpg` |
 | 2026-12-04 | `solar-got-35-percent-pricier-bill-didnt-wait` | resilient_home_assets | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/solar-got-35-percent-pricier-bill-didnt-wait/featured.jpg` |
+| 2026-12-04 | `canva-put-a-price-on-the-vesting-cliff` | career_velocity_equity_engineering | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/canva-put-a-price-on-the-vesting-cliff/featured.jpg` |

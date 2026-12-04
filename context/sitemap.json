@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:58:53Z",
+  "updated_at": "2026-12-04T11:12:19Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8728,6 +8728,28 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-03",
+      "public": false
+    },
+    {
+      "slug": "2026-12-04_canva-put-a-price-on-the-vesting-cliff",
+      "title": "Canva Just Put a Price on the Vesting Cliff Waiver Your Severance Letter Pretends Is Zero",
+      "vertical": "career_velocity_equity_engineering",
+      "primary_keyword": "vesting cliff waiver",
+      "secondary_keywords": [
+        "Canva layoffs severance",
+        "Pulley shutdown Carta",
+        "unvested equity forfeit"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: the second copy is about to go dark",
+        "What I'd watch: how the November exits priced the same clause",
+        "By the numbers",
+        "The catch: the clause is arithmetic, and the receipt is yours to keep",
+        "Related reading"
+      ],
+      "target_persona": "equity_career_strategist",
+      "date": "2026-12-04",
       "public": false
     },
     {
