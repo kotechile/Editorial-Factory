@@ -1,0 +1,121 @@
+{
+  "slug": "5-foot-ember-zone-defensible-space-discount",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A stucco house at dusk with a raked decomposed-granite band hugging its walls, gravel bag and steel rake resting by the garage.",
+      "caption": "The five feet of ground you plant, mulch and park on is the part of the house an ember actually reads.",
+      "title": "Ember-Resistant Zone at Dusk",
+      "bytes": 380497,
+      "sha256": "sha256:e68fdb5eccbbd42c1fb609facaa8ff19"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Ignored Five Feet Around Your House. A stucco house at dusk with a raked decomposed-granite band hugging its walls, gravel bag and",
+      "caption": "The Ignored Five Feet Around Your House: The strip you plant, mulch and park on decides whether embers find fuel \u2014 and now earns.",
+      "title": "The Ignored Five Feet Around Your House",
+      "bytes": 399552,
+      "sha256": "sha256:2c5efd51f4d02459e78439af74a52278212ffebb3790bccb0277161a723aee70"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Architectural photograph at blue hour: a modest stucco house, its driveway and every exterior wall base wrapped in a freshly raked band of pale decomposed granite \u2014 the ember-resistant five-foot zone. A torn gravel bag and a galvanised steel rake rest against the garage wall, weekend work half done. Warm amber light spills from the windows onto the granite; a faint rust-orange glow smoulders low on the ridgeline behind dark pines. Deep charcoal-blue dusk, sand and slate palette, asphalt shingle roofline, low-angle 24mm wide lens, house off-centre on the right third with generous negative space above, sharp depth of field, fine film grain, no people, no text.",
+  "negative_prompt": "garbled text, random lettering, random numbers, watermarks, logos",
+  "rationale": "The protagonist is a house-scale defense line, best read in a wide establishing frame: at dusk the pale gravel band reads instantly against the dark stucco walls, warm lit windows imply the home being defended, and a faint ember glow on the far ridge carries the wildfire threat without showing flames. Architectural night photography gives the long-exposure calm of a prepared home \u2014 the stillness where embers would land.",
+  "cue": "The first five feet around your house",
+  "subject": "a stucco house at blue hour with a freshly raked decomposed-granite band hugging its exterior walls",
+  "core_thesis": "The five feet of ground hugging a house's walls \u2014 not the siding or the roof \u2014 decide whether wind-blown embers find fuel, and clearing that strip now earns a state insurance discount.",
+  "core_conflict": "Wind-blown embers seek combustible fuel at the wall base versus the homeowner's weekend of raking and gravel that builds the deciding noncombustible barrier \u2014 a defense regulators have only just begun to price.",
+  "composition": "low-angle wide establishing shot, house off-centre on the right third, gravel band running along the lower frame, generous blue negative space above the roofline",
+  "alt_text": "The Ignored Five Feet Around Your House. A stucco house at dusk with a raked decomposed-granite band hugging its walls, gravel bag and",
+  "caption": "The Ignored Five Feet Around Your House: The strip you plant, mulch and park on decides whether embers find fuel \u2014 and now earns.",
+  "title": "The Ignored Five Feet Around Your House",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/5-foot-ember-zone-defensible-space-discount/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 399552,
+  "sha256": "sha256:2c5efd51f4d02459e78439af74a52278212ffebb3790bccb0277161a723aee70",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 399552,
+    "quality": 68,
+    "sha256": "sha256:2c5efd51f4d02459e78439af74a52278212ffebb3790bccb0277161a723aee70",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:d7a0ae93aa1975a315f962a257316eb648dc2cb9124438dd534db05cbb069a24",
+  "render_phash": "00fb00fe00fc017008e016c11449945964d886ac01ec006900bb004f003f01fb",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A lit stucco house at blue hour with a wide raked gravel band hugging its exterior walls, a rake and a bag propped against the siding, and a glowing wildfire line visible on a distant forested ridge under a dark blue sky.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally shows the article's protagonist object \u2014 a noncombustible gravel strip in the 0\u20135 foot zone against a house \u2014 with an approaching wildfire in the background, matching the ember-resistant-zone story."
+  },
+  "source_hash": "sha256:e03018fc5df6af806f632c4ed1278c8c",
+  "source_chars": 4078,
+  "task_id": "46db5885c2841d73c53777421922643e",
+  "credits": 5.0,
+  "cost_ms": 53,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/46db5885c2841d73c53777421922643e_1796408137952.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Architectural photograph at blue hour: a modest stucco house, its driveway and every exterior wall base wrapped in a freshly raked band of pale decomposed granite \u2014 the ember-resistant five-foot zone. A torn gravel bag and a galvanised steel rake rest against the garage wall, weekend work half done. Warm amber light spills from the windows onto the granite; a faint rust-orange glow smoulders low on the ridgeline behind dark pines. Deep charcoal-blue dusk, sand and slate palette, asphalt shingle roofline, low-angle 24mm wide lens, house off-centre on the right third with generous negative space above, sharp depth of field, fine film grain, no people, no text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T18:15:44+00:00",
+  "overlay": {
+    "kicker": "WILDFIRE INSURANCE // HOME IGNITION ZONE",
+    "title": "THE IGNORED FIVE FEET AROUND YOUR HOUSE",
+    "hook": "The strip you plant, mulch and park on decides whether embers find fuel \u2014 and now earns",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.55,
+    "target": 4.5,
+    "clutter": 0.171,
+    "region_rgb": [
+      53,
+      67,
+      81
+    ],
+    "binding_rgb": [
+      59,
+      87,
+      108
+    ],
+    "title_lines": [
+      "THE IGNORED FIVE",
+      "FEET AROUND",
+      "YOUR HOUSE"
+    ],
+    "subject": 0.204,
+    "ink_subject": 0.062,
+    "spike": 0.275,
+    "generated_at": "2026-12-04T18:15:44+00:00"
+  }
+}

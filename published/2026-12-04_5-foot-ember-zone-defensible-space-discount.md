@@ -14,6 +14,12 @@ meta_title: "Your Ember Resistant Zone: What the Ignored 5 Feet Cost"
 meta_title_source: "derived_from_title"
 meta_description: "The most flammable part of a wildfire-prone home is not the siding or the roof. It is the strip of ground you chose to plant, mulch and park on."
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/5-foot-ember-zone-defensible-space-discount/featured.jpg"
+image_style: "architectural_night"
+image_model: "flux"
+image_alt: "The Ignored Five Feet Around Your House. A stucco house at dusk with a raked decomposed-granite band hugging its walls, gravel bag and"
+image_caption: "The Ignored Five Feet Around Your House: The strip you plant, mulch and park on decides whether embers find fuel — and now earns."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
