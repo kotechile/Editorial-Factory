@@ -1,0 +1,9 @@
+# Run log: staggered-lockup-opens-into-correction — 2026-12-04 (concentrated_equity_portfolio_capital, news)
+
+**Gate:** generation_gate news ON (supabase control, vertical file).
+**Radar:** 9 queries (HN Algolia ×5, web ×4), window 2026-11-04→12-04. 6 signal rows ≥60.
+**Seed:** synthesize_topics --seed → rows=6 candidates=0 (when/threshold collision: release calendar ⨂ drawdown calendar share no archetype tokens — Judge asserted the pair per virality_judge §2.5).
+**Judge:** E=9 A=8 S=9 → 8.7. Synthesis: Anthropic's staggered lockup (315M shares day-1, 1,627M by 2027-02-02, ~3.7B by day 180, ~15.5B locked, founders 365d) ⨂ Nov 20 selloff (Nasdaq −5.3% to 22,617, −10.02% week, worst since Mar 2020; Nvidia −14% to $125.53, −23% wk, Huang exit 11-12, SEC probe). Thesis: a staggered lockup time-slices concentration risk, it does not remove it — and its first windows opened into the worst AI drawdown since 2020.
+**Fact check:** anchor pages fetched; A1/A2/A3, B1/B2 VERIFIED with verbatim quotes. B3 (ANT day-1 open $111.50/close $97.17) REMOVED — anchor page states it quotes no trading price. A4 (10% day-1 employee release) FLAGGED — not on the fetched 424B4 page; not carried into the draft.
+**Draft/rewrite:** draft held 3× (Flesch 41.3→49.3; acronyms ANT/IPO/S&P/SEC un-glossable → written as plain nouns; first-person catch missing; [tldr] marker before heading; 2-citation sentence; At a glance >50 words). Review then ACCEPTED; push gate re-ran all 8 gates → ok (headline 100/100 included).
+**Persisted:** post 1943 (status publish) on cms.giniloh.com, featured media 1942, vertical term 39, kind tag 43 (news), Supabase row 7161421b, 1 internal link ([SpaceX staggered lockup](https://giniloh.com/staggered-lockup-six-selling-decisions/), verified 200 pre-push), sitemap refreshed, deploy pushed. Verified on giniloh.com front: title, excerpt, body 5,470 chars, term, tag, media.

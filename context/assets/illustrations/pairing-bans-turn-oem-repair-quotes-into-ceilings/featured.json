@@ -1,0 +1,115 @@
+{
+  "slug": "pairing-bans-turn-oem-repair-quotes-into-ceilings",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A replacement phone screen module lying face-up on a brushed-steel workbench beneath a suspended clear-glass ceiling pane.",
+      "caption": "With parts pairing now illegal in eight states, the maker's screen quote marks the top of the range, not the price you pay.",
+      "title": "Phone screen under a glass ceiling pane",
+      "bytes": 270684,
+      "sha256": "sha256:63b5ee3ddf80d7b3f40f29d114664224"
+    }
+  ],
+  "style": "component_assembly",
+  "style_label": "Modular component assembly",
+  "style_when": "the story is a single number, rule, gate or shift and restraint is the point \u2014 with no scene to photograph, the frame must still be a real assembly: a modular bay, an unlatched inspection gate, a rack of blades, an interlocking connector",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Minimalist modular assembly on a brushed-steel workbench surface in a home garage: an unbranded replacement phone screen module \u2014 slim dark-glass face, rounded corners, a flex-cable connector along its bottom edge \u2014 lying face-up on the right third, with a thick clear-glass cover pane suspended low over it on two small graphite riser blocks, the pane's hard-edged shadow line stopping just above the screen like a lowered ceiling with open space beneath. A single hard key light rakes in from the upper left, crisp and directional, throwing a long cast shadow across the brushed steel. Palette of graphite, bone white and warm ochre; hard clean edges, matte muted finishes, generous empty margin on the left.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos, engraved characters",
+  "rationale": "The story turns on a single number that became a rule \u2014 a quote recast as a ceiling \u2014 which is exactly the restrained single-shift brief component_assembly exists for. A recognizable screen module under a suspended glass pane states the cap physically: the part cannot rise past it, but the space beneath is where the shopping now happens.",
+  "cue": "a ceiling, not a price",
+  "subject": "an unbranded replacement phone screen module under a suspended clear-glass ceiling pane",
+  "core_thesis": "With parts pairing now illegal in eight states, Samsung's raised screen quotes ($279 for the S26 Ultra) are the legal worst case rather than the market price \u2014 a maximum shoppers can undercut, not a figure they must pay.",
+  "core_conflict": "Samsung pricing the service counter like the last unchallenged visit vs. new state statutes that give a cheaper third-party repair quote the force of law beneath the maker's number.",
+  "composition": "Extreme asymmetry: screen module low on the right third beneath a spanning glass ceiling pane, its hard shadow band raking left across the brushed steel, generous empty margin on the left",
+  "alt_text": "Samsung'S $279 Screen Quote Is Now A Ceiling. A replacement phone screen module lying face-up on a brushed-steel workbench beneath a",
+  "caption": "Samsung'S $279 Screen Quote Is Now A Ceiling: Samsung raised screen quotes $20-$35 just as three states made them ceilings.",
+  "title": "Samsung'S $279 Screen Quote Is Now A Ceiling",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/pairing-bans-turn-oem-repair-quotes-into-ceilings/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 323681,
+  "sha256": "sha256:bbe724fe9759ee886ea1c23e249d6e055b43e39ef9093c0b2439201ee45f6083",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 323681,
+    "quality": 88,
+    "sha256": "sha256:bbe724fe9759ee886ea1c23e249d6e055b43e39ef9093c0b2439201ee45f6083",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:d1d279dba3426fd630d751b4de354200c77613644bbc3708b5a131e3b6b47621",
+  "render_phash": "1169116c116e099c1200100401a40360034802c102e002600270001200000000",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A black replacement phone screen module with a flex-cable connector lying on a brushed steel workbench, partially covered by a suspended clear glass pane propped on two small grey blocks, with hand tools hanging on a wall in the blurred background and empty steel surface filling the left of the frame.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows an unbranded replacement phone screen module beneath a spanning glass ceiling pane on the right third with an empty left margin, matching the ordered frame and the article's price-ceiling-over-screen-repair metaphor."
+  },
+  "source_hash": "sha256:4dad31268f53be664543e1379e43e745",
+  "source_chars": 4223,
+  "task_id": "c58fc9c572b2b5baf6da16d5924511d6",
+  "credits": 18.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_6b4f97f1db811705f226cd6121b9435c.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Minimalist modular assembly on a brushed-steel workbench surface in a home garage: an unbranded replacement phone screen module \u2014 slim dark-glass face, rounded corners, a flex-cable connector along its bottom edge \u2014 lying face-up on the right third, with a thick clear-glass cover pane suspended low over it on two small graphite riser blocks, the pane's hard-edged shadow line stopping just above the screen like a lowered ceiling with open space beneath. A single hard key light rakes in from the upper left, crisp and directional, throwing a long cast shadow across the brushed steel. Palette of graphite, bone white and warm ochre; hard clean edges, matte muted finishes, generous empty margin on the left.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-04T12:40:27+00:00",
+  "overlay": {
+    "kicker": "PHONE REPAIR COSTS // PARTS-PAIRING BAN",
+    "title": "SAMSUNG'S $279 SCREEN QUOTE IS NOW A CEILING",
+    "hook": "Samsung raised screen quotes $20-$35 just as three states made them ceilings",
+    "anchor": "bottom-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.52,
+    "target": 4.5,
+    "clutter": 0.193,
+    "region_rgb": [
+      144,
+      149,
+      155
+    ],
+    "binding_rgb": [
+      113,
+      121,
+      124
+    ],
+    "title_lines": [
+      "SAMSUNG'S $279",
+      "SCREEN QUOTE IS",
+      "NOW A CEILING"
+    ],
+    "subject": 0.072,
+    "ink_subject": 0.013,
+    "spike": 0.086,
+    "generated_at": "2026-12-04T12:40:27+00:00"
+  }
+}
