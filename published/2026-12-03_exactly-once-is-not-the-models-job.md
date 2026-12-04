@@ -13,6 +13,12 @@ meta_title: "Exactly-Once Is Not the Model's Job: 56% → 4%"
 meta_title_source: "derived_from_title"
 meta_description: "An agent sends a write and the call times out. Nobody can tell whether the request landed, so the model guesses — and the guess costs money."
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/exactly-once-is-not-the-models-job/featured.jpg"
+image_style: "paper_collage"
+image_model: "nanobanana"
+image_alt: "Idempotency Keys Cut Duplicates 28% To 4%. An interlocking connector pair, one blank key tab seated in a single-slot socket, its duplicate"
+image_caption: "Idempotency Keys Cut Duplicates 28% To 4%: When a write times out, the model guesses — the retry ticket, not the prompt, decides."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

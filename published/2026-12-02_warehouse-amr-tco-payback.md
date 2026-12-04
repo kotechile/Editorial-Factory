@@ -13,6 +13,12 @@ meta_title_source: "derived_from_title"
 meta_description: "The slide says payback in 18 months: fleet cost divided by labor saved. Then someone in the room asks the second question — what does it cost to run?"
 meta_description_source: "derived_from_lead"
 keywords: ["AMR payback period", "warehouse robot total cost of ownership", "robotics as a service pricing", "AMR lease vs buy"]
+image_path: "context/assets/illustrations/warehouse-amr-tco-payback/featured.jpg"
+image_style: "clay_render"
+image_model: "nanobanana"
+image_alt: "Robot Payback Math Misses Half The Cost. A plain robot tug tows a shelf pod of bins, cutaway open to expose its drive unit and battery on a"
+image_caption: "Robot Payback Math Misses Half The Cost: Upfront capital is just 40–60% of what an AMR fleet costs over ten years."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

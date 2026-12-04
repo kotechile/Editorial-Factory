@@ -1128,7 +1128,9 @@ def review_render(image: bytes, article_md: str, brief: Brief, *, vision=None) -
         return {"ok": True, "skipped": True, "reason": f"render review unavailable ({last}) — "
                                                        f"the brief gate ran, the picture was not checked"}
     legible = re.sub(r"\s+", " ", str(verdict.get("legible_text") or "")).strip()
-    has_text = legible.lower().strip(" .;-") not in _NO_TEXT_VALUES
+    # A bare quote or two (`"`, `""`) is the checker echoing a stray glyph, not readable
+    # lettering — quotes carry no word, so they count as "no text" (2026-12-03).
+    has_text = legible.lower().strip(" .;-'\"") not in _NO_TEXT_VALUES
     on_topic = bool(verdict.get("on_topic"))
     problems: list[str] = []
     if not on_topic:

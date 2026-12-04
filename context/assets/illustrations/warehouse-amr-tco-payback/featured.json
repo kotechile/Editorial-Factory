@@ -1,0 +1,118 @@
+{
+  "slug": "warehouse-amr-tco-payback",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A plain robot tug tows a shelf pod of bins, cutaway open to expose its drive unit and battery on a concrete warehouse floor.",
+      "caption": "The sticker buys the robot; the ten-year bill lives in the drive unit, the battery and the service contract underneath it.",
+      "title": "Clay AMR tug cutaway \u2014 the cost beneath the sticker price",
+      "bytes": 332426,
+      "sha256": "sha256:d29eface74d9b4d2fd6c315f050c5f24"
+    }
+  ],
+  "style": "clay_render",
+  "style_label": "Matte 3D render",
+  "style_when": "the news is structural and abstract \u2014 a stack reordered, a layer added, a flow rerouted \u2014 and there is no literal object that carries it, so the idea is stated as a small physical assembly of recognisable parts rather than as bare shapes",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte clay 3D render set in a warehouse aisle: an unbranded autonomous mobile robot tug in partial cutaway, its near flank open to reveal the drive unit \u2014 two powered wheel modules, a motor block and a battery housing \u2014 towing a two-tier shelf pod of plain blank bins on a weathered concrete floor scored with expansion joints. Matte graphite shells with moulded seams, safety-yellow bumper accents, bone-white bins, soft contact shadows under every wheel. Extreme asymmetric composition, the robot and pod commanding the right two-thirds while the empty aisle recedes left. Every surface plain and blank. A single key light from the upper left rakes across the concrete floor, leaving one corner in soft shadow.",
+  "negative_prompt": "garbled text, random letters, digits, signage, labels, watermarks",
+  "rationale": "Clay render is the desk's constructed mode for a structural argument, and this story is structural: the cutaway literally opens the machine to show the half of the cost the payback slide omits \u2014 the drive unit, battery and serviceable parts behind the 20\u201340% install bill and the 10\u201315% yearly service contract. The AMR stays the unmistakable hero, unbranded, on the warehouse floor where it actually earns its payback.",
+  "cue": "Missing Half the Cost",
+  "subject": "a matte clay-model AMR tug robot in partial cutaway, its drive unit, motor and battery exposed, towing a shelf pod of plain bins across a warehouse aisle floor",
+  "core_thesis": "A robot payback case built on sticker price fails the CFO's second question because install adds 20\u201340% of hardware cost and service runs 10\u201315% every year, leaving the upfront money at only 40\u201360% of ten-year cost \u2014 so budget total cost of ownership, not the price tag.",
+  "core_conflict": "The visible sticker price on the payback slide versus the hidden run-cost half of the ledger \u2014 the down payment the CFO sees against the install, service and operating costs that quietly double the bill over a decade.",
+  "composition": "Extreme asymmetric three-quarter view: the cutaway AMR and its shelf pod command the right two-thirds of the frame while the empty aisle recedes into editorial negative space on the left",
+  "alt_text": "Robot Payback Math Misses Half The Cost. A plain robot tug tows a shelf pod of bins, cutaway open to expose its drive unit and battery on a",
+  "caption": "Robot Payback Math Misses Half The Cost: Upfront capital is just 40\u201360% of what an AMR fleet costs over ten years.",
+  "title": "Robot Payback Math Misses Half The Cost",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "clay_render",
+    "model": "nanobanana"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/warehouse-amr-tco-payback/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 396679,
+  "sha256": "sha256:bfdbcccc0b5a1500f3297a2eb1cd956712f832b70d740964bdee0a32982f21a8",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 396679,
+    "quality": 88,
+    "sha256": "sha256:bfdbcccc0b5a1500f3297a2eb1cd956712f832b70d740964bdee0a32982f21a8",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:caf43c69ed12575400caf19658d9c4b9bb8c740aa76a1e4fce506ec11b2f0fe8",
+  "render_phash": "1cec069f8787858382e18373819b01930073006b00b30037405a402f00060016",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A matte gray 3D-rendered AMR tug robot with a partial cutaway exposing its drive unit, motor and battery, towing a multi-tier shelf pod of plain white bins across a concrete warehouse floor, with the robot and pod occupying the right side of the frame and empty floor receding to the left.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.95,
+    "reason": "The image shows exactly the article's protagonist \u2014 a cutaway AMR tug towing a shelf pod of bins \u2014 matching the article's subject of AMR total cost of ownership, with no contradicting or off-topic elements."
+  },
+  "source_hash": "sha256:32fc9a1108697edb51175d6cf6f3e0f4",
+  "source_chars": 3915,
+  "task_id": "6f4a9c4cb48356a96191b3dfd0ed13b6",
+  "credits": 18.0,
+  "cost_ms": 20,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_85e290c7320a7fdba65ca8c0cd2c438e.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte clay 3D render set in a warehouse aisle: an unbranded autonomous mobile robot tug in partial cutaway, its near flank open to reveal the drive unit \u2014 two powered wheel modules, a motor block and a battery housing \u2014 towing a two-tier shelf pod of plain blank bins on a weathered concrete floor scored with expansion joints. Matte graphite shells with moulded seams, safety-yellow bumper accents, bone-white bins, soft contact shadows under every wheel. Extreme asymmetric composition, the robot and pod commanding the right two-thirds while the empty aisle recedes left. Every surface plain and blank. A single key light from the upper left rakes across the concrete floor, leaving one corner in soft shadow.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-04T01:18:43+00:00",
+  "overlay": {
+    "kicker": "WAREHOUSE ROBOTS // TOTAL COST OF OWNERSHIP",
+    "title": "ROBOT PAYBACK MATH MISSES HALF THE COST",
+    "hook": "Upfront capital is just 40\u201360% of what an AMR fleet costs over ten years",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.68,
+    "target": 5.5,
+    "clutter": 0.359,
+    "region_rgb": [
+      88,
+      83,
+      72
+    ],
+    "binding_rgb": [
+      150,
+      143,
+      124
+    ],
+    "title_lines": [
+      "ROBOT PAYBACK",
+      "MATH MISSES",
+      "HALF THE COST"
+    ],
+    "subject": 0.102,
+    "ink_subject": 0.032,
+    "spike": 0.19,
+    "generated_at": "2026-12-04T01:18:43+00:00"
+  }
+}

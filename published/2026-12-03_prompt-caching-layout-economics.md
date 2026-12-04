@@ -12,6 +12,12 @@ persona: enterprise_cai
 one_big_thing: "The same agent context can bill 30 to 50 times dearer depending on prompt layout. Put every mutable field at the end of the prompt, or you forfeit the cache discount on every single call."
 date: 2026-12-03
 slug: prompt-caching-layout-economics
+image_path: "context/assets/illustrations/prompt-caching-layout-economics/featured.jpg"
+image_style: "studio_object"
+image_model: "flux"
+image_alt: "Prompt Layout Sets Your 30X Cache Price. A server blade on a workbench, its leading edge lit warm amber while the trailing edge fades into"
+image_caption: "Prompt Layout Sets Your 30X Cache Price: The same 50K-token context bills $0.044 or $1.32 per million tokens, set by field order."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

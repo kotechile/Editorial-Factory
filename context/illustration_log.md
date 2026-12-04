@@ -610,3 +610,8 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-03 | `your-chip-stopped-deciding` | gpu_hardware | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-chip-stopped-deciding/featured.jpg` |
 | 2026-12-03 | `winter-water-claim-costs-17240` | home_ops_execution | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/winter-water-claim-costs-17240/featured.jpg` |
 | 2026-12-03 | `promo-spike-multiplies-upstream` | demand_sensing_advanced_sop | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/promo-spike-multiplies-upstream/featured.jpg` |
+| 2026-12-04 | `prompt-caching-layout-economics` | enterprise_ai_finops | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/prompt-caching-layout-economics/featured.jpg` |
+| 2026-12-04 | `exactly-once-is-not-the-models-job` | agentic_ai | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/exactly-once-is-not-the-models-job/featured.jpg` |
+| 2026-12-04 | `exactly-once-is-not-the-models-job` | agentic_ai | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/exactly-once-is-not-the-models-job/featured.jpg` |
+| 2026-12-04 | `licence-you-skip-bills-in-hours` | enterprise_build_vs_buy | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/licence-you-skip-bills-in-hours/featured.jpg` |
+| 2026-12-04 | `warehouse-amr-tco-payback` | warehouse_automation_robotics_capex | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/warehouse-amr-tco-payback/featured.jpg` |

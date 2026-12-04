@@ -1,0 +1,118 @@
+{
+  "slug": "licence-you-skip-bills-in-hours",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A steel workbench with an open toolbox showing one empty tool slot, beside a closed laptop and a plain mug.",
+      "caption": "The licence you skip is the empty slot in the box \u2014 and the hours keeping the bench running are the invoice nobody sees.",
+      "title": "Build vs Buy: The Empty Tool Slot",
+      "bytes": 208303,
+      "sha256": "sha256:624357a7715ef507c803af8d8b6b0cac"
+    }
+  ],
+  "style": "technical_isometric",
+  "style_label": "Technical isometric cutaway",
+  "style_when": "the article explains how a system, process or stack actually works \u2014 money flows, supply chains, pipelines, an agent assembly line",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Clean isometric cutaway, technical drawing style, axonometric projection: a brushed-steel workbench on the concrete floor of a machine shop. On the bench an open aluminium toolbox with fanned trays, one tool slot left empty and bare; beside it a closed laptop with a plain blank lid and a plain polymer mug. Thin consistent line weight, flat muted palette of graphite and bone white with one safety-yellow accent on the empty slot; recognisable hardware with visible depth, unlabelled, every surface plain and blank, no screens, no dials, no stamps. Asymmetric composition, toolbox cluster commanding the left third, generous empty margin to the right. A single key light from the upper left rakes across the surfaces, leaving one corner in soft shadow.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks",
+  "rationale": "The build-vs-buy call is a structural trade-off between two ways of filling the same slot, and the isometric cutaway states it as a recognisable workbench arrangement rather than a stock office scene. The empty tool slot makes the invisible maintenance-hours bill visible at a glance, and the treatment's clean axonometric craft gives the desk a fresh look after the recent photographic runs.",
+  "cue": "priced in maintenance hours",
+  "subject": "a technical-isometric cutaway of a steel workbench in a machine shop, its open toolbox showing one empty tool slot beside a closed blank-lid laptop and a plain mug",
+  "core_thesis": "The build-vs-buy decision is priced in maintenance hours, not licence dollars: the tool you skip buying quietly bills the team a day a week in senior hours.",
+  "core_conflict": "A $4,000 first-year managed platform price set against the invisible $59,000-a-year upkeep habit of homegrown tooling \u2014 the empty slot in the budget versus the hours drained from the roadmap.",
+  "composition": "Asymmetric axonometric cutaway: toolbox cluster commands the left third, closed laptop and mug trailing to its right, generous empty margin across the rest of the frame",
+  "alt_text": "The Licence You Skip Bills You In Hours. A steel workbench with an open toolbox showing one empty tool slot, beside a closed laptop and a",
+  "caption": "The Licence You Skip Bills You In Hours: A fintech skipped a $20,000 licence and burned $240,000 in senior hours.",
+  "title": "The Licence You Skip Bills You In Hours",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {
+    "style": "technical_isometric",
+    "model": "nanobanana"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/licence-you-skip-bills-in-hours/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 267898,
+  "sha256": "sha256:88b211d5ca36ccca05d4c8ef17d6287aebaf4c5e5eca7f0c0b087fa987a7afda",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 267898,
+    "quality": 88,
+    "sha256": "sha256:88b211d5ca36ccca05d4c8ef17d6287aebaf4c5e5eca7f0c0b087fa987a7afda",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:a04fe26a46e56885cd1f799cb7e3f496c6210dbd575c7c4bd99a614d4f422db4",
+  "render_phash": "05200b9007882dc419e22d716c69e8c961a9c329c649c47989b9d249c411a022",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An isometric cutaway of a steel workbench in a machine-shop corner, with an open cantilever toolbox on the left holding tools and one visibly empty yellow-lined slot, a closed-lid laptop and a plain mug to its right, and empty floor space filling the rest of the frame.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.82,
+    "reason": "The empty tool slot beside a work laptop directly literalises the build-vs-buy trade-off of missing paid tooling that must be made up in labor, matching the headline's mechanism without contradicting the article."
+  },
+  "source_hash": "sha256:26f21ba0050353e9fb3f0f64f3db2e42",
+  "source_chars": 5452,
+  "task_id": "7d1f7bf0c951ed459e11a71912d24ccc",
+  "credits": 18.0,
+  "cost_ms": 23,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_be3abb143bcb06cd209bae61e13df3a9.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Clean isometric cutaway, technical drawing style, axonometric projection: a brushed-steel workbench on the concrete floor of a machine shop. On the bench an open aluminium toolbox with fanned trays, one tool slot left empty and bare; beside it a closed laptop with a plain blank lid and a plain polymer mug. Thin consistent line weight, flat muted palette of graphite and bone white with one safety-yellow accent on the empty slot; recognisable hardware with visible depth, unlabelled, every surface plain and blank, no screens, no dials, no stamps. Asymmetric composition, toolbox cluster commanding the left third, generous empty margin to the right. A single key light from the upper left rakes across the surfaces, leaving one corner in soft shadow.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-04T01:13:05+00:00",
+  "overlay": {
+    "kicker": "INTERNAL TOOLING // BUILD VS BUY",
+    "title": "THE LICENCE YOU SKIP BILLS YOU IN HOURS",
+    "hook": "A fintech skipped a $20,000 licence and burned $240,000 in senior hours",
+    "anchor": "top-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 5.75,
+    "target": 5.5,
+    "clutter": 0.301,
+    "region_rgb": [
+      217,
+      216,
+      205
+    ],
+    "binding_rgb": [
+      161,
+      161,
+      159
+    ],
+    "title_lines": [
+      "THE LICENCE YOU",
+      "SKIP BILLS YOU IN",
+      "HOURS"
+    ],
+    "subject": 0.299,
+    "ink_subject": 0.107,
+    "spike": 0.656,
+    "generated_at": "2026-12-04T01:13:05+00:00"
+  }
+}

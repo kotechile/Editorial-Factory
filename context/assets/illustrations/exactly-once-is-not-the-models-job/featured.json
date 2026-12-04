@@ -1,0 +1,129 @@
+{
+  "slug": "exactly-once-is-not-the-models-job",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "style": "studio_object",
+      "model": "flux-2/pro-text-to-image",
+      "prompt": "Studio product photograph set in a darkened server room: one unbranded brass rack cam key, three-quarter angle, resting on a brushed-steel maintenance shelf, its machined cuts and worn brass catching the light while blurred rack rows fall away behind it in soft falloff. 100mm lens, shallow depth of field, razor-sharp key on the right third of the frame, long cast shadow stretching left across empty steel, palette of graphite grey, steel blue and warm brass, fine film grain. A single softbox key light from the upper right, raking across the brushed steel surface.",
+      "task_id": "905c98886c3fac0df8bfd622178225cd",
+      "sha256": "sha256:2da03b82d958b2cc8ac4bc453441857e",
+      "generated_at": "2026-12-04T00:12:46+00:00",
+      "source_hash": "sha256:8e154c000fd29d3734bff01d49db9fda",
+      "render_sha256": "sha256:e5d4f83a96d05d8dbe8e04775af2b90e613995f021bc209d7c62980e93ab30cb"
+    },
+    {
+      "revision": 2,
+      "alt_text": "An interlocking connector pair, one blank key tab seated in a single-slot socket, its duplicate tab turned away unseated beside it.",
+      "caption": "One key, one slot: the retry replays the first answer instead of charging twice.",
+      "title": "One Key, One Seat: Idempotency Paper Collage",
+      "bytes": 399914,
+      "sha256": "sha256:9e29a362cb2815967c02b57a7354aae8"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Minimalist editorial cut-paper collage laid on a brushed-steel desk in a server room. A bone-white key-shaped plug tab interlocks into a deep-graphite socket plate bearing a single slot cut to accept it \u2014 one seat, one write, no second slot. A second identical bone-white tab lies flat, turned away, unseated \u2014 the repeat that folds into the first. Hand-torn rag paper with visible fibre and crisp cut edges, subtle halftone newsprint tooth, physical cast shadows under each layer, palette of graphite, bone white and one slim safety-yellow strip beneath the seated slot. Plain blank unmarked paper shapes, generous margins, extreme asymmetric off-centre composition. A single raking light falls from the upper left, throwing long cast shadows beneath every layer.",
+  "negative_prompt": "garbled text, random lettering, watermarks, labels, stamps, embossed seals",
+  "rationale": "The story is a protocol guarantee, not a facility, so a conceptual paper collage fits: a key-shaped tab locked into one slot states 'keys on every write' as instantly nameable symbolism, and the turned-away duplicate shows repeats folding into one effect. Cut-paper shadows on a real surface give it material depth without stock clich\u00e9s.",
+  "cue": "keys on every write",
+  "subject": "an interlocking connector pair \u2014 one blank key tab locked into a single-slot socket, its identical duplicate tab refused flat beside it",
+  "core_thesis": "When an agent's write call times out, the model's prompt decides whether it retries into a duplicate charge, but an idempotency key in the tool contract folds repeats into one effect, cutting duplicates from 28% to 4%.",
+  "core_conflict": "The model's guess at the timeout versus the tool contract's guarantee \u2014 retries into duplicate writes versus keys on every write that fold repeats into one effect.",
+  "composition": "extreme asymmetric off-centre thirds, the interlocked key-and-socket pair commanding the left of frame with wide editorial negative space, the smaller refused duplicate tab low in the right margin",
+  "alt_text": "Idempotency Keys Cut Duplicates 28% To 4%. An interlocking connector pair, one blank key tab seated in a single-slot socket, its duplicate",
+  "caption": "Idempotency Keys Cut Duplicates 28% To 4%: When a write times out, the model guesses \u2014 the retry ticket, not the prompt, decides.",
+  "title": "Idempotency Keys Cut Duplicates 28% To 4%",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {
+    "style": "paper_collage",
+    "model": "nanobanana"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/exactly-once-is-not-the-models-job/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 383899,
+  "sha256": "sha256:3ed256ea07f99c0a53d8ac3f30151d750cf8c2c36fcbec1fed91377056e53d8b",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 383899,
+    "quality": 76,
+    "sha256": "sha256:3ed256ea07f99c0a53d8ac3f30151d750cf8c2c36fcbec1fed91377056e53d8b",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:6ce64ab5fdeb375ebef5e35113215350fecd15cfb27daf50d65a1992b38fd66f",
+  "render_phash": "0c290dc80dd8095c02fb46f98ecf0cd71b9533076e4f4c97363618ef1dfe1fff",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A paper collage of a key-shaped cutout inserted into a slot in a dark paper sheet with a yellow strip beneath it, while a second identical key-shaped cutout lies flat on the brushed-metal surface beside it, with server racks in the background.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The image literally shows one key tab locked into a single slot and its identical duplicate refused flat beside it, matching the article's idempotency-key/tool-contract metaphor exactly."
+  },
+  "source_hash": "sha256:8e154c000fd29d3734bff01d49db9fda",
+  "source_chars": 4755,
+  "task_id": "e2d0e3b52b1ce514e5233b28289467e4",
+  "credits": 18.0,
+  "cost_ms": 19,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_bbc9c363496469e9a154d2cee7d0738f.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Minimalist editorial cut-paper collage laid on a brushed-steel desk in a server room. A bone-white key-shaped plug tab interlocks into a deep-graphite socket plate bearing a single slot cut to accept it \u2014 one seat, one write, no second slot. A second identical bone-white tab lies flat, turned away, unseated \u2014 the repeat that folds into the first. Hand-torn rag paper with visible fibre and crisp cut edges, subtle halftone newsprint tooth, physical cast shadows under each layer, palette of graphite, bone white and one slim safety-yellow strip beneath the seated slot. Plain blank unmarked paper shapes, generous margins, extreme asymmetric off-centre composition. A single raking light falls from the upper left, throwing long cast shadows beneath every layer.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-04T00:48:47+00:00",
+  "overlay": {
+    "kicker": "AGENT TOOL CONTRACTS // IDEMPOTENCY KEYS",
+    "title": "IDEMPOTENCY KEYS CUT DUPLICATES 28% TO 4%",
+    "hook": "When a write times out, the model guesses \u2014 the retry ticket, not the prompt, decides",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.27,
+    "target": 5.5,
+    "clutter": 0.509,
+    "region_rgb": [
+      63,
+      64,
+      63
+    ],
+    "binding_rgb": [
+      144,
+      148,
+      149
+    ],
+    "title_lines": [
+      "IDEMPOTENCY KEYS",
+      "CUT DUPLICATES",
+      "28% TO 4%"
+    ],
+    "subject": 0.27,
+    "ink_subject": 0.086,
+    "spike": 0.28,
+    "generated_at": "2026-12-04T00:48:47+00:00"
+  }
+}

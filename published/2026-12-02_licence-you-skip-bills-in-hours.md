@@ -14,6 +14,12 @@ meta_title: "Build vs Buy Internal Tooling: The Licence You Skip Bills You in Ho
 meta_title_source: "derived_from_title"
 meta_description: "A fintech skipped a $20,000-a-year licence and spent the next two years paying for that call in senior hours. The team built its own container deployment…"
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/licence-you-skip-bills-in-hours/featured.jpg"
+image_style: "technical_isometric"
+image_model: "nanobanana"
+image_alt: "The Licence You Skip Bills You In Hours. A steel workbench with an open toolbox showing one empty tool slot, beside a closed laptop and a"
+image_caption: "The Licence You Skip Bills You In Hours: A fintech skipped a $20,000 licence and burned $240,000 in senior hours."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
