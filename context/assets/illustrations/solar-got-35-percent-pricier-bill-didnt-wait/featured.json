@@ -1,0 +1,121 @@
+{
+  "slug": "solar-got-35-percent-pricier-bill-didnt-wait",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Rooftop solar panels in cold dusk light split against a roof being reshingled under a warm worklight.",
+      "caption": "The week both exits from the utility bill got pricier, the only mandated discount moved to the shingles.",
+      "title": "Split roofline: idle solar array vs reshingling at dusk",
+      "bytes": 377058,
+      "sha256": "sha256:6c885c8a8adab308a903b66c16b17dd2"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Solar Up 35% While Bills Keep Climbing. Rooftop solar panels in cold dusk light split against a roof being reshingled under a warm",
+      "caption": "Solar Up 35% While Bills Keep Climbing: With both grid exits pricier, the only mandated payback left is the roof.",
+      "title": "Solar Up 35% While Bills Keep Climbing",
+      "bytes": 393970,
+      "sha256": "sha256:9d2d97c638166bd5aafa1c0a876d17875619f61064765873a6d1d49d99345e7b"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm wide, split-screen diptych divided by a clean vertical seam. Left half: an unbranded rooftop solar array on a suburban roofline in cold slate-grey dusk skylight from above-left, dark modules on brushed steel rails, dormant and unlit. Right half: the same roofline mid re-roof, fresh charcoal architectural asphalt shingles nailed over exposed plywood decking, bundles stacked along the ridge, one warm ochre worklight raking from the right so granules glow. Bone white fascia trim, restrained slate grey, charcoal and ochre palette, crisp night air, shallow anamorphic depth of field, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks, logos",
+  "rationale": "The story is a decisive inflection point \u2014 the week the escape-hatch math broke \u2014 and the vertical's home-resilience world wants the roof itself as protagonist, not a studio abstraction. A cinematic split-screen holds the article's own contrast (generate your own power vs keep the house standing) in one legible 16:9 frame, with the warm worklight falling only on the shingles to show where the mandated return now lives.",
+  "cue": "comes from a roof certificate, not an inverter",
+  "subject": "an unbranded rooftop solar array beside a half-reshingled storm-rated asphalt-shingle roof on a suburban roofline at dusk",
+  "core_thesis": "Both escapes from a rising utility bill \u2014 going solar and staying on the grid \u2014 got more expensive in the same week, while the only state-mandated payback now attaches to a storm-rated roof certificate rather than an inverter.",
+  "core_conflict": "Tariff-inflated solar hardware and climbing utility rates closing both exits at once, versus a legislated roof-rating discount that shifts the resilience dollar from generation equipment to the roof deck itself.",
+  "composition": "split-screen diptych with left-right scenario contrast, divided by a clean vertical seam, wide anamorphic framing with generous sky above the eaves",
+  "alt_text": "Solar Up 35% While Bills Keep Climbing. Rooftop solar panels in cold dusk light split against a roof being reshingled under a warm",
+  "caption": "Solar Up 35% While Bills Keep Climbing: With both grid exits pricier, the only mandated payback left is the roof.",
+  "title": "Solar Up 35% While Bills Keep Climbing",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/solar-got-35-percent-pricier-bill-didnt-wait/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 393970,
+  "sha256": "sha256:9d2d97c638166bd5aafa1c0a876d17875619f61064765873a6d1d49d99345e7b",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 393970,
+    "quality": 84,
+    "sha256": "sha256:9d2d97c638166bd5aafa1c0a876d17875619f61064765873a6d1d49d99345e7b",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:de5712a5414ed91bed0d52c69bf0414cf8a9f2fd32f7af11e298b8734b5a3296",
+  "render_phash": "7f8f7f879e1f7e7df8e8e2b31ce7f98cf39be6d34c871acf7207b4c764df6c9f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: on the left, dark rooftop solar panels mounted on an asphalt-shingle roof above gray siding at dusk; on the right, a partially stripped roof with exposed wood sheathing, stacked bundles of shingles, and a hanging work light illuminating the unfinished section.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally shows the article's two paired mechanisms \u2014 a rooftop solar array and a half-reshingled storm-rated roof \u2014 in the exact split-diptych treatment ordered, with no contradictory or off-topic content."
+  },
+  "source_hash": "sha256:2f5a7a04de4f3a159f9075d9a66169e1",
+  "source_chars": 7132,
+  "task_id": "607785bed76ee4967e38012740a77ce5",
+  "credits": 5.0,
+  "cost_ms": 57,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/607785bed76ee4967e38012740a77ce5_1796381859574.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm wide, split-screen diptych divided by a clean vertical seam. Left half: an unbranded rooftop solar array on a suburban roofline in cold slate-grey dusk skylight from above-left, dark modules on brushed steel rails, dormant and unlit. Right half: the same roofline mid re-roof, fresh charcoal architectural asphalt shingles nailed over exposed plywood decking, bundles stacked along the ridge, one warm ochre worklight raking from the right so granules glow. Bone white fascia trim, restrained slate grey, charcoal and ochre palette, crisp night air, shallow anamorphic depth of field, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T10:57:47+00:00",
+  "overlay": {
+    "kicker": "HOME RESILIENCE // SOLAR TARIFFS",
+    "title": "SOLAR UP 35% WHILE BILLS KEEP CLIMBING",
+    "hook": "With both grid exits pricier, the only mandated payback left is the roof",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.7,
+    "target": 4.5,
+    "clutter": 0.211,
+    "region_rgb": [
+      46,
+      60,
+      70
+    ],
+    "binding_rgb": [
+      64,
+      97,
+      116
+    ],
+    "title_lines": [
+      "SOLAR UP 35%",
+      "WHILE BILLS",
+      "KEEP CLIMBING"
+    ],
+    "subject": 0.192,
+    "ink_subject": 0.057,
+    "spike": 0.176,
+    "generated_at": "2026-12-04T10:57:47+00:00"
+  }
+}

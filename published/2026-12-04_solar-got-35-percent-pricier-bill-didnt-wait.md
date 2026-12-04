@@ -3,7 +3,7 @@ title: "Solar Tariff Price Increase: Solar Got 35% Pricier. Your Utility Bill Di
 vertical: resilient_home_assets
 meta_title: "Solar Got 35% Pricier. Your Utility Bill Didn't Wait Either."
 meta_description: "New tariffs pushed the median solar panel to 38.5 cents per watt, California utility bills rise $6 a month in January, and Louisiana just made roof discounts mandatory — where the resilience dollar actually goes in 2027."
-primary_keyword: "solar tariff price increase"
+primary_keyword: "solar pricier"
 secondary_keywords: ["California utility rate increase 2027", "FORTIFIED roof insurance discount", "home hardening discount"]
 kind: news
 archetype: news
@@ -11,6 +11,17 @@ persona: pro_homeowner
 one_big_thing: "The two exits from a rising utility bill both got more expensive in the same week, while the one return a state now mandates comes from a roof certificate, not an inverter."
 date: 2026-12-04
 slug: solar-got-35-percent-pricier-bill-didnt-wait
+synthesis: true
+sources:
+  - https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs
+  - https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes
+  - https://gnoinc.org/business-climate/public-policy/louisiana-insurance-discount-guide
+image_path: "context/assets/illustrations/solar-got-35-percent-pricier-bill-didnt-wait/featured.jpg"
+image_style: "cinematic_still"
+image_model: "flux"
+image_alt: "Solar Up 35% While Bills Keep Climbing. Rooftop solar panels in cold dusk light split against a roof being reshingled under a warm"
+image_caption: "Solar Up 35% While Bills Keep Climbing: With both grid exits pricier, the only mandated payback left is the roof."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
