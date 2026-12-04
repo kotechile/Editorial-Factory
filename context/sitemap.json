@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:15:13Z",
+  "updated_at": "2026-12-04T18:09:03Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8731,6 +8731,29 @@
       "date": "2026-12-03",
       "public": true,
       "url": "https://wellroost.com/winter-water-claim-costs-17240/"
+    },
+    {
+      "slug": "2026-12-04_5-foot-ember-zone-defensible-space-discount",
+      "title": "Your Ember Resistant Zone: What the Ignored 5 Feet Cost",
+      "vertical": "resilient_home_assets",
+      "primary_keyword": "ember resistant zone",
+      "secondary_keywords": [
+        "Zone 0 wildfire",
+        "Safer from Wildfires discount",
+        "home ignition zone"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the ground strip decides",
+        "By the numbers",
+        "What the checklist actually costs",
+        "The catch",
+        "Related reading",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
+      "date": "2026-12-04",
+      "public": false
     },
     {
       "slug": "2026-12-04_canva-put-a-price-on-the-vesting-cliff",
