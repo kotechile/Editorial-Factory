@@ -475,6 +475,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-04 | concentrated_equity_portfolio_capital | exchange-fund-vs-tax-loss-harvesting | Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides | https://pressflow.aichieve.net/published/2026-12-04_exchange-fund-vs-tax-loss-harvesting.md | reader site only |
 | 2026-12-04 | resilient_home_assets | 5-foot-ember-zone-defensible-space-discount | Your Ember Resistant Zone: What the Ignored 5 Feet Cost | https://pressflow.aichieve.net/published/2026-12-04_5-foot-ember-zone-defensible-space-discount.md | reader site only |
 | 2026-12-04 | career_velocity_equity_engineering | tender-window-three-clocks | Sell Shares in a Tender Offer? Three Clocks First | https://pressflow.aichieve.net/published/2026-12-04_tender-window-three-clocks.md | reader site only |
+| 2026-12-04 | consumer_asset_repair_replace_tco | half-rule-repair-replace-threshold | Cracked Screen, Sagging Battery: One Line Decides Repair or Replace | https://pressflow.aichieve.net/published/2026-12-04_half-rule-repair-replace-threshold.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

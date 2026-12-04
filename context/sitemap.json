@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:02:11Z",
+  "updated_at": "2026-12-04T19:44:03Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8795,6 +8795,23 @@
         "Related reading"
       ],
       "target_persona": "financial_architect",
+      "date": "2026-12-04",
+      "public": false
+    },
+    {
+      "slug": "2026-12-04_half-rule-repair-replace-threshold",
+      "title": "Cracked Screen, Sagging Battery: One Line Decides Repair or Replace",
+      "vertical": "consumer_asset_repair_replace_tco",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: most failures are out-of-pocket by design",
+        "By the numbers",
+        "What I'd do: swap the battery, then discount the self-repaired screen",
+        "The catch"
+      ],
+      "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-04",
       "public": false
     },
