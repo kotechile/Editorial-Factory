@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:41:18Z",
+  "updated_at": "2026-12-04T17:15:13Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -1617,8 +1617,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-13",
-      "public": true,
-      "url": "https://wellroost.com/panel-upgrade-80-percent-test/"
+      "public": false
     },
     {
       "slug": "2026-10-13_rack-ride-through-two-second-duty",
@@ -1977,8 +1976,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-15",
-      "public": true,
-      "url": "https://wellroost.com/hold-back-capped-at-5-percent/"
+      "public": false
     },
     {
       "slug": "2026-10-15_holiday-forecasts-miss-what-shoppers-count",
@@ -8624,7 +8622,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-03",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/exactly-once-is-not-the-models-job/"
     },
     {
       "slug": "2026-12-03_finops-meters-ai-33-percent-proved-it-paid",
@@ -8685,7 +8684,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-03",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/promo-spike-multiplies-upstream/"
     },
     {
       "slug": "2026-12-03_prompt-caching-layout-economics",
@@ -8706,7 +8706,8 @@
       ],
       "target_persona": "enterprise_cai",
       "date": "2026-12-03",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/prompt-caching-layout-economics/"
     },
     {
       "slug": "2026-12-03_winter-water-claim-costs-17240",
@@ -8728,7 +8729,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-03",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/winter-water-claim-costs-17240/"
     },
     {
       "slug": "2026-12-04_canva-put-a-price-on-the-vesting-cliff",
@@ -8749,6 +8751,28 @@
       ],
       "target_persona": "equity_career_strategist",
       "date": "2026-12-04",
+      "public": true,
+      "url": "https://giniloh.com/canva-put-a-price-on-the-vesting-cliff/"
+    },
+    {
+      "slug": "2026-12-04_exchange-fund-vs-tax-loss-harvesting",
+      "title": "Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides",
+      "vertical": "concentrated_equity_portfolio_capital",
+      "primary_keyword": "exchange fund vs tax loss harvesting",
+      "secondary_keywords": [
+        "section 721 exchange fund",
+        "concentrated stock position",
+        "wash sale rule 30 days"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "What each door actually does",
+        "What the clocks actually cost",
+        "The per-lot decision a financial architect actually makes",
+        "Related reading"
+      ],
+      "target_persona": "financial_architect",
+      "date": "2026-12-04",
       "public": false
     },
     {
@@ -8766,7 +8790,8 @@
       ],
       "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/pairing-bans-turn-oem-repair-quotes-into-ceilings/"
     },
     {
       "slug": "2026-12-04_solar-got-35-percent-pricier-bill-didnt-wait",
@@ -8787,7 +8812,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/solar-got-35-percent-pricier-bill-didnt-wait/"
     },
     {
       "slug": "2026-12-04_staggered-lockup-opens-into-correction",
@@ -8804,7 +8830,8 @@
       ],
       "target_persona": "financial_architect",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/staggered-lockup-opens-into-correction/"
     }
   ]
 }

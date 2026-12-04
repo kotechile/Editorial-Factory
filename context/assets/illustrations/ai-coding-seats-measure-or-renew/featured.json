@@ -1,6 +1,6 @@
 {
   "slug": "ai-coding-seats-measure-or-renew",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
+      "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
+      "title": "The AI Coding Gap",
+      "bytes": 391468,
+      "sha256": "sha256:726298547ab2c31d70f815e5323bde0c68fbfbaeb04c0a4e4cec313d9099f0c9"
+    },
+    {
+      "revision": 10,
       "alt_text": "The AI Coding Gap. Dual mechanical gauges side-by-side, one needle pointing high and the other pointing low, in a matte clay",
       "caption": "The AI Coding Gap: Why AI coding tools show a 75-point productivity gap.",
       "title": "The AI Coding Gap",

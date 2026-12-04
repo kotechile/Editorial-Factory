@@ -1,6 +1,6 @@
 {
   "slug": "wage-floor-sets-robot-payback",
-  "revision": 5,
+  "revision": 6,
   "history": [
     {
       "revision": 1,
@@ -28,6 +28,14 @@
     },
     {
       "revision": 4,
+      "alt_text": "Automation Wage Math. Industrial robotic picking arm illuminated by a warm worklight in a quiet warehouse staging floor.",
+      "caption": "Automation Wage Math: Why national wage averages break robot ROI models.",
+      "title": "Automation Wage Math",
+      "bytes": 362198,
+      "sha256": "sha256:7ac7d6b2518df5d8fd16e7748019fc107541a1cc998e317e0abf138853c556e6"
+    },
+    {
+      "revision": 5,
       "alt_text": "Automation Wage Math. Industrial robotic picking arm illuminated by a warm worklight in a quiet warehouse staging floor.",
       "caption": "Automation Wage Math: Why national wage averages break robot ROI models.",
       "title": "Automation Wage Math",

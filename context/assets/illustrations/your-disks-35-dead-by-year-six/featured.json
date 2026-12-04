@@ -1,6 +1,6 @@
 {
   "slug": "your-disks-35-dead-by-year-six",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Homelab Storage Failure Rates",
       "bytes": 242220,
       "sha256": "sha256:c9b0f9b78003e14ee4ae4fd7b0cf5266"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Disk Failure By Year Six. A multi-bay hard drive enclosure on a dark workbench with one heavy metal drive sled pulled",
+      "caption": "Disk Failure By Year Six: Why scheduled disk replacements save your data.",
+      "title": "Disk Failure By Year Six",
+      "bytes": 133942,
+      "sha256": "sha256:1665cc149c9a0e2e50c53dbe3868b64e05282a4f984c5d8f157166cf59c323a9"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-disks-35-dead-by-year-six/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 133942,
-  "sha256": "sha256:1665cc149c9a0e2e50c53dbe3868b64e05282a4f984c5d8f157166cf59c323a9",
+  "bytes": 269369,
+  "sha256": "sha256:eb6a442d62fa3cbbc2261b73f368f338e30d4ea84571e5cd6a5f71027a5905ef",
   "source_hash": "sha256:27dc571d8d0f6a1fcac6d68749a1e6ee",
   "source_chars": 5278,
   "task_id": "b12e970a7db9a8b85c353e979650adee",
@@ -60,29 +68,42 @@
     "kicker": "HOMELAB STORAGE // DISK LIFESPAN",
     "title": "DISK FAILURE BY YEAR SIX",
     "hook": "Why scheduled disk replacements save your data",
-    "anchor": "bottom-right",
+    "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 13.37,
+    "scrim": 120,
+    "contrast": 9.74,
     "target": 4.5,
-    "clutter": 0.094,
+    "clutter": 0.152,
     "region_rgb": [
-      16,
-      29,
-      31
+      31,
+      36,
+      37
     ],
     "binding_rgb": [
-      20,
       39,
-      43
+      62,
+      68
     ],
     "title_lines": [
       "DISK FAILURE BY",
       "YEAR SIX"
     ],
-    "subject": 0.034,
-    "ink_subject": 0.019,
-    "spike": 0.094,
+    "subject": 0.086,
+    "ink_subject": 0.014,
+    "spike": 0.139,
     "generated_at": "2026-10-17T17:38:51+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 269369,
+    "quality": 88,
+    "sha256": "sha256:eb6a442d62fa3cbbc2261b73f368f338e30d4ea84571e5cd6a5f71027a5905ef",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

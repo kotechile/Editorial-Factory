@@ -2136,6 +2136,14 @@
   "note": "tigation rates (less than $1,000) \u2026 often too good to be true\"), and `lung.org/clean-air/indoor-air/indoor-air-pollutants/radon` (two-to-seven-day short test, \"lowest level regularly used\","
  },
  {
+  "host": "magbak.com",
+  "url": "https://magbak.com/blogs/magbak-blog/phone-repair-costs-hit-record-highs-in-2026-why-prevention-beats-paying-379-for-a-new-screen",
+  "verdict": "fetchable",
+  "as_of": "2026-12-04",
+  "vertical": "consumer_asset_repair_replace_tco",
+  "note": "plain fetch, full price tables, no bot wall"
+ },
+ {
   "host": "malegislature.gov",
   "url": "",
   "verdict": "fetchable",
@@ -3512,6 +3520,14 @@
   "note": "SPCC sections fetch first try with the verifier UA: \u00a7112.1 prints the 1,320-gal and 42,000-gal exemption conditions plus the 55-gal counting rule in one run, \u00a7112.3 the Tier I/II rungs and the PE certification, \u00a7112.5 th"
  },
  {
+  "host": "www.embarkfunds.com",
+  "url": "https://www.embarkfunds.com/insights/what-is-a-section-721-contribution-strategy",
+  "verdict": "fetchable",
+  "as_of": "2026-12-04",
+  "vertical": "concentrated_equity_portfolio_capital",
+  "note": "plain fetch, 21k chars, no JS wall; verified 2026-12-04 (evergreen brief)"
+ },
+ {
   "host": "www.energystar.gov",
   "url": "https://www.energystar.gov/products/heat_pump_water_heaters",
   "verdict": "fetchable",
@@ -3806,6 +3822,14 @@
   "as_of": "2026-11-26",
   "vertical": "enterprise_ai_finops",
   "note": "spglobal.com and gartner.com newsroom do not fetch for the desk verifier (fixed UA) as of 2026-11-26; quote their figures only through a fetchable carrier that prints the source verbatim (Fortune quoted MIT NANDA in body"
+ },
+ {
+  "host": "www.thankyourobot.com",
+  "url": "https://www.thankyourobot.com/2026/11/right-to-repair-laws-explained-what-you.html",
+  "verdict": "fetchable",
+  "as_of": "2026-12-04",
+  "vertical": "consumer_asset_repair_replace_tco",
+  "note": "plain fetch, dated 2026-11-11, primary-source list included"
  },
  {
   "host": "www.theregister.com",

@@ -1,6 +1,6 @@
 {
   "slug": "one-approval-two-payments",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "The Double Payment Trap. Isometric cutaway of a hardware routing bay where one input splits into two output lanes bypassing a",
+      "caption": "The Double Payment Trap: How resuming paused approvals fires duplicate payments.",
+      "title": "The Double Payment Trap",
+      "bytes": 403972,
+      "sha256": "sha256:391632f77ce403497b587c620c45e5216db2ea2ccf1057874100f107b4fc5e39"
+    },
+    {
+      "revision": 7,
       "alt_text": "The Double Payment Trap. Isometric cutaway of a hardware routing bay where one input splits into two output lanes bypassing a",
       "caption": "The Double Payment Trap: How resuming paused approvals fires duplicate payments.",
       "title": "The Double Payment Trap",

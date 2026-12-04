@@ -9,8 +9,8 @@ date: 2026-12-04
 slug: staggered-lockup-opens-into-correction
 one_big_thing: "A staggered lockup was sold as a shock absorber, but its first release windows land up to 1.6 billion insider shares into the worst AI drawdown since 2020 — time-slicing a concentrated bet, not removing it."
 sources:
-  - "https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026"
-  - "https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains"
+  - https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026
+  - https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains
 image_path: "context/assets/illustrations/staggered-lockup-opens-into-correction/featured.jpg"
 image_style: "paper_collage"
 image_model: "nanobanana"
@@ -60,6 +60,6 @@ I don't think the structure failed — and that is the trap. A single 180-day cl
 ## Sources
 - [1] CrowdfundedWealth, "Anthropic IPO at $83 a Share: 1.127B Class A Shares Sold at Closing, Nasdaq ANT" — https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026
 - [2] Di-VerZe E.N.T, "Nvidia Falls 14%, S&P 500 in Correction as Nasdaq Erases 2026 Gains" — https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains
-- [3] Giniloh, "SpaceX's Staggered Lockup: Six Windows, Not One" — https://giniloh.com/staggered-lockup-six-selling-decisions/
+- [3] Giniloh, "SpaceX's Staggered Lockup: Six Windows, Not One" — /staggered-lockup-six-selling-decisions/
 
 <!-- internal-links -->

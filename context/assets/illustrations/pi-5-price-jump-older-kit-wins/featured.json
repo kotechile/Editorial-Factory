@@ -1,6 +1,6 @@
 {
   "slug": "pi-5-price-jump-older-kit-wins",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Hardware Upgrade Cost Tension",
       "bytes": 312332,
       "sha256": "sha256:ad69510750f54acd62fa9efb21220a2b"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Raspberry Pi 5 Price Jump. An older bare circuit board resting next to a sleek modern memory module on a dark slate surface.",
+      "caption": "Raspberry Pi 5 Price Jump: AI memory demand pushes home labs to older hardware.",
+      "title": "Raspberry Pi 5 Price Jump",
+      "bytes": 189822,
+      "sha256": "sha256:9b86539302bf11aa65b0a3a089fa76e0f045efb1d77d52d62ae0001dfd455e19"
     }
   ],
   "style": "studio_object",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/pi-5-price-jump-older-kit-wins/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 189822,
-  "sha256": "sha256:9b86539302bf11aa65b0a3a089fa76e0f045efb1d77d52d62ae0001dfd455e19",
+  "bytes": 377627,
+  "sha256": "sha256:ab3aa337ed0e15d9e0f4a06278245d8c5804df4188ec5ecc0fb0503663b19b8c",
   "source_hash": "sha256:6e90184da1d19e531cfe29e8143629ed",
   "source_chars": 5016,
   "task_id": "9695539a0679a39f1ee6daa3f8fad192",
@@ -62,27 +70,40 @@
     "hook": "AI memory demand pushes home labs to older hardware",
     "anchor": "top-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 5.93,
-    "target": 4.5,
-    "clutter": 0.2,
+    "scrim": 120,
+    "contrast": 5.78,
+    "target": 5.5,
+    "clutter": 0.271,
     "region_rgb": [
-      72,
-      73,
-      76
+      85,
+      86,
+      87
     ],
     "binding_rgb": [
-      89,
-      90,
-      95
+      116,
+      121,
+      115
     ],
     "title_lines": [
       "RASPBERRY PI 5",
       "PRICE JUMP"
     ],
-    "subject": 0.112,
-    "ink_subject": 0.038,
-    "spike": 0.411,
+    "subject": 0.117,
+    "ink_subject": 0.024,
+    "spike": 0.351,
     "generated_at": "2026-10-17T06:15:18+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 377627,
+    "quality": 88,
+    "sha256": "sha256:ab3aa337ed0e15d9e0f4a06278245d8c5804df4188ec5ecc0fb0503663b19b8c",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

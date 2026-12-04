@@ -1,6 +1,6 @@
 {
   "slug": "your-ipo-payday-tax-bill",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The 47.7 Percent IPO Tax",
       "bytes": 1493519,
       "sha256": "sha256:8cea61185c0f8f5687365633ae143bd1e4621bd9543b7bf1afa1ffb8c7e47223"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The 47.7 Percent IPO Tax. A machined aluminum block cleanly split into two modules, with a heavy latch securing one half.",
+      "caption": "The 47.7 Percent IPO Tax: Why half your equity vanishes at a liquidity event.",
+      "title": "The 47.7 Percent IPO Tax",
+      "bytes": 399390,
+      "sha256": "sha256:4c4dc9e0609710725d2d0952bcbe83cb283f70b69dda1ae939c9e644d2876674"
     }
   ],
   "style": "component_assembly",

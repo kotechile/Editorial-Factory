@@ -1,6 +1,6 @@
 {
   "slug": "your-chip-stopped-deciding",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -28,6 +28,14 @@
       "title": "GPU rack cutaway: one card, many slices",
       "bytes": 365690,
       "sha256": "sha256:94e00f0823c1bcda0c089b67146d928e"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Non-GPUS Overtake GPUs In China. GPU rack row in isometric cutaway, one accelerator card split into slices feeding separate job trays",
+      "caption": "Non-GPUS Overtake GPUs In China: The chip stopped deciding \u2014 the scheduler above it now sets your cost per token.",
+      "title": "Non-GPUS Overtake GPUs In China",
+      "bytes": 401911,
+      "sha256": "sha256:e5969fba1d63af9af9d11cf6fb0ed7487665225d3d55d6db212be778e9e35d70"
     }
   ],
   "style": "technical_isometric",

@@ -1,0 +1,113 @@
+{
+  "slug": "exchange-fund-vs-tax-loss-harvesting",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Brass pocket watch on a desk seam between a basket of share certificates and a single certificate under a red-inked ledger",
+      "caption": "Two doors out of a concentrated position, and one clock holding the key.",
+      "title": "Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides",
+      "bytes": 321002,
+      "sha256": "sha256:f99a61d0380d3fdc3ead6d1b0ed6b655"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm wide shot of a home study desk at dusk, split-screen diptych: left half a woven rattan basket tipped on the oak timber spilling many blank engraved share certificates; right half one oversized blank certificate pinned under a heavy leather ledger with red ink strokes and a brick-red fountain pen; a brass pocket watch with a plain tick-marked dial rests on the central seam, its chain coiled across the paper stock. Single warm desk lamp from the upper left, teal-blue dusk window light from the right, warm oak, bone-white paper and brick-red accents, shallow depth of field, fine film grain, no people, no legible text.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story is one decisive per-lot decision made at a desk \u2014 a moment a film still can hold, and the headline's versus structure demands the split-screen diptych the duality rule calls for. Photorealism suits the vertical's own artifacts: paper stock, engraved certificates, a leather ledger and a brass pocket watch, each half legible at card size.",
+  "cue": "The 7-Year Clock Decides",
+  "subject": "a brass pocket watch on the seam between a basket of blank share certificates and a single certificate under a red-inked ledger",
+  "core_thesis": "Tax-loss harvesting only manufactures offsetting losses while the concentrated lot keeps compounding; an exchange fund actually swaps it for a diversified basket \u2014 but \u00a7721 rents that deferral for a 7-year lockup, and the choice is made lot by lot.",
+  "core_conflict": "Diversification bought with seven years of illiquidity versus loss-offsetting that never touches the concentrated position \u2014 deferral rented against risk left standing.",
+  "composition": "split-screen diptych with left-right scenario contrast, the pocket watch anchoring the central seam, wide asymmetric halves with generous breathing room",
+  "alt_text": "Exchange Funds Vs Tax-Loss Harvesting. Brass pocket watch on a desk seam between a basket of share certificates and a single certificate",
+  "caption": "Exchange Funds Vs Tax-Loss Harvesting: One defers the gain for a 7-year lockup; the other never touches the concentrated lot.",
+  "title": "Exchange Funds Vs Tax-Loss Harvesting",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/exchange-fund-vs-tax-loss-harvesting/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 390610,
+  "sha256": "sha256:b5f1c7daf818118b675c2b0cc80ccdbed6a6634fdaf098ec90ec5bf938ff562a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 390610,
+    "quality": 88,
+    "sha256": "sha256:b5f1c7daf818118b675c2b0cc80ccdbed6a6634fdaf098ec90ec5bf938ff562a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:808f7ffc0fd94848cbd0e3b16ab5a8c0621c747cba93957931faec4c35d0fc7e",
+  "render_phash": "76875387068576865d864d34173e2719831e2d9f3b9f658fd98f79bf7e637fd7",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: on the left, a wicker basket tipped over spilling a pile of ornate blank share certificates across a wooden desk with a brass pocket watch and its chain resting on the central seam; on the right, a single ornate certificate beside a closed leather ledger book with a red fountain pen and a blot of red ink on the paper.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The image literally renders the ordered metaphor \u2014 a diversified basket of certificates versus a single concentrated certificate, with the pocket watch (the 7-year clock) anchoring the seam and red ink suggesting the loss ledger \u2014 so a reader would recognize the exchange-fund vs. tax-loss-harvesting decision from the headline."
+  },
+  "source_hash": "sha256:ca66906252d7064ef2344b43dd0763bd",
+  "source_chars": 5502,
+  "task_id": "7b97c9459b224ca3abf33e4994731321",
+  "credits": 5.0,
+  "cost_ms": 24,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/7b97c9459b224ca3abf33e4994731321_1796404462221.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm wide shot of a home study desk at dusk, split-screen diptych: left half a woven rattan basket tipped on the oak timber spilling many blank engraved share certificates; right half one oversized blank certificate pinned under a heavy leather ledger with red ink strokes and a brick-red fountain pen; a brass pocket watch with a plain tick-marked dial rests on the central seam, its chain coiled across the paper stock. Single warm desk lamp from the upper left, teal-blue dusk window light from the right, warm oak, bone-white paper and brick-red accents, shallow depth of field, fine film grain, no people, no legible text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T17:14:26+00:00",
+  "overlay": {
+    "kicker": "CAPITAL GAINS // CONCENTRATED EQUITY",
+    "title": "EXCHANGE FUNDS VS TAX-LOSS HARVESTING",
+    "hook": "One defers the gain for a 7-year lockup; the other never touches the concentrated lot",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.86,
+    "target": 5.5,
+    "clutter": 0.382,
+    "region_rgb": [
+      75,
+      65,
+      55
+    ],
+    "binding_rgb": [
+      153,
+      86,
+      43
+    ],
+    "title_lines": [
+      "EXCHANGE FUNDS",
+      "VS TAX-LOSS",
+      "HARVESTING"
+    ],
+    "subject": 0.176,
+    "ink_subject": 0.045,
+    "spike": 0.311,
+    "generated_at": "2026-12-04T17:14:26+00:00"
+  }
+}

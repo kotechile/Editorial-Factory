@@ -1,6 +1,6 @@
 {
   "slug": "forecast-value-added-lose-to-last-period",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "Measuring Forecast Value. A tiered stack of translucent data modules being measured by a precision gauge on a steel",
+      "caption": "Measuring Forecast Value: Why 52 percent of forecasts lose to a simple random walk.",
+      "title": "Measuring Forecast Value",
+      "bytes": 400157,
+      "sha256": "sha256:0977f994d99c09187b45ba6b13e2a011496ce013de5d048c6a5d036b73708a3d"
+    },
+    {
+      "revision": 4,
       "alt_text": "Measuring Forecast Value. A tiered stack of translucent data modules being measured by a precision gauge on a steel",
       "caption": "Measuring Forecast Value: Why 52 percent of forecasts lose to a simple random walk.",
       "title": "Measuring Forecast Value",

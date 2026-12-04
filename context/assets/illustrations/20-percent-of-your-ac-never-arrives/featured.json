@@ -1,6 +1,6 @@
 {
   "slug": "20-percent-of-your-ac-never-arrives",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "HVAC Duct Leak Efficiency Penalty",
       "bytes": 2023264,
       "sha256": "sha256:913c4c49b9b91ffd053887c61b3a5890"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The 20 Percent Duct Leak. A matte clay mechanical assembly of a pristine AC condenser connected to a fractured ventilation",
+      "caption": "The 20 Percent Duct Leak: Why home ducts waste a fifth of your cooling energy.",
+      "title": "The 20 Percent Duct Leak",
+      "bytes": 1514492,
+      "sha256": "sha256:da69b97925bff834b94e184872ababcce7ca011281229639cee300bf791d6b19"
     }
   ],
   "style": "clay_render",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/20-percent-of-your-ac-never-arrives/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1514492,
-  "sha256": "sha256:da69b97925bff834b94e184872ababcce7ca011281229639cee300bf791d6b19",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/20-percent-of-your-ac-never-arrives/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 393776,
+  "sha256": "sha256:542d03ed2dad503db035e6da881bf78bb4cf6b95ce8fe7e9d08997d99814e5a9",
   "source_hash": "sha256:c238e8937691025b911fe4ea0273d020",
   "source_chars": 5167,
   "task_id": "eb925b9b6f736c4d71575b8eb49ae804",
@@ -62,29 +70,42 @@
     "kicker": "HOME HVAC // DUCT LEAKAGE",
     "title": "THE 20 PERCENT DUCT LEAK",
     "hook": "Why home ducts waste a fifth of your cooling energy",
-    "anchor": "bottom-left",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 45,
-    "contrast": 5.86,
+    "scrim": 120,
+    "contrast": 5.82,
     "target": 5.5,
-    "clutter": 0.304,
+    "clutter": 0.338,
     "region_rgb": [
-      63,
-      60,
-      52
+      58,
+      57,
+      53
     ],
     "binding_rgb": [
-      120,
-      109,
-      89
+      149,
+      140,
+      123
     ],
     "title_lines": [
       "THE 20 PERCENT",
       "DUCT LEAK"
     ],
-    "subject": 0.221,
-    "ink_subject": 0.103,
-    "spike": 0.69,
+    "subject": 0.202,
+    "ink_subject": 0.071,
+    "spike": 0.354,
     "generated_at": "2026-10-19T19:12:33+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 393776,
+    "quality": 80,
+    "sha256": "sha256:542d03ed2dad503db035e6da881bf78bb4cf6b95ce8fe7e9d08997d99814e5a9",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

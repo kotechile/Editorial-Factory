@@ -1,6 +1,6 @@
 {
   "slug": "owned-shuttles-or-rented-robots",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -36,6 +36,14 @@
     },
     {
       "revision": 5,
+      "alt_text": "Buying Vs Renting Robots. Split-screen view of a permanent automated warehouse grid on the left and a standalone packing robo",
+      "caption": "Buying Vs Renting Robots: How automation costs land on opposite sides of the ledger.",
+      "title": "Buying Vs Renting Robots",
+      "bytes": 395646,
+      "sha256": "sha256:b9355968c152985e36ae02dc215a52b98b624e445438399e991cb91b73f767d0"
+    },
+    {
+      "revision": 6,
       "alt_text": "Buying Vs Renting Robots. Split-screen view of a permanent automated warehouse grid on the left and a standalone packing robo",
       "caption": "Buying Vs Renting Robots: How automation costs land on opposite sides of the ledger.",
       "title": "Buying Vs Renting Robots",

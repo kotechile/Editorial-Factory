@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:27:31+00:00",
+  "generated_at": "2026-12-04T14:22:13+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,63 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "pairing-bans-turn-oem-repair-quotes-into-ceilings",
+      "title": "Samsung's $279 Screen Quote Is Now a Ceiling, Not a Price",
+      "url": "https://giniloh.com/pairing-bans-turn-oem-repair-quotes-into-ceilings/",
+      "path": "/pairing-bans-turn-oem-repair-quotes-into-ceilings/",
+      "sites_live": {
+        "giniloh.com": "/pairing-bans-turn-oem-repair-quotes-into-ceilings/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "The Galaxy S26 Ultra's screen repair now costs $279 at Samsung's own counter \u2014 twenty dollars more than the S25 ran. The S26+ went up $30, the S26 up $35.",
+      "modified": "2026-12-04T12:41:17",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "staggered-lockup-opens-into-correction",
+      "title": "315M Shares Meet a Correction: Anthropic's Lockup Opens",
+      "url": "https://giniloh.com/staggered-lockup-opens-into-correction/",
+      "path": "/staggered-lockup-opens-into-correction/",
+      "sites_live": {
+        "giniloh.com": "/staggered-lockup-opens-into-correction/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Anthropic priced its shares at $83 on November 18 and opened its staggered lockup the next day, when 315 million insider shares became sellable.",
+      "modified": "2026-12-04T12:09:40",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "canva-put-a-price-on-the-vesting-cliff",
+      "title": "Vesting Cliff Waiver, Now Priced",
+      "url": "https://giniloh.com/canva-put-a-price-on-the-vesting-cliff/",
+      "path": "/canva-put-a-price-on-the-vesting-cliff/",
+      "sites_live": {
+        "giniloh.com": "/canva-put-a-price-on-the-vesting-cliff/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Canva paid cash to waive the one-year equity cliff mid-layoff, and Pulley's cap tables die on December 8 \u2014 how to price the forfeiture clause in your own package.",
+      "modified": "2026-12-04T11:18:59",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -2418,29 +2475,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "hold-back-capped-at-5-percent",
-      "title": "Retainage Trap: 5 Percent, Not 15",
-      "url": "https://wellroost.com/hold-back-capped-at-5-percent/",
-      "path": "/hold-back-capped-at-5-percent/",
-      "sites_live": {
-        "wellroost.com": "/hold-back-capped-at-5-percent/"
-      },
-      "categories": [
-        "Tools & Equipment"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "tools-equipment"
-      ],
-      "excerpt": "Retainage is the cash a contract lets an owner hold back. A remodel deal can name 15 percent. The states that write the rule down cap it at 5%.",
-      "modified": "2026-10-31T04:49:11",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "hvac-maintenance-plan-math",
       "title": "HVAC Maintenance Plan: Your $75 or $275 Bill",
       "url": "https://wellroost.com/hvac-maintenance-plan-math/",
@@ -2602,29 +2636,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "panel-upgrade-80-percent-test",
-      "title": "Your Panel Doesn't Need More Amps: The 80% Test",
-      "url": "https://wellroost.com/panel-upgrade-80-percent-test/",
-      "path": "/panel-upgrade-80-percent-test/",
-      "sites_live": {
-        "wellroost.com": "/panel-upgrade-80-percent-test/"
-      },
-      "categories": [
-        "Smart Home & Security"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "smart-home-security"
-      ],
-      "excerpt": "A homeowner recently bypassed a seven-month wait and an $11,200 quote to upgrade a 200-amp panel to 400 amps. They installed a $4,200 smart subpanel instead.",
-      "modified": "2026-10-31T04:49:11",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "roof-claim-hidden-second-check-12-months",
       "title": "Your Roof Claim's Hidden Second Check: 12 Months to Collect",
       "url": "https://wellroost.com/roof-claim-hidden-second-check-12-months/",
@@ -2740,6 +2751,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "solar-got-35-percent-pricier-bill-didnt-wait",
+      "title": "Solar Tariff Price Increase: Solar Got 35% Pricier. Your Utility Bill Didn",
+      "url": "https://wellroost.com/solar-got-35-percent-pricier-bill-didnt-wait/",
+      "path": "/solar-got-35-percent-pricier-bill-didnt-wait/",
+      "sites_live": {
+        "wellroost.com": "/solar-got-35-percent-pricier-bill-didnt-wait/"
+      },
+      "categories": [
+        "Energy & Efficiency"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "energy-efficiency"
+      ],
+      "excerpt": "New tariffs pushed the median solar panel to 38.5 cents per watt, California utility bills rise $6 a month in January, and Louisiana just made roof discounts\u2026",
+      "modified": "2026-12-04T10:59:07",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "why-37667-snow-throwers-failed-winter",
       "title": "Why 37,667 Snow Throwers Failed Winter",
       "url": "https://wellroost.com/why-37667-snow-throwers-failed-winter/",
@@ -2779,6 +2813,29 @@
       ],
       "excerpt": "A Maine judge ordered a builder to pay $630,500 back. At the agreed $125 a week, repayment takes 97 years \u2014 and the checks already stopped once.",
       "modified": "2026-11-26T12:08:24",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "winter-water-claim-costs-17240",
+      "title": "Winter Home Maintenance: Your Winter Water Claim Costs $17,240: Three Dated Checks",
+      "url": "https://wellroost.com/winter-water-claim-costs-17240/",
+      "path": "/winter-water-claim-costs-17240/",
+      "sites_live": {
+        "wellroost.com": "/winter-water-claim-costs-17240/"
+      },
+      "categories": [
+        "Tools & Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "tools-equipment"
+      ],
+      "excerpt": "Water damage and freezing runs 1.42 claims per 100 insured house-years at $17,240 severity. Three age-dated checks \u2014 hose age, faucet vintage, 55\u00b0F \u2014 decide whether\u2026",
+      "modified": "2026-12-03T19:11:47",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5789,6 +5846,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "exactly-once-is-not-the-models-job",
+      "title": "Exactly-Once Is Not the Model's Job: 56% \u2192 4%",
+      "url": "https://aichieve.net/exactly-once-is-not-the-models-job/",
+      "path": "/exactly-once-is-not-the-models-job/",
+      "sites_live": {
+        "aichieve.net": "/exactly-once-is-not-the-models-job/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "An agent sends a write and the call times out. Nobody can tell whether the request landed, so the model guesses \u2014 and the guess costs money.",
+      "modified": "2026-12-04T01:14:17",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "facturgate-the-deterministic-pre-send-gate-converter-for-european-e",
       "title": "FacturGate: The Deterministic Pre-Send Gate & Converter for European E-Invoicing (EN 16931)",
       "url": "https://aichieve.net/facturgate-the-deterministic-pre-send-gate-converter-for-european-e/",
@@ -7047,6 +7127,52 @@
       ],
       "excerpt": "Toys sold 158% above a normal September day during Amazon's two-day Prime Big Deal Days on 6\u20137 October, and discounts across U.S. online retail peaked at 20%\u2026",
       "modified": "2026-10-31T04:48:08",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "promo-spike-multiplies-upstream",
+      "title": "Promo Spike Planning: Your Spike Multiplies 427\u00d7 Upstream",
+      "url": "https://aichieve.net/promo-spike-multiplies-upstream/",
+      "path": "/promo-spike-multiplies-upstream/",
+      "sites_live": {
+        "aichieve.net": "/promo-spike-multiplies-upstream/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A four-tier simulation measured 427\u00d7 order amplification behind one demand spike. Size the pre-build at sales and operations planning sign-off against shelf burn\u2026",
+      "modified": "2026-12-03T20:17:12",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "prompt-caching-layout-economics",
+      "title": "Prompt Caching: Your Prompt Layout Costs 30x More",
+      "url": "https://aichieve.net/prompt-caching-layout-economics/",
+      "path": "/prompt-caching-layout-economics/",
+      "sites_live": {
+        "aichieve.net": "/prompt-caching-layout-economics/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "Same 50K-token agent context, 30x price gap. Why prompt layout \u2014 not model choice \u2014 decides whether you pay cache-hit or cache-miss rates, and how to fix it.",
+      "modified": "2026-12-04T00:08:33",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11600,6 +11726,48 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 1932,
+      "slug": "promo-spike-multiplies-upstream",
+      "title": "Promo Spike Planning: Your Spike Multiplies 427\u00d7 Upstream",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-03T20:17:12",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1929,
+      "slug": "prompt-caching-layout-economics",
+      "title": "Prompt Caching: Your Prompt Layout Costs 30x More",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-04T00:08:33",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1927,
+      "slug": "exactly-once-is-not-the-models-job",
+      "title": "Exactly-Once Is Not the Model&#8217;s Job: 56% \u2192 4%",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-04T01:14:17",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 1924,
       "slug": "demand-sensing-roi-diesel-bill",
       "title": "Demand Sensing Payback Stops at Your Diesel Bill",
@@ -11635,7 +11803,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-02T19:45:32",
+      "modified": "2026-12-04T01:20:03",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -11649,7 +11817,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-02T19:25:19",
+      "modified": "2026-12-04T01:14:11",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12746,58 +12914,44 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1562,
-      "slug": "your-detector-misses-22-of-60",
-      "title": "Your Detector&#8217;s 22-of-60 Gap",
+      "id": 1946,
+      "slug": "pairing-bans-turn-oem-repair-quotes-into-ceilings",
+      "title": "Samsung&#8217;s $279 Screen Quote Is Now a Ceiling, Not a Price",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T11:40:08",
+      "modified": "2026-12-04T12:41:17",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1560,
-      "slug": "your-413-files-cost-four-badges",
-      "title": "Your 413 Files Cost Four Badges",
+      "id": 1943,
+      "slug": "staggered-lockup-opens-into-correction",
+      "title": "315M Shares Meet a Correction: Anthropic&#8217;s Lockup Opens",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T10:50:37",
+      "modified": "2026-12-04T12:09:40",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1555,
-      "slug": "your-peso-upside-is-priced",
-      "title": "Your Peso Upside Is Billed: 2.28%",
+      "id": 1940,
+      "slug": "canva-put-a-price-on-the-vesting-cliff",
+      "title": "Vesting Cliff Waiver, Now Priced",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-07T18:52:43",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1549,
-      "slug": "51-test-traps-your-plant",
-      "title": "51% Test Traps Your Plant",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-07T06:46:05",
+      "modified": "2026-12-04T11:18:59",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12966,34 +13120,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-12T13:29:46",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1552,
-      "slug": "your-annual-plan-is-a-10-month-loan",
-      "title": "Your Renewal Hides a 10-Month Cost",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-07T17:57:35",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1545,
-      "slug": "your-cheap-board-costs-385",
-      "title": "Your Cheap Board Now Costs $385",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-07T06:34:08",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

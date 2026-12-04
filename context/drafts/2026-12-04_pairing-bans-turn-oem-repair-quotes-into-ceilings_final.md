@@ -9,8 +9,8 @@ date: 2026-12-04
 slug: pairing-bans-turn-oem-repair-quotes-into-ceilings
 one_big_thing: "Three states have made parts pairing illegal, and Samsung answered by raising its own screen quotes $20-$35 — the one price the law just turned into a maximum you can shop under."
 sources:
-  - "https://www.thankyourobot.com/2026/11/right-to-repair-laws-explained-what-you.html"
-  - "https://www.magbak.com/blogs/magbak-blog/phone-repair-costs-hit-record-highs-in-2026-why-prevention-beats-paying-379-for-a-new-screen"
+  - https://www.thankyourobot.com/2026/11/right-to-repair-laws-explained-what-you.html
+  - https://magbak.com/blogs/magbak-blog/phone-repair-costs-hit-record-highs-in-2026-why-prevention-beats-paying-379-for-a-new-screen
 image_path: "context/assets/illustrations/pairing-bans-turn-oem-repair-quotes-into-ceilings/featured.jpg"
 image_style: "component_assembly"
 image_model: "nanobanana"

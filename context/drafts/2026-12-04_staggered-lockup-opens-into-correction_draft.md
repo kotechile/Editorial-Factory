@@ -9,8 +9,8 @@ date: 2026-12-04
 slug: staggered-lockup-opens-into-correction
 one_big_thing: "A staggered lockup was sold as a shock absorber, but its first release windows land up to 1.6 billion insider shares into the worst AI drawdown since 2020 — time-slicing a concentrated bet, not removing it."
 sources:
-  - "https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026"
-  - "https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains"
+  - https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026
+  - https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains
 ---
 
 Anthropic priced its share sale at $83 on November 18 and opened its staggered lockup the next day — 315 million insider shares became sellable on day one [1]. The market did not hold still. The very next session, the Nasdaq posted its worst week since March 2020, down 10.02% [2]. For anyone whose net worth rides on freshly unlocked tech equity, the staggered lockup is not a safety feature. It time-slices one concentrated bet and feeds the first slices into falling prices.
@@ -51,6 +51,6 @@ I don't think the structure failed — and that is exactly the trap. A single 18
 
 - [1] CrowdfundedWealth, "Anthropic IPO at $83 a Share: 1.127B Class A Shares Sold at Closing, Nasdaq ANT" — https://www.crowdfundedwealth.com/articles/anthropic-ipo-price-range-nasdaq-ant-s-1-amendment-3-2026
 - [2] Di-VerZe E.N.T, "Nvidia Falls 14%, S&P 500 in Correction as Nasdaq Erases 2026 Gains" — https://www.diverzeent.com/nvidia-falls-14-sp-500-correction-nasdaq-erases-2026-gains
-- [3] Giniloh, "SpaceX's Staggered Lockup: Six Windows, Not One" — https://giniloh.com/staggered-lockup-six-selling-decisions/
+- [3] Giniloh, "SpaceX's Staggered Lockup: Six Windows, Not One" — /staggered-lockup-six-selling-decisions/
 
 <!-- internal-links -->

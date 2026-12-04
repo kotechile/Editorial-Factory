@@ -1,6 +1,6 @@
 {
   "slug": "your-raise-dies-at-51-5-hours",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Manager Salary Ceiling Limit Stop Assembly",
       "bytes": 2546612,
       "sha256": "sha256:e5be3a4d3a74b20dc5bbe81df0720a5a"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Your Raise Dies At 51 Hours. A modular mechanical gear hitting a solid steel limit block on a concrete surface.",
+      "caption": "Your Raise Dies At 51 Hours: Unpaid extra hours erase the tech manager salary premium.",
+      "title": "Your Raise Dies At 51 Hours",
+      "bytes": 1900486,
+      "sha256": "sha256:799514543ebce65c9998273566afc743575e8df94f0da6ea6fb3c08e538bc629"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-raise-dies-at-51-5-hours/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1900486,
-  "sha256": "sha256:799514543ebce65c9998273566afc743575e8df94f0da6ea6fb3c08e538bc629",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-raise-dies-at-51-5-hours/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 404862,
+  "sha256": "sha256:edcb7d4c3f0556ddbdc3af6f70c35314d21f369b4faa4a41816ec37ed3e527b3",
   "source_hash": "sha256:3be9903052a0351723f8776b417ddfe9",
   "source_chars": 4632,
   "task_id": "d4e6d8a88e0b481a4ace7c3312587f0c",
@@ -62,29 +70,42 @@
     "kicker": "TECH MANAGEMENT // UNPAID OVERTIME",
     "title": "YOUR RAISE DIES AT 51 HOURS",
     "hook": "Unpaid extra hours erase the tech manager salary premium",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": true,
-    "scrim": 75,
-    "contrast": 4.72,
+    "scrim": 120,
+    "contrast": 4.79,
     "target": 4.5,
-    "clutter": 0.157,
+    "clutter": 0.205,
     "region_rgb": [
-      130,
-      124,
-      110
+      91,
+      85,
+      73
     ],
     "binding_rgb": [
-      155,
-      149,
-      135
+      116,
+      110,
+      98
     ],
     "title_lines": [
       "YOUR RAISE DIES",
       "AT 51 HOURS"
     ],
-    "subject": 0.025,
-    "ink_subject": 0.011,
-    "spike": 0.08,
+    "subject": 0.096,
+    "ink_subject": 0.017,
+    "spike": 0.132,
     "generated_at": "2026-10-16T18:41:53+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 404862,
+    "quality": 64,
+    "sha256": "sha256:edcb7d4c3f0556ddbdc3af6f70c35314d21f369b4faa4a41816ec37ed3e527b3",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

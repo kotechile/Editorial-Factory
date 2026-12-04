@@ -1,6 +1,6 @@
 {
   "slug": "prior-disclosure-clock-cuts-penalty",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Tariff Misclassification Penalties",
       "bytes": 1077295,
       "sha256": "sha256:f91ea3a60d9c6d2cc218c1617e064c1e"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Misclassified Entry Costs. Customs entry paperwork with a prominent red date stamp resting on a dark desk.",
+      "caption": "Misclassified Entry Costs: A wrong tariff code costs up to four times the duty.",
+      "title": "Misclassified Entry Costs",
+      "bytes": 689702,
+      "sha256": "sha256:a2e58f88e63b7ec9fd57703e52c7cf195f09800abd0884db6a6cf993442c3de7"
     }
   ],
   "style": "document_flatlay",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/prior-disclosure-clock-cuts-penalty/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 689702,
-  "sha256": "sha256:a2e58f88e63b7ec9fd57703e52c7cf195f09800abd0884db6a6cf993442c3de7",
+  "bytes": 407572,
+  "sha256": "sha256:e8fc9851a677da3995b3a49a58b67258664a94d4ff18277143e8557d1aaeeffd",
   "source_hash": "sha256:d7bc89729bba5a0a1b57a51bfcbc586b",
   "source_chars": 5731,
   "task_id": "9ea37a8d45e5437495a4127beb95d261",
@@ -62,27 +70,40 @@
     "hook": "A wrong tariff code costs up to four times the duty",
     "anchor": "top-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 12.88,
+    "scrim": 120,
+    "contrast": 13.05,
     "target": 4.5,
-    "clutter": 0.05,
+    "clutter": 0.049,
     "region_rgb": [
       27,
       27,
       27
     ],
     "binding_rgb": [
-      39,
-      39,
-      39
+      38,
+      38,
+      38
     ],
     "title_lines": [
       "MISCLASSIFIED",
       "ENTRY COSTS"
     ],
-    "subject": 0.008,
-    "ink_subject": 0.004,
-    "spike": 0.026,
+    "subject": 0.02,
+    "ink_subject": 0.002,
+    "spike": 0.008,
     "generated_at": "2026-10-17T18:08:31+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 407572,
+    "quality": 56,
+    "sha256": "sha256:e8fc9851a677da3995b3a49a58b67258664a94d4ff18277143e8557d1aaeeffd",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }
