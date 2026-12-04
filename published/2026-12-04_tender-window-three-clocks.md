@@ -14,6 +14,12 @@ meta_title: "Sell Shares in a Tender Offer? Three Clocks First"
 meta_title_source: "derived_from_title"
 meta_description: "The email lands on a Thursday: your company is running a tender offer, and staff can sell vested shares at a stated price, almost always below the last…"
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/tender-window-three-clocks/featured.jpg"
+image_style: "studio_object"
+image_model: "flux"
+image_alt: "Three Clocks Decide A Tender-Offer Sale. Three desk clocks of different sizes stand on an oak desk beside a closed leather share folio and"
+image_caption: "Three Clocks Decide A Tender-Offer Sale: Rule 144, Rule 701 and the one-year tax line decide whether, how much and at what rate."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

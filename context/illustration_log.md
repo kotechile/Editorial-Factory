@@ -622,3 +622,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-04 | `pairing-bans-turn-oem-repair-quotes-into-ceilings` | consumer_asset_repair_replace_tco | `component_assembly` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/pairing-bans-turn-oem-repair-quotes-into-ceilings/featured.jpg` |
 | 2026-12-04 | `exchange-fund-vs-tax-loss-harvesting` | concentrated_equity_portfolio_capital | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/exchange-fund-vs-tax-loss-harvesting/featured.jpg` |
 | 2026-12-04 | `5-foot-ember-zone-defensible-space-discount` | resilient_home_assets | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/5-foot-ember-zone-defensible-space-discount/featured.jpg` |
+| 2026-12-04 | `tender-window-three-clocks` | career_velocity_equity_engineering | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/tender-window-three-clocks/featured.jpg` |

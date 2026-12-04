@@ -1,0 +1,121 @@
+{
+  "slug": "tender-window-three-clocks",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Three desk clocks of different sizes stand on an oak desk beside a closed leather share folio and blank papers.",
+      "caption": "The price is the last number that matters \u2014 permission, volume and rate are decided by three clocks that run per lot.",
+      "title": "Three Clocks Before the Tender Price",
+      "bytes": 312396,
+      "sha256": "sha256:068ca7268aa2c45647ff094129388bf3"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Three Clocks Decide A Tender-Offer Sale. Three desk clocks of different sizes stand on an oak desk beside a closed leather share folio and",
+      "caption": "Three Clocks Decide A Tender-Offer Sale: Rule 144, Rule 701 and the one-year tax line decide whether, how much and at what rate.",
+      "title": "Three Clocks Decide A Tender-Offer Sale",
+      "bytes": 371099,
+      "sha256": "sha256:49321b1c8be3c6759dd7fb180396e73566229da784ae82becd18f44e8e938b57"
+    }
+  ],
+  "style": "studio_object",
+  "style_label": "Studio product shot",
+  "style_when": "the story is a product, a device, a price or a market for a thing the reader could buy \u2014 an appliance, a panel, a router, a robot arm",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Studio still on a warm oak home-office desk: three distinct analog desk clocks \u2014 brushed steel, brass and matte graphite, slightly different sizes, plain bone-white dials with slim baton hands and no numerals \u2014 staggered off-centre on the right third, the smallest leaning against a closed charcoal leather share-certificate folio, a neat stack of blank cream paper face-down beside it. Single softbox key light from the upper left with visible falloff, long cast contact shadows raking across the oak grain. Three-quarter angle, 85mm lens, moderate depth of field, bone white, graphite and warm oak palette, catalogue clarity, fine film grain, generous negative space, asymmetric 16:9 composition, no people.",
+  "negative_prompt": "garbled text, random lettering, numerals on dials, watermarks",
+  "rationale": "The article names its own protagonist \u2014 three clocks \u2014 so the hero is a recognisable, nameable arrangement rather than an invented apparatus, and the previous rejection's failure mode (legible type on documents and certificates) is removed by keeping every paper closed, blank or face-down and every dial numeral-free. Studio-object clarity lets the count of three read at card size, while the oak desk, leather folio and long raking shadows keep the frame in the household-paperwork world of the site instead of a void.",
+  "cue": "clear three clocks",
+  "subject": "Three analog desk clocks of different sizes beside a closed leather share folio",
+  "core_thesis": "Before you price a tender offer, three clocks decide the answer first: Rule 144's holding period decides whether a lot may sell, Rule 701 caps how much can sell in a year, and the tax code's 1-year line prices the gain.",
+  "core_conflict": "The seller's reflex to run one number \u2014 offer price times vested shares \u2014 against three regulatory clocks that gate every dated lot before price ever enters; a lot two months short of the 1-year line is a different asset from the same lot two months past it.",
+  "composition": "Asymmetric still-life: the three clocks staggered off-centre on the right third, folio and blank paper low on the left, generous negative space above, 16:9",
+  "alt_text": "Three Clocks Decide A Tender-Offer Sale. Three desk clocks of different sizes stand on an oak desk beside a closed leather share folio and",
+  "caption": "Three Clocks Decide A Tender-Offer Sale: Rule 144, Rule 701 and the one-year tax line decide whether, how much and at what rate.",
+  "title": "Three Clocks Decide A Tender-Offer Sale",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/tender-window-three-clocks/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 371099,
+  "sha256": "sha256:49321b1c8be3c6759dd7fb180396e73566229da784ae82becd18f44e8e938b57",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 371099,
+    "quality": 88,
+    "sha256": "sha256:49321b1c8be3c6759dd7fb180396e73566229da784ae82becd18f44e8e938b57",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:85cf657ce5e40c2420e8303bbf57d9d458661ed2c5667fd496a6ca11c6d9c45c",
+  "render_phash": "2eff2eff6f7e3dbf0587e157fe547c96b7362e9e0d1f3e2d461bb8969f078fe3",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "Three analog desk clocks of different sizes (silver, brass, and grey) standing on the right side of a wooden desk, with a closed dark leather folio and a stack of blank cream paper low on the left, against a plain wall with generous empty space above.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows the article's own metaphor \u2014 three clocks beside a share folio \u2014 matching the headline's 'Three Clocks First' and the three timing rules (Rule 144, Rule 701, the 1-year tax line) the story says to check before a tender offer."
+  },
+  "source_hash": "sha256:918739610aee622096dda0e64b88369d",
+  "source_chars": 6203,
+  "task_id": "6dbdc6b8f5081c673cd8e903f19cd95c",
+  "credits": 5.0,
+  "cost_ms": 16,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/6dbdc6b8f5081c673cd8e903f19cd95c_1796410866292.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Studio still on a warm oak home-office desk: three distinct analog desk clocks \u2014 brushed steel, brass and matte graphite, slightly different sizes, plain bone-white dials with slim baton hands and no numerals \u2014 staggered off-centre on the right third, the smallest leaning against a closed charcoal leather share-certificate folio, a neat stack of blank cream paper face-down beside it. Single softbox key light from the upper left with visible falloff, long cast contact shadows raking across the oak grain. Three-quarter angle, 85mm lens, moderate depth of field, bone white, graphite and warm oak palette, catalogue clarity, fine film grain, generous negative space, asymmetric 16:9 composition, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T19:01:14+00:00",
+  "overlay": {
+    "kicker": "EMPLOYEE EQUITY // TENDER-OFFER RULES",
+    "title": "THREE CLOCKS DECIDE A TENDER-OFFER SALE",
+    "hook": "Rule 144, Rule 701 and the one-year tax line decide whether, how much and at what rate",
+    "anchor": "top-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.68,
+    "target": 4.5,
+    "clutter": 0.238,
+    "region_rgb": [
+      195,
+      180,
+      164
+    ],
+    "binding_rgb": [
+      170,
+      135,
+      103
+    ],
+    "title_lines": [
+      "THREE CLOCKS",
+      "DECIDE A",
+      "TENDER-OFFER SALE"
+    ],
+    "subject": 0.107,
+    "ink_subject": 0.041,
+    "spike": 0.157,
+    "generated_at": "2026-12-04T19:01:14+00:00"
+  }
+}
