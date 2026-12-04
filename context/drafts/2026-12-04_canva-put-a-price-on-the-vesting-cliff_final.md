@@ -1,5 +1,5 @@
 ---
-title: "Canva Just Put a Price on the Vesting Cliff Waiver Your Severance Letter Pretends Is Zero"
+title: "Vesting Cliff Waiver, Now Priced"
 vertical: career_velocity_equity_engineering
 meta_title: "The Vesting Cliff Is a Line Item Now"
 meta_description: "Canva paid cash to waive the one-year equity cliff mid-layoff, and Pulley's cap tables die on December 8 — how to price the forfeiture clause in your own package."

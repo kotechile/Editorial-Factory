@@ -1,7 +1,7 @@
 ---
-title: "Canva Just Put a Price on the Vesting Cliff Waiver Your Severance Letter Pretends Is Zero"
+title: "Canva Waives Your 25% Vesting Cliff"
 vertical: career_velocity_equity_engineering
-meta_title: "The Vesting Cliff Is a Line Item Now"
+meta_title: "Canva Waives Your 25% Vesting Cliff"
 meta_description: "Canva paid cash to waive the one-year equity cliff mid-layoff, and Pulley's cap tables die on December 8 — how to price the forfeiture clause in your own package."
 primary_keyword: "vesting cliff waiver"
 secondary_keywords: ["Canva layoffs severance", "Pulley shutdown Carta", "unvested equity forfeit"]
@@ -65,10 +65,7 @@ The vesting cliff was always a negotiated term that behaved like a rule. This mo
 <!-- internal-links -->
 
 <!-- internal-links:start — generated from context/internal_links.json by scripts/internal_links.py; edits between these markers are overwritten -->
-<!-- internal-link hint: "Ebike Costs: Per-Use Calculator for Commuters" -> /ebike-costs-per-use-calculator-for-commuters/ [same site (giniloh.com); topical overlap: people, price] Link "Ebike Costs: Per-Use Calculator for Commuters" in the section where the article touches people, price. -->
-## Related reading
-
-- [Ebike Costs: Per-Use Calculator for Commuters](/ebike-costs-per-use-calculator-for-commuters/)
+<!-- internal-link hint: none — no live page on this site scored for this topic -->
 <!-- internal-links:end -->
 
 ## Sources
