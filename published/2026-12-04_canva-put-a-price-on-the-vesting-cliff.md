@@ -1,7 +1,7 @@
 ---
-title: "Canva Waives Your 25% Vesting Cliff"
+title: "Vesting Cliff Waiver, Now Priced"
 vertical: career_velocity_equity_engineering
-meta_title: "Canva Waives Your 25% Vesting Cliff"
+meta_title: "The Vesting Cliff Is a Line Item Now"
 meta_description: "Canva paid cash to waive the one-year equity cliff mid-layoff, and Pulley's cap tables die on December 8 — how to price the forfeiture clause in your own package."
 primary_keyword: "vesting cliff waiver"
 secondary_keywords: ["Canva layoffs severance", "Pulley shutdown Carta", "unvested equity forfeit"]
@@ -17,10 +17,10 @@ sources:
   - https://pulley.com
   - https://qz.com/tech-layoff-severance-packages
 image_path: "context/assets/illustrations/canva-put-a-price-on-the-vesting-cliff/featured.jpg"
-image_style: "document_flatlay"
+image_style: "editorial_macro"
 image_model: "flux"
-image_alt: "Canva Priced The Cliff Waiver. A blank severance letter on an oak desk with a clause strip cut cleanly out, the removed strip laid beside"
-image_caption: "Canva Priced The Cliff Waiver: Canva paid to waive the one-year cliff — the term in your grant has a price."
+image_alt: "The Vesting Cliff Is A Line Item Now. Oxblood leather certificate folio with brass clasp, fountain pen laid across it on an oak desk under"
+image_caption: "The Vesting Cliff Is A Line Item Now: Canva waived the one-year cliff in writing — how to price the clause in your package."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
