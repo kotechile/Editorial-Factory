@@ -470,6 +470,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-03 | demand_sensing_advanced_sop | promo-spike-multiplies-upstream | Promo Spike Planning: Your Spike Multiplies 427× Upstream | https://pressflow.aichieve.net/published/2026-12-03_promo-spike-multiplies-upstream.md | reader site only |
 | 2026-12-04 | resilient_home_assets | solar-got-35-percent-pricier-bill-didnt-wait | Solar Tariff Price Increase: Solar Got 35% Pricier. Your Utility Bill Didn | https://pressflow.aichieve.net/published/2026-12-04_solar-got-35-percent-pricier-bill-didnt-wait.md | reader site only |
 | 2026-12-04 | career_velocity_equity_engineering | canva-put-a-price-on-the-vesting-cliff | Vesting Cliff Waiver, Now Priced | https://pressflow.aichieve.net/published/2026-12-04_canva-put-a-price-on-the-vesting-cliff.md | reader site only |
+| 2026-12-04 | concentrated_equity_portfolio_capital | staggered-lockup-opens-into-correction | 315M Shares Meet a Correction: Anthropic's Lockup Opens | https://pressflow.aichieve.net/published/2026-12-04_staggered-lockup-opens-into-correction.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

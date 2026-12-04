@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:24:13Z",
+  "updated_at": "2026-12-04T12:09:41Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8769,6 +8769,23 @@
         "Related reading"
       ],
       "target_persona": "pro_homeowner",
+      "date": "2026-12-04",
+      "public": false
+    },
+    {
+      "slug": "2026-12-04_staggered-lockup-opens-into-correction",
+      "title": "315M Shares Meet a Correction: Anthropic's Lockup Opens",
+      "vertical": "concentrated_equity_portfolio_capital",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "What the stagger actually does",
+        "By the numbers",
+        "Where this bites",
+        "The catch"
+      ],
+      "target_persona": "financial_architect",
       "date": "2026-12-04",
       "public": false
     }

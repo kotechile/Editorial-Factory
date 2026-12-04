@@ -618,3 +618,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-04 | `solar-got-35-percent-pricier-bill-didnt-wait` | resilient_home_assets | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/solar-got-35-percent-pricier-bill-didnt-wait/featured.jpg` |
 | 2026-12-04 | `canva-put-a-price-on-the-vesting-cliff` | career_velocity_equity_engineering | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/canva-put-a-price-on-the-vesting-cliff/featured.jpg` |
 | 2026-12-04 | `canva-put-a-price-on-the-vesting-cliff` | career_velocity_equity_engineering | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/canva-put-a-price-on-the-vesting-cliff/featured.jpg` |
+| 2026-12-04 | `staggered-lockup-opens-into-correction` | concentrated_equity_portfolio_capital | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/staggered-lockup-opens-into-correction/featured.jpg` |

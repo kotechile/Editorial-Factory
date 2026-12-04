@@ -1,0 +1,115 @@
+{
+  "slug": "staggered-lockup-opens-into-correction",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Blank share certificates sliced into vertical strips, the first strips breaking away down a torn graphite slope.",
+      "caption": "The stagger cuts one concentrated bet into dated pieces, and the first pieces land on the way down.",
+      "title": "Lockup windows: share certificates sliced into staggered strips",
+      "bytes": 371494,
+      "sha256": "sha256:05b3beef305ff9d00fcacd807d558414"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage on a warm oak desk in a home office. A tall block of cream paper-stock share certificates, blank, sealed with a blind-embossed circle, is sliced by clean vertical cuts into seven narrow window strips; the first two strips have broken away and tip down a descending hand-torn graphite-paper slope that falls off at the lower left, while the remaining strips stay locked together on the right. Visible cotton rag fibre, halftone newsprint shading, crisp edges, deep cast shadows under every layer, generous empty space upper left; asymmetric off-centre composition, block commanding the right two thirds. One raking key light from the upper left; bone white, graphite and rust palette; fine paper grain; no lettering.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The protagonist here is a contractual schedule, not a facility or machine, so the conceptual paper treatment states it as one certificate block sliced into dated windows. The clean vertical cuts read as the staggered releases, and the torn descending slope is the correction the first strips land on \u2014 while keeping the desk's mix varied after two photographic headers.",
+  "cue": "time-slicing a concentrated bet, not removing it",
+  "subject": "a blank share-certificate block sliced into vertical window strips, its first strips breaking away down a hand-torn graphite slope",
+  "core_thesis": "A staggered lockup was sold as a shock absorber, but its first release windows land hundreds of millions of insider shares into the worst AI drawdown since 2020 \u2014 time-slicing a concentrated bet, not removing it.",
+  "core_conflict": "Dated release windows delivering insider share supply into a market that is actively repricing the whole AI trade \u2014 the schedule slows supply but cannot conjure buyers.",
+  "composition": "asymmetric off-centre framing: certificate block commanding the right two thirds, released strips tipping into empty lower left along a diagonal torn slope",
+  "alt_text": "Anthropic'S Lockup Opens Into A Correction. Blank share certificates sliced into vertical strips, the first strips breaking away down a",
+  "caption": "Anthropic'S Lockup Opens Into A Correction: Sold as a shock absorber, the stagger time-slices a concentrated bet into falling prices.",
+  "title": "Anthropic'S Lockup Opens Into A Correction",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/staggered-lockup-opens-into-correction/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 382344,
+  "sha256": "sha256:ae8ac8c059c007683779c97530df4d0b0cad90180b1b236224f261846517e3aa",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 382344,
+    "quality": 80,
+    "sha256": "sha256:ae8ac8c059c007683779c97530df4d0b0cad90180b1b236224f261846517e3aa",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:90748f4ebca5ddaae279014689e71c2c2a1da8a008ca328e1e5b016c03e6b951",
+  "render_phash": "0003002f002f003700570053015301530253025306db04db2adbd29bf69b989b",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A cream paper block resembling a share certificate with an embossed circular seal stands on the right two-thirds of a wooden surface, cut into vertical strips that peel away and slide down a hand-torn dark graphite-and-rust slope toward the empty lower left.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The sliced certificate block with strips breaking away down a torn slope literally depicts the staggered lockup releasing insider shares into a declining market, matching the article's mechanism and the art director's ordered frame."
+  },
+  "source_hash": "sha256:4896c036a46c7ca78ebc8926c703cbc7",
+  "source_chars": 4258,
+  "task_id": "46e8341297692dd4dcb2f5bc68022a3d",
+  "credits": 18.0,
+  "cost_ms": 24,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_caa21eeded81a33476abb23477387955.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage on a warm oak desk in a home office. A tall block of cream paper-stock share certificates, blank, sealed with a blind-embossed circle, is sliced by clean vertical cuts into seven narrow window strips; the first two strips have broken away and tip down a descending hand-torn graphite-paper slope that falls off at the lower left, while the remaining strips stay locked together on the right. Visible cotton rag fibre, halftone newsprint shading, crisp edges, deep cast shadows under every layer, generous empty space upper left; asymmetric off-centre composition, block commanding the right two thirds. One raking key light from the upper left; bone white, graphite and rust palette; fine paper grain; no lettering.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-04T12:08:51+00:00",
+  "overlay": {
+    "kicker": "ANTHROPIC IPO // STAGGERED LOCKUP",
+    "title": "ANTHROPIC'S LOCKUP OPENS INTO A CORRECTION",
+    "hook": "Sold as a shock absorber, the stagger time-slices a concentrated bet into falling prices",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.51,
+    "target": 4.5,
+    "clutter": 0.209,
+    "region_rgb": [
+      95,
+      87,
+      76
+    ],
+    "binding_rgb": [
+      128,
+      122,
+      110
+    ],
+    "title_lines": [
+      "ANTHROPIC'S",
+      "LOCKUP OPENS",
+      "INTO A CORRECTION"
+    ],
+    "subject": 0.011,
+    "ink_subject": 0.003,
+    "spike": 0.0,
+    "generated_at": "2026-12-04T12:08:51+00:00"
+  }
+}

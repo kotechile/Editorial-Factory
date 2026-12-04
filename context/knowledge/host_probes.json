@@ -3480,6 +3480,14 @@
   "note": "prefix is the whole difference on the public.law mirrors:** `https://www.california.public.law/...` answers `unreachable` while `https://california.public.law/...` fetches \u2014 which is how a"
  },
  {
+  "host": "www.canva.com",
+  "url": "https://www.canva.com/newsroom/news/an-important-update-on-our-team/",
+  "verdict": "unreachable",
+  "as_of": "2026-12-04",
+  "vertical": "career_velocity_equity_engineering",
+  "note": "Canva newsroom 403 for agent fetches; use kju.ai or qz.com which carry the note verbatim"
+ },
+ {
   "host": "www.datadoghq.com",
   "url": "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/",
   "verdict": "fetchable",
