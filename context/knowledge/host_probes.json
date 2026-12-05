@@ -8,6 +8,14 @@
   "note": ""
  },
  {
+  "host": "9to5toys.com",
+  "url": "https://9to5toys.com/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-05",
+  "vertical": "outdoor_power_equipment",
+  "note": ""
+ },
+ {
   "host": "abcsupplychain.com",
   "url": "",
   "verdict": "fetchable",
@@ -3494,6 +3502,14 @@
   "as_of": "2026-12-04",
   "vertical": "career_velocity_equity_engineering",
   "note": "Canva newsroom 403 for agent fetches; use kju.ai or qz.com which carry the note verbatim"
+ },
+ {
+  "host": "www.cpc.ncep.noaa.gov",
+  "url": "https://www.cpc.ncep.noaa.gov/products/predictions/90day/fxus05.html",
+  "verdict": "fetchable",
+  "as_of": "2026-12-05",
+  "vertical": "outdoor_power_equipment",
+  "note": ""
  },
  {
   "host": "www.datadoghq.com",

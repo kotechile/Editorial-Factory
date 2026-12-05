@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:12:55Z",
+  "updated_at": "2026-12-05T11:50:19Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8910,6 +8910,24 @@
         "The catch"
       ],
       "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-05",
+      "public": false
+    },
+    {
+      "slug": "2026-12-05_audit-credit-died-116-camera",
+      "title": "Your Audit Credit Died: Why a $116 Camera Wins",
+      "vertical": "home_diagnostics_tech",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The credit died first, the bill rose second",
+        "By the numbers",
+        "What the camera owns now",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "homeowner_pro",
       "date": "2026-12-05",
       "public": false
     },

@@ -479,6 +479,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-05 | personal_microeconomics_tinkering_tax | ai-cut-your-setup-to-half-a-day | The Tinkering Tax Moved to Memory | https://pressflow.aichieve.net/published/2026-12-05_ai-cut-your-setup-to-half-a-day.md | reader site only |
 | 2026-12-05 | yard_robotics | your-mower-costs-less-than-one-module | Your Robot Mower Now Costs Less Than One Module | https://pressflow.aichieve.net/published/2026-12-05_your-mower-costs-less-than-one-module.md | reader site only |
 | 2026-12-05 | outdoor_power_equipment | your-snow-blower-discount-expired-first | Battery Snow Blower: The Snow Blower Discount Expired Before the Snow | https://pressflow.aichieve.net/published/2026-12-05_your-snow-blower-discount-expired-first.md | reader site only |
+| 2026-12-05 | home_diagnostics_tech | audit-credit-died-116-camera | Your Audit Credit Died: Why a $116 Camera Wins | https://pressflow.aichieve.net/published/2026-12-05_audit-credit-died-116-camera.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
