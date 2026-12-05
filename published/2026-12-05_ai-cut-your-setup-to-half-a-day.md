@@ -1,5 +1,5 @@
 ---
-title: AI Cut Your Setup to Half a Day — and Repriced What Runs on It
+title: The Tinkering Tax Moved to Memory
 vertical: personal_microeconomics_tinkering_tax
 kind: news
 persona: systems_tinkerer_pro
@@ -13,14 +13,16 @@ sources:
   - https://www.trendforce.com/presscenter/news/20261111-13303.html
   - https://dupple.com/blog/bambu-lab-vs-prusa-vs-creality-2026
   - https://news.ycombinator.com/item?id=50750766
-meta_title: "AI Cut Your Setup to Half a Day — and Repriced What Runs on…"
+meta_title: "The Tinkering Tax Moved to Memory"
 meta_title_source: "derived_from_title"
 meta_description: "A Debian bootc image — a whole operating system defined in a Git repository and built into a bootable container — took Jan-Lukas Else half a day to set up…"
 meta_description_source: "derived_from_lead"
-image_path: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/ai-cut-your-setup-to-half-a-day/featured.jpg"
+image_alt: "The Tinkering Tax Moved To Memory. Two RAM memory modules lying on a paper price sheet on a wooden desk, one angled beside its torn-open"
+image_caption: "The Tinkering Tax Moved To Memory: What AI agents saved in setup time, AI demand is charging back in memory prices."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
+image_style: "document_flatlay"
+image_model: "flux"
 ---
 
 <!-- lead -->

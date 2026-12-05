@@ -1,5 +1,5 @@
 ---
-title: AI Cut Your Setup to Half a Day — and Repriced What Runs on It
+title: The Tinkering Tax Moved to Memory
 vertical: personal_microeconomics_tinkering_tax
 kind: news
 persona: systems_tinkerer_pro
@@ -13,7 +13,7 @@ sources:
   - https://www.trendforce.com/presscenter/news/20261111-13303.html
   - https://dupple.com/blog/bambu-lab-vs-prusa-vs-creality-2026
   - https://news.ycombinator.com/item?id=50750766
-meta_title: "AI Cut Your Setup to Half a Day — and Repriced What Runs on It"
+meta_title: "The Tinkering Tax Moved to Memory"
 meta_title_source: "derived_from_title"
 meta_description: "The friction that rationed your home lab is gone. The memory bill now does the rationing instead — set by the same industry that handed you the agent."
 meta_description_source: "derived_from_lead"

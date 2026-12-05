@@ -1,0 +1,113 @@
+{
+  "slug": "ai-cut-your-setup-to-half-a-day",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Two RAM memory modules lying on a paper price sheet on a wooden desk, one angled beside its torn-open anti-static bag.",
+      "caption": "The hobby's bill of materials now starts with memory, priced in a market the home tinkerer never shops in.",
+      "title": "RAM modules on a paper price notice on a home-office desk",
+      "bytes": 388013,
+      "sha256": "sha256:2262e884afec4e78f405c875d5373601"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Overhead 90-degree flat-lay photograph on a warm oak desk in a home office. Two unbranded PC memory modules \u2014 olive-green circuit boards, rows of black DRAM chips, gold contact fingers \u2014 rest on a sheet of bone-white paper stock, a folded price notice cropped illegibly at the right edge; one module angles out of alignment beside its torn-open grey anti-static bag. Soft diffused window daylight falls from the upper left, gently raking the chips so they cast short shadows across the paper grain. Palette of bone white, olive and warm oak. Hero module off-centre on the left third with generous negative space above, 55mm lens, focus plane locked on the memory chips, fine film grain, no people, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story turns on a price set by contracts between chipmakers and PC brands \u2014 a market the household tinkerer never shops in but always pays \u2014 so the right frame is the artefact and its rate card: the memory stick resting on the notice, top-down like a receipt for the hobby. A flat-lay keeps the hero legible at card size, puts the scene squarely in giniloh's household-desk world, and rotates the desk's medium away from the recent run of renders and stills.",
+  "cue": "The Tinkering Tax Moved to Memory",
+  "subject": "Unbranded PC memory modules on a home-office desk, resting on an illegibly cropped paper price notice",
+  "core_thesis": "AI agents collapsed self-hosting's setup labor from a week to half a day while the same AI buildout pushed PC memory contract prices up another 13\u201318% \u2014 the tinkering tax didn't shrink, it moved from tinkerers' hours to their gigabytes.",
+  "core_conflict": "Collapsing setup labor (an agent does in half a day what cost a week of evenings) versus a tightening memory market (AI datacenter demand pulls DRAM supply away from consumer parts, repricing every RAM stick the home server needs).",
+  "composition": "Top-down 90-degree flat-lay; hero memory module off-centre on the left third, price sheet running off the right edge, generous negative space above.",
+  "alt_text": "The Tinkering Tax Moved To Memory. Two RAM memory modules lying on a paper price sheet on a wooden desk, one angled beside its torn-open",
+  "caption": "The Tinkering Tax Moved To Memory: What AI agents saved in setup time, AI demand is charging back in memory prices.",
+  "title": "The Tinkering Tax Moved To Memory",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/ai-cut-your-setup-to-half-a-day/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 389081,
+  "sha256": "sha256:87b78b31c7744d9e6eed11d059a801d2169d798d3356aa2382baccd5efb28b27",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 389081,
+    "quality": 76,
+    "sha256": "sha256:87b78b31c7744d9e6eed11d059a801d2169d798d3356aa2382baccd5efb28b27",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:b77e636af2fd0bf61f33197b7ae98f30f9b4964cac04fd65b26fb1a4900104af",
+  "render_phash": "3ff31f7717dd17e795e71ce73e473247364792c781e791e790af900f061f410b",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A top-down flat-lay on a wooden desk showing one green PC memory module lying on a white paper sheet on the left, a second memory module sealed in a grey anti-static bag to its right, and a blurred paper receipt or price notice running off the right edge.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The frame depicts unbranded PC memory modules resting on an illegibly cropped paper price notice exactly as the article's mechanism (consumer memory being repriced/pulled away) requires, with no readable text to contradict it."
+  },
+  "source_hash": "sha256:87297299caa434020ef3d639e856fe5b",
+  "source_chars": 5293,
+  "task_id": "1d694c111bc9d8d723afe7354ae69e7d",
+  "credits": 5.0,
+  "cost_ms": 67,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/1d694c111bc9d8d723afe7354ae69e7d_1796451749607.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Overhead 90-degree flat-lay photograph on a warm oak desk in a home office. Two unbranded PC memory modules \u2014 olive-green circuit boards, rows of black DRAM chips, gold contact fingers \u2014 rest on a sheet of bone-white paper stock, a folded price notice cropped illegibly at the right edge; one module angles out of alignment beside its torn-open grey anti-static bag. Soft diffused window daylight falls from the upper left, gently raking the chips so they cast short shadows across the paper grain. Palette of bone white, olive and warm oak. Hero module off-centre on the left third with generous negative space above, 55mm lens, focus plane locked on the memory chips, fine film grain, no people, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-05T06:22:38+00:00",
+  "overlay": {
+    "kicker": "AI AGENTS // HOME-SERVER ECONOMICS",
+    "title": "THE TINKERING TAX MOVED TO MEMORY",
+    "hook": "What AI agents saved in setup time, AI demand is charging back in memory prices",
+    "anchor": "bottom-left",
+    "light": false,
+    "scrim": 150,
+    "contrast": 6.18,
+    "target": 5.5,
+    "clutter": 0.456,
+    "region_rgb": [
+      151,
+      138,
+      125
+    ],
+    "binding_rgb": [
+      73,
+      69,
+      60
+    ],
+    "title_lines": [
+      "THE TINKERING",
+      "TAX MOVED TO",
+      "MEMORY"
+    ],
+    "subject": 0.271,
+    "ink_subject": 0.166,
+    "spike": 0.387,
+    "generated_at": "2026-12-05T06:22:38+00:00"
+  }
+}
