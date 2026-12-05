@@ -1,0 +1,113 @@
+{
+  "slug": "your-mower-costs-less-than-one-module",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A compact robotic mower on mown lawn beside a tracked modular yard robot with its detached mower module on a concrete driveway at dusk.",
+      "caption": "A complete mower now lists for less than the $2,000 module that turns a modular yard robot into a mower.",
+      "title": "Modular yard robot versus the $999 complete mower",
+      "bytes": 358312,
+      "sha256": "sha256:f1554ad747a260c5d51917beccd24e39"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Split-screen diptych, clean vertical seam through the frame centre. Left: a compact unbranded robotic lawn mower, low sleek wedge on four driven wheels, resting on mown lawn beside a concrete driveway in cool blue-hour light from the left. Right: a heavier tracked modular yard robot at a garage mouth, its unlatched mower module resting on the concrete beside the tracked base, a snow blower module in shadow behind; warm amber worklight spills from the garage, rim-lighting galvanised steel edges. Deep pine green, graphite and ochre palette, weathered concrete and timber textures, 35mm anamorphic lens, deep focus, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, brand logos, human faces, hands",
+  "rationale": "The story is a price collision between two real machines a homeowner could buy, so the machines themselves must be the heroes in the site's own world. A split-screen diptych states the duality \u2014 complete mower versus modular kit \u2014 at a glance, and the dusk driveway staging carries the seasonal tension (lawn versus snow) that decides the math.",
+  "cue": "Your Robot Mower Now Costs Less Than One Module",
+  "subject": "a tracked modular yard robot with its detached mower module beside a compact complete robotic mower",
+  "core_thesis": "A complete wire-free mower now lists at $999 \u2014 less than half the price of the single mower module that turns a modular yard robot into a mower, forcing Yarbo to knock $2,500 off its four-module kit in a single month.",
+  "core_conflict": "The modular multi-season premium versus dedicated single-purpose machine pricing \u2014 a complete mower undercutting the cost of one attachable module.",
+  "composition": "split-screen diptych with left-right scenario contrast, clean vertical seam down the frame centre",
+  "alt_text": "Yarbo'S $2,500 Cut Meets The $999 Mower. A compact robotic mower on mown lawn beside a tracked modular yard robot with its detached mower",
+  "caption": "Yarbo'S $2,500 Cut Meets The $999 Mower: A complete wire-free mower now costs half of one Yarbo module \u2014 the math that decides.",
+  "title": "Yarbo'S $2,500 Cut Meets The $999 Mower",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-mower-costs-less-than-one-module/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 409517,
+  "sha256": "sha256:a7cdb2d99d624532c2e175e4d9a29cbcbc6b3b38a694b161b51fd44742c21838",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 409517,
+    "quality": 80,
+    "sha256": "sha256:a7cdb2d99d624532c2e175e4d9a29cbcbc6b3b38a694b161b51fd44742c21838",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:96fe6b0e8d07e0bfb21956a57e9312299f40a75f1bb18de541185a7885f5fe71",
+  "render_phash": "001718c724e90ad902d360d30eda1ef224dbb836c2762666103f30a7209fc0f3",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: on the left, a compact wheeled robotic lawn mower sits on a grass lawn at dusk; on the right, inside a garage, a tracked modular yard robot stands beside its detached mower module and other yard equipment.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image directly shows the article's two protagonists \u2014 a complete wheeled robotic mower and a tracked modular robot with its detached mower module \u2014 in the ordered split-screen contrast, with no contradicting or off-topic content."
+  },
+  "source_hash": "sha256:f8f86ce9fbac3a6cc671fe79e7499f8d",
+  "source_chars": 4331,
+  "task_id": "9c3269a5703fd4942aac4315d4d47d39",
+  "credits": 5.0,
+  "cost_ms": 156,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/9c3269a5703fd4942aac4315d4d47d39_1796467266600.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Split-screen diptych, clean vertical seam through the frame centre. Left: a compact unbranded robotic lawn mower, low sleek wedge on four driven wheels, resting on mown lawn beside a concrete driveway in cool blue-hour light from the left. Right: a heavier tracked modular yard robot at a garage mouth, its unlatched mower module resting on the concrete beside the tracked base, a snow blower module in shadow behind; warm amber worklight spills from the garage, rim-lighting galvanised steel edges. Deep pine green, graphite and ochre palette, weathered concrete and timber textures, 35mm anamorphic lens, deep focus, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-05T10:41:11+00:00",
+  "overlay": {
+    "kicker": "ROBOT MOWERS // THE MODULARITY PREMIUM",
+    "title": "YARBO'S $2,500 CUT MEETS THE $999 MOWER",
+    "hook": "A complete wire-free mower now costs half of one Yarbo module \u2014 the math that decides",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.69,
+    "target": 4.5,
+    "clutter": 0.144,
+    "region_rgb": [
+      25,
+      44,
+      52
+    ],
+    "binding_rgb": [
+      39,
+      63,
+      63
+    ],
+    "title_lines": [
+      "YARBO'S $2,500",
+      "CUT MEETS THE",
+      "$999 MOWER"
+    ],
+    "subject": 0.143,
+    "ink_subject": 0.033,
+    "spike": 0.214,
+    "generated_at": "2026-12-05T10:41:11+00:00"
+  }
+}

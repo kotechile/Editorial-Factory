@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:23:36Z",
+  "updated_at": "2026-12-05T10:42:17Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8910,6 +8910,27 @@
         "The catch"
       ],
       "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-05",
+      "public": false
+    },
+    {
+      "slug": "2026-12-05_your-mower-costs-less-than-one-module",
+      "title": "Your Robot Mower Now Costs Less Than One Module",
+      "vertical": "yard_robotics",
+      "primary_keyword": "robot mower",
+      "secondary_keywords": [
+        "modular yard robot",
+        "wire-free mower"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The modular premium just became a discount",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "homeowner_pro",
       "date": "2026-12-05",
       "public": false
     }

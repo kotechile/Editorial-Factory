@@ -625,3 +625,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-04 | `tender-window-three-clocks` | career_velocity_equity_engineering | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/tender-window-three-clocks/featured.jpg` |
 | 2026-12-04 | `half-rule-repair-replace-threshold` | consumer_asset_repair_replace_tco | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/half-rule-repair-replace-threshold/featured.jpg` |
 | 2026-12-05 | `ai-cut-your-setup-to-half-a-day` | personal_microeconomics_tinkering_tax | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/ai-cut-your-setup-to-half-a-day/featured.jpg` |
+| 2026-12-05 | `your-mower-costs-less-than-one-module` | yard_robotics | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-mower-costs-less-than-one-module/featured.jpg` |
