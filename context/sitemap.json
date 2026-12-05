@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:38:40Z",
+  "updated_at": "2026-12-05T18:43:13Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8932,6 +8932,24 @@
       "date": "2026-12-05",
       "public": true,
       "url": "https://wellroost.com/audit-credit-died-116-camera/"
+    },
+    {
+      "slug": "2026-12-05_mowers-slope-rating-lies",
+      "title": "Your Robot Mower Fails at 15%",
+      "vertical": "yard_robotics",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: the spec goes uphill, the lawn does not",
+        "By the numbers",
+        "What I'd watch: the tape measure comes before the shopping",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "homeowner_pro",
+      "date": "2026-12-05",
+      "public": false
     },
     {
       "slug": "2026-12-05_the-subscription-audit-you-guess-86-you-spend-219",
