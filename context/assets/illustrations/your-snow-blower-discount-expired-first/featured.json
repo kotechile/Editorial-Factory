@@ -1,0 +1,115 @@
+{
+  "slug": "your-snow-blower-discount-expired-first",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Battery two-stage snow blower cutaway with auger drum, discharge chute and twin battery packs on a garage workbench.",
+      "caption": "The discount expired on its own printed deadline \u2014 the snow it was waiting out never signed one.",
+      "title": "Battery snow blower isometric cutaway on garage workbench",
+      "bytes": 406856,
+      "sha256": "sha256:5ed447172ca7f97a7865cb3c15e910bf"
+    }
+  ],
+  "style": "technical_isometric",
+  "style_label": "Technical isometric cutaway",
+  "style_when": "the article explains how a system, process or stack actually works \u2014 money flows, supply chains, pipelines, an agent assembly line",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Clean isometric technical cutaway of a battery two-stage snow blower in axonometric projection, resting on a plywood garage workbench. The machine is drawn half-shelled with visible depth: a wide front auger drum with serrated steel augers feeding an impeller chamber, a raised discharge chute, handlebars, two drive wheels, and an open top power bay holding two battery packs seated side by side. Flat muted palette of graphite and bone white with a single ochre accent on the battery packs; thin consistent line weight throughout; no labels. One directional light from the upper left throws soft long shadows across the plywood grain. Off-centre composition, machine set low on the left third with generous empty margin to the right.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos",
+  "rationale": "The article is an explainer that runs a timeline of three clocks and a price ladder in dollars, so a technical isometric cutaway states the machine at the center of that arithmetic with constructed clarity. After six consecutive photographic treatments, the axonometric medium rotates the desk mix while keeping the battery snow blower unmistakably the hero \u2014 its dual battery bays are the article's own numbers made visible.",
+  "cue": "The price calendar resolved before the weather did",
+  "subject": "an isometric technical cutaway of a battery two-stage snow blower with twin battery packs seated in its open power bay",
+  "core_thesis": "Ego's deepest 2026 battery snow blower discounts expired on a printed December 2 deadline while the Climate Prediction Center's warm, burst-shape winter still hasn't delivered its snow \u2014 the price calendar resolved before the weather did.",
+  "core_conflict": "A fixed promo calendar that printed its own end date versus a warm El Ni\u00f1o storm calendar that still owes the driveway one heavy, late lake-effect snowfall",
+  "composition": "axonometric cutaway set low on the left third, machine off-centre with generous empty margin to the right",
+  "alt_text": "The Snow Blower Deal Expired Before The Snow. Battery two-stage snow blower cutaway with auger drum, discharge chute and twin battery packs",
+  "caption": "The Snow Blower Deal Expired Before The Snow: Ego's discounts ended December 2; the snow hasn't come \u2014 what the wait cost, in dollars.",
+  "title": "The Snow Blower Deal Expired Before The Snow",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-snow-blower-discount-expired-first/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 391159,
+  "sha256": "sha256:053611828675ec8b64f491e166b427561ade5be16e6159f51af370ab362d2e5a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 391159,
+    "quality": 76,
+    "sha256": "sha256:053611828675ec8b64f491e166b427561ade5be16e6159f51af370ab362d2e5a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:4297186236c753fea701dfc6c1a0b317b52083c71f57eda750a21cf52fa09ddf",
+  "render_phash": "fffcfa7c0637163ff73fd67f7e7f5c6f6cf964d066486c0d38c318670e1f04fe",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An isometric cutaway illustration of a two-stage snow blower with its housing open to reveal two battery packs seated in the power bay, auger and impeller visible in cutaway, positioned low on the left with empty wood-toned margin to the right.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image depicts exactly the article's protagonist \u2014 a battery-powered two-stage snow blower with twin battery packs in an open bay \u2014 matching the art director's ordered cutaway treatment and composition."
+  },
+  "source_hash": "sha256:d0fd60ce7dd1920510e098142cb38f68",
+  "source_chars": 4336,
+  "task_id": "6f7a3f7ff08c6db2f76e05090e0650e3",
+  "credits": 18.0,
+  "cost_ms": 30,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_22ead749003d7b10800fe3a9c40da5b5.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Clean isometric technical cutaway of a battery two-stage snow blower in axonometric projection, resting on a plywood garage workbench. The machine is drawn half-shelled with visible depth: a wide front auger drum with serrated steel augers feeding an impeller chamber, a raised discharge chute, handlebars, two drive wheels, and an open top power bay holding two battery packs seated side by side. Flat muted palette of graphite and bone white with a single ochre accent on the battery packs; thin consistent line weight throughout; no labels. One directional light from the upper left throws soft long shadows across the plywood grain. Off-centre composition, machine set low on the left third with generous empty margin to the right.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-05T11:12:05+00:00",
+  "overlay": {
+    "kicker": "BATTERY SNOW BLOWERS // DEAL EXPIRATION",
+    "title": "THE SNOW BLOWER DEAL EXPIRED BEFORE THE SNOW",
+    "hook": "Ego's discounts ended December 2; the snow hasn't come \u2014 what the wait cost, in dollars",
+    "anchor": "top-right",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.59,
+    "target": 4.5,
+    "clutter": 0.183,
+    "region_rgb": [
+      191,
+      163,
+      133
+    ],
+    "binding_rgb": [
+      172,
+      141,
+      112
+    ],
+    "title_lines": [
+      "THE SNOW BLOWER",
+      "DEAL EXPIRED",
+      "BEFORE THE SNOW"
+    ],
+    "subject": 0.104,
+    "ink_subject": 0.018,
+    "spike": 0.132,
+    "generated_at": "2026-12-05T11:12:05+00:00"
+  }
+}
