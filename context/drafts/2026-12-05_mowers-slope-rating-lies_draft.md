@@ -20,9 +20,12 @@ image_credit: ""
 
 Your mower's slope number is printed by the same company that sold you the mower, measured straight up the hill, on dry turf, with fresh tires — and the same company's manual quietly takes it back. Kress rates the KR172 at 40% maximum slope [1]; Husqvarna's all-wheel-drive Automowers "navigate slopes up to 70%" while standard models manage 45% [2]. Then the Automower 105's operator's manual sets the real working-area limit at 25% and warns that the mower "will have difficulty turning" on slopes steeper than 15% "especially in damp conditions" [3]. The manual draws the second line separately: the boundary wire "should not be laid across a slope that is steeper than 15%" [4]. On my own lot that means the number that decides the purchase is not the one on the spec sheet — it is the grade I can measure with a tape measure in ten minutes.
 
+<!-- lead -->
 ## At a glance
 
 A slope rating is a lab number pulled uphill; a manual's cross-slope and damp-grass caveats are the numbers that decide whether a robot mower works on your hill. The federal survey agency's rise-over-run method settles which one your lot meets before the money moves.
+
+<!-- tldr -->
 
 <!-- tension -->
 

@@ -482,6 +482,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-05 | home_diagnostics_tech | audit-credit-died-116-camera | Your Audit Credit Died: Why a $116 Camera Wins | https://pressflow.aichieve.net/published/2026-12-05_audit-credit-died-116-camera.md | reader site only |
 | 2026-12-05 | personal_microeconomics_tinkering_tax | the-subscription-audit-you-guess-86-you-spend-219 | The Subscription Audit: You Guess $86, You Spend $219 | https://pressflow.aichieve.net/published/2026-12-05_the-subscription-audit-you-guess-86-you-spend-219.md | reader site only |
 | 2026-12-05 | yard_robotics | mowers-slope-rating-lies | Your Mower's Slope Rating Lies | https://pressflow.aichieve.net/published/2026-12-05_mowers-slope-rating-lies.md | reader site only |
+| 2026-12-05 | outdoor_power_equipment | cold-pack-charge-floor | The Coldest Hour Costs You the Charge | https://pressflow.aichieve.net/published/2026-12-05_cold-pack-charge-floor.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

@@ -1,0 +1,113 @@
+{
+  "slug": "mowers-slope-rating-lies",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Robot mower tilted sideways across a dew-covered grass slope beside a driveway, low dawn sun casting its shadow downhill.",
+      "caption": "The spec sheet rates the climb; the damp cross-slope is where the machine actually stops.",
+      "title": "Robot mower canted across a dew-damp slope",
+      "bytes": 407203,
+      "sha256": "sha256:014f9d9588ec65018c58f4767f44ed0e"
+    }
+  ],
+  "style": "studio_object",
+  "style_label": "Studio product shot",
+  "style_when": "the story is a product, a device, a price or a market for a thing the reader could buy \u2014 an appliance, a panel, a router, a robot arm",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Location product photograph of an unbranded robotic lawn mower \u2014 low rounded matte graphite body, black wheels, no logos \u2014 stopped tilted sideways across a steep dew-damp grass bank that rises beside a pale concrete driveway at dawn. One directional key light: low golden sun from the left, raking across the wet blades so dew beads sparkle and the mower throws a long soft-edged cast shadow downslope. Three-quarter angle, 50mm lens, moderate shallow depth of field, catalogue clarity, deep pine green grass, graphite mower shell, sand-coloured concrete, fine film grain. Wide 16:9 framing, mower on the right third, generous breathing room of dewy lawn to the left, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random letters, legible numbers, watermarks, logos, people, hands",
+  "rationale": "The mower is a purchasable machine, so a product-grade photograph is the honest register \u2014 but it must not sit on a grey sweep, so the 'pedestal' is the story's own antagonist: a wet, sloping lawn. Catalogue clarity against dewy turf makes the spec-versus-physics gap visible in one frame, and the location's soft dawn light supplies the exact damp conditions the spec sheet never accounts for.",
+  "cue": "will have difficulty turning",
+  "subject": "an unbranded robot mower canted sideways across a dew-damp grass slope beside a driveway",
+  "core_thesis": "A robot mower's headline slope rating is a dry-turf fall-line number, but the same maker's manual halves it for turning across a damp grade \u2014 the 15% cross-slope limit is where hillside installs actually fail.",
+  "core_conflict": "The spec sheet's optimistic straight-uphill traction number versus the manual's stricter real-world geometry and damp-grass caveat \u2014 margin claimed by marketing versus margin the physics of a sideways turn on wet turf allows.",
+  "composition": "extreme asymmetry \u2014 mower low on the right third, canted across the grade, with wide editorial negative space of pale dewy lawn and concrete sweeping left",
+  "alt_text": "Your Robot Mower Fails At 15%. Robot mower tilted sideways across a dew-covered grass slope beside a driveway, low dawn sun casting its",
+  "caption": "Your Robot Mower Fails At 15%: The 40-70% slope spec is dry fall-line math; the manual's damp-grass limit is 15%.",
+  "title": "Your Robot Mower Fails At 15%",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/mowers-slope-rating-lies/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 390144,
+  "sha256": "sha256:021ff0d2f114b6177791e0224d5fc19275eba67b11e9473d789701374a88f663",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 390144,
+    "quality": 56,
+    "sha256": "sha256:021ff0d2f114b6177791e0224d5fc19275eba67b11e9473d789701374a88f663",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:bce91a39c6c7ce4bcaf6ab33d690c246263be8f7efeaab519bd69911210040c4",
+  "render_phash": "ffed0fbf67ff33ff4937c4f366f261b2cb93d0c1d364556236a1a67cc8741ae4",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A grey robotic lawn mower with large black wheels sits canted at the boundary between a dew-covered grass slope and a concrete driveway, positioned low on the right of the frame with wide empty lawn and pavement filling the left, in warm low-angle light.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image shows the article's own protagonist \u2014 an unbranded robot mower on dew-damp grass beside a driveway, canted across the grade with editorial negative space \u2014 matching both the story's subject and the ordered composition."
+  },
+  "source_hash": "sha256:a72752ddf617942dc3dffb979cd17f64",
+  "source_chars": 4848,
+  "task_id": "60a3aedd2abef06f39db0e5489428e85",
+  "credits": 5.0,
+  "cost_ms": 80,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/60a3aedd2abef06f39db0e5489428e85_1796496632601.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Location product photograph of an unbranded robotic lawn mower \u2014 low rounded matte graphite body, black wheels, no logos \u2014 stopped tilted sideways across a steep dew-damp grass bank that rises beside a pale concrete driveway at dawn. One directional key light: low golden sun from the left, raking across the wet blades so dew beads sparkle and the mower throws a long soft-edged cast shadow downslope. Three-quarter angle, 50mm lens, moderate shallow depth of field, catalogue clarity, deep pine green grass, graphite mower shell, sand-coloured concrete, fine film grain. Wide 16:9 framing, mower on the right third, generous breathing room of dewy lawn to the left, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-05T18:50:39+00:00",
+  "overlay": {
+    "kicker": "ROBOT MOWERS // SLOPE SPEC GAP",
+    "title": "YOUR ROBOT MOWER FAILS AT 15%",
+    "hook": "The 40-70% slope spec is dry fall-line math; the manual's damp-grass limit is 15%",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.16,
+    "target": 5.5,
+    "clutter": 0.377,
+    "region_rgb": [
+      135,
+      123,
+      112
+    ],
+    "binding_rgb": [
+      181,
+      162,
+      148
+    ],
+    "title_lines": [
+      "YOUR ROBOT",
+      "MOWER FAILS AT",
+      "15%"
+    ],
+    "subject": 0.304,
+    "ink_subject": 0.121,
+    "spike": 0.363,
+    "generated_at": "2026-12-05T18:50:39+00:00"
+  }
+}

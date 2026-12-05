@@ -628,3 +628,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-05 | `your-mower-costs-less-than-one-module` | yard_robotics | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-mower-costs-less-than-one-module/featured.jpg` |
 | 2026-12-05 | `your-snow-blower-discount-expired-first` | outdoor_power_equipment | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-snow-blower-discount-expired-first/featured.jpg` |
 | 2026-12-05 | `the-subscription-audit-you-guess-86-you-spend-219` | personal_microeconomics_tinkering_tax | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/the-subscription-audit-you-guess-86-you-spend-219/featured.jpg` |
+| 2026-12-05 | `mowers-slope-rating-lies` | yard_robotics | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/mowers-slope-rating-lies/featured.jpg` |

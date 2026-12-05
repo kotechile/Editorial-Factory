@@ -10,12 +10,12 @@ date: 2026-12-05
 slug: mowers-slope-rating-lies
 meta_title: "Your Robot Mower Fails at 15%"
 meta_description: "A robot mower's 40-70% slope spec is a dry fall-line number; the manual's real limit is 15% across the grade in damp grass. Measure your lot before you buy."
-image_path: ""
-image_style: ""
-image_model: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/mowers-slope-rating-lies/featured.jpg"
+image_style: "studio_object"
+image_model: "flux"
+image_alt: "Your Robot Mower Fails At 15%. Robot mower tilted sideways across a dew-covered grass slope beside a driveway, low dawn sun casting its"
+image_caption: "Your Robot Mower Fails At 15%: The 40-70% slope spec is dry fall-line math; the manual's damp-grass limit is 15%."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

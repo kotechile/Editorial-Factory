@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:43:13Z",
+  "updated_at": "2026-12-05T19:10:07Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8932,6 +8932,23 @@
       "date": "2026-12-05",
       "public": true,
       "url": "https://wellroost.com/audit-credit-died-116-camera/"
+    },
+    {
+      "slug": "2026-12-05_cold-pack-charge-floor",
+      "title": "Charge Your Pack at 41\u2013104\u00b0F, Not -22\u00b0F",
+      "vertical": "outdoor_power_equipment",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: the wider window belongs to running, not charging",
+        "By the numbers",
+        "What I'd watch: the pack lives indoors, the machine lives outside",
+        "The catch"
+      ],
+      "target_persona": "homeowner_pro",
+      "date": "2026-12-05",
+      "public": false
     },
     {
       "slug": "2026-12-05_mowers-slope-rating-lies",
