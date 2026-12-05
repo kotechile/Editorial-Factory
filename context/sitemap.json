@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:44:03Z",
+  "updated_at": "2026-12-05T06:17:59Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -8894,6 +8894,23 @@
       ],
       "target_persona": "equity_career_strategist",
       "date": "2026-12-04",
+      "public": false
+    },
+    {
+      "slug": "2026-12-05_ai-cut-your-setup-to-half-a-day",
+      "title": "AI Cut Your Setup to Half a Day \u2014 and Repriced What Runs on It",
+      "vertical": "personal_microeconomics_tinkering_tax",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch"
+      ],
+      "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-05",
       "public": false
     }
   ]

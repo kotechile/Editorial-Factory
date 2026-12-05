@@ -12,6 +12,12 @@ meta_title: "Cracked Screen, Sagging Battery: One Line Decides Repair or…"
 meta_title_source: "derived_from_title"
 meta_description: "A repair quote lands as one number and dares you to compare it against nothing. That is why the choice feels hard: the page has no denominator."
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/half-rule-repair-replace-threshold/featured.jpg"
+image_style: "editorial_macro"
+image_model: "flux"
+image_alt: "The 50% Rule That Settles Repair Or Replace. Cracked smartphone opened on a workbench beside a screwdriver and new battery, split against a"
+image_caption: "The 50% Rule That Settles Repair Or Replace: The 50% line settles the call, if you price what the counter never puts on the page."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

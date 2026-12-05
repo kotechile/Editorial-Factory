@@ -1,0 +1,113 @@
+{
+  "slug": "half-rule-repair-replace-threshold",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Cracked smartphone opened on a workbench beside a screwdriver and new battery, split against a pristine phone in an open box",
+      "caption": "The frame shows what the quote page never does: the broken device and the new one, side by side.",
+      "title": "Repair or Replace: Cracked Phone Split Against New",
+      "bytes": 406814,
+      "sha256": "sha256:9f9b58e6adead2b7bf2c989415ab45d0"
+    }
+  ],
+  "style": "editorial_macro",
+  "style_label": "Editorial macro",
+  "style_when": "the story turns on one physical thing \u2014 a part, a material, a component, a document \u2014 and what that thing costs, contains or crosses a border is the news",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Split-screen diptych divided by a clean vertical seam. Left half: macro close-up of a smartphone with a spider-web cracked screen lying face-up on a warm oak workbench, a precision screwdriver and a fresh replacement battery beside it, dust settled in the glass fissures. Right half: the same oak workbench, a pristine unbranded smartphone resting in an open blank kraft box. One soft directional window light rakes from the left across both halves, bone white, graphite and warm oak palette, 100mm macro, razor-sharp focal plane on the cracked glass, shallow depth of field, textured timber and glass surfaces, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story turns on one handable artifact \u2014 a phone's cracked screen and its sagging battery \u2014 and what that thing costs is the news, which is exactly macro's brief. The split-screen diptych gives the repair-or-replace fork a physical left and right, and supplies the missing denominator in the frame itself.",
+  "cue": "One Line Decides Repair or Replace",
+  "subject": "a cracked-screen phone mid-repair beside a fresh battery, split against a pristine new phone in an open kraft box",
+  "core_thesis": "Consumer Reports' 50% line \u2014 never pay more than half a comparable new device's price to fix the old one \u2014 resolves almost every phone and laptop failure, but only once the self-repair path's hidden costs, like the features a third-party part silently kills, are counted before the counter quote.",
+  "core_conflict": "A lone repair quote with no denominator versus the honest arithmetic of the 50% rule \u2014 the repair counter's single number dares you to decide against nothing, while the true self-repair price hides off the page.",
+  "composition": "split-screen diptych with left-right scenario contrast, cracked device left, pristine device right",
+  "alt_text": "The 50% Rule That Settles Repair Or Replace. Cracked smartphone opened on a workbench beside a screwdriver and new battery, split against a",
+  "caption": "The 50% Rule That Settles Repair Or Replace: The 50% line settles the call, if you price what the counter never puts on the page.",
+  "title": "The 50% Rule That Settles Repair Or Replace",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/half-rule-repair-replace-threshold/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 405102,
+  "sha256": "sha256:b23e5b3ba551a980e55af85dd54f3f8e514c19332359c897ae2fa0fa964fefbe",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 405102,
+    "quality": 84,
+    "sha256": "sha256:b23e5b3ba551a980e55af85dd54f3f8e514c19332359c897ae2fa0fa964fefbe",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:4d1dc6d00eea9a9355a90b9fad3ba001c9d8c61d099fc244cb11dabb245c0bd0",
+  "render_phash": "def3ef8b5f99da1bdc739e73b2733633647b74f3d8b6d9b4d2e572c9b2693679",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych: on the left, a smartphone with a badly shattered screen lies on a wooden surface next to a screwdriver and a loose replacement battery; on the right, an intact, pristine smartphone sits inside an open kraft cardboard box.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally shows the article's two protagonists \u2014 a cracked-screen phone mid-repair with a fresh battery on one side and a new replacement device in its box on the other \u2014 matching the ordered split-screen repair-or-replace frame."
+  },
+  "source_hash": "sha256:1b3feaf225eb6a6e7ae15b3d3762a053",
+  "source_chars": 4855,
+  "task_id": "287546ec30b2f86e51997efa9a7ee689",
+  "credits": 5.0,
+  "cost_ms": 17,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/287546ec30b2f86e51997efa9a7ee689_1796413635515.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Split-screen diptych divided by a clean vertical seam. Left half: macro close-up of a smartphone with a spider-web cracked screen lying face-up on a warm oak workbench, a precision screwdriver and a fresh replacement battery beside it, dust settled in the glass fissures. Right half: the same oak workbench, a pristine unbranded smartphone resting in an open blank kraft box. One soft directional window light rakes from the left across both halves, bone white, graphite and warm oak palette, 100mm macro, razor-sharp focal plane on the cracked glass, shallow depth of field, textured timber and glass surfaces, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-04T19:47:21+00:00",
+  "overlay": {
+    "kicker": "REPAIR MATH // PHONES AND LAPTOPS",
+    "title": "THE 50% RULE THAT SETTLES REPAIR OR REPLACE",
+    "hook": "The 50% line settles the call, if you price what the counter never puts on the page",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.97,
+    "target": 5.5,
+    "clutter": 0.376,
+    "region_rgb": [
+      100,
+      92,
+      86
+    ],
+    "binding_rgb": [
+      160,
+      151,
+      144
+    ],
+    "title_lines": [
+      "THE 50% RULE THAT",
+      "SETTLES REPAIR",
+      "OR REPLACE"
+    ],
+    "subject": 0.294,
+    "ink_subject": 0.106,
+    "spike": 0.319,
+    "generated_at": "2026-12-04T19:47:21+00:00"
+  }
+}
