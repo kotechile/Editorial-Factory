@@ -1,8 +1,8 @@
-# Internal-link candidates — 2026-12-04T14:22:13+00:00
+# Internal-link candidates — 2026-12-05T14:22:17+00:00
 
 Source of sites: context/frontends.json, CMS base per domain from public.vertical_sites. Candidates are the pages each front end publishes (its own sitemap), described by the page itself; liveness is the sitemap plus the page's own canonical URL, never an HTTP status.
 
-## giniloh.com — 72 live article(s), 16 other target(s)
+## giniloh.com — 76 live article(s), 16 other target(s)
 
 Category hubs this front serves: —
 
@@ -11,8 +11,10 @@ Category hubs this front serves: —
 - [Best AI Proof Jobs in a Changing Market](https://giniloh.com/best-ai-proof-jobs-in-a-changing-market/) — —
 - [Beyond the Emergency Fund: How to Build a Frictionless Wealth-Protection System](https://giniloh.com/beyond-the-emergency-fund-how-to-build-a-frictionless-wealth/) — —
 - [Calculate Your Career Relocation Payback](https://giniloh.com/calculate-your-career-relocation-payback/) — —
+- [Cracked Screen, Sagging Battery: One Line Decides Repair or Replace](https://giniloh.com/half-rule-repair-replace-threshold/) — —
 - [Disney+ and Hulu Just Raised Prices 13% — Right After Doubling Profits](https://giniloh.com/disney-hulu-fourth-hike-subscription-creep/) — —
 - [Ebike Costs: Per-Use Calculator for Commuters](https://giniloh.com/ebike-costs-per-use-calculator-for-commuters/) — —
+- [Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides](https://giniloh.com/exchange-fund-vs-tax-loss-harvesting/) — —
 - [Expats: Evaluating the True Value of a Job-Driven Move overseas](https://giniloh.com/expats-evaluating-the-true-value-of-a-job-driven-move-overseas/) — —
 - [Homelab Heat Rebate: 45 Cents, Not Free](https://giniloh.com/your-homelab-heat-pays-back-45-cents/) — —
 - [How to Build a Frictionless Wealth Waterfall (And Stop Stressing Over Money)](https://giniloh.com/the-giniloh-money-flow-simulator-explained/) — —
@@ -32,10 +34,12 @@ Category hubs this front serves: —
 - [Replace Laptop Screen? Let This Decision Engine Do the Math](https://giniloh.com/replace-laptop-screen-let-this-decision-engine-do-the-math/) — —
 - [Samsung's $279 Screen Quote Is Now a Ceiling, Not a Price](https://giniloh.com/pairing-bans-turn-oem-repair-quotes-into-ceilings/) — —
 - [Self-Hosting Break-Even: 1.26 Hours a Year](https://giniloh.com/self-hosting-break-even-one-hour-a-year/) — —
+- [Sell Shares in a Tender Offer? Three Clocks First](https://giniloh.com/tender-window-three-clocks/) — —
 - [Simulate a Frictionless Liquidity Sweep in Giniloh](https://giniloh.com/simulate-a-frictionless-liquidity-sweep-in-giniloh/) — —
 - [Smart Ways to Invest an Extra $500 a Day](https://giniloh.com/smart-ways-to-invest-an-extra-500-a-day/) — —
 - [SpaceX's Staggered Lockup: Six Windows, Not One](https://giniloh.com/staggered-lockup-six-selling-decisions/) — —
 - [The Blueprint Behind Giniloh Money Flow](https://giniloh.com/the-blueprint-behind-giniloh-money-flow/) — —
+- [The Tinkering Tax Moved to Memory](https://giniloh.com/ai-cut-your-setup-to-half-a-day/) — —
 - [The Two Clocks That Decide Your First Year Abroad](https://giniloh.com/split-year-two-clock-seam/) — —
 - [Türkiye Investor Residence Permit: $150k, Not a Tax Plan](https://giniloh.com/turkiyes-150k-permit-rents-a-country/) — —
 - [Using Giniloh to Simulate, Automate, and Backtest Frictionless Money Flows](https://giniloh.com/how-to-use-giniloh-to-simulate-automate-and-backtest-frictionless/) — —
@@ -109,6 +113,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [3% Cap Never Covers Your Addition](https://wellroost.com/3-percent-cap-never-covers-your-addition/) — Energy & Efficiency
 - [4,726 Boilers, 51,825 Silent Alarms](https://wellroost.com/4726-boilers-51825-silent-alarms/) — Home Diagnostic Tools
 - [60-Day Claim Interest You Never Ask](https://wellroost.com/your-claim-owes-60-day-interest/) — Energy & Efficiency
+- [Battery Snow Blower: The Snow Blower Discount Expired Before the Snow](https://wellroost.com/your-snow-blower-discount-expired-first/) — Outdoor Power & Snow Equipment
 - [Discredited Proof Costs $1.2 Million](https://wellroost.com/discredited-proof-costs-1-2-million/) — Tools & Equipment
 - [Europe's Duty Leaves a 53.3% Gap](https://wellroost.com/europes-53-duty-rewrites-mower-prices/) — Yard Robots & Automation
 - [Fewer Liens, 46% More Failures: Your Bid](https://wellroost.com/fewer-liens-46-more-bankruptcies/) — Tools & Equipment
@@ -146,21 +151,21 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your 6 Fixes, One Hidden Code](https://wellroost.com/your-6-fixes-one-hidden-code/) — Home Cost Decisions
 - [Your 6,200 Nonrenewals Are Not Final](https://wellroost.com/your-nonrenewals-are-not-final/) — Home Cost Decisions
 - [Your 70% Limit's 12.5% Gap](https://wellroost.com/your-70-limits-12-5-gap/) — Home Cost Decisions
-- [Your 75,000-Btu Tank's Venting Trap](https://wellroost.com/your-75000-btu-tank-venting-trap/) — Energy & Efficiency
 - [Your 8.48% Remodel: The Exits That Funded It Closed](https://wellroost.com/your-8-48-remodel-exits-closed/) — Energy & Efficiency
 - [Your 80 PSI Trap: A Valve and a Tank](https://wellroost.com/your-80-psi-trap/) — Smart Home & Security
 - [Your Adjuster Hides a 25% Gap](https://wellroost.com/your-adjuster-hides-a-25-gap/) — Home Cost Decisions
 - [Your Air Conditioner Breaks: $2,260, Two Maps](https://wellroost.com/ac-replacement-sits-between-two-maps/) — Tools & Equipment
+- [Your Audit Credit Died: Why a $116 Camera Wins](https://wellroost.com/audit-credit-died-116-camera/) — Home Diagnostic Tools
 - [Your Basement Lease Risks $500,000](https://wellroost.com/your-basement-lease-risks-500000/) — Energy & Efficiency
 - [Your Battery Gap Is 85%](https://wellroost.com/85-percent-of-batteries-cant-save-you/) — Energy & Efficiency
 - [Your Battery Snow Blower's $1,650 Depth Gap](https://wellroost.com/your-battery-snow-blowers-1650-depth-gap/) — Outdoor Power & Snow Equipment
 - [Your Battery's 745 MW Cliff](https://wellroost.com/your-batterys-745-mw-cliff/) — Energy & Efficiency
 - [Your Battery's Payback Gap: 0¢ to 38.1¢](https://wellroost.com/your-battery-payback-0-or-38/) — Energy & Efficiency
-- [Your Block's $30B Hardening Bill](https://wellroost.com/your-blocks-30b-hardening-bill/) — Energy & Efficiency
 - [Your Camera Eats 66 GB: The Hidden Cost](https://wellroost.com/your-camera-eats-66-gb-daily/) — Smart Home & Security
 - [Your Class 4 Roof: Ten Times Riskier](https://wellroost.com/class-4-rates-the-shingle-not-your-roof/) — Energy & Efficiency
 - [Your Contractor's Bond Dies at $25,000](https://wellroost.com/your-contractors-bond-dies-at-25000/) — Tools & Equipment
 - [Your Doorbell Won't Need the Cloud](https://wellroost.com/your-doorbell-wont-need-the-cloud/) — Smart Home & Security
+- [Your Ember Resistant Zone: What the Ignored 5 Feet Cost](https://wellroost.com/5-foot-ember-zone-defensible-space-discount/) — Energy & Efficiency
 - [Your Equity Stuck at 7.18%](https://wellroost.com/your-equity-stuck-at-7-18/) — Energy & Efficiency
 - [Your Flood Gap Has 44 Days](https://wellroost.com/your-flood-gap-has-44-days/) — Home Cost Decisions
 - [Your Fuel Decided Your Winter Bill: $686 or $2,977](https://wellroost.com/your-fuel-decided-your-winter-bill/) — Energy & Efficiency
@@ -188,14 +193,13 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your Repair Budget's 7.5% Squeeze](https://wellroost.com/your-repair-budget-buys-7-5-percent-less/) — Energy & Efficiency
 - [Your Ring's Hidden 83% Gap](https://wellroost.com/your-rings-hidden-83-gap/) — Home Cost Decisions
 - [Your Robot Costs $775 a Month](https://wellroost.com/your-robot-costs-775-a-month/) — Yard Robots & Automation
+- [Your Robot Mower Now Costs Less Than One Module](https://wellroost.com/your-mower-costs-less-than-one-module/) — Yard Robots & Automation
 - [Your Robot Mower's Hidden $313 Bill](https://wellroost.com/your-mowers-313-year-four-battery/) — Yard Robots & Automation
-- [Your Roof Claim's Hidden Second Check: 12 Months to Collect](https://wellroost.com/roof-claim-hidden-second-check-12-months/) — Energy & Efficiency
 - [Your Septic Interval: 18 Months, Not 5 Years](https://wellroost.com/your-septic-interval-is-18-months/) — Energy & Efficiency
 - [Your Slab Leak: 15% Blind Spot](https://wellroost.com/slab-leak-listener-misses-one-in-six/) — Home Diagnostic Tools
 - [Your Snow Cores Are $1,300 Apart, One Blower](https://wellroost.com/your-snow-cores-1300-apart/) — Yard Robots & Automation
 - [Your Tank's Class Costs $55](https://wellroost.com/you-are-pricing-the-fuel-not-the-tank/) — Energy & Efficiency
 - [Your Two Backyard Homes, $1,000 Risk](https://wellroost.com/second-backyard-home-1000-deposit/) — Tools & Equipment
-- [Your Upgrade's $9 Silent Reset](https://wellroost.com/your-upgrades-9-silent-reset/) — Energy & Efficiency
 - [Your Valve Credit Pays $52](https://wellroost.com/your-valve-credit-pays-52/) — Home Cost Decisions
 - [Your Washer Now Costs 100,000 Calls](https://wellroost.com/your-washer-100000-calls/) — Smart Home & Security
 - [Your Zigbee Hub's Silent 32-Device Cap](https://wellroost.com/your-zigbee-hub-32-device-ceiling/) — Smart Home & Security
@@ -626,10 +630,10 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - giniloh.com #1587 `your-pager-caps-at-2-incidents` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1584 `your-47-day-certificate-trap` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1581 `your-5-gate-breaks-at-261` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1576 `your-index-is-the-boundary` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1574 `your-agent-recovers-8-of-crashes` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1571 `your-fill-rate-is-a-pallet-price` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1567 `your-stock-is-the-cheaper-memory` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1957 `ai-cut-your-setup-to-half-a-day` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1954 `half-rule-repair-replace-threshold` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1951 `tender-window-three-clocks` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1949 `exchange-fund-vs-tax-loss-harvesting` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1946 `pairing-bans-turn-oem-repair-quotes-into-ceilings` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1943 `staggered-lockup-opens-into-correction` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1940 `canva-put-a-price-on-the-vesting-cliff` — published in the CMS but absent from the frontend sitemap

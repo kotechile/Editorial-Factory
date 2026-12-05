@@ -1,6 +1,6 @@
 {
   "slug": "your-disks-35-dead-by-year-six",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Disk Failure By Year Six",
       "bytes": 133942,
       "sha256": "sha256:1665cc149c9a0e2e50c53dbe3868b64e05282a4f984c5d8f157166cf59c323a9"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Disk Failure By Year Six. A multi-bay hard drive enclosure on a dark workbench with one heavy metal drive sled pulled",
+      "caption": "Disk Failure By Year Six: Why scheduled disk replacements save your data.",
+      "title": "Disk Failure By Year Six",
+      "bytes": 269369,
+      "sha256": "sha256:eb6a442d62fa3cbbc2261b73f368f338e30d4ea84571e5cd6a5f71027a5905ef"
     }
   ],
   "style": "cinematic_still",

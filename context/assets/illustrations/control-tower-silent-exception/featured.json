@@ -1,6 +1,6 @@
 {
   "slug": "control-tower-silent-exception",
-  "revision": 47,
+  "revision": 48,
   "history": [
     {
       "revision": 1,
@@ -372,6 +372,14 @@
     },
     {
       "revision": 46,
+      "alt_text": "The Fake Carrier Blind Spot. The Fake Carrier Blind Spot. The Fake Carrier Blind Spot. A heavy steel manifest clipboard rests",
+      "caption": "The Fake Carrier Blind Spot: Why exception software misses the most expensive thefts.",
+      "title": "The Fake Carrier Blind Spot",
+      "bytes": 343181,
+      "sha256": "sha256:3e42fb758a150f3069b70b2386aa51f1f3e21cbda05d2a46b526143ae245f1bb"
+    },
+    {
+      "revision": 47,
       "alt_text": "The Fake Carrier Blind Spot. The Fake Carrier Blind Spot. The Fake Carrier Blind Spot. A heavy steel manifest clipboard rests",
       "caption": "The Fake Carrier Blind Spot: Why exception software misses the most expensive thefts.",
       "title": "The Fake Carrier Blind Spot",

@@ -1,6 +1,6 @@
 {
   "slug": "build-wait-payback-threshold",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
+      "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
+      "title": "Workstation Upgrade Math",
+      "bytes": 387744,
+      "sha256": "sha256:bbc1ddd7c53ec837dc69c659b818b8afe985234a3ad26587683f4faf19796b14"
+    },
+    {
+      "revision": 10,
       "alt_text": "Workstation Upgrade Math. High-end workstation CPU with a mechanical stopwatch resting on its metal surface.",
       "caption": "Workstation Upgrade Math: Why a $3,900 processor upgrade rarely pays off.",
       "title": "Workstation Upgrade Math",

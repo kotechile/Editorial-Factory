@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:50:19Z",
+  "updated_at": "2026-12-05T17:38:40Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -2051,8 +2051,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-16",
-      "public": true,
-      "url": "https://wellroost.com/roof-claim-hidden-second-check-12-months/"
+      "public": false
     },
     {
       "slug": "2026-10-16_your-blocks-30b-hardening-bill",
@@ -2070,8 +2069,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-16",
-      "public": true,
-      "url": "https://wellroost.com/your-blocks-30b-hardening-bill/"
+      "public": false
     },
     {
       "slug": "2026-10-16_your-fleets-charger-gap",
@@ -2351,8 +2349,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-19",
-      "public": true,
-      "url": "https://wellroost.com/your-75000-btu-tank-venting-trap/"
+      "public": false
     },
     {
       "slug": "2026-10-19_your-agent-obeyed-the-data-left",
@@ -2426,8 +2423,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-19",
-      "public": true,
-      "url": "https://wellroost.com/your-upgrades-9-silent-reset/"
+      "public": false
     },
     {
       "slug": "2026-10-20_enclave-overhead-62-percent-not-4",
@@ -8753,7 +8749,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/5-foot-ember-zone-defensible-space-discount/"
     },
     {
       "slug": "2026-12-04_canva-put-a-price-on-the-vesting-cliff",
@@ -8796,7 +8793,8 @@
       ],
       "target_persona": "financial_architect",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/exchange-fund-vs-tax-loss-harvesting/"
     },
     {
       "slug": "2026-12-04_half-rule-repair-replace-threshold",
@@ -8813,7 +8811,8 @@
       ],
       "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/half-rule-repair-replace-threshold/"
     },
     {
       "slug": "2026-12-04_pairing-bans-turn-oem-repair-quotes-into-ceilings",
@@ -8894,7 +8893,8 @@
       ],
       "target_persona": "equity_career_strategist",
       "date": "2026-12-04",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/tender-window-three-clocks/"
     },
     {
       "slug": "2026-12-05_ai-cut-your-setup-to-half-a-day",
@@ -8911,7 +8911,8 @@
       ],
       "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/ai-cut-your-setup-to-half-a-day/"
     },
     {
       "slug": "2026-12-05_audit-credit-died-116-camera",
@@ -8928,6 +8929,31 @@
         "Related reading"
       ],
       "target_persona": "homeowner_pro",
+      "date": "2026-12-05",
+      "public": true,
+      "url": "https://wellroost.com/audit-credit-died-116-camera/"
+    },
+    {
+      "slug": "2026-12-05_the-subscription-audit-you-guess-86-you-spend-219",
+      "title": "Your Subscriptions Cost $219, Not $86",
+      "vertical": "personal_microeconomics_tinkering_tax",
+      "primary_keyword": "subscription audit",
+      "secondary_keywords": [
+        "subscription creep",
+        "recurring subscription spending",
+        "90-day audit",
+        "cancel unused subscriptions"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the error runs one direction",
+        "The audit as a rule, and what it found in the field",
+        "By the numbers",
+        "What I'd watch: the two honest objections",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-05",
       "public": false
     },
@@ -8950,7 +8976,8 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/your-mower-costs-less-than-one-module/"
     },
     {
       "slug": "2026-12-05_your-snow-blower-discount-expired-first",
@@ -8972,7 +8999,8 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/your-snow-blower-discount-expired-first/"
     }
   ]
 }

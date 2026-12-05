@@ -1,6 +1,6 @@
 {
   "slug": "moss-landing-burns-home-becomes-the-grid",
-  "revision": 47,
+  "revision": 48,
   "history": [
     {
       "revision": 1,
@@ -364,6 +364,14 @@
     },
     {
       "revision": 46,
+      "alt_text": "Homeowners Become The Grid. Moss Landing Burns Again. A generic, unbranded wall-mounted residential battery unit on a",
+      "caption": "Homeowners Become The Grid: Battery fires push California to rely on home storage.",
+      "title": "Homeowners Become The Grid",
+      "bytes": 156474,
+      "sha256": "sha256:25f91300e4ed56397b817380f7941cf367b2698d70119e0c1217c72683f73041"
+    },
+    {
+      "revision": 47,
       "alt_text": "Homeowners Become The Grid. Moss Landing Burns Again. A generic, unbranded wall-mounted residential battery unit on a",
       "caption": "Homeowners Become The Grid: Battery fires push California to rely on home storage.",
       "title": "Homeowners Become The Grid",

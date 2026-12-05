@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:22:13+00:00",
+  "generated_at": "2026-12-05T14:22:17+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,82 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "ai-cut-your-setup-to-half-a-day",
+      "title": "The Tinkering Tax Moved to Memory",
+      "url": "https://giniloh.com/ai-cut-your-setup-to-half-a-day/",
+      "path": "/ai-cut-your-setup-to-half-a-day/",
+      "sites_live": {
+        "giniloh.com": "/ai-cut-your-setup-to-half-a-day/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "A Debian bootc image \u2014 a whole operating system defined in a Git repository and built into a bootable container \u2014 took Jan-Lukas Else half a day to set up\u2026",
+      "modified": "2026-12-05T06:23:35",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "half-rule-repair-replace-threshold",
+      "title": "Cracked Screen, Sagging Battery: One Line Decides Repair or Replace",
+      "url": "https://giniloh.com/half-rule-repair-replace-threshold/",
+      "path": "/half-rule-repair-replace-threshold/",
+      "sites_live": {
+        "giniloh.com": "/half-rule-repair-replace-threshold/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "A repair quote lands as one number and dares you to compare it against nothing. That is why the choice feels hard: the page has no denominator.",
+      "modified": "2026-12-04T19:48:17",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "tender-window-three-clocks",
+      "title": "Sell Shares in a Tender Offer? Three Clocks First",
+      "url": "https://giniloh.com/tender-window-three-clocks/",
+      "path": "/tender-window-three-clocks/",
+      "sites_live": {
+        "giniloh.com": "/tender-window-three-clocks/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "The email lands on a Thursday: your company is running a tender offer, and staff can sell vested shares at a stated price, almost always below the last\u2026",
+      "modified": "2026-12-04T19:02:28",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "exchange-fund-vs-tax-loss-harvesting",
+      "title": "Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides",
+      "url": "https://giniloh.com/exchange-fund-vs-tax-loss-harvesting/",
+      "path": "/exchange-fund-vs-tax-loss-harvesting/",
+      "sites_live": {
+        "giniloh.com": "/exchange-fund-vs-tax-loss-harvesting/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "An exchange fund defers the gain under \u00a7721 but rents the deferral for a 7-year lockup; tax-loss harvesting diversifies nothing. The \u00a71222 clock, the \u00a71091\u2026",
+      "modified": "2026-12-04T17:15:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1775,6 +1851,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "5-foot-ember-zone-defensible-space-discount",
+      "title": "Your Ember Resistant Zone: What the Ignored 5 Feet Cost",
+      "url": "https://wellroost.com/5-foot-ember-zone-defensible-space-discount/",
+      "path": "/5-foot-ember-zone-defensible-space-discount/",
+      "sites_live": {
+        "wellroost.com": "/5-foot-ember-zone-defensible-space-discount/"
+      },
+      "categories": [
+        "Energy & Efficiency"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "energy-efficiency"
+      ],
+      "excerpt": "The most flammable part of a wildfire-prone home is not the siding or the roof. It is the strip of ground you chose to plant, mulch and park on.",
+      "modified": "2026-12-04T18:17:13",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "11-degrees-kills-the-compressor-quote",
       "title": "11 Degrees Kills the Compressor Quote",
       "url": "https://wellroost.com/11-degrees-kills-the-compressor-quote/",
@@ -1929,6 +2028,29 @@
       ],
       "excerpt": "When your air conditioner breaks, two different maps now price the decision you make next. On Monday, Nov. 30, Washington's code council voted to push owners\u2026",
       "modified": "2026-12-03T12:19:25",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "audit-credit-died-116-camera",
+      "title": "Your Audit Credit Died: Why a $116 Camera Wins",
+      "url": "https://wellroost.com/audit-credit-died-116-camera/",
+      "path": "/audit-credit-died-116-camera/",
+      "sites_live": {
+        "wellroost.com": "/audit-credit-died-116-camera/"
+      },
+      "categories": [
+        "Home Diagnostic Tools"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-diagnostics-tools"
+      ],
+      "excerpt": "Washington stopped paying you to find your heat leaks, and the bill for not knowing just got worse. The federal credit that helped cover a home energy audit\u2026",
+      "modified": "2026-12-05T11:50:18",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -2629,29 +2751,6 @@
       ],
       "excerpt": "A contractor who offers to take the permit fee off a bid is usually offering more: a form you sign as owner-builder, which puts the builder's job in your\u2026",
       "modified": "2026-11-05T19:19:26",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "roof-claim-hidden-second-check-12-months",
-      "title": "Your Roof Claim's Hidden Second Check: 12 Months to Collect",
-      "url": "https://wellroost.com/roof-claim-hidden-second-check-12-months/",
-      "path": "/roof-claim-hidden-second-check-12-months/",
-      "sites_live": {
-        "wellroost.com": "/roof-claim-hidden-second-check-12-months/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "A replacement-cost roof claim arrives in two pieces, and the withheld second check is the money many owners leave on the table.",
-      "modified": "2026-10-31T04:49:10",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3395,29 +3494,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "your-75000-btu-tank-venting-trap",
-      "title": "Your 75,000-Btu Tank's Venting Trap",
-      "url": "https://wellroost.com/your-75000-btu-tank-venting-trap/",
-      "path": "/your-75000-btu-tank-venting-trap/",
-      "sites_live": {
-        "wellroost.com": "/your-75000-btu-tank-venting-trap/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "The cheap, like-for-like swap for gas water heaters above 75,000 British thermal units per hour (Btu/hr) ended on October 6.",
-      "modified": "2026-10-31T04:49:09",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "your-adjuster-hides-a-25-gap",
       "title": "Your Adjuster Hides a 25% Gap",
       "url": "https://wellroost.com/your-adjuster-hides-a-25-gap/",
@@ -3526,29 +3602,6 @@
       ],
       "excerpt": "On 6 October, home batteries plugged into California's grid pushed a record 745 megawatts (MW) into the evening peak.",
       "modified": "2026-10-31T04:49:04",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-blocks-30b-hardening-bill",
-      "title": "Your Block's $30B Hardening Bill",
-      "url": "https://wellroost.com/your-blocks-30b-hardening-bill/",
-      "path": "/your-blocks-30b-hardening-bill/",
-      "sites_live": {
-        "wellroost.com": "/your-blocks-30b-hardening-bill/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "California's own fire review says home hardening is the lagging half of wildfire risk. Closing that gap will cost $30 billion or more.",
-      "modified": "2026-10-31T04:49:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3970,6 +4023,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "your-mower-costs-less-than-one-module",
+      "title": "Your Robot Mower Now Costs Less Than One Module",
+      "url": "https://wellroost.com/your-mower-costs-less-than-one-module/",
+      "path": "/your-mower-costs-less-than-one-module/",
+      "sites_live": {
+        "wellroost.com": "/your-mower-costs-less-than-one-module/"
+      },
+      "categories": [
+        "Yard Robots & Automation"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "yard-robotics"
+      ],
+      "excerpt": "Yarbo cut $2,500 off its four-module yard robot the same month a complete wire-free mower listed at $999. Here is the math that decides your buy.",
+      "modified": "2026-12-05T10:42:16",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "your-mower-needs-4-approvals",
       "title": "Why Your Mower Needs 4 Approvals",
       "url": "https://wellroost.com/your-mower-needs-4-approvals/",
@@ -4384,6 +4460,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "your-snow-blower-discount-expired-first",
+      "title": "Battery Snow Blower: The Snow Blower Discount Expired Before the Snow",
+      "url": "https://wellroost.com/your-snow-blower-discount-expired-first/",
+      "path": "/your-snow-blower-discount-expired-first/",
+      "sites_live": {
+        "wellroost.com": "/your-snow-blower-discount-expired-first/"
+      },
+      "categories": [
+        "Outdoor Power & Snow Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "outdoor-power-equipment"
+      ],
+      "excerpt": "Ego's best battery snow blower prices of 2026 ended December 2. The Climate Prediction Center still calls a warm, burst-y winter. Here is what waiting cost, in\u2026",
+      "modified": "2026-12-05T11:12:54",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "your-snow-cores-1300-apart",
       "title": "Your Snow Cores Are $1,300 Apart, One Blower",
       "url": "https://wellroost.com/your-snow-cores-1300-apart/",
@@ -4400,29 +4499,6 @@
       ],
       "excerpt": "Yarbo sells the same 24-inch snow blower on two base units, and the base unit sets the bill. The Y40 Core with the Snow Blower Module Gen 2 lists at $4,899.",
       "modified": "2026-11-22T14:11:10",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-upgrades-9-silent-reset",
-      "title": "Your Upgrade's $9 Silent Reset",
-      "url": "https://wellroost.com/your-upgrades-9-silent-reset/",
-      "path": "/your-upgrades-9-silent-reset/",
-      "sites_live": {
-        "wellroost.com": "/your-upgrades-9-silent-reset/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Your home upgrade's quoted price is fixed, but the loan behind it resets every month. A quarter-point rate bump adds about $9 to the median payment.",
-      "modified": "2026-10-31T04:49:10",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5700,7 +5776,7 @@
         "supply-chain-operations"
       ],
       "excerpt": "Dollar Tree puts a $40M yearly price on one dollar of diesel while its planning stack stays AI-enabled \u2014 demand sensing payback is capped by who may re-decide the\u2026",
-      "modified": "2026-12-03T13:10:10",
+      "modified": "2026-12-03T13:54:09",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6505,7 +6581,7 @@
         "ai-stack-tool-tco"
       ],
       "excerpt": "A fintech skipped a $20,000-a-year licence and spent the next two years paying for that call in senior hours. The team built its own container deployment\u2026",
-      "modified": "2026-12-02T19:25:19",
+      "modified": "2026-12-04T01:14:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -8129,7 +8205,7 @@
         "supply-chain-operations"
       ],
       "excerpt": "The slide says payback in 18 months: fleet cost divided by labor saved. Then someone in the room asks the second question \u2014 what does it cost to run?",
-      "modified": "2026-12-02T19:45:32",
+      "modified": "2026-12-04T01:20:03",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -12858,58 +12934,58 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1576,
-      "slug": "your-index-is-the-boundary",
-      "title": "92% Trap: Your Index Is a Copy",
+      "id": 1957,
+      "slug": "ai-cut-your-setup-to-half-a-day",
+      "title": "The Tinkering Tax Moved to Memory",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T18:20:08",
+      "modified": "2026-12-05T06:23:35",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1574,
-      "slug": "your-agent-recovers-8-of-crashes",
-      "title": "Your Agent Recovers 8% of Crashes",
+      "id": 1954,
+      "slug": "half-rule-repair-replace-threshold",
+      "title": "Cracked Screen, Sagging Battery: One Line Decides Repair or Replace",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T17:47:44",
+      "modified": "2026-12-04T19:48:17",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1571,
-      "slug": "your-fill-rate-is-a-pallet-price",
-      "title": "$3.79 Gap Decides Your Fill Rate",
+      "id": 1951,
+      "slug": "tender-window-three-clocks",
+      "title": "Sell Shares in a Tender Offer? Three Clocks First",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T13:54:59",
+      "modified": "2026-12-04T19:02:28",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1567,
-      "slug": "your-stock-is-the-cheaper-memory",
-      "title": "Your Stock Is the Cheaper Memory: 5% vs 20%",
+      "id": 1949,
+      "slug": "exchange-fund-vs-tax-loss-harvesting",
+      "title": "Exchange Funds vs. Tax-Loss Harvesting: The 7-Year Clock Decides",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-09T13:16:45",
+      "modified": "2026-12-04T17:15:11",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },

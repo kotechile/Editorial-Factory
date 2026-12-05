@@ -112,6 +112,14 @@
   "note": "l; only exact slugs such as `products/air_source_heat_pumps` fetch), `angi.com`, `homeguide.com`, and `nachi.org/inspecting-hvac-systems.htm`. **A colliding reference table can still be resc"
  },
  {
+  "host": "api.kie.ai (kie.ai image gateway)",
+  "url": "https://api.kie.ai (kie.ai image gateway)",
+  "verdict": "unreachable",
+  "as_of": "2026-12-05",
+  "vertical": "home_diagnostics_tech",
+  "note": "kie.ai task API returned 'Internal Error' on 8/8 generation tasks across ~2h 2026-12-05 (flux-2/pro-text-to-image; nano-banana briefs were refused pre-generation by brief review, so untested end-to-end). Article audit-cr"
+ },
+ {
   "host": "apicsprsjorg.starchapter.com",
   "url": "https://apicsprsjorg.starchapter.com/blog/id/6",
   "verdict": "fetchable",

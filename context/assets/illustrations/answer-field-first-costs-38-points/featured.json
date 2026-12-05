@@ -1,6 +1,6 @@
 {
   "slug": "answer-field-first-costs-38-points",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Agentic AI Schema Ordering",
       "bytes": 2175757,
       "sha256": "sha256:ea32877eec780c974ad65f3650cf7656"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Answer Before Reasoning. Modular mechanical assembly featuring a heavy metal output casing placed in front of sequential",
+      "caption": "Answer Before Reasoning: Why asking for the answer first breaks LLM reasoning.",
+      "title": "Answer Before Reasoning",
+      "bytes": 1576691,
+      "sha256": "sha256:73bcabea1a34b10c798addefd24cc7b5a4623367509dead22d4762d7c11c2ed3"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/answer-field-first-costs-38-points/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1576691,
-  "sha256": "sha256:73bcabea1a34b10c798addefd24cc7b5a4623367509dead22d4762d7c11c2ed3",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/answer-field-first-costs-38-points/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 402497,
+  "sha256": "sha256:54e1539e336653c262a8c6cadaf29613dc13814d4ede45668ab0dd7deac2d188",
   "source_hash": "sha256:658a2b29c82f765cc118d93626792f89",
   "source_chars": 5694,
   "task_id": "cf479fc2313c073f88c1bd768c6fba4b",
@@ -62,29 +70,42 @@
     "kicker": "AGENTIC AI // SCHEMA FIELD ORDER",
     "title": "ANSWER BEFORE REASONING",
     "hook": "Why asking for the answer first breaks LLM reasoning",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 0,
-    "contrast": 4.64,
+    "scrim": 120,
+    "contrast": 4.58,
     "target": 4.5,
-    "clutter": 0.076,
+    "clutter": 0.112,
     "region_rgb": [
-      162,
-      162,
-      160
+      157,
+      157,
+      155
     ],
     "binding_rgb": [
-      154,
-      154,
-      152
+      147,
+      147,
+      145
     ],
     "title_lines": [
       "ANSWER BEFORE",
       "REASONING"
     ],
-    "subject": 0.04,
-    "ink_subject": 0.02,
-    "spike": 0.12,
+    "subject": 0.067,
+    "ink_subject": 0.017,
+    "spike": 0.065,
     "generated_at": "2026-10-19T17:44:13+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 402497,
+    "quality": 76,
+    "sha256": "sha256:54e1539e336653c262a8c6cadaf29613dc13814d4ede45668ab0dd7deac2d188",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

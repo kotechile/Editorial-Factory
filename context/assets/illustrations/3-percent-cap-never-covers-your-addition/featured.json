@@ -1,6 +1,6 @@
 {
   "slug": "3-percent-cap-never-covers-your-addition",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Property Tax Addition Step",
       "bytes": 309358,
       "sha256": "sha256:e6cd84329826e83cd47059528d880f44"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Additions Bypass The Tax Cap. A dark suburban house at dusk attached to a brightly illuminated newly built wing.",
+      "caption": "Additions Bypass The Tax Cap: New rooms land on the tax roll at full market price.",
+      "title": "Additions Bypass The Tax Cap",
+      "bytes": 162652,
+      "sha256": "sha256:26b133d5fa4d03e1405be0e976c0eb2841b9ce58dd354e8032db46ceb1df929d"
     }
   ],
   "style": "architectural_night",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/3-percent-cap-never-covers-your-addition/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 162652,
-  "sha256": "sha256:26b133d5fa4d03e1405be0e976c0eb2841b9ce58dd354e8032db46ceb1df929d",
+  "bytes": 334937,
+  "sha256": "sha256:8a04f8ca666caad58f76c40ffb040ef1ded40700c9e9f72f978a95f0beb3a783",
   "source_hash": "sha256:3abd412edc98d61df9b5c5674cbeb591",
   "source_chars": 4265,
   "task_id": "006e7aa8e14e9fb3e447868573f4dfc6",
@@ -62,27 +70,41 @@
     "hook": "New rooms land on the tax roll at full market price",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 11.75,
+    "scrim": 120,
+    "contrast": 11.71,
     "target": 4.5,
-    "clutter": 0.093,
+    "clutter": 0.125,
     "region_rgb": [
-      11,
-      33,
-      47
+      13,
+      32,
+      45
     ],
     "binding_rgb": [
-      16,
-      48,
-      73
+      11,
+      49,
+      72
     ],
     "title_lines": [
-      "ADDITIONS BYPASS",
-      "THE TAX CAP"
+      "ADDITIONS",
+      "BYPASS THE TAX",
+      "CAP"
     ],
-    "subject": 0.044,
-    "ink_subject": 0.02,
-    "spike": 0.141,
+    "subject": 0.103,
+    "ink_subject": 0.025,
+    "spike": 0.204,
     "generated_at": "2026-10-19T18:41:31+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 334937,
+    "quality": 88,
+    "sha256": "sha256:8a04f8ca666caad58f76c40ffb040ef1ded40700c9e9f72f978a95f0beb3a783",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

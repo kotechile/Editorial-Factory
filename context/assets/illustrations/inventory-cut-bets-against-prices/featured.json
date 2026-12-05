@@ -1,6 +1,6 @@
 {
   "slug": "inventory-cut-bets-against-prices",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Inventory Cut Price Squeeze",
       "bytes": 2106965,
       "sha256": "sha256:53eee682fa04db96a5af72c8ea083ad0"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Inventory Trap. Isometric cutaway of a tiered server rack with an empty middle bay on a textured matte surface.",
+      "caption": "The Inventory Trap: Cutting stock is a losing bet against rising prices.",
+      "title": "The Inventory Trap",
+      "bytes": 1572279,
+      "sha256": "sha256:8ab9fa96989a9b9292db572100bdea83b1d9f18480f13ff9cd1edeb433b9c69d"
     }
   ],
   "style": "technical_isometric",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/inventory-cut-bets-against-prices/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1572279,
-  "sha256": "sha256:8ab9fa96989a9b9292db572100bdea83b1d9f18480f13ff9cd1edeb433b9c69d",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/inventory-cut-bets-against-prices/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 398081,
+  "sha256": "sha256:7df2b28998d8d2cc7c89b041ad893ffec569ef15164730ed02e9bfb2de00f10f",
   "source_hash": "sha256:37071d53ff309f40ce5bc78140cafaeb",
   "source_chars": 5248,
   "task_id": "550b0edfa2117b3903068d07cf4aee8c",
@@ -62,29 +70,42 @@
     "kicker": "WORKING CAPITAL // INVENTORY",
     "title": "THE INVENTORY TRAP",
     "hook": "Cutting stock is a losing bet against rising prices",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 0,
-    "contrast": 6.64,
+    "scrim": 120,
+    "contrast": 4.9,
     "target": 4.5,
-    "clutter": 0.16,
+    "clutter": 0.238,
     "region_rgb": [
-      193,
-      182,
-      161
+      185,
+      173,
+      153
     ],
     "binding_rgb": [
-      196,
-      183,
-      164
+      158,
+      123,
+      83
     ],
     "title_lines": [
       "THE INVENTORY",
       "TRAP"
     ],
-    "subject": 0.131,
-    "ink_subject": 0.06,
-    "spike": 0.413,
+    "subject": 0.279,
+    "ink_subject": 0.124,
+    "spike": 0.504,
     "generated_at": "2026-10-19T12:46:59+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 398081,
+    "quality": 80,
+    "sha256": "sha256:7df2b28998d8d2cc7c89b041ad893ffec569ef15164730ed02e9bfb2de00f10f",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

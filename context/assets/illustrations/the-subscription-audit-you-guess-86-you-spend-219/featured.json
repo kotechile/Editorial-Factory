@@ -1,0 +1,114 @@
+{
+  "slug": "the-subscription-audit-you-guess-86-you-spend-219",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Paper scissors severing a long red paper receipt that unrolls from a blank white credit card on an oak kitchen table.",
+      "caption": "Every recurring charge is a decision made once and renewed by silence \u2014 until the audit date brings the scissors out.",
+      "title": "Subscription Audit: Cutting the Receipt Trail",
+      "bytes": 376690,
+      "sha256": "sha256:d0b6e60ee6837cc6d66630cbf9d275cd"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage arranged on a warm oak kitchen table. A bone-white unbranded credit-card silhouette, crisp rounded corners and a plain dark stripe, lies flat on the left third; from beneath it a long brick-red paper receipt with a zigzag torn edge unrolls rightward and curls once. Cream-paper scissors with steel-grey blades cut into the red receipt midway, blades slightly open. Hand-torn rag paper with visible fibre and faint halftone grain, deep soft cast shadows under every layer, one raking light from the left, muted palette of bone white, brick red and warm oak, asymmetric 16:9 composition with generous empty timber on the right, all surfaces blank, no people.",
+  "negative_prompt": "garbled text, random lettering, printed numbers, watermarks, logos",
+  "rationale": "This is a purely conceptual personal-finance story with no facility, machine or supply chain to photograph, which is exactly when an elegant cut-paper silhouette states the idea best. The card, the unrolling receipt and the severing scissors compress the whole conflict \u2014 autopay's silent paper trail versus the audit's one decision rule \u2014 into three nameable objects on the reader's own kitchen table. The blank-paper medium also guarantees no generated figures or lettering, fixing the desk's rejection while rotating the desk mix away from the recent photographic run.",
+  "cue": "renewed by silence",
+  "subject": "paper scissors mid-cut through a long unrolling paper receipt beneath a blank cut-paper credit card",
+  "core_thesis": "Consumers guess $86 a month for subscriptions while the itemized truth is $219 \u2014 autopay's silent renewals manufacture a $133 blind spot that only a scheduled, itemized audit cuts back down.",
+  "core_conflict": "Frictionless autopay renewal \u2014 recurring charges firing without any decision moment \u2014 versus the mechanical 90-day audit that forces one scheduled decision per charge.",
+  "composition": "asymmetric 16:9 \u2014 card and scissors weighted on the left third, receipt unrolling toward generous empty oak on the right",
+  "alt_text": "You Guess $86, You Spend $219. Paper scissors severing a long red paper receipt that unrolls from a blank white credit card on an oak",
+  "caption": "You Guess $86, You Spend $219: The $133 gap autopay manufactures \u2014 and the 90-day audit that liberated $310 a month.",
+  "title": "You Guess $86, You Spend $219",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/the-subscription-audit-you-guess-86-you-spend-219/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 408488,
+  "sha256": "sha256:243e737a5ebb9523d9dc6bf2c8c8a111ce5f4bea79703a5a0afbbc96a1b995c4",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 408488,
+    "quality": 76,
+    "sha256": "sha256:243e737a5ebb9523d9dc6bf2c8c8a111ce5f4bea79703a5a0afbbc96a1b995c4",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:c8583cf1a391d2004c5c9103323e81f3a8ceeb7777e32a4befe7e8201a5cab31",
+  "render_phash": "3fff9aff2e7fd63fcdbf2d9f3f1f1b1fdabf347fb57fe8efd9df42fe73bd337f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A cream cut-paper credit card with a black magnetic stripe lies on an oak surface at the left, a long red paper strip resembling a receipt curls and unrolls diagonally across the frame, and paper scissors are positioned mid-cut through the strip, with empty oak occupying the right side.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The image literally shows the article's own mechanism \u2014 scissors cutting a subscription receipt beside the payment card \u2014 matching the art director's ordered frame, though the receipt carries no itemized line items or figures."
+  },
+  "source_hash": "sha256:8eff932451eace65642e2f5c5486dd34",
+  "source_chars": 7204,
+  "task_id": "cd0dad56d923df7ce0a5244c536645f7",
+  "credits": 18.0,
+  "cost_ms": 18,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_2989232f1c6444d5f7869783932eb036.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage arranged on a warm oak kitchen table. A bone-white unbranded credit-card silhouette, crisp rounded corners and a plain dark stripe, lies flat on the left third; from beneath it a long brick-red paper receipt with a zigzag torn edge unrolls rightward and curls once. Cream-paper scissors with steel-grey blades cut into the red receipt midway, blades slightly open. Hand-torn rag paper with visible fibre and faint halftone grain, deep soft cast shadows under every layer, one raking light from the left, muted palette of bone white, brick red and warm oak, asymmetric 16:9 composition with generous empty timber on the right, all surfaces blank, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-05T17:37:55+00:00",
+  "overlay": {
+    "kicker": "PERSONAL FINANCE // SUBSCRIPTION SPENDING",
+    "title": "YOU GUESS $86, YOU SPEND $219",
+    "hook": "The $133 gap autopay manufactures \u2014 and the 90-day audit that liberated $310 a month",
+    "anchor": "top-right",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.84,
+    "target": 4.5,
+    "clutter": 0.168,
+    "region_rgb": [
+      189,
+      134,
+      79
+    ],
+    "binding_rgb": [
+      199,
+      103,
+      81
+    ],
+    "title_lines": [
+      "YOU GUESS $86,",
+      "YOU SPEND $219"
+    ],
+    "subject": 0.104,
+    "ink_subject": 0.023,
+    "spike": 0.093,
+    "generated_at": "2026-12-05T17:37:55+00:00"
+  }
+}
