@@ -1,6 +1,6 @@
 {
   "slug": "3-percent-cap-never-covers-your-addition",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Additions Bypass The Tax Cap",
       "bytes": 162652,
       "sha256": "sha256:26b133d5fa4d03e1405be0e976c0eb2841b9ce58dd354e8032db46ceb1df929d"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Additions Bypass The Tax Cap. A dark suburban house at dusk attached to a brightly illuminated newly built wing.",
+      "caption": "Additions Bypass The Tax Cap: New rooms land on the tax roll at full market price.",
+      "title": "Additions Bypass The Tax Cap",
+      "bytes": 334937,
+      "sha256": "sha256:8a04f8ca666caad58f76c40ffb040ef1ded40700c9e9f72f978a95f0beb3a783"
     }
   ],
   "style": "architectural_night",

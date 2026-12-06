@@ -1,0 +1,115 @@
+{
+  "slug": "ego-snt2425-vs-ariens-compact-24",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Gas and battery two-stage snow blowers side by side on a concrete garage floor, engine and pull cord versus docked battery packs.",
+      "caption": "The same 24-inch path comes with two different price tags, and the battery platform is what you are really paying for.",
+      "title": "Gas vs battery two-stage snow blowers: split garage diptych",
+      "bytes": 390528,
+      "sha256": "sha256:7e2fe84edee9b2156dfcc252ed4b37c8"
+    }
+  ],
+  "style": "component_assembly",
+  "style_label": "Modular component assembly",
+  "style_when": "the story is a single number, rule, gate or shift and restraint is the point \u2014 with no scene to photograph, the frame must still be a real assembly: a modular bay, an unlatched inspection gate, a rack of blades, an interlocking connector",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Split-screen diptych on a weathered concrete garage floor: left half a gas two-stage snow blower assembly, sheet-metal chassis, black pull cord and engine block, ochre accents; right half a battery two-stage snow blower with two matte polymer battery packs docked in its chassis bay beside a dual-port charger module, graphite and bone white. Both auger housings cut the same 24-inch width, aligned across the seam. One directional key light raking from the upper left, long cast shadows, generous negative space, hard clean edges, matte muted palette, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, watermarks",
+  "rationale": "The story turns on one number \u2014 the $450 spread \u2014 and restraint is the point, so the frame is a clean modular assembly rather than a weather scene. The gas-versus-battery duality is mandatory split-screen material: identical 24-inch auger housings, different power modules, and the battery bay with its packs and charger that literally carry the premium. Constructed parts on a garage floor keep the comparison inside the homeowner's own world.",
+  "cue": "Two-Stage Snow Blower: EGO Costs $450 More",
+  "subject": "gas and battery two-stage snow blowers side by side, engine and pull cord versus docked battery packs and charger module, on a garage floor",
+  "core_thesis": "The EGO SNT2425 battery kit costs $450 more than the gas Ariens Compact 24 for the same 24-inch clearing width, so the gas unit is the honest price for that promise unless you already own EGO batteries.",
+  "core_conflict": "battery platform premium (two 7.5Ah packs and a dual-port charger dominating the sticker) versus the gas machine's simpler engine-and-sheet-metal bill of materials at identical clearing width",
+  "composition": "split-screen diptych with left-right scenario contrast: gas machine left, battery machine right, divided by a clean vertical seam of bare concrete, both auger housings aligned at the same width",
+  "alt_text": "EGO Costs $450 More Than Gas Ariens. Gas and battery two-stage snow blowers side by side on a concrete garage floor, engine and pull cord",
+  "caption": "EGO Costs $450 More Than Gas Ariens: Gas is the honest price for a 24-inch path \u2014 unless you already own EGO batteries.",
+  "title": "EGO Costs $450 More Than Gas Ariens",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/ego-snt2425-vs-ariens-compact-24/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 395152,
+  "sha256": "sha256:9ff25a23e70904aa853b863fb596e497213711b281bf609d812a3e9f12726ca3",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 395152,
+    "quality": 64,
+    "sha256": "sha256:9ff25a23e70904aa853b863fb596e497213711b281bf609d812a3e9f12726ca3",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:45c82d7f51bb1fe95e77254ca6b7d848f09b2274b1716741672abe22d89afcd4",
+  "render_phash": "267725b7a5378f934e936ea76ea167297c81f485c84739a762c7cd47f14d914a",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen view on a bare concrete garage floor with a gas two-stage snow blower on the left showing its engine, pull-cord housing and yellow auger, and a battery two-stage snow blower on the right with two docked battery packs and a dual-port charger module beside it, divided by a clean vertical seam.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.95,
+    "reason": "The image directly depicts the article's two protagonists \u2014 a gas and a battery two-stage snow blower of matching auger width, with the battery side showing the extra charger and battery hardware that drive the $450 price gap."
+  },
+  "source_hash": "sha256:5e54da3cbc47d585f381543ed33aa993",
+  "source_chars": 5578,
+  "task_id": "9110ec5024eb00dcd6527e6eb3ec25a8",
+  "credits": 18.0,
+  "cost_ms": 27,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_cef5e1813a53d0189320dc882d62c30e.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Split-screen diptych on a weathered concrete garage floor: left half a gas two-stage snow blower assembly, sheet-metal chassis, black pull cord and engine block, ochre accents; right half a battery two-stage snow blower with two matte polymer battery packs docked in its chassis bay beside a dual-port charger module, graphite and bone white. Both auger housings cut the same 24-inch width, aligned across the seam. One directional key light raking from the upper left, long cast shadows, generous negative space, hard clean edges, matte muted palette, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-06T14:47:09+00:00",
+  "overlay": {
+    "kicker": "TWO-STAGE SNOW BLOWERS // BATTERY PREMIUM",
+    "title": "EGO COSTS $450 MORE THAN GAS ARIENS",
+    "hook": "Gas is the honest price for a 24-inch path \u2014 unless you already own EGO batteries",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.14,
+    "target": 5.5,
+    "clutter": 0.479,
+    "region_rgb": [
+      103,
+      92,
+      77
+    ],
+    "binding_rgb": [
+      208,
+      159,
+      56
+    ],
+    "title_lines": [
+      "EGO COSTS $450",
+      "MORE THAN GAS",
+      "ARIENS"
+    ],
+    "subject": 0.35,
+    "ink_subject": 0.127,
+    "spike": 0.407,
+    "generated_at": "2026-12-06T14:47:09+00:00"
+  }
+}

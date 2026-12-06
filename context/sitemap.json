@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:10:07Z",
+  "updated_at": "2026-12-06T14:48:02Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -2216,8 +2216,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-19",
-      "public": true,
-      "url": "https://wellroost.com/20-percent-of-your-ac-never-arrives/"
+      "public": false
     },
     {
       "slug": "2026-10-19_3-percent-cap-never-covers-your-addition",
@@ -2235,8 +2234,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-19",
-      "public": true,
-      "url": "https://wellroost.com/3-percent-cap-never-covers-your-addition/"
+      "public": false
     },
     {
       "slug": "2026-10-19_answer-field-first-costs-38-points",
@@ -8948,7 +8946,8 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/cold-pack-charge-floor/"
     },
     {
       "slug": "2026-12-05_mowers-slope-rating-lies",
@@ -8966,7 +8965,8 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/mowers-slope-rating-lies/"
     },
     {
       "slug": "2026-12-05_the-subscription-audit-you-guess-86-you-spend-219",
@@ -8990,7 +8990,8 @@
       ],
       "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-05",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/the-subscription-audit-you-guess-86-you-spend-219/"
     },
     {
       "slug": "2026-12-05_your-mower-costs-less-than-one-module",
@@ -9036,6 +9037,29 @@
       "date": "2026-12-05",
       "public": true,
       "url": "https://wellroost.com/your-snow-blower-discount-expired-first/"
+    },
+    {
+      "slug": "2026-12-06_ego-snt2425-vs-ariens-compact-24",
+      "title": "Same 24-Inch Path, $450 Gap: Gas Beats Your Battery",
+      "vertical": "outdoor_power_equipment",
+      "primary_keyword": "two-stage snow blower",
+      "secondary_keywords": [
+        "battery snow blower",
+        "gas snow blower",
+        "Ariens Compact 24",
+        "EGO SNT2425"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the $450 gap exists",
+        "By the numbers",
+        "What I'd watch before buying",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "homeowner_pro",
+      "date": "2026-12-06",
+      "public": false
     }
   ]
 }

@@ -3528,6 +3528,14 @@
   "note": "Datadog engineering blog answers 200 to a Chrome-UA fetch; the page renders 'Published' with an empty date, so a first-party post there is dated by observation only and goes in the signals file with a dating note, never "
  },
  {
+  "host": "www.dewalt.ca",
+  "url": "https://www.dewalt.ca/en-ca/resources/highlights-news/featured-articles/best-practices-for-battery-life",
+  "verdict": "fetchable",
+  "as_of": "2026-12-05",
+  "vertical": "outdoor_power_equipment",
+  "note": "200 with figures verbatim (40\u00b0F floor, permanent run-time loss)"
+ },
+ {
   "host": "www.digitalocean.com",
   "url": "",
   "verdict": "fetchable",
@@ -3566,6 +3574,14 @@
   "as_of": "2026-11-17",
   "vertical": "nhil_infrastructure_ops",
   "note": "epa.gov SPCC paths (/spcc, /emergency-response/..., /oil-spills-prevention-and-preparedness-regulations/...) all unreachable to the verifier on 2026-11-17; a /sites/default/files PDF came back unsupported. Build an SPCC "
+ },
+ {
+  "host": "www.eufy.com",
+  "url": "https://www.eufy.com/products/t28801a1",
+  "verdict": "fetchable",
+  "as_of": "2026-12-06",
+  "vertical": "yard_robotics",
+  "note": "eufy US store static-fetches cleanly incl. prices; E18 product slug 404s on fetch and E-series price-table second cell is JS \u2014 cite E18 only from a page the gate can verify"
  },
  {
   "host": "www.fixr.com",

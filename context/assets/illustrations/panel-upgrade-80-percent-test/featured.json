@@ -1,6 +1,6 @@
 {
   "slug": "panel-upgrade-80-percent-test",
-  "revision": 11,
+  "revision": 12,
   "history": [
     {
       "revision": 1,
@@ -76,6 +76,14 @@
     },
     {
       "revision": 10,
+      "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
+      "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
+      "title": "Skip The Panel Upgrade",
+      "bytes": 374801,
+      "sha256": "sha256:764be25a1cce827f67ee33db268894be0872c1c52a12a70f0517e06b0deec6f0"
+    },
+    {
+      "revision": 11,
       "alt_text": "Skip The Panel Upgrade. Illuminated smart electrical subpanel mounted on a concrete garage wall at night.",
       "caption": "Skip The Panel Upgrade: How smart subpanels bypass costly electrical upgrades.",
       "title": "Skip The Panel Upgrade",

@@ -1,6 +1,6 @@
 {
   "slug": "inventory-cut-bets-against-prices",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The Inventory Trap",
       "bytes": 1572279,
       "sha256": "sha256:8ab9fa96989a9b9292db572100bdea83b1d9f18480f13ff9cd1edeb433b9c69d"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Inventory Trap. Isometric cutaway of a tiered server rack with an empty middle bay on a textured matte surface.",
+      "caption": "The Inventory Trap: Cutting stock is a losing bet against rising prices.",
+      "title": "The Inventory Trap",
+      "bytes": 398081,
+      "sha256": "sha256:7df2b28998d8d2cc7c89b041ad893ffec569ef15164730ed02e9bfb2de00f10f"
     }
   ],
   "style": "technical_isometric",

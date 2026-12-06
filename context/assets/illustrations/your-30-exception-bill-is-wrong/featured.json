@@ -1,6 +1,6 @@
 {
   "slug": "your-30-exception-bill-is-wrong",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Order Exception Cost Ledger Flatlay",
       "bytes": 443123,
       "sha256": "sha256:4f3f1f498ae7af420d81ec1f4bbbb7f5"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The $30 Exception Myth. An annotated time-and-wage ledger lying on top of a vendor invoice on a dark wooden desk.",
+      "caption": "The $30 Exception Myth: How bad vendor math masks the real cost of broken orders.",
+      "title": "The $30 Exception Myth",
+      "bytes": 267579,
+      "sha256": "sha256:9884c9d3808ced95eade9f310816ebaf4c71c26ff4ef54940e01b5732544d907"
     }
   ],
   "style": "document_flatlay",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-30-exception-bill-is-wrong/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 267579,
-  "sha256": "sha256:9884c9d3808ced95eade9f310816ebaf4c71c26ff4ef54940e01b5732544d907",
+  "bytes": 406113,
+  "sha256": "sha256:b302ceb4e24214f6e017132d6e5f9571af6e5538c8b32da129c33f556d5914dc",
   "source_hash": "sha256:37328d7f2fb9dfdcebb7a54cc096914d",
   "source_chars": 5070,
   "task_id": "ecf1b0654ec8470936418065e2d0101f",
@@ -62,27 +70,40 @@
     "hook": "How bad vendor math masks the real cost of broken orders",
     "anchor": "bottom-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 9.87,
+    "scrim": 120,
+    "contrast": 6.15,
     "target": 5.5,
-    "clutter": 0.29,
+    "clutter": 0.385,
     "region_rgb": [
-      58,
-      51,
-      47
+      70,
+      63,
+      59
     ],
     "binding_rgb": [
-      65,
-      56,
-      49
+      149,
+      149,
+      147
     ],
     "title_lines": [
       "THE $30",
       "EXCEPTION MYTH"
     ],
-    "subject": 0.453,
-    "ink_subject": 0.365,
-    "spike": 0.806,
+    "subject": 0.368,
+    "ink_subject": 0.19,
+    "spike": 0.6,
     "generated_at": "2026-10-19T20:10:22+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 406113,
+    "quality": 80,
+    "sha256": "sha256:b302ceb4e24214f6e017132d6e5f9571af6e5538c8b32da129c33f556d5914dc",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

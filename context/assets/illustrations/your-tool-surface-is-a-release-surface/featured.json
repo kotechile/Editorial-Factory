@@ -1,6 +1,6 @@
 {
   "slug": "your-tool-surface-is-a-release-surface",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -27,6 +27,14 @@
       "title": "Agentic Gateway Injection Risk Assembly",
       "bytes": 1955733,
       "sha256": "sha256:bfeeae3f54acd13ffda4e8307543202a"
+    },
+    {
+      "revision": 4,
+      "alt_text": "Gateway Injection Risk. A heavy machined inspection gate and slotted routing bay filtering fiber-optic tracks on a brushed",
+      "caption": "Gateway Injection Risk: Gateway design decides your agent's tool injection risk.",
+      "title": "Gateway Injection Risk",
+      "bytes": 1428981,
+      "sha256": "sha256:c693ef6a450165fbd496fb58f559acfafa03fef044d83f128af2c919d98b6c34"
     }
   ],
   "style": "component_assembly",
@@ -56,12 +64,12 @@
     "style": "component_assembly",
     "model": "nanobanana"
   },
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-tool-surface-is-a-release-surface/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1428981,
-  "sha256": "sha256:c693ef6a450165fbd496fb58f559acfafa03fef044d83f128af2c919d98b6c34",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-tool-surface-is-a-release-surface/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 390734,
+  "sha256": "sha256:4701325ef3d43c08c4123c982f80cce05752f2a72f01dc6044d7fd0a78a76317",
   "source_hash": "sha256:5cf300b9ae924eed52cf67b9dda5cb44",
   "source_chars": 7490,
   "task_id": "c8b34355650333dda02b4b2e5d976ab7",
@@ -83,29 +91,42 @@
     "kicker": "AGENTIC AI // GATEWAY SECURITY",
     "title": "GATEWAY INJECTION RISK",
     "hook": "Gateway design decides your agent's tool injection risk",
-    "anchor": "top-left",
+    "anchor": "bottom-left",
     "light": true,
-    "scrim": 45,
-    "contrast": 4.73,
+    "scrim": 120,
+    "contrast": 4.55,
     "target": 4.5,
-    "clutter": 0.129,
+    "clutter": 0.187,
     "region_rgb": [
-      109,
-      109,
-      104
+      87,
+      86,
+      82
     ],
     "binding_rgb": [
-      129,
-      128,
-      124
+      111,
+      107,
+      104
     ],
     "title_lines": [
       "GATEWAY",
       "INJECTION RISK"
     ],
-    "subject": 0.009,
-    "ink_subject": 0.005,
-    "spike": 0.028,
+    "subject": 0.082,
+    "ink_subject": 0.013,
+    "spike": 0.172,
     "generated_at": "2026-10-19T10:38:28+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 390734,
+    "quality": 80,
+    "sha256": "sha256:4701325ef3d43c08c4123c982f80cce05752f2a72f01dc6044d7fd0a78a76317",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

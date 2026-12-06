@@ -1,6 +1,6 @@
 {
   "slug": "your-raise-dies-at-51-5-hours",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "Your Raise Dies At 51 Hours. A modular mechanical gear hitting a solid steel limit block on a concrete surface.",
+      "caption": "Your Raise Dies At 51 Hours: Unpaid extra hours erase the tech manager salary premium.",
+      "title": "Your Raise Dies At 51 Hours",
+      "bytes": 404862,
+      "sha256": "sha256:edcb7d4c3f0556ddbdc3af6f70c35314d21f369b4faa4a41816ec37ed3e527b3"
+    },
+    {
+      "revision": 4,
       "alt_text": "Your Raise Dies At 51 Hours. A modular mechanical gear hitting a solid steel limit block on a concrete surface.",
       "caption": "Your Raise Dies At 51 Hours: Unpaid extra hours erase the tech manager salary premium.",
       "title": "Your Raise Dies At 51 Hours",

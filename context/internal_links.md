@@ -1,8 +1,8 @@
-# Internal-link candidates — 2026-12-05T14:22:17+00:00
+# Internal-link candidates — 2026-12-06T14:22:21+00:00
 
 Source of sites: context/frontends.json, CMS base per domain from public.vertical_sites. Candidates are the pages each front end publishes (its own sitemap), described by the page itself; liveness is the sitemap plus the page's own canonical URL, never an HTTP status.
 
-## giniloh.com — 76 live article(s), 16 other target(s)
+## giniloh.com — 77 live article(s), 16 other target(s)
 
 Category hubs this front serves: —
 
@@ -39,6 +39,7 @@ Category hubs this front serves: —
 - [Smart Ways to Invest an Extra $500 a Day](https://giniloh.com/smart-ways-to-invest-an-extra-500-a-day/) — —
 - [SpaceX's Staggered Lockup: Six Windows, Not One](https://giniloh.com/staggered-lockup-six-selling-decisions/) — —
 - [The Blueprint Behind Giniloh Money Flow](https://giniloh.com/the-blueprint-behind-giniloh-money-flow/) — —
+- [The Subscription Audit: You Guess $86, You Spend $219](https://giniloh.com/the-subscription-audit-you-guess-86-you-spend-219/) — —
 - [The Tinkering Tax Moved to Memory](https://giniloh.com/ai-cut-your-setup-to-half-a-day/) — —
 - [The Two Clocks That Decide Your First Year Abroad](https://giniloh.com/split-year-two-clock-seam/) — —
 - [Türkiye Investor Residence Permit: $150k, Not a Tax Plan](https://giniloh.com/turkiyes-150k-permit-rents-a-country/) — —
@@ -106,11 +107,9 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [$220 Off Your EGO Kit — If It's Still There](https://wellroost.com/your-899-blowers-9-day-window/) — Outdoor Power & Snow Equipment
 - [11 Degrees Kills the Compressor Quote](https://wellroost.com/11-degrees-kills-the-compressor-quote/) — Home Diagnostic Tools
 - [2,090 vs 700: Your Condenser's Repair Bill](https://wellroost.com/your-condensers-repair-bill-2090-vs-700/) — Energy & Efficiency
-- [20% of Your AC Never Arrives](https://wellroost.com/20-percent-of-your-ac-never-arrives/) — Energy & Efficiency
 - [21% of Isaias Claims Paid Nothing](https://wellroost.com/21-of-isaias-claims-paid-nothing/) — Home Cost Decisions
 - [25,000 Hookups Stuck Six Months](https://wellroost.com/your-connection-slips-six-months/) — Energy & Efficiency
 - [3 Days to Kill Your Deposit](https://wellroost.com/kill-your-deposit-in-3-days/) — Tools & Equipment
-- [3% Cap Never Covers Your Addition](https://wellroost.com/3-percent-cap-never-covers-your-addition/) — Energy & Efficiency
 - [4,726 Boilers, 51,825 Silent Alarms](https://wellroost.com/4726-boilers-51825-silent-alarms/) — Home Diagnostic Tools
 - [60-Day Claim Interest You Never Ask](https://wellroost.com/your-claim-owes-60-day-interest/) — Energy & Efficiency
 - [Battery Snow Blower: The Snow Blower Discount Expired Before the Snow](https://wellroost.com/your-snow-blower-discount-expired-first/) — Outdoor Power & Snow Equipment
@@ -123,6 +122,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Mower's 2 cm Dies Under Trees](https://wellroost.com/mowers-2cm-dies-under-trees/) — Yard Robots & Automation
 - [Snow Robot Stops at 6,000 ft²: It Docks](https://wellroost.com/snow-robot-stops-at-6000-ft2-it-docks/) — Yard Robots & Automation
 - [Solar Tariff Price Increase: Solar Got 35% Pricier. Your Utility Bill Didn](https://wellroost.com/solar-got-35-percent-pricier-bill-didnt-wait/) — Energy & Efficiency
+- [The Coldest Hour Costs You the Charge](https://wellroost.com/cold-pack-charge-floor/) — Outdoor Power & Snow Equipment
 - [Why 12 Structures Froze 50,000 Policies](https://wellroost.com/12-structures-froze-50000-policies/) — Energy & Efficiency
 - [Why 37,667 Snow Throwers Failed Winter](https://wellroost.com/why-37667-snow-throwers-failed-winter/) — Outdoor Power & Snow Equipment
 - [Why Your $49.97 Meter Reads 78%](https://wellroost.com/your-50-meter-reads-78-its-metal/) — Home Diagnostic Tools
@@ -183,6 +183,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your Monitor's 77% Guess: Where It Fails](https://wellroost.com/monitor-77-percent-guess-where-it-fails/) — Smart Home & Security
 - [Your Mower's 145-Minute Charge Trap](https://wellroost.com/your-mowers-145-minute-charge-trap/) — Outdoor Power & Snow Equipment
 - [Your Mower's 2.4-Year Payback Trap](https://wellroost.com/your-mower-pays-back-in-24-years-or-09/) — Yard Robots & Automation
+- [Your Mower's Slope Rating Lies](https://wellroost.com/mowers-slope-rating-lies/) — Yard Robots & Automation
 - [Your Next Bedroom Costs $417,500](https://wellroost.com/your-next-bedroom-417500/) — Energy & Efficiency
 - [Your Nonrenewal Isn't Final: Count 120 Days](https://wellroost.com/your-nonrenewal-isnt-final-count-120-days/) — Home Cost Decisions
 - [Your PMI Ends at 78%: Not Your Equity](https://wellroost.com/your-pmi-ends-at-78-not-todays-value/) — Energy & Efficiency
@@ -629,7 +630,7 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - giniloh.com #1592 `how-to-fix-case-fill-rate-8-days-before-the-order-is-cut` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1587 `your-pager-caps-at-2-incidents` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1584 `your-47-day-certificate-trap` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1581 `your-5-gate-breaks-at-261` — published in the CMS but absent from the frontend sitemap
+- aichieve.net #1961 `the-subscription-audit-you-guess-86-you-spend-219` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1957 `ai-cut-your-setup-to-half-a-day` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1954 `half-rule-repair-replace-threshold` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1951 `tender-window-three-clocks` — published in the CMS but absent from the frontend sitemap

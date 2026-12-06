@@ -1,6 +1,6 @@
 {
   "slug": "your-75000-btu-tank-venting-trap",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "condensing-water-heater-venting-retrofit",
       "bytes": 415837,
       "sha256": "sha256:e77d5037ba0748ec72ec0f521750de0c"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The 75,000-Btu Venting Trap. A large modern condensing water heater with thick white PVC venting pipes in a dimly lit",
+      "caption": "The 75,000-Btu Venting Trap: Ending cheap like-for-like gas heater replacements.",
+      "title": "The 75,000-Btu Venting Trap",
+      "bytes": 236201,
+      "sha256": "sha256:d42c5555ac20706a1f76223245d8470f2213e0b7443e55d395c2f50428a51e1a"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-75000-btu-tank-venting-trap/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 236201,
-  "sha256": "sha256:d42c5555ac20706a1f76223245d8470f2213e0b7443e55d395c2f50428a51e1a",
+  "bytes": 405994,
+  "sha256": "sha256:3a30b2526e33d1bf63791607051863cd1948faf247ec1f1bb4447db59c942711",
   "source_hash": "sha256:137ae5255c7dfc120d7b8efb4d75bd78",
   "source_chars": 5009,
   "task_id": "704be5701c9f5c6c567291ab6440fa0d",
@@ -62,27 +70,40 @@
     "hook": "Ending cheap like-for-like gas heater replacements",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 6.01,
+    "scrim": 120,
+    "contrast": 5.7,
     "target": 4.5,
-    "clutter": 0.187,
+    "clutter": 0.193,
     "region_rgb": [
-      65,
-      58,
+      68,
+      60,
       49
     ],
     "binding_rgb": [
-      101,
-      87,
-      74
+      107,
+      90,
+      70
     ],
     "title_lines": [
       "THE 75,000-BTU",
       "VENTING TRAP"
     ],
-    "subject": 0.117,
-    "ink_subject": 0.073,
-    "spike": 0.296,
+    "subject": 0.143,
+    "ink_subject": 0.035,
+    "spike": 0.143,
     "generated_at": "2026-10-19T12:25:09+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 405994,
+    "quality": 84,
+    "sha256": "sha256:3a30b2526e33d1bf63791607051863cd1948faf247ec1f1bb4447db59c942711",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

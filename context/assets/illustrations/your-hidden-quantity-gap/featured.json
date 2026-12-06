@@ -1,6 +1,6 @@
 {
   "slug": "your-hidden-quantity-gap",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "OTIF Quantity Gap",
       "bytes": 559152,
       "sha256": "sha256:855e76e16dadafb8a3f017f678ada50a"
+    },
+    {
+      "revision": 2,
+      "alt_text": "OTIF Falls On Missing Units. A partially empty industrial storage bay in a vast warehouse setting.",
+      "caption": "OTIF Falls On Missing Units: Missing units drive the OTIF drop as stock buffers thin.",
+      "title": "OTIF Falls On Missing Units",
+      "bytes": 321114,
+      "sha256": "sha256:601a12d9470b59762ea729b692e0170fd606a9d894177b4a42eb549cb7936a2c"
     }
   ],
   "style": "long_lens_industry",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-hidden-quantity-gap/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 321114,
-  "sha256": "sha256:601a12d9470b59762ea729b692e0170fd606a9d894177b4a42eb549cb7936a2c",
+  "bytes": 406858,
+  "sha256": "sha256:80680a40b4116d1bed94d30e05fef4517a684e7dd7f8fdede604c7a2019b815d",
   "source_hash": "sha256:eff54da5abc46d60d94d9997bf03d1c9",
   "source_chars": 5679,
   "task_id": "a7c329859b9a250cff592103b5fb8a26",
@@ -60,29 +68,42 @@
     "kicker": "SUPPLY CHAIN // QUANTITY GAP",
     "title": "OTIF FALLS ON MISSING UNITS",
     "hook": "Missing units drive the OTIF drop as stock buffers thin",
-    "anchor": "top-right",
+    "anchor": "top-left",
     "light": true,
-    "scrim": 15,
-    "contrast": 5.73,
+    "scrim": 120,
+    "contrast": 5.88,
     "target": 5.5,
-    "clutter": 0.282,
+    "clutter": 0.316,
     "region_rgb": [
-      64,
-      69,
-      60
+      86,
+      87,
+      75
     ],
     "binding_rgb": [
-      105,
-      98,
-      79
+      111,
+      133,
+      131
     ],
     "title_lines": [
       "OTIF FALLS ON",
       "MISSING UNITS"
     ],
-    "subject": 0.03,
-    "ink_subject": 0.019,
-    "spike": 0.075,
+    "subject": 0.204,
+    "ink_subject": 0.025,
+    "spike": 0.072,
     "generated_at": "2026-10-19T13:11:43+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 406858,
+    "quality": 72,
+    "sha256": "sha256:80680a40b4116d1bed94d30e05fef4517a684e7dd7f8fdede604c7a2019b815d",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

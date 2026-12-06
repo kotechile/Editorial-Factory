@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:22:17+00:00",
+  "generated_at": "2026-12-06T14:22:21+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,25 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "the-subscription-audit-you-guess-86-you-spend-219",
+      "title": "The Subscription Audit: You Guess $86, You Spend $219",
+      "url": "https://giniloh.com/the-subscription-audit-you-guess-86-you-spend-219/",
+      "path": "/the-subscription-audit-you-guess-86-you-spend-219/",
+      "sites_live": {
+        "giniloh.com": "/the-subscription-audit-you-guess-86-you-spend-219/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Survey data shows consumers guess $86 a month for subscriptions; the itemized total is $219. Here is the 90-day audit method that closes the gap, with the field\u2026",
+      "modified": "2026-12-05T17:38:38",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1828,29 +1847,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "3-percent-cap-never-covers-your-addition",
-      "title": "3% Cap Never Covers Your Addition",
-      "url": "https://wellroost.com/3-percent-cap-never-covers-your-addition/",
-      "path": "/3-percent-cap-never-covers-your-addition/",
-      "sites_live": {
-        "wellroost.com": "/3-percent-cap-never-covers-your-addition/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Your addition never gets the 3% cap. It lands on the tax roll at full market price the first January 1 after the work is mostly finished.",
-      "modified": "2026-10-31T04:49:08",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "5-foot-ember-zone-defensible-space-discount",
       "title": "Your Ember Resistant Zone: What the Ignored 5 Feet Cost",
       "url": "https://wellroost.com/5-foot-ember-zone-defensible-space-discount/",
@@ -1913,29 +1909,6 @@
       ],
       "excerpt": "The Dove Fire burned 226 acres near Sonora and destroyed 12 structures. In November the state insurance commissioner froze 50,000 policies across three\u2026",
       "modified": "2026-11-13T10:49:02",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "20-percent-of-your-ac-never-arrives",
-      "title": "20% of Your AC Never Arrives",
-      "url": "https://wellroost.com/20-percent-of-your-ac-never-arrives/",
-      "path": "/20-percent-of-your-ac-never-arrives/",
-      "sites_live": {
-        "wellroost.com": "/20-percent-of-your-ac-never-arrives/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "Roughly 20% of your home's air conditioning (AC) never arrives in the room it is meant to cool. A new unit is sold on a factory rating, but the hidden air\u2026",
-      "modified": "2026-10-31T04:49:07",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -2528,6 +2501,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "cold-pack-charge-floor",
+      "title": "The Coldest Hour Costs You the Charge",
+      "url": "https://wellroost.com/cold-pack-charge-floor/",
+      "path": "/cold-pack-charge-floor/",
+      "sites_live": {
+        "wellroost.com": "/cold-pack-charge-floor/"
+      },
+      "categories": [
+        "Outdoor Power & Snow Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "outdoor-power-equipment"
+      ],
+      "excerpt": "Battery snow blowers run colder than they charge. The makers' manuals put the charging floor at 40\u201341\u00b0F, and charging a frozen pack can cost run-time permanently.",
+      "modified": "2026-12-05T19:10:06",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "discredited-proof-costs-1-2-million",
       "title": "Discredited Proof Costs $1.2 Million",
       "url": "https://wellroost.com/discredited-proof-costs-1-2-million/",
@@ -2705,6 +2701,29 @@
       ],
       "excerpt": "A robot mower's 2 cm claim is correction data, not hardware: the cloud route needs cell coverage, a station needs a 135-degree sky cone, and canopy takes the rest.",
       "modified": "2026-11-07T19:02:44",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "mowers-slope-rating-lies",
+      "title": "Your Mower's Slope Rating Lies",
+      "url": "https://wellroost.com/mowers-slope-rating-lies/",
+      "path": "/mowers-slope-rating-lies/",
+      "sites_live": {
+        "wellroost.com": "/mowers-slope-rating-lies/"
+      },
+      "categories": [
+        "Yard Robots & Automation"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "yard-robotics"
+      ],
+      "excerpt": "A robot mower's 40-70% slope spec is a dry fall-line number; the manual's real limit is 15% across the grade in damp grass. Measure your lot before you buy.",
+      "modified": "2026-12-05T18:51:43",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -12920,16 +12939,16 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1581,
-      "slug": "your-5-gate-breaks-at-261",
-      "title": "Your 5% Gate Breaks at 26.1%",
+      "id": 1961,
+      "slug": "the-subscription-audit-you-guess-86-you-spend-219",
+      "title": "The Subscription Audit: You Guess $86, You Spend $219",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-10T17:56:43",
+      "modified": "2026-12-05T17:38:38",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },

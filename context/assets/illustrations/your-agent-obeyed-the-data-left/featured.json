@@ -1,6 +1,6 @@
 {
   "slug": "your-agent-obeyed-the-data-left",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Silent Egress Collage",
       "bytes": 1832566,
       "sha256": "sha256:79889aea3555166d5f758381bcb047be"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Agentforce Exploit. Cut-paper collage of a document folder with a hidden red arrow slipping out from underneath",
+      "caption": "The Agentforce Exploit: Why identity controls cannot stop silent data egress.",
+      "title": "The Agentforce Exploit",
+      "bytes": 1359321,
+      "sha256": "sha256:2bc1ba4e64a252e00b5e19e9844ff0df5cf552ea5650342e7c7686f540cfe9f3"
     }
   ],
   "style": "paper_collage",
@@ -38,12 +46,12 @@
     "style": "paper_collage",
     "model": "nanobanana"
   },
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-agent-obeyed-the-data-left/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1359321,
-  "sha256": "sha256:2bc1ba4e64a252e00b5e19e9844ff0df5cf552ea5650342e7c7686f540cfe9f3",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-agent-obeyed-the-data-left/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 390357,
+  "sha256": "sha256:ee61abfcbff472efdbb824b800ad2d0920da905ff23170e0a50ca9429d71e293",
   "source_hash": "sha256:2233c655dceb60daa57cb30fb30952d5",
   "source_chars": 7052,
   "task_id": "9eb08c611853528a3a73bd82881ae193",
@@ -65,29 +73,42 @@
     "kicker": "AGENT GOVERNANCE // ZERO-CLICK LEAK",
     "title": "THE AGENTFORCE EXPLOIT",
     "hook": "Why identity controls cannot stop silent data egress",
-    "anchor": "top-left",
+    "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 15.58,
+    "scrim": 120,
+    "contrast": 8.95,
     "target": 4.5,
-    "clutter": 0.026,
+    "clutter": 0.148,
     "region_rgb": [
-      12,
-      22,
-      24
+      54,
+      43,
+      32
     ],
     "binding_rgb": [
-      13,
-      24,
-      26
+      85,
+      58,
+      41
     ],
     "title_lines": [
       "THE AGENTFORCE",
       "EXPLOIT"
     ],
-    "subject": 0.025,
-    "ink_subject": 0.012,
-    "spike": 0.077,
+    "subject": 0.088,
+    "ink_subject": 0.015,
+    "spike": 0.09,
     "generated_at": "2026-10-19T11:09:50+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 390357,
+    "quality": 84,
+    "sha256": "sha256:ee61abfcbff472efdbb824b800ad2d0920da905ff23170e0a50ca9429d71e293",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

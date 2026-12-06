@@ -1,6 +1,6 @@
 {
   "slug": "stale-grants-travel-the-graph",
-  "revision": 8,
+  "revision": 9,
   "history": [
     {
       "revision": 1,
@@ -52,6 +52,14 @@
     },
     {
       "revision": 7,
+      "alt_text": "The Agent Fabric Blind Spot. An isometric technical cutaway showing a central routing gate leaking amber light across a compl",
+      "caption": "The Agent Fabric Blind Spot: How agent fabric wiring leaks data past per-call checks.",
+      "title": "The Agent Fabric Blind Spot",
+      "bytes": 407829,
+      "sha256": "sha256:f8e2f6a5f4e5298b68a0ba9c1df99d87010ebf97e875e55192cd720b3c38e23b"
+    },
+    {
+      "revision": 8,
       "alt_text": "The Agent Fabric Blind Spot. An isometric technical cutaway showing a central routing gate leaking amber light across a compl",
       "caption": "The Agent Fabric Blind Spot: How agent fabric wiring leaks data past per-call checks.",
       "title": "The Agent Fabric Blind Spot",

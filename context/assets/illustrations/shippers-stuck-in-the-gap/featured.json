@@ -1,6 +1,6 @@
 {
   "slug": "shippers-stuck-in-the-gap",
-  "revision": 11,
+  "revision": 12,
   "history": [
     {
       "revision": 1,
@@ -76,6 +76,14 @@
     },
     {
       "revision": 10,
+      "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
+      "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
+      "title": "Shippers Stuck In The Gap",
+      "bytes": 396855,
+      "sha256": "sha256:9c1e1a38fde4ddcb0eef4dceb9039cc00c2821d60c4e60593fe409244358e04c"
+    },
+    {
+      "revision": 11,
       "alt_text": "Shippers Stuck In The Gap. Towering stacks of weathered shipping containers looming over a narrow rail transfer seam.",
       "caption": "Shippers Stuck In The Gap: Falling on-time rates and rail dwell trap global cargo.",
       "title": "Shippers Stuck In The Gap",

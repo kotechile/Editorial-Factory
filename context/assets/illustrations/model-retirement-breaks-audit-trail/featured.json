@@ -1,6 +1,6 @@
 {
   "slug": "model-retirement-breaks-audit-trail",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "AI-Model-Audit-Expiration",
       "bytes": 1076173,
       "sha256": "sha256:653a7c48d30288898ab505ceb12f8083"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Expiring AI Audit Trails. Embossed audit seal on textured paper over-stamped with a harsh red expiration mark.",
+      "caption": "Expiring AI Audit Trails: Short vendor notices erase your AI compliance evidence.",
+      "title": "Expiring AI Audit Trails",
+      "bytes": 623766,
+      "sha256": "sha256:15ffbafcad3f2fa1e546bf8e50d09e1ce47678cb578366fec5781cfbcb85b914"
     }
   ],
   "style": "editorial_macro",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/model-retirement-breaks-audit-trail/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 623766,
-  "sha256": "sha256:15ffbafcad3f2fa1e546bf8e50d09e1ce47678cb578366fec5781cfbcb85b914",
+  "bytes": 400566,
+  "sha256": "sha256:fb3f0255084bd8c4665e3119587aa5928bf77814a81661ad317564c18d258417",
   "source_hash": "sha256:53460bfbd372d057ca2dd290e39d670b",
   "source_chars": 4153,
   "task_id": "acccf6ddbccc8416b60b5c5abd85865f",
@@ -60,29 +68,42 @@
     "kicker": "AI GOVERNANCE // MODEL RETIREMENT",
     "title": "EXPIRING AI AUDIT TRAILS",
     "hook": "Short vendor notices erase your AI compliance evidence",
-    "anchor": "top-right",
+    "anchor": "bottom-left",
     "light": true,
-    "scrim": 90,
-    "contrast": 6.11,
+    "scrim": 120,
+    "contrast": 5.79,
     "target": 5.5,
-    "clutter": 0.327,
+    "clutter": 0.324,
     "region_rgb": [
-      93,
-      81,
-      74
+      121,
+      114,
+      106
     ],
     "binding_rgb": [
-      144,
-      136,
-      117
+      182,
+      172,
+      162
     ],
     "title_lines": [
-      "EXPIRING AI AUDIT",
-      "TRAILS"
+      "EXPIRING AI",
+      "AUDIT TRAILS"
     ],
-    "subject": 0.177,
-    "ink_subject": 0.108,
-    "spike": 0.455,
+    "subject": 0.287,
+    "ink_subject": 0.056,
+    "spike": 0.425,
     "generated_at": "2026-10-19T18:09:19+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400566,
+    "quality": 56,
+    "sha256": "sha256:fb3f0255084bd8c4665e3119587aa5928bf77814a81661ad317564c18d258417",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

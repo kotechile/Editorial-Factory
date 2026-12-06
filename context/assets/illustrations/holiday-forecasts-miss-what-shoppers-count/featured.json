@@ -1,6 +1,6 @@
 {
   "slug": "holiday-forecasts-miss-what-shoppers-count",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "Holiday Dollars Vs Units. Telephoto view of a heavy industrial logistics yard with sparse shipping containers under dramatic",
+      "caption": "Holiday Dollars Vs Units: Record spending masks a drop in physical items shipped.",
+      "title": "Holiday Dollars Vs Units",
+      "bytes": 393521,
+      "sha256": "sha256:3716ea490cbf09ca654a857df3b365123a74e983b58043dfb8d57fe8d10b9573"
+    },
+    {
+      "revision": 7,
       "alt_text": "Holiday Dollars Vs Units. Telephoto view of a heavy industrial logistics yard with sparse shipping containers under dramatic",
       "caption": "Holiday Dollars Vs Units: Record spending masks a drop in physical items shipped.",
       "title": "Holiday Dollars Vs Units",
