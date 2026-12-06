@@ -3672,6 +3672,14 @@
   "note": "25 KB; \u00a725D(h) as amended by Pub. L. 119-21 \u00a7 70506(a) reads 'expenditures made after December 31, 2025' for the termination - the anchor for post-2025 solar-credit economics."
  },
  {
+  "host": "www.mackeysgrows.com",
+  "url": "https://www.mackeysgrows.com/products/ego-24-self-propelled-2-stage-snow-blower-kit-with-airless-tires-2-7-5ah-batteries-dual-port-charger-snt2425",
+  "verdict": "fetchable",
+  "as_of": "2026-12-06",
+  "vertical": "outdoor_power_equipment",
+  "note": "static HTML carries literal $1,749.00 \u2014 dealer price source for EGO snow line (2026-12-06)"
+ },
+ {
   "host": "www.manifold.security",
   "url": "https://www.manifold.security/blog/how-long-ai-agent-incidents-take-to-come-to-light",
   "verdict": "fetchable",

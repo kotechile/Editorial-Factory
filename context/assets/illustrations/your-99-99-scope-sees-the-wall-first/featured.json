@@ -1,0 +1,113 @@
+{
+  "slug": "your-99-99-scope-sees-the-wall-first",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "An inspection scope's cable drops through a drywall cutout into a dark wall cavity, its monitor glowing amber on a hallway floor.",
+      "caption": "A wall cavity is a straight, deep view \u2014 and 16.5 feet of cheap push cable sees more of it than any joystick.",
+      "title": "Inspection scope cable dropping into a wall cavity, monitor glowing in a dusk hallway",
+      "bytes": 279869,
+      "sha256": "sha256:7b44debe1c0140379c3089d87400659b"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm look. A hallway at dusk: a bone-white drywall wall with a fist-sized cutout, and a black semi-rigid inspection camera cable arcing from a handheld monitor on the timber floor, dropping straight down through the cutout into the dark cavity between two timber studs, vanishing toward depth. The monitor's split-screen glow spills warm amber light from the lower left, raking across graphite drywall and ochre stud edges; faint slate twilight from a doorway upper right. Wide asymmetric framing, cutout on the right third, monitor low left, generous negative space of blank wall, the bay falling away into black. Shallow depth of field on the cable, crisp atmospheric depth, fine film grain, no people, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos",
+  "rationale": "The article turns on one decisive moment \u2014 looking inside the wall before the drywall knife comes out \u2014 which is exactly what a cinematic still holds: a place, a single practical light, and the tension of the pending cut. The environment itself carries the thesis: the vertical slot of the stud bay is the straight, deep view the cable drops into, making reach legible in a way no product shot or macro could. It also rotates the desk off the constructed treatments used in the last four posts.",
+  "cue": "Your $99.99 Scope Sees the Wall First",
+  "subject": "an unbranded inspection scope's semi-rigid push cable dropping straight through a drywall cutout into a dark wall cavity between studs",
+  "core_thesis": "Inside a wall, straight reach wins: the $99.99 scope's 16.5 ft push cable and split-screen second lens show more of the bay than a 5 ft articulating tip, because a wall cavity is a straight, deep view, not a steering problem.",
+  "core_conflict": "Depth and dual-lens field of view at $99.99 versus articulating joystick control at $499.99 \u2014 reach against steering the wall never asked for.",
+  "composition": "asymmetric wide framing: the drywall cutout on the right third with the cable arcing in from a glowing monitor low left, blank bone-white wall as negative space, the stud bay falling away into darkness",
+  "alt_text": "The $99 Scope Wins The Drywall Inspection. An inspection scope's cable drops through a drywall cutout into a dark wall cavity, its monitor",
+  "caption": "The $99 Scope Wins The Drywall Inspection: A wall bay is a straight drop \u2014 reach and a second lens win it, not a $499 joystick.",
+  "title": "The $99 Scope Wins The Drywall Inspection",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-99-99-scope-sees-the-wall-first/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 344770,
+  "sha256": "sha256:07ac280c109cb72d0330e83805ded090215cc9e1f5481245069d4756e624d68a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 344770,
+    "quality": 88,
+    "sha256": "sha256:07ac280c109cb72d0330e83805ded090215cc9e1f5481245069d4756e624d68a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:40c480f3781b8c5972dc9a5c901ea3cd81485d161f6cc8b82ceae9acaff2ecb8",
+  "render_phash": "00ed01cf018f018e018e018e017e017e017e017e017e317f2d7d6d7c62ef07ff",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A portable inspection-camera monitor with a handle sits on a wooden floor low left, its black cable running up a blank white wall and entering a rectangular drywall cutout on the right third, where a dark stud bay with a single wooden stud is visible.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The frame shows exactly the article's mechanism \u2014 a scope's push cable entering a wall cavity through a drywall cutout with the monitor feeding it \u2014 matching the ordered composition of cable, cutout, and dark stud bay."
+  },
+  "source_hash": "sha256:8757f20bbef0f54f08376775efe974af",
+  "source_chars": 4468,
+  "task_id": "4921b6325eb238082fc8b7eced726636",
+  "credits": 5.0,
+  "cost_ms": 124,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/4921b6325eb238082fc8b7eced726636_1796570354399.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm look. A hallway at dusk: a bone-white drywall wall with a fist-sized cutout, and a black semi-rigid inspection camera cable arcing from a handheld monitor on the timber floor, dropping straight down through the cutout into the dark cavity between two timber studs, vanishing toward depth. The monitor's split-screen glow spills warm amber light from the lower left, raking across graphite drywall and ochre stud edges; faint slate twilight from a doorway upper right. Wide asymmetric framing, cutout on the right third, monitor low left, generous negative space of blank wall, the bay falling away into black. Shallow depth of field on the cable, crisp atmospheric depth, fine film grain, no people, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-06T15:19:20+00:00",
+  "overlay": {
+    "kicker": "INSPECTION CAMERAS // DRYWALL DIAGNOSTICS",
+    "title": "THE $99 SCOPE WINS THE DRYWALL INSPECTION",
+    "hook": "A wall bay is a straight drop \u2014 reach and a second lens win it, not a $499 joystick",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.06,
+    "target": 4.5,
+    "clutter": 0.147,
+    "region_rgb": [
+      99,
+      101,
+      107
+    ],
+    "binding_rgb": [
+      123,
+      122,
+      127
+    ],
+    "title_lines": [
+      "THE $99 SCOPE",
+      "WINS THE DRYWALL",
+      "INSPECTION"
+    ],
+    "subject": 0.05,
+    "ink_subject": 0.016,
+    "spike": 0.117,
+    "generated_at": "2026-12-06T15:19:20+00:00"
+  }
+}

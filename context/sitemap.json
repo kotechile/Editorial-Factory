@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:48:02Z",
+  "updated_at": "2026-12-06T15:20:29Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9055,6 +9055,27 @@
         "By the numbers",
         "What I'd watch before buying",
         "The catch",
+        "Related reading"
+      ],
+      "target_persona": "homeowner_pro",
+      "date": "2026-12-06",
+      "public": false
+    },
+    {
+      "slug": "2026-12-06_your-99-99-scope-sees-the-wall-first",
+      "title": "Your $99.99 Scope Sees the Wall First",
+      "vertical": "home_diagnostics_tech",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch",
+        "Verdict by situation",
+        "What we did not test",
+        "The bottom line",
         "Related reading"
       ],
       "target_persona": "homeowner_pro",
