@@ -1,0 +1,113 @@
+{
+  "slug": "your-winter-rate-is-under-the-quote",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Heat-pump condenser on a concrete pad beside a house driveway at blue hour, frost on its fan grille, warm light in the windows behind.",
+      "caption": "The condenser that earns the winter rate works the coldest blue hours, its meter running cheaper by law through April 30.",
+      "title": "Heat-pump condenser at winter blue hour",
+      "bytes": 383035,
+      "sha256": "sha256:ac546fb42e9ad8422de5e7687ebdcf93"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Architectural night photograph at blue hour: an unbranded heat-pump condenser cabinet on a concrete pad beside a snowy driveway, frost rime on its round fan grille, sitting against the painted wood siding and roofline of a suburban house. The only warm light is amber window glow spilling from the left across the unit; everything else falls into deep blue ambient shadow. Palette of charcoal, bone white and ochre. 35mm lens, deep focus, low three-quarter angle with the condenser commanding the left third and generous dark sky negative space above the roofline, crisp winter air, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos",
+  "rationale": "The discount is invisible on paper but real in the dark: it accrues through the six winter months while the house sleeps and the pump runs. A blue-hour exterior makes the heat pump itself the unmistakable hero in its home environment \u2014 no bill text to render as rubble \u2014 and the lit windows show what the cheaper rate is buying.",
+  "cue": "The meter simply ran cheaper for six months",
+  "subject": "an unbranded heat-pump condenser on a concrete pad beside a snowy driveway at winter blue hour",
+  "core_thesis": "Massachusetts law makes winter electricity cheaper for heat-pump homes, and the flat kilowatt-hour price on a contractor's quote is priced on the wrong, higher rate.",
+  "core_conflict": "the default 6.777\u00a2 winter delivery rate silently copied onto a heat-pump quote versus the legally mandated 2.476\u00a2 enrolled rate that re-prices every winter bill through April 30",
+  "composition": "Low three-quarter angle, condenser commanding the left third against the lit house wall, generous dark-sky negative space above the roofline to the right",
+  "alt_text": "The 4-Cent Rate Your Heat-Pump Quote Left Out. Heat-pump condenser on a concrete pad beside a house driveway at blue hour, frost on its fan",
+  "caption": "The 4-Cent Rate Your Heat-Pump Quote Left Out: Enrolled homes pay 2.476\u00a2 a kWh, not 6.777 \u2014 65,000 kept $37 million last winter.",
+  "title": "The 4-Cent Rate Your Heat-Pump Quote Left Out",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-winter-rate-is-under-the-quote/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 373359,
+  "sha256": "sha256:bbcff8f5ce21b9d6df79304802db0d23639dea735d1569aef5b9e1be3d38541a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 373359,
+    "quality": 80,
+    "sha256": "sha256:bbcff8f5ce21b9d6df79304802db0d23639dea735d1569aef5b9e1be3d38541a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:de99465f8aedd51b0866293c9e596b1a76eb9c7899b5e5908430442c0da4588c",
+  "render_phash": "d67fd47fc47fc20fdb03d270cf1f0b1e493e4b014b0f467f8c3f02ff01bf01bf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A snow-dusted heat-pump condenser unit on a low concrete pad beside the dark siding of a house at winter dusk, with a lit window at left, snow covering the ground, and a dark sloping roof and sky filling the upper right.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image shows exactly the article's protagonist\u2014an outdoor heat-pump condenser at a Massachusetts-style winter home at blue hour\u2014matching the ordered composition, with no contradicting or off-topic elements."
+  },
+  "source_hash": "sha256:168372d03f54876dd518e9bb09bcb506",
+  "source_chars": 4671,
+  "task_id": "0713b732a28f0d00dec37a0032d47ac7",
+  "credits": 5.0,
+  "cost_ms": 24,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/0713b732a28f0d00dec37a0032d47ac7_1796671362807.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Architectural night photograph at blue hour: an unbranded heat-pump condenser cabinet on a concrete pad beside a snowy driveway, frost rime on its round fan grille, sitting against the painted wood siding and roofline of a suburban house. The only warm light is amber window glow spilling from the left across the unit; everything else falls into deep blue ambient shadow. Palette of charcoal, bone white and ochre. 35mm lens, deep focus, low three-quarter angle with the condenser commanding the left third and generous dark sky negative space above the roofline, crisp winter air, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-07T19:22:48+00:00",
+  "overlay": {
+    "kicker": "HEAT PUMPS // WINTER RATE TCO",
+    "title": "THE 4-CENT RATE YOUR HEAT-PUMP QUOTE LEFT OUT",
+    "hook": "Enrolled homes pay 2.476\u00a2 a kWh, not 6.777 \u2014 65,000 kept $37 million last winter",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 10.88,
+    "target": 4.5,
+    "clutter": 0.099,
+    "region_rgb": [
+      8,
+      32,
+      51
+    ],
+    "binding_rgb": [
+      17,
+      53,
+      85
+    ],
+    "title_lines": [
+      "THE 4-CENT RATE",
+      "YOUR HEAT-PUMP",
+      "QUOTE LEFT OUT"
+    ],
+    "subject": 0.061,
+    "ink_subject": 0.014,
+    "spike": 0.12,
+    "generated_at": "2026-12-07T19:22:48+00:00"
+  }
+}

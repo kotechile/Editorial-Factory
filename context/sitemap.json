@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:38:16Z",
+  "updated_at": "2026-12-07T19:23:37Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9183,6 +9183,27 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-07",
+      "public": false
+    },
+    {
+      "slug": "2026-12-07_your-winter-rate-is-under-the-quote",
+      "title": "Heat Pump Winter Rate: The 4-Cent Rate Your Heat-Pump Quote Left Out",
+      "vertical": "home_infrastructure_lifecycle_tco",
+      "primary_keyword": "heat pump winter rate",
+      "secondary_keywords": [
+        "seasonal heat pump rate",
+        "heat pump TCO",
+        "Massachusetts heat pump rate"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-07",
       "public": false
     }

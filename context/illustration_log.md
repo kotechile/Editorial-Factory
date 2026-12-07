@@ -633,3 +633,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-06 | `your-99-99-scope-sees-the-wall-first` | home_diagnostics_tech | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-99-99-scope-sees-the-wall-first/featured.jpg` |
 | 2026-12-07 | `pick-agent-topology-before-the-bill` | agentic_ai | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/pick-agent-topology-before-the-bill/featured.jpg` |
 | 2026-12-07 | `nhi-governance-outnumbers-employees` | enterprise_ai_governance | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/nhi-governance-outnumbers-employees/featured.jpg` |
+| 2026-12-07 | `your-winter-rate-is-under-the-quote` | home_infrastructure_lifecycle_tco | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-winter-rate-is-under-the-quote/featured.jpg` |
