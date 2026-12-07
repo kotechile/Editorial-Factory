@@ -1,6 +1,6 @@
 {
   "slug": "enclave-overhead-62-percent-not-4",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -21,6 +21,14 @@
     {
       "revision": 3,
       "alt_text": "Four shielded server blades on a plinth, with one lagged copper conduit bending away.",
+      "caption": "True GPU Enclave Overhead: Why confidential GPUs cost up to 62.8% throughput.",
+      "title": "True GPU Enclave Overhead",
+      "bytes": 1507066,
+      "sha256": "sha256:35bd8a09a18e1758554bec4b7d899ae923210a12a6ed8a58d12264f450ec0b3e"
+    },
+    {
+      "revision": 4,
+      "alt_text": "True GPU Enclave Overhead. Four shielded server blades on a plinth, with one lagged copper conduit bending away.",
       "caption": "True GPU Enclave Overhead: Why confidential GPUs cost up to 62.8% throughput.",
       "title": "True GPU Enclave Overhead",
       "bytes": 1507066,
@@ -51,12 +59,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/enclave-overhead-62-percent-not-4/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1507066,
-  "sha256": "sha256:35bd8a09a18e1758554bec4b7d899ae923210a12a6ed8a58d12264f450ec0b3e",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/enclave-overhead-62-percent-not-4/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 389769,
+  "sha256": "sha256:96e1b5970956503472696c3cccfc2732653678069728cc8be50fab9003064070",
   "source_hash": "sha256:f538c368d19a0f4be3774e2810ff5624",
   "source_chars": 5861,
   "task_id": "db4ba4b53845067b8acb171dbc5f9f2a",
@@ -78,29 +86,43 @@
     "kicker": "CONFIDENTIAL AI // ENCLAVE OVERHEAD",
     "title": "TRUE GPU ENCLAVE OVERHEAD",
     "hook": "Why confidential GPUs cost up to 62.8% throughput",
-    "anchor": "bottom-left",
+    "anchor": "top-left",
     "light": false,
-    "scrim": 0,
-    "contrast": 5.83,
-    "target": 4.5,
-    "clutter": 0.181,
+    "scrim": 120,
+    "contrast": 5.9,
+    "target": 5.5,
+    "clutter": 0.3,
     "region_rgb": [
-      172,
-      169,
-      159
+      160,
+      155,
+      145
     ],
     "binding_rgb": [
-      176,
-      173,
-      164
+      120,
+      117,
+      110
     ],
     "title_lines": [
-      "TRUE GPU ENCLAVE",
+      "TRUE GPU",
+      "ENCLAVE",
       "OVERHEAD"
     ],
-    "subject": 0.079,
-    "ink_subject": 0.03,
-    "spike": 0.275,
+    "subject": 0.14,
+    "ink_subject": 0.043,
+    "spike": 0.252,
     "generated_at": "2026-10-20T18:11:08+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 389769,
+    "quality": 80,
+    "sha256": "sha256:96e1b5970956503472696c3cccfc2732653678069728cc8be50fab9003064070",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

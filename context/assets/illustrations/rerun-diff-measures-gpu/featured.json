@@ -1,6 +1,6 @@
 {
   "slug": "rerun-diff-measures-gpu",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Batch-Invariance-Hardware-Variance",
       "bytes": 1614899,
       "sha256": "sha256:18f300f261e68cc6e0daf7270de1fdb9"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Hardware Noise In LLM Tests. Identical modular blocks routing into varying output stacks inside a mechanical bay.",
+      "caption": "Hardware Noise In LLM Tests: Why fixed models give different answers on busy chips.",
+      "title": "Hardware Noise In LLM Tests",
+      "bytes": 1209576,
+      "sha256": "sha256:e0f51ef9cc4b2e6e3934a890ca72290359589b8c205a6c4ca7f177776fd42863"
     }
   ],
   "style": "clay_render",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/rerun-diff-measures-gpu/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1209576,
-  "sha256": "sha256:e0f51ef9cc4b2e6e3934a890ca72290359589b8c205a6c4ca7f177776fd42863",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/rerun-diff-measures-gpu/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 380798,
+  "sha256": "sha256:5bd89478670b79cb98645ec2ce600bb102d0eb26222d0c1d5410a673be9d8929",
   "source_hash": "sha256:4ee457315fd05b5fcc5c9d1927208f41",
   "source_chars": 5629,
   "task_id": "e06034912479b3c48b320245ace99a7b",
@@ -62,29 +70,42 @@
     "kicker": "AI EVALUATIONS // HARDWARE NOISE",
     "title": "HARDWARE NOISE IN LLM TESTS",
     "hook": "Why fixed models give different answers on busy chips",
-    "anchor": "bottom-left",
-    "light": true,
-    "scrim": 0,
-    "contrast": 7.04,
-    "target": 4.5,
-    "clutter": 0.098,
+    "anchor": "top-right",
+    "light": false,
+    "scrim": 120,
+    "contrast": 5.83,
+    "target": 5.5,
+    "clutter": 0.255,
     "region_rgb": [
-      97,
-      74,
-      49
+      161,
+      142,
+      112
     ],
     "binding_rgb": [
-      103,
-      73,
-      49
+      145,
+      140,
+      108
     ],
     "title_lines": [
       "HARDWARE NOISE",
       "IN LLM TESTS"
     ],
-    "subject": 0.059,
-    "ink_subject": 0.023,
-    "spike": 0.205,
+    "subject": 0.109,
+    "ink_subject": 0.027,
+    "spike": 0.148,
     "generated_at": "2026-10-20T17:40:04+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 380798,
+    "quality": 84,
+    "sha256": "sha256:5bd89478670b79cb98645ec2ce600bb102d0eb26222d0c1d5410a673be9d8929",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

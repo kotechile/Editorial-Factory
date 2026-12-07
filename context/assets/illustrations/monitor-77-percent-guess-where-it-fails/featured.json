@@ -1,6 +1,6 @@
 {
   "slug": "monitor-77-percent-guess-where-it-fails",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Energy Monitor Clamp and Frayed Wires",
       "bytes": 255009,
       "sha256": "sha256:2fce366f870b42bd59e92cb32cf5315f"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Energy Monitor Blind Spots. An electrical wire with a sensor clamp fraying into a messy tangle in shadow.",
+      "caption": "Energy Monitor Blind Spots: Why appliance breakdowns in your app are often wrong.",
+      "title": "Energy Monitor Blind Spots",
+      "bytes": 138256,
+      "sha256": "sha256:e8617911f02c46ab511e000c913c420d225347baaf5e8a4f894c98cedf0b4a49"
     }
   ],
   "style": "cinematic_still",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/monitor-77-percent-guess-where-it-fails/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 138256,
-  "sha256": "sha256:e8617911f02c46ab511e000c913c420d225347baaf5e8a4f894c98cedf0b4a49",
+  "bytes": 284006,
+  "sha256": "sha256:66395fde3197d5811bbc5b0ac0a6a5140ad026c5ce3870b3f1b15ac61f1f7da6",
   "source_hash": "sha256:c4271f450e9d6f9ca956ec34120b7c46",
   "source_chars": 6675,
   "task_id": "2f0320dfaa8892402954666fedc448c4",
@@ -60,29 +68,42 @@
     "kicker": "SMART HOME // LOAD DISAGGREGATION",
     "title": "ENERGY MONITOR BLIND SPOTS",
     "hook": "Why appliance breakdowns in your app are often wrong",
-    "anchor": "bottom-left",
+    "anchor": "top-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 8.13,
+    "scrim": 120,
+    "contrast": 6.02,
     "target": 4.5,
-    "clutter": 0.18,
+    "clutter": 0.221,
     "region_rgb": [
-      32,
-      40,
-      41
+      47,
+      56,
+      57
     ],
     "binding_rgb": [
-      81,
-      67,
-      64
+      78,
+      92,
+      92
     ],
     "title_lines": [
       "ENERGY MONITOR",
       "BLIND SPOTS"
     ],
-    "subject": 0.077,
-    "ink_subject": 0.042,
-    "spike": 0.218,
+    "subject": 0.073,
+    "ink_subject": 0.024,
+    "spike": 0.143,
     "generated_at": "2026-10-20T19:12:13+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 284006,
+    "quality": 88,
+    "sha256": "sha256:66395fde3197d5811bbc5b0ac0a6a5140ad026c5ce3870b3f1b15ac61f1f7da6",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

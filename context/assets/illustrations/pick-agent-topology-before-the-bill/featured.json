@@ -1,0 +1,113 @@
+{
+  "slug": "pick-agent-topology-before-the-bill",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "One dark server rack beside a blazing fan-out of lit rack rows in a data hall, split by a dark aisle.",
+      "caption": "One quiet rack against a hall of blazing ones \u2014 the layout, not the model, decides whether the 90.2% win is worth fifteen times the bill.",
+      "title": "Multi-agent topology \u2014 one rack versus the fan-out",
+      "bytes": 385624,
+      "sha256": "sha256:023429e50a29d79661670ae28a52d863"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Telephoto compression, 200mm long-lens view inside a data hall, flat compressed perspective: a dark aisle seam splits the frame \u2014 left, one single server rack standing quiet and unlit, brushed-steel doors shut; right, a deep fan-out of identical rack rows blazing with cobalt status LEDs and amber worklights, stacked layers receding to a vanishing point. Hard directional light rakes in from the right, long shadows across charcoal floor tiles, the lone rack held in shadow. Crystal-clear air, deep industrial contrast, shallow compressed depth of field, graphite and cobalt palette with warm amber accents, perforated metal and galvanised steel textures, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, watermarks, distorted logos",
+  "rationale": "The story is a topology trade \u2014 one agent versus a fan-out \u2014 and telephoto compression is the one optic that states parallelism physically: a lone dark rack against stacked, overlapping rows blazing to a vanishing point. The dark-versus-lit split makes the token bill visible without a single label, and the data hall keeps the frame in the site's own world.",
+  "cue": "Pick the Agent Topology Before the Token Bill Does",
+  "subject": "one unlit server rack against a compressed fan-out of blazing rack rows in a data hall",
+  "core_thesis": "A lead-agent-plus-workers fan-out beats one strong agent by 90.2% on research work but burns roughly 15x the tokens \u2014 the topology, not the model, is the load-bearing call when sizing an agent runtime.",
+  "core_conflict": "parallel context and speed (the fan-out's 90.2% win) versus token spend and coordination failure (a 15x bill, and a 41\u201386.7% failure band across open frameworks shipped without effort budgets and check gates)",
+  "composition": "split-screen diptych: a dark aisle seam divides one quiet unlit rack on the left from a deep compressed fan-out of lit rack rows on the right, one shared lighting palette",
+  "alt_text": "Pick The Agent Topology Before The Token Bill. One dark server rack beside a blazing fan-out of lit rack rows in a data hall, split by a",
+  "caption": "Pick The Agent Topology Before The Token Bill: A 90.2% win, a 15x token bill, and up to 86.7% failure \u2014 the layout, not the model.",
+  "title": "Pick The Agent Topology Before The Token Bill",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/pick-agent-topology-before-the-bill/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 370956,
+  "sha256": "sha256:29cea74a70bd87e62cb1ab3b8ed9bfb10003761c879ecbd421a2f744f09a3731",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 370956,
+    "quality": 80,
+    "sha256": "sha256:29cea74a70bd87e62cb1ab3b8ed9bfb10003761c879ecbd421a2f744f09a3731",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:5fcfe4a5d5b7e34dbb9c91e519503c25c7567268889da2be80e111c4245dbc58",
+  "render_phash": "c34fe30ee30ce31dc70dc30d430d630d630de31ee30f313e311f614f833d031f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A single dark, unlit server rack standing in a dim aisle on the left, separated by a dark vertical seam from a deep row of illuminated server racks with blue and orange indicator lights receding into the distance on the right.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.72,
+    "reason": "The diptych of one quiet unlit rack versus a blazing fan-out of lit racks visually mirrors the article's core trade-off between a single agent and a costly multi-agent fan-out, though the data-center setting is a generic stand-in rather than the article's literal subject of agent topologies."
+  },
+  "source_hash": "sha256:50f2c52478940ce3de6f3380ce1bb3e5",
+  "source_chars": 7940,
+  "task_id": "2973658dce33e285b4427d58a44d0e66",
+  "credits": 5.0,
+  "cost_ms": 66,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/2973658dce33e285b4427d58a44d0e66_1796665226670.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Telephoto compression, 200mm long-lens view inside a data hall, flat compressed perspective: a dark aisle seam splits the frame \u2014 left, one single server rack standing quiet and unlit, brushed-steel doors shut; right, a deep fan-out of identical rack rows blazing with cobalt status LEDs and amber worklights, stacked layers receding to a vanishing point. Hard directional light rakes in from the right, long shadows across charcoal floor tiles, the lone rack held in shadow. Crystal-clear air, deep industrial contrast, shallow compressed depth of field, graphite and cobalt palette with warm amber accents, perforated metal and galvanised steel textures, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-07T17:40:33+00:00",
+  "overlay": {
+    "kicker": "MULTI-AGENT SYSTEMS // ARCHITECTURE",
+    "title": "PICK THE AGENT TOPOLOGY BEFORE THE TOKEN BILL",
+    "hook": "A 90.2% win, a 15x token bill, and up to 86.7% failure \u2014 the layout, not the model",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 8.09,
+    "target": 4.5,
+    "clutter": 0.147,
+    "region_rgb": [
+      46,
+      50,
+      53
+    ],
+    "binding_rgb": [
+      67,
+      71,
+      74
+    ],
+    "title_lines": [
+      "PICK THE AGENT",
+      "TOPOLOGY BEFORE",
+      "THE TOKEN BILL"
+    ],
+    "subject": 0.09,
+    "ink_subject": 0.026,
+    "spike": 0.129,
+    "generated_at": "2026-12-07T17:40:33+00:00"
+  }
+}

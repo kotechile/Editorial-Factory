@@ -1,6 +1,6 @@
 {
   "slug": "your-upgrades-9-silent-reset",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Home Upgrade Loan Reset",
       "bytes": 263453,
       "sha256": "sha256:2f3dee5b7d716af0b5207857d657fdfa"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Silent HELOC Reset. Two contrasting financial documents overlapping on a dark wooden desk.",
+      "caption": "The Silent HELOC Reset: Monthly rate resets silently inflate home upgrade costs.",
+      "title": "The Silent HELOC Reset",
+      "bytes": 156791,
+      "sha256": "sha256:daffb7d11fedb7f3a03f4e086da1e78d85ce62dac74eca4fe4784790659f4ac4"
     }
   ],
   "style": "editorial_macro",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-upgrades-9-silent-reset/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 156791,
-  "sha256": "sha256:daffb7d11fedb7f3a03f4e086da1e78d85ce62dac74eca4fe4784790659f4ac4",
+  "bytes": 313875,
+  "sha256": "sha256:8f7bcb6bd7696b6206c8e5b0c80e6835db7d9e654bcd7f04efdf5c31b133b1a1",
   "source_hash": "sha256:22ac581535521b99fed54f21ae419f1a",
   "source_chars": 5291,
   "task_id": "5377254b20f20dcc4fc0cd3a865d0e74",
@@ -63,26 +71,39 @@
     "anchor": "bottom-left",
     "light": false,
     "scrim": 120,
-    "contrast": 5.88,
+    "contrast": 6.01,
     "target": 5.5,
-    "clutter": 0.307,
+    "clutter": 0.321,
     "region_rgb": [
-      137,
-      138,
-      142
+      144,
+      145,
+      148
     ],
     "binding_rgb": [
-      99,
       102,
-      109
+      105,
+      110
     ],
     "title_lines": [
       "THE SILENT",
       "HELOC RESET"
     ],
-    "subject": 0.177,
-    "ink_subject": 0.082,
-    "spike": 0.558,
+    "subject": 0.156,
+    "ink_subject": 0.037,
+    "spike": 0.208,
     "generated_at": "2026-10-19T11:40:16+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 313875,
+    "quality": 88,
+    "sha256": "sha256:8f7bcb6bd7696b6206c8e5b0c80e6835db7d9e654bcd7f04efdf5c31b133b1a1",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

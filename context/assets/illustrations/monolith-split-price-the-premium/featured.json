@@ -1,6 +1,6 @@
 {
   "slug": "monolith-split-price-the-premium",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Monolith-Split-Cost",
       "bytes": 265409,
       "sha256": "sha256:e1eac82c200c35658fdb39af228dc3f6"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Pricing The Monolith Split. A heavy brushed-steel manifold with a detached titanium module resting on a precision brass",
+      "caption": "Pricing The Monolith Split: Splitting your codebase costs more but slows tech debt.",
+      "title": "Pricing The Monolith Split",
+      "bytes": 162583,
+      "sha256": "sha256:97c2c3936fbf56a7969187699cf6568cb69e877babb8c7bd93a14c2d729fffaf"
     }
   ],
   "style": "studio_object",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/monolith-split-price-the-premium/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 162583,
-  "sha256": "sha256:97c2c3936fbf56a7969187699cf6568cb69e877babb8c7bd93a14c2d729fffaf",
+  "bytes": 337212,
+  "sha256": "sha256:e8179e7ede933675b478c1848b2d3388af1d75f65d701751995110b52f0d3225",
   "source_hash": "sha256:3ec92b4c730a5b2697c81dfc8c3fe076",
   "source_chars": 4380,
   "task_id": "ca21e0c8664f2499cd2238bab8d11a8b",
@@ -62,27 +70,40 @@
     "hook": "Splitting your codebase costs more but slows tech debt",
     "anchor": "top-left",
     "light": false,
-    "scrim": 0,
-    "contrast": 5.16,
+    "scrim": 120,
+    "contrast": 5.13,
     "target": 4.5,
-    "clutter": 0.025,
+    "clutter": 0.024,
     "region_rgb": [
-      166,
-      166,
+      165,
+      165,
       170
     ],
     "binding_rgb": [
-      163,
+      161,
       162,
-      167
+      166
     ],
     "title_lines": [
       "PRICING THE",
       "MONOLITH SPLIT"
     ],
-    "subject": 0.0,
+    "subject": 0.002,
     "ink_subject": 0.0,
     "spike": 0.0,
     "generated_at": "2026-10-20T18:40:55+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 337212,
+    "quality": 88,
+    "sha256": "sha256:e8179e7ede933675b478c1848b2d3388af1d75f65d701751995110b52f0d3225",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

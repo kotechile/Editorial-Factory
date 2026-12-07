@@ -631,3 +631,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-05 | `mowers-slope-rating-lies` | yard_robotics | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/mowers-slope-rating-lies/featured.jpg` |
 | 2026-12-06 | `ego-snt2425-vs-ariens-compact-24` | outdoor_power_equipment | `component_assembly` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/ego-snt2425-vs-ariens-compact-24/featured.jpg` |
 | 2026-12-06 | `your-99-99-scope-sees-the-wall-first` | home_diagnostics_tech | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-99-99-scope-sees-the-wall-first/featured.jpg` |
+| 2026-12-07 | `pick-agent-topology-before-the-bill` | agentic_ai | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/pick-agent-topology-before-the-bill/featured.jpg` |

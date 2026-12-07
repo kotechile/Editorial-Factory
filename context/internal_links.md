@@ -1,4 +1,4 @@
-# Internal-link candidates — 2026-12-06T14:22:21+00:00
+# Internal-link candidates — 2026-12-07T14:22:58+00:00
 
 Source of sites: context/frontends.json, CMS base per domain from public.vertical_sites. Candidates are the pages each front end publishes (its own sitemap), described by the page itself; liveness is the sitemap plus the page's own canonical URL, never an HTTP status.
 
@@ -123,6 +123,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Snow Robot Stops at 6,000 ft²: It Docks](https://wellroost.com/snow-robot-stops-at-6000-ft2-it-docks/) — Yard Robots & Automation
 - [Solar Tariff Price Increase: Solar Got 35% Pricier. Your Utility Bill Didn](https://wellroost.com/solar-got-35-percent-pricier-bill-didnt-wait/) — Energy & Efficiency
 - [The Coldest Hour Costs You the Charge](https://wellroost.com/cold-pack-charge-floor/) — Outdoor Power & Snow Equipment
+- [Two-Stage Snow Blower: EGO Costs $450 More](https://wellroost.com/ego-snt2425-vs-ariens-compact-24/) — Outdoor Power & Snow Equipment
 - [Why 12 Structures Froze 50,000 Policies](https://wellroost.com/12-structures-froze-50000-policies/) — Energy & Efficiency
 - [Why 37,667 Snow Throwers Failed Winter](https://wellroost.com/why-37667-snow-throwers-failed-winter/) — Outdoor Power & Snow Equipment
 - [Why Your $49.97 Meter Reads 78%](https://wellroost.com/your-50-meter-reads-78-its-metal/) — Home Diagnostic Tools
@@ -137,6 +138,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your $250 Imager Needs 15 Degrees](https://wellroost.com/your-250-imager-needs-15-degrees/) — Home Diagnostic Tools
 - [Your $550 Battery Spare Is Wrong](https://wellroost.com/your-550-battery-spare-is-wrong/) — Outdoor Power & Snow Equipment
 - [Your $6.19 Oil Heat: The Reserve Trap](https://wellroost.com/your-oil-heat-619-one-day-of-relief/) — Energy & Efficiency
+- [Your $99.99 Scope Sees the Wall First](https://wellroost.com/your-99-99-scope-sees-the-wall-first/) — Home Diagnostic Tools
 - [Your 1-Acre Mower's 0.4-Acre Trap](https://wellroost.com/your-1-acre-mowers-04-acre-trap/) — Yard Robots & Automation
 - [Your 1.5-Acre Mower's 29% Gap](https://wellroost.com/your-1-5-acre-mowers-29-gap/) — Yard Robots & Automation
 - [Your 1/8-Inch Screen Leaks Embers](https://wellroost.com/your-1-8-inch-screen-leaks-embers/) — Energy & Efficiency
@@ -177,10 +179,8 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Your Insurer Can't Leave: The $773B Pool Behind You](https://wellroost.com/your-insurer-cant-leave-773b-pool/) — Home Cost Decisions
 - [Your Leak Alert: A 24-Hour Gap](https://wellroost.com/your-leak-alert-24-hours-at-best/) — Smart Home & Security
 - [Your License Won't Recall Your Mower](https://wellroost.com/your-mowers-recall-has-an-importer/) — Outdoor Power & Snow Equipment
-- [Your Lock's Blind 90% Bet](https://wellroost.com/your-locks-blind-90-bet/) — Smart Home & Security
 - [Your Mat Costs 50 Blower Charges](https://wellroost.com/your-heated-mat-costs-50-times-the-blower/) — Outdoor Power & Snow Equipment
 - [Your Meter Bills From Hourly Rows](https://wellroost.com/your-meter-bills-from-hourly-rows/) — Smart Home & Security
-- [Your Monitor's 77% Guess: Where It Fails](https://wellroost.com/monitor-77-percent-guess-where-it-fails/) — Smart Home & Security
 - [Your Mower's 145-Minute Charge Trap](https://wellroost.com/your-mowers-145-minute-charge-trap/) — Outdoor Power & Snow Equipment
 - [Your Mower's 2.4-Year Payback Trap](https://wellroost.com/your-mower-pays-back-in-24-years-or-09/) — Yard Robots & Automation
 - [Your Mower's Slope Rating Lies](https://wellroost.com/mowers-slope-rating-lies/) — Yard Robots & Automation
@@ -227,7 +227,7 @@ Category hubs this front serves: energy-efficiency, home-cost-decisions, home-di
 - [Unpermitted Work Calculator (tool)](https://wellroost.com/calculators/unpermitted-work/) — —
 - [Yard Robots & Automation (category)](https://wellroost.com/categories/yard-robotics/) — Yard Robots & Automation
 
-## aichieve.net — 303 live article(s), 13 other target(s)
+## aichieve.net — 305 live article(s), 13 other target(s)
 
 Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-future-of-work, autonomous-agentic-workflows, business-automation-operations, supply-chain-operations
 
@@ -290,11 +290,13 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - [Electric Trucks Just Doubled Overnight — and the Battery Wasn't the Reason](https://aichieve.net/zet-scale-ev-truck-residual-value-risk/) — Supply Chain & Operations
 - [Enclave overhead: 62.8%, not 4%](https://aichieve.net/enclave-overhead-62-percent-not-4/) — AI Stack & Tool TCO
 - [Every Check Bills Your 5-Hour Window](https://aichieve.net/duet-bills-your-five-hour-window/) — AI Stack & Tool TCO
+- [Everyone Is Buying Agent Control. Almost Nobody Can Use It.](https://aichieve.net/agent-governance-bought-not-tested/) — Mental Models & Strategy
 - [Exactly-Once Is Not the Model's Job: 56% → 4%](https://aichieve.net/exactly-once-is-not-the-models-job/) — Autonomous & Agentic Workflows
 - [FacturGate: The Deterministic Pre-Send Gate & Converter for European E-Invoicing (EN 16931)](https://aichieve.net/facturgate-the-deterministic-pre-send-gate-converter-for-european-e/) — Business Automation & Operations
 - [Fine-Tune or Rent: The Denominator Decides Your Break-Even](https://aichieve.net/fine-tune-vs-rent-by-token/) — Major Purchases & Assets
 - [Forecast Accuracy: A 32% Boost Will Not Stop El Niño](https://aichieve.net/forecast-accuracy-is-not-shock-protection/) — Supply Chain & Operations
 - [Forecast Value Added: 52% Lose to Last Period](https://aichieve.net/forecast-value-added-lose-to-last-period/) — Supply Chain & Operations
+- [Freight Cost Inflation Splits Shipper Strategy](https://aichieve.net/freight-cost-jump-carrier-count-trap/) — Supply Chain & Operations
 - [Give the Agent a Circuit Breaker](https://aichieve.net/agentic-netops-circuit-breaker-guardrails/) — AI Stack & Tool TCO
 - [Half Your Tokens: 5% of Your Bill](https://aichieve.net/half-your-tokens-5-of-bill/) — AI Stack & Tool TCO
 - [Higher Rates Meet Historically Lean Inventories](https://aichieve.net/fed-rate-hike-inverts-working-capital-trap/) — Supply Chain & Operations
@@ -550,6 +552,8 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 
 ## Published in a CMS but NOT live on its site (never suggested as a link target)
 
+- giniloh.com #1965 `freight-cost-jump-carrier-count-trap` — published in the CMS but absent from the frontend sitemap
+- giniloh.com #1963 `agent-governance-bought-not-tested` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1932 `promo-spike-multiplies-upstream` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1929 `prompt-caching-layout-economics` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1927 `exactly-once-is-not-the-models-job` — published in the CMS but absent from the frontend sitemap
@@ -628,8 +632,6 @@ Category hubs this front serves: ai-stack-tool-tco, artificial-intelligence-futu
 - giniloh.com #1609 `your-15-day-entry-gap` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1602 `your-gpu-starves-at-5-9-gibs` — published in the CMS but absent from the frontend sitemap
 - giniloh.com #1592 `how-to-fix-case-fill-rate-8-days-before-the-order-is-cut` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1587 `your-pager-caps-at-2-incidents` — published in the CMS but absent from the frontend sitemap
-- giniloh.com #1584 `your-47-day-certificate-trap` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1961 `the-subscription-audit-you-guess-86-you-spend-219` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1957 `ai-cut-your-setup-to-half-a-day` — published in the CMS but absent from the frontend sitemap
 - aichieve.net #1954 `half-rule-repair-replace-threshold` — published in the CMS but absent from the frontend sitemap

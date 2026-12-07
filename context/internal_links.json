@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:22:21+00:00",
+  "generated_at": "2026-12-07T14:22:58+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -2547,6 +2547,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "ego-snt2425-vs-ariens-compact-24",
+      "title": "Two-Stage Snow Blower: EGO Costs $450 More",
+      "url": "https://wellroost.com/ego-snt2425-vs-ariens-compact-24/",
+      "path": "/ego-snt2425-vs-ariens-compact-24/",
+      "sites_live": {
+        "wellroost.com": "/ego-snt2425-vs-ariens-compact-24/"
+      },
+      "categories": [
+        "Outdoor Power & Snow Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "outdoor-power-equipment"
+      ],
+      "excerpt": "The EGO SNT2425 battery two-stage snow blower kit lists at $1,749 while the gas Ariens Compact 24 sells for $1,299 \u2014 the platform math, not the clearing math\u2026",
+      "modified": "2026-12-06T14:48:00",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "europes-53-duty-rewrites-mower-prices",
       "title": "Europe's Duty Leaves a 53.3% Gap",
       "url": "https://wellroost.com/europes-53-duty-rewrites-mower-prices/",
@@ -2655,29 +2678,6 @@
       ],
       "excerpt": "Sign a remodel contract at your kitchen table, and federal law gives you three days to cancel and take your deposit back.",
       "modified": "2026-10-31T04:49:04",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "monitor-77-percent-guess-where-it-fails",
-      "title": "Your Monitor's 77% Guess: Where It Fails",
-      "url": "https://wellroost.com/monitor-77-percent-guess-where-it-fails/",
-      "path": "/monitor-77-percent-guess-where-it-fails/",
-      "sites_live": {
-        "wellroost.com": "/monitor-77-percent-guess-where-it-fails/"
-      },
-      "categories": [
-        "Smart Home & Security"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "smart-home-security"
-      ],
-      "excerpt": "A 2026 paper on a small home energy monitor shows what happens when it guesses which of four appliances is running from one main meter.",
-      "modified": "2026-10-31T04:49:06",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3276,6 +3276,29 @@
       ],
       "excerpt": "Above 80 psi static, the plumbing code requires a pressure-reducing valve, and that valve closes the system, which makes an expansion tank on the water heater\u2026",
       "modified": "2026-11-17T19:16:31",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "your-99-99-scope-sees-the-wall-first",
+      "title": "Your $99.99 Scope Sees the Wall First",
+      "url": "https://wellroost.com/your-99-99-scope-sees-the-wall-first/",
+      "path": "/your-99-99-scope-sees-the-wall-first/",
+      "sites_live": {
+        "wellroost.com": "/your-99-99-scope-sees-the-wall-first/"
+      },
+      "categories": [
+        "Home Diagnostic Tools"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-diagnostics-tools"
+      ],
+      "excerpt": "Three inspection cameras, one drywall decision. The $99.99 Depstech DS700SE reaches 16.5 ft into a wall cavity with a split-screen second lens; the steerable\u2026",
+      "modified": "2026-12-06T15:23:21",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3989,29 +4012,6 @@
       ],
       "excerpt": "Brownsville Public Utilities Board (BPUB) turned on water-leak alerts on 1 November, but the warning can repeat only once every 24 hours at best.",
       "modified": "2026-11-03T12:52:40",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-locks-blind-90-bet",
-      "title": "Your Lock's Blind 90% Bet",
-      "url": "https://wellroost.com/your-locks-blind-90-bet/",
-      "path": "/your-locks-blind-90-bet/",
-      "sites_live": {
-        "wellroost.com": "/your-locks-blind-90-bet/"
-      },
-      "categories": [
-        "Smart Home & Security"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "smart-home-security"
-      ],
-      "excerpt": "Ring's new smart lock keeps working when your home Wi-Fi dies, because it routes around your router. The deadbolt stays online through Amazon Sidewalk, a web\u2026",
-      "modified": "2026-10-31T04:49:06",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4978,6 +4978,29 @@
       ],
       "excerpt": "Two agent frameworks ran the same eleven coding tasks on the same machine this month. One fired nearly 39x more system process launches per tool call than\u2026",
       "modified": "2026-10-31T04:48:27",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "agent-governance-bought-not-tested",
+      "title": "Everyone Is Buying Agent Control. Almost Nobody Can Use It.",
+      "url": "https://aichieve.net/agent-governance-bought-not-tested/",
+      "path": "/agent-governance-bought-not-tested/",
+      "sites_live": {
+        "aichieve.net": "/agent-governance-bought-not-tested/"
+      },
+      "categories": [
+        "Mental Models & Strategy"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "mental-models-strategy"
+      ],
+      "excerpt": "Workday just bought the job of governing AI agents. The same week, survey data showed that fewer than one in five security teams can stop an agent that goes\u2026",
+      "modified": "2026-12-07T11:33:17",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6187,6 +6210,29 @@
       ],
       "excerpt": "Your freight claim dies at 9 months, and the quick note your dock writes on a delivery receipt does not count as a real claim.",
       "modified": "2026-10-31T04:48:35",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "freight-cost-jump-carrier-count-trap",
+      "title": "Freight Cost Inflation Splits Shipper Strategy",
+      "url": "https://aichieve.net/freight-cost-jump-carrier-count-trap/",
+      "path": "/freight-cost-jump-carrier-count-trap/",
+      "sites_live": {
+        "aichieve.net": "/freight-cost-jump-carrier-count-trap/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "J&J Snack Foods absorbed a 21.6% distribution-cost surge while 52% of big shippers plan to add carriers. The flexibility-versus-consolidation split every ops leader\u2026",
+      "modified": "2026-12-07T13:21:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11821,6 +11867,34 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 1965,
+      "slug": "freight-cost-jump-carrier-count-trap",
+      "title": "Freight Cost Inflation Splits Shipper Strategy",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-07T13:21:11",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1963,
+      "slug": "agent-governance-bought-not-tested",
+      "title": "Everyone Is Buying Agent Control. Almost Nobody Can Use It.",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-07T11:33:17",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 1932,
       "slug": "promo-spike-multiplies-upstream",
       "title": "Promo Spike Planning: Your Spike Multiplies 427\u00d7 Upstream",
@@ -12907,34 +12981,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-10T19:42:57",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1587,
-      "slug": "your-pager-caps-at-2-incidents",
-      "title": "Your Pager Caps at 2 Incidents a Shift",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-10T18:49:02",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1584,
-      "slug": "your-47-day-certificate-trap",
-      "title": "Your 47-Day Certificate Trap",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-10T18:15:26",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },

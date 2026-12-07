@@ -1,6 +1,6 @@
 {
   "slug": "gate-the-step-not-the-model",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "Agent Failure Cascades. An interlocking modular inspection gate with a physical circuit-breaker mechanism isolating one pathw",
+      "caption": "Agent Failure Cascades: One wrong step makes the next 11x likelier to fail.",
+      "title": "Agent Failure Cascades",
+      "bytes": 393606,
+      "sha256": "sha256:c2b88a20b1950c0f3ddb14437d35d4f32159ef8f90a3b2de7083d6d60a56dd1d"
+    },
+    {
+      "revision": 10,
       "alt_text": "Agent Failure Cascades. An interlocking modular inspection gate with a physical circuit-breaker mechanism isolating one pathw",
       "caption": "Agent Failure Cascades: One wrong step makes the next 11x likelier to fail.",
       "title": "Agent Failure Cascades",
