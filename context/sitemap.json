@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:41:20Z",
+  "updated_at": "2026-12-07T18:07:45Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9122,6 +9122,29 @@
       "date": "2026-12-07",
       "public": true,
       "url": "https://aichieve.net/freight-cost-jump-carrier-count-trap/"
+    },
+    {
+      "slug": "2026-12-07_nhi-governance-outnumbers-employees",
+      "title": "Non-human Identity Governance: Your Identity Stack Outnumbers Your Employees 45 to 1",
+      "vertical": "enterprise_ai_governance",
+      "primary_keyword": "non-human identity governance",
+      "secondary_keywords": [
+        "machine identity governance",
+        "identity sprawl",
+        "agentic identity security",
+        "least privilege"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Nobody chose this",
+        "By the numbers",
+        "The order that works",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "enterprise_cai",
+      "date": "",
+      "public": false
     },
     {
       "slug": "2026-12-07_pick-agent-topology-before-the-bill",
