@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:33:18Z",
+  "updated_at": "2026-12-07T13:21:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9096,6 +9096,28 @@
         "The catch"
       ],
       "target_persona": "",
+      "date": "2026-12-07",
+      "public": false
+    },
+    {
+      "slug": "2026-12-07_freight-cost-jump-carrier-count-trap",
+      "title": "Freight Costs Jump 21.6%, Splitting Shippers",
+      "vertical": "sales_order_service_level_otif",
+      "primary_keyword": "freight cost inflation",
+      "secondary_keywords": [
+        "carrier consolidation",
+        "logistics strategy 2027",
+        "OTIF service level"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the industry split on carriers",
+        "By the numbers",
+        "Where the rate risk lands",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
       "date": "2026-12-07",
       "public": false
     }

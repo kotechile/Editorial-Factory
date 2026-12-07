@@ -486,6 +486,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-06 | outdoor_power_equipment | ego-snt2425-vs-ariens-compact-24 | Two-Stage Snow Blower: EGO Costs $450 More | https://pressflow.aichieve.net/published/2026-12-06_ego-snt2425-vs-ariens-compact-24.md | reader site only |
 | 2026-12-06 | home_diagnostics_tech | your-99-99-scope-sees-the-wall-first | Your $99.99 Scope Sees the Wall First | https://pressflow.aichieve.net/published/2026-12-06_your-99-99-scope-sees-the-wall-first.md | reader site only |
 | 2026-12-07 | enterprise_ai_governance | agent-governance-bought-not-tested | Everyone Is Buying Agent Control. Almost Nobody Can Use It. | https://pressflow.aichieve.net/published/2026-12-07_agent-governance-bought-not-tested.md | reader site only |
+| 2026-12-07 | sales_order_service_level_otif | freight-cost-jump-carrier-count-trap | Freight Cost Inflation Splits Shipper Strategy | https://pressflow.aichieve.net/published/2026-12-07_freight-cost-jump-carrier-count-trap.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

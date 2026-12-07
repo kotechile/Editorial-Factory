@@ -99,8 +99,13 @@ text below. Rules from skills/fact_check.md that you must carry into the output:
 - Statuses: VERIFIED (matched at a primary source), FLAGGED (partial/conflict — record the
   discrepancy), REMOVED (no retrievable source; delete the claim).
 
-Output ONLY markdown for the verified brief, in this exact shape (then a `## Verification
-rulings` section with one bullet per leg and any FLAGGED/REMOVED discrepancy):
+Output ONLY markdown for the verified brief, in this exact shape. The `## Verification
+rulings` section MUST start with one status line PER CLAIM, each in EXACTLY this format
+(leg letter and number from the CLAIMS TO GRADE list, no exceptions). The claim id you write MUST copy the claim's own
+`[leg]` tag from the CLAIMS TO GRADE list verbatim (a claim tagged `[B]` is Claim B<n>,
+never Claim A<n>, and the <n> is that leg's running count, not the list position):
+`- Claim <leg><n> [<STATUS>] — <what was matched or why not>` (e.g. `- Claim A1 [VERIFIED] — 21.6% distribution-cost increase matched in the CEO quote`)
+then one bullet per leg and any FLAGGED/REMOVED discrepancy:
 
 # Verified Brief: <vertical> — <date>
 
@@ -161,7 +166,9 @@ def main() -> int:
     out_path = RECON / brief_path.name.replace("_angle_brief.md", f"{tag_sfx}_verified_brief.md")
     out_path.write_text(out.strip() + "\n")
 
-    pairs = re.findall(r"Claim ([A-Za-z0-9]+) \[[A-Z]+\] — ([A-Z][A-Z-]+)", out)
+    pairs = re.findall(r"Claim ([A-Za-z0-9]+) \[(VERIFIED[^\]]*|FLAGGED[^\]]*|REMOVED)\]", out)
+    if not pairs:
+        pairs = re.findall(r"Claim ([A-Za-z0-9]+) \[[A-Z]+\] — ([A-Z][A-Z-]+)", out)
     if not pairs:
         pairs = re.findall(r"Claim ([A-Za-z0-9]+) — ([A-Z][A-Z-]+)", out)
     if not pairs:
