@@ -489,6 +489,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-07 | sales_order_service_level_otif | freight-cost-jump-carrier-count-trap | Freight Cost Inflation Splits Shipper Strategy | https://pressflow.aichieve.net/published/2026-12-07_freight-cost-jump-carrier-count-trap.md | reader site only |
 | 2026-12-07 | agentic_ai | pick-agent-topology-before-the-bill | Multi-agent Topology: Pick the Agent Topology Before the Token Bill Does | https://pressflow.aichieve.net/published/2026-12-07_pick-agent-topology-before-the-bill.md | reader site only |
 | 2026-12-07 | enterprise_ai_governance | nhi-governance-outnumbers-employees | Non-Human Identity Governance: Who Owns the Keys? | https://pressflow.aichieve.net/published/2026-12-07_nhi-governance-outnumbers-employees.md | reader site only |
+| 2026-12-07 | home_equity_tco | heloc-rate-structure-not-cheap-money | Your HELOC Isn't Cheap Money: 7.21% Sets the Bar | https://pressflow.aichieve.net/published/2026-12-07_heloc-rate-structure-not-cheap-money.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
