@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:23:37Z",
+  "updated_at": "2026-12-07T20:14:19Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9183,6 +9183,27 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-07",
+      "public": false
+    },
+    {
+      "slug": "2026-12-07_split-shipment-cost-allocation-rule",
+      "title": "Your Allocation Rule Costs $6\u2013$18 Per Split",
+      "vertical": "sales_order_service_level_otif",
+      "primary_keyword": "split shipment cost",
+      "secondary_keywords": [
+        "ATP allocation",
+        "order service level"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the buffer leaks",
+        "By the numbers",
+        "Where operators draw the line",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
       "date": "2026-12-07",
       "public": false
     },

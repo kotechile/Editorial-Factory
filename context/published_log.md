@@ -491,6 +491,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-07 | enterprise_ai_governance | nhi-governance-outnumbers-employees | Non-Human Identity Governance: Who Owns the Keys? | https://pressflow.aichieve.net/published/2026-12-07_nhi-governance-outnumbers-employees.md | reader site only |
 | 2026-12-07 | home_equity_tco | heloc-rate-structure-not-cheap-money | Your HELOC Isn't Cheap Money: 7.21% Sets the Bar | https://pressflow.aichieve.net/published/2026-12-07_heloc-rate-structure-not-cheap-money.md | reader site only |
 | 2026-12-07 | home_infrastructure_lifecycle_tco | your-winter-rate-is-under-the-quote | Heat Pump Winter Rate: The 4-Cent Rate Your Heat-Pump Quote Left Out | https://pressflow.aichieve.net/published/2026-12-07_your-winter-rate-is-under-the-quote.md | reader site only |
+| 2026-12-07 | sales_order_service_level_otif | split-shipment-cost-allocation-rule | Split Shipments Cost $6–$18: Your Allocation Rule Decides | https://pressflow.aichieve.net/published/2026-12-07_split-shipment-cost-allocation-rule.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

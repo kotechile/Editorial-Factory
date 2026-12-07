@@ -2760,6 +2760,14 @@
   "note": "ack brief.** Carries the figure as plain text and fetches first try: `pugetsystems.com` (the measured-benchmark anchor `bls.gov`'s 403 denies \u2014 lab articles print compile times in prose *and"
  },
  {
+  "host": "racklify.com",
+  "url": "https://racklify.com/encyclopedia/financial-overhead-the-true-cost-of-inventory-splitting",
+  "verdict": "fetchable",
+  "as_of": "2026-12-07",
+  "vertical": "sales_order_service_level_otif",
+  "note": "racklify.com, nventory.io, flexlogistique.fr, gettransport.com, fitsmallbusiness.com all fetch first try (2026-12-07 evergreen OTIF brief); tandfonline.com unreachable to verifier"
+ },
+ {
   "host": "radian.com",
   "url": "",
   "verdict": "fetchable",
@@ -3206,6 +3214,14 @@
   "as_of": "2026-12-06",
   "vertical": "home_diagnostics_tech",
   "note": "Shopify store; product .js endpoint returns title/variants with price in cents and available flag \u2014 use for cart figures; rendered pages carry spec tokens (210\u00b0, 3000mAh, 8.5 mm)."
+ },
+ {
+  "host": "theduckcurve.com",
+  "url": "https://theduckcurve.com/posts/national-grid-massachusetts-heat-pump-winter-rate-approved",
+  "verdict": "fetchable",
+  "as_of": "2026-12-07",
+  "vertical": "home_infrastructure_lifecycle_tco",
+  "note": "fetches plain text 2026-12-07; greenretrofitguide.com and masshvac.com also fetch; mass.gov info pages still 403"
  },
  {
   "host": "thehartford.com",
