@@ -1,7 +1,7 @@
 ---
-title: "45 Machines per Employee: Who Owns the Keys?"
+title: "Non-Human Identity Governance: Who Owns the Keys?"
 vertical: enterprise_ai_governance
-meta_title: "45 Machines per Employee: Who Owns the Keys?"
+meta_title: "Non-Human Identity Governance: Who Owns the Keys?"
 meta_description: "Bot logins outnumber staff 45:1 to 109:1, AI agents are live in almost every large firm, and the EU AI Act tops fines at 35 million euros. How to sequence a fix."
 primary_keyword: non-human identity governance
 secondary_keywords: [machine identity governance, identity sprawl, agentic identity security, least privilege]
