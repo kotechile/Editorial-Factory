@@ -1,0 +1,123 @@
+{
+  "slug": "nhi-governance-outnumbers-employees",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "One large brass key silhouette above a dense drift of dozens of small graphite keys on torn rag paper.",
+      "caption": "The directory holds up to 144 machine logins for every person, and the access-review ledger was never sized for the swarm.",
+      "title": "One large key above a swarm of small machine keys",
+      "bytes": 393228,
+      "sha256": "sha256:d8f144f7b4e0bd99513240c3202431e5"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Bot Logins Outnumber Staff 109 To 1. One large brass key silhouette above a dense drift of dozens of small graphite keys on torn rag paper.",
+      "caption": "Bot Logins Outnumber Staff 109 To 1: Agents roam on keys nobody can list, and EU fines now reach 7% of revenue.",
+      "title": "Bot Logins Outnumber Staff 109 To 1",
+      "bytes": 399232,
+      "sha256": "sha256:fc879bf3a1c19d0402e45282e4107ab111212f1a0e09741e6c2c876441defafe"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage on a brushed-steel desk in a darkened control room. A torn ledger sheet with blank ruled rows lies off-centre; one large brass-foil key silhouette, cleanly cut, rests high on the right third of the sheet, and a dense fanned drift of dozens of small matte graphite keys spills across the lower left, layered two deep, each layer casting a physical shadow. Hand-torn rag paper with visible fibre, halftone newsprint texture, fine film grain. One raking light from the upper left throws long shadows across the paper. Palette of graphite, bone white and copper. Extreme asymmetry with a generous empty margin upper left. No people, no text.",
+  "negative_prompt": "garbled text, random letters, legible numbers, watermarks, logos",
+  "rationale": "Non-human identity is a governance dilemma with no physical facility, machine or freight to photograph, which is precisely the case the cut-paper collage treatment exists for. The key is the article's own protagonist object \u2014 'a new key is born' \u2014 and the one-versus-many silhouette field states the 109:1 ratio legibly at card size, while the blank ruled ledger sheet carries the access review that cannot list the fleet.",
+  "cue": "Who Owns the Keys?",
+  "subject": "one large key silhouette above a dense swarm of dozens of small machine-key silhouettes on a torn blank ledger sheet",
+  "core_thesis": "Machine identities \u2014 service keys, tokens and agent credentials \u2014 outnumber human accounts in the average firm by 45 to 144 to one, and with AI agents live in 99 of 100 firms, an identity program sized for headcount is already obsolete.",
+  "core_conflict": "A decade of unreviewed key issuance and run-time agent minting collides with least-privilege governance and the EU AI Act's 35-million-euro, 7%-of-revenue fine \u2014 a sprawling machine fleet nobody chose versus a review process built for people.",
+  "composition": "Extreme asymmetry: one large key high on the right third, the small-key swarm fanning densely into the lower left, generous empty rag-paper margin upper left.",
+  "alt_text": "Bot Logins Outnumber Staff 109 To 1. One large brass key silhouette above a dense drift of dozens of small graphite keys on torn rag paper.",
+  "caption": "Bot Logins Outnumber Staff 109 To 1: Agents roam on keys nobody can list, and EU fines now reach 7% of revenue.",
+  "title": "Bot Logins Outnumber Staff 109 To 1",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/nhi-governance-outnumbers-employees/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 399232,
+  "sha256": "sha256:fc879bf3a1c19d0402e45282e4107ab111212f1a0e09741e6c2c876441defafe",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 399232,
+    "quality": 64,
+    "sha256": "sha256:fc879bf3a1c19d0402e45282e4107ab111212f1a0e09741e6c2c876441defafe",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:b3b33cc98571c96093ff24206fa9ef55035265894bed39475719efd12a5bcd6f",
+  "render_phash": "fc077f037f413e591cf90cb10867098b038b0dcf074f028f099f091d509fc09b",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "One large copper-colored key silhouette on the upper right of a torn ruled ledger sheet, with a dense swarm of dozens of small dark machine-key silhouettes fanning into the lower left, on a grey surface with empty margin upper left.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The one-large-key-over-many-small-keys composition directly visualizes the article's protagonist ratio of machine identities outnumbering human ones, matching the ordered frame."
+  },
+  "source_hash": "sha256:fa189279400d8d200da8cd19d92026b6",
+  "source_chars": 5206,
+  "task_id": "2702769cfd78efef6ccc657692ebf85d",
+  "credits": 18.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/workers/images/image_3c80747d57a70edceecd57edab71a10e.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage on a brushed-steel desk in a darkened control room. A torn ledger sheet with blank ruled rows lies off-centre; one large brass-foil key silhouette, cleanly cut, rests high on the right third of the sheet, and a dense fanned drift of dozens of small matte graphite keys spills across the lower left, layered two deep, each layer casting a physical shadow. Hand-torn rag paper with visible fibre, halftone newsprint texture, fine film grain. One raking light from the upper left throws long shadows across the paper. Palette of graphite, bone white and copper. Extreme asymmetry with a generous empty margin upper left. No people, no text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-07T18:15:29+00:00",
+  "overlay": {
+    "kicker": "MACHINE IDENTITIES // ACCESS CONTROL",
+    "title": "BOT LOGINS OUTNUMBER STAFF 109 TO 1",
+    "hook": "Agents roam on keys nobody can list, and EU fines now reach 7% of revenue",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.54,
+    "target": 5.5,
+    "clutter": 0.428,
+    "region_rgb": [
+      68,
+      70,
+      67
+    ],
+    "binding_rgb": [
+      135,
+      135,
+      127
+    ],
+    "title_lines": [
+      "BOT LOGINS",
+      "OUTNUMBER",
+      "STAFF 109 TO 1"
+    ],
+    "subject": 0.215,
+    "ink_subject": 0.045,
+    "spike": 0.354,
+    "generated_at": "2026-12-07T18:15:29+00:00"
+  }
+}

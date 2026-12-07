@@ -1,6 +1,7 @@
 ---
 title: "Non-Human Identity Governance: Who Owns the Keys?"
 vertical: enterprise_ai_governance
+slug: nhi-governance-outnumbers-employees
 meta_title: "Non-Human Identity Governance: Who Owns the Keys?"
 meta_description: "Bot logins outnumber staff 45:1 to 109:1, AI agents are live in almost every large firm, and the EU AI Act tops fines at 35 million euros. How to sequence a fix."
 primary_keyword: non-human identity governance
@@ -10,6 +11,12 @@ archetype: evergreen
 evergreen: true
 persona: enterprise_cai
 one_big_thing: "Rubrik Zero Labs measures 45 machine accounts per human in the average firm; Entro Labs measures 144:1 in platform-heavy shops; Palo Alto's 2026 Identity Security Landscape puts it at 109:1 and finds 99 of 100 firms have adopted AI agents. Fixing that fleet — inventory, least privilege, short-lived keys, egress fencing — is a sequencing problem, and the EU AI Act tops fines at 35 million euros or 7% of yearly revenue."
+image_path: "context/assets/illustrations/nhi-governance-outnumbers-employees/featured.jpg"
+image_style: "paper_collage"
+image_model: "nanobanana"
+image_alt: "Bot Logins Outnumber Staff 109 To 1. One large brass key silhouette above a dense drift of dozens of small graphite keys on torn rag paper."
+image_caption: "Bot Logins Outnumber Staff 109 To 1: Agents roam on keys nobody can list, and EU fines now reach 7% of revenue."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 sources:

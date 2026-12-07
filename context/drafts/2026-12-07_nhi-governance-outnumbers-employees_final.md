@@ -1,6 +1,7 @@
 ---
 title: "Non-Human Identity Governance: Who Owns the Keys?"
 vertical: enterprise_ai_governance
+slug: nhi-governance-outnumbers-employees
 meta_title: "Non-Human Identity Governance: Who Owns the Keys?"
 meta_description: "Bot logins outnumber staff 45:1 to 109:1, AI agents are live in almost every large firm, and the EU AI Act tops fines at 35 million euros. How to sequence a fix."
 primary_keyword: non-human identity governance
