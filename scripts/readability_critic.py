@@ -203,8 +203,12 @@ def structure_findings(text: str, reg: dict) -> list[str]:
         # reported only "missing <!-- tldr -->". Name the real defect, which the order check below
         # can never see because the section is already gone.
         body = raw_body(text)
-        after_cut = re.split(r"^##\s*Related reading\s*$", body, flags=re.M | re.I)[-1]
-        misplaced = [m for m in missing if _MARKER_RE.search(after_cut)]
+        if not re.search(r"^##\s*Related reading\s*$", body, flags=re.M | re.I):
+            missing = []  # no generated Related-reading block in the artifact; nothing sits after it
+            after_cut = ""
+        else:
+            after_cut = re.split(r"^##\s*Related reading\s*$", body, flags=re.M | re.I)[-1]
+        misplaced = [m for m in missing if after_cut and after_cut != body and _MARKER_RE.search(after_cut)]
         if misplaced:
             fails.append("'At a glance' sits at the foot of the piece, after Related reading — it "
                          "is the second thing the reader sees: move the <!-- tldr --> block "

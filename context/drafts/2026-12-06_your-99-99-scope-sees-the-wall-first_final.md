@@ -14,7 +14,7 @@ meta_description: "Three inspection cameras, one drywall decision. The $99.99 De
 image_path: "context/assets/illustrations/your-99-99-scope-sees-the-wall-first/featured.jpg"
 image_style: "cinematic_still"
 image_model: "flux"
-image_alt: "The $99 Scope Wins The Drywall Inspection. An inspection scope's cable drops through a drywall cutout into a dark wall cavity, its monitor"
+image_alt: "A black inspection-camera cable drops from a hand-held monitor through a drywall cutout into a dark wall cavity between two studs."
 image_caption: "The $99 Scope Wins The Drywall Inspection: A wall bay is a straight drop — reach and a second lens win it, not a $499 joystick."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---

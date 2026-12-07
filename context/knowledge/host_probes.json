@@ -696,6 +696,14 @@
   "note": "serves full report page to plain fetch; in-page date line 'First annual edition, October 2026'"
  },
  {
+  "host": "depstech.com",
+  "url": "https://depstech.com",
+  "verdict": "fetchable",
+  "as_of": "2026-12-06",
+  "vertical": "home_diagnostics_tech",
+  "note": "Shopify store; same .js cart-record pattern; rendered page carries '16.5ft(5M)' etc. Several tiles are out of stock on depstech.com while Amazon carries them \u2014 read the variant available flag before the price table."
+ },
+ {
   "host": "developers.cloudflare.com",
   "url": "https://developers.cloudflare.com/r2/pricing/",
   "verdict": "fetchable",
@@ -3190,6 +3198,14 @@
   "as_of": "2026-11-10",
   "vertical": "workstation_compute_economics",
   "note": "al.com` product pages (HTTP 403 \"Request Rejected\"), `kingston.com`, `teamgroupinc.com` and `docs.nvidia.com` DGX system guides (`unreachable`), `semiconductor.samsung.com` (11 KB, spec tabl"
+ },
+ {
+  "host": "teslong.com",
+  "url": "https://teslong.com",
+  "verdict": "fetchable",
+  "as_of": "2026-12-06",
+  "vertical": "home_diagnostics_tech",
+  "note": "Shopify store; product .js endpoint returns title/variants with price in cents and available flag \u2014 use for cart figures; rendered pages carry spec tokens (210\u00b0, 3000mAh, 8.5 mm)."
  },
  {
   "host": "thehartford.com",

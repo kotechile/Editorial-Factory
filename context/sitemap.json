@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:20:29Z",
+  "updated_at": "2026-12-07T11:33:18Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9080,6 +9080,23 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-12-06",
+      "public": false
+    },
+    {
+      "slug": "2026-12-07_agent-governance-bought-not-tested",
+      "title": "Everyone Is Buying Agent Control. Almost Nobody Can Use It.",
+      "vertical": "enterprise_ai_governance",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "Authority is handed out; the stop is rare",
+        "By the numbers",
+        "What I'd watch: the drill, not the license",
+        "The catch"
+      ],
+      "target_persona": "",
+      "date": "2026-12-07",
       "public": false
     }
   ]

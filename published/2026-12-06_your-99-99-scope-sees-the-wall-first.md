@@ -14,7 +14,7 @@ meta_description: "Three inspection cameras, one drywall decision. The $99.99 De
 image_path: "context/assets/illustrations/your-99-99-scope-sees-the-wall-first/featured.jpg"
 image_style: "cinematic_still"
 image_model: "flux"
-image_alt: "The $99 Scope Wins The Drywall Inspection. An inspection scope's cable drops through a drywall cutout into a dark wall cavity, its monitor"
+image_alt: "A black inspection-camera cable drops from a hand-held monitor through a drywall cutout into a dark wall cavity between two studs."
 image_caption: "The $99 Scope Wins The Drywall Inspection: A wall bay is a straight drop — reach and a second lens win it, not a $499 joystick."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
@@ -30,7 +30,7 @@ A comparison of three inspection cameras — the $99.99 Depstech DS700SE, the $9
 <!-- tension -->
 ## The big picture
 
-The three cameras disagree about one thing: whether the tip should bend. The TD450S-R and the TF550 both swing their tips through 210 degrees [2], driven by a joystick or control wheel, which is what it takes to look sideways at a valve seat, up a duct elbow, or back along a cylinder wall. The DS700SE does not bend at all; its tip goes where the semi-rigid cable is shaped to go. What I notice, reading the three spec sheets side by side, is that this asymmetry runs backwards for the drywall job. A wall bay is a vertical slot the cable drops straight into, so steering adds cost and nothing else. The steerable tip earns its premium in the engine block or the air handler, where the target sits to the side of the access hole.
+The three cameras disagree about one thing: whether the tip should bend. The TD450S-R and the TF550 both swing their tips through 210 degrees [2], driven by a joystick or control wheel, which is what it takes to look sideways at a valve seat, up a duct elbow, or back along a cylinder wall. The DS700SE does not bend at all; its tip goes where the semi-rigid cable is shaped to go. What I notice, reading the three spec sheets side by side, is that this asymmetry runs backwards for the drywall job. A wall bay is a vertical slot the cable drops straight into, so steering adds cost and nothing else. A cheap scope's optics also come with a catching distance — [your $149.99 scope's blind spot](/your-149-99-scope-blinds-at-3-94/) measured exactly how short a lens stops resolving. The steerable tip earns its premium in the engine block or the air handler, where the target sits to the side of the access hole.
 
 Reach is the second split, and it decides most jobs before lens quality enters. The DS700SE carries 16.5 ft (5 m) of cable [1]. Both Teslong probes run about 5 ft (1.5–1.55 m) [2]. Five feet covers an engine bay, a duct elbow, or a first-floor wall bay from the outlet cutout up past mid-wall. It does not cover a whole cavity from baseboard to top plate, a ceiling run from a floor below, or a drain from the cleanout back to the stack.
 
