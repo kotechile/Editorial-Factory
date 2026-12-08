@@ -1,0 +1,113 @@
+{
+  "slug": "doordash-cut-ai-search-costs-98",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A dark data hall at dusk, its central routing corridor glowing amber \u2014 the one lit seam between two unlit server wings.",
+      "caption": "The bill never lived in the model; it lived in the wiring \u2014 and the wiring is the part a team can own.",
+      "title": "Lit seam gateway corridor, data hall at blue hour",
+      "bytes": 339325,
+      "sha256": "sha256:e58536ed6517b306284b231aa3575528"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Anamorphic 35mm architectural photograph at blue hour: a long modern data hall of brushed steel and grey concrete in an industrial yard, framed low and wide. Its dark facade is split by a tall central glass routing corridor that glows warm amber from within \u2014 the one lit seam between two unlit server halls, rack silhouettes faint behind the glass \u2014 spilling warm light leftward across the concrete apron. Deep cobalt dusk sky, cable trays along the roofline, a single lit doorway for scale. Wide 16:9 framing, the hall off-centre on the right two-thirds, empty yard and sky on the left third, long-exposure calm, no people, crisp clear air, fine film grain.",
+  "negative_prompt": "garbled text, random lettering, watermarks",
+  "rationale": "This is a systemic architecture story with no purchasable hero, so macro and product-shot treatments would strip the environment that makes it legible. Architectural night lets the thesis be stated literally: the one lit layer of a dark data hall at dusk is the seam, running \u2014 and staying cache-warm \u2014 while everything around it sleeps. It also rotates cleanly away from the desk's recent long-lens, collage and cinematic frames.",
+  "cue": "The savings live in the seam, not the model",
+  "subject": "a data hall whose single glowing central routing corridor \u2014 the search gateway seam between two dark server wings \u2014 carries all the light in the frame",
+  "core_thesis": "Most of an AI search bill is an artefact of where the wiring lives: DoorDash cut search costs more than 98% with accuracy intact by pulling retrieval out of the vendor's call into a shared gateway it runs itself \u2014 the savings live in the seam, not the model.",
+  "core_conflict": "Vendor-coupled search hidden inside the model call \u2014 duplicated per-query charges, invisible cost and latency, lock-in to one integration \u2014 versus a self-run decoupled gateway whose shared cache, configurable retrieval depth and swappable providers made the decisions configuration rather than code.",
+  "composition": "extreme asymmetry: the long hall fills the right two-thirds of the 16:9 frame with its lit seam corridor at the golden-section line, empty cobalt yard and dusk sky on the left third",
+  "alt_text": "DoorDash Cut AI Search Costs 98%. A dark data hall at dusk, its central routing corridor glowing amber \u2014 the one lit seam between two unlit",
+  "caption": "DoorDash Cut AI Search Costs 98%: The savings live in the seam, not the model \u2014 the bill was a design choice.",
+  "title": "DoorDash Cut AI Search Costs 98%",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/doordash-cut-ai-search-costs-98/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 398655,
+  "sha256": "sha256:2f1e13113176bb236ae003345829ce8b3c80579531948e22493bded13ae25440",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 398655,
+    "quality": 84,
+    "sha256": "sha256:2f1e13113176bb236ae003345829ce8b3c80579531948e22493bded13ae25440",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:29c16b75de90187786a8f9791f1d2d60b5c5718c06939dcb18e0f590e7feccba",
+  "render_phash": "0133016604cc07310b470b0d130f335d7303731b73f901bb039f03cb03fc01bf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A large windowless industrial building at dusk with two dark paneled wings flanking a single glowing glass-walled central section whose warm light spills onto an empty paved yard under a dark blue sky.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The image literally shows the article's mechanism \u2014 one lit seam between two dark wings carrying all the light \u2014 matching the ordered 'lit architecture at dusk' frame of a gateway seam, with no contradicting industry or off-topic protagonist visible."
+  },
+  "source_hash": "sha256:7974f1fa0d4c3e3cbb5a05832a099017",
+  "source_chars": 4386,
+  "task_id": "7fb918fa39225ca22a33b978ab4af4c3",
+  "credits": 5.0,
+  "cost_ms": 67,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/7fb918fa39225ca22a33b978ab4af4c3_1796730055440.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Anamorphic 35mm architectural photograph at blue hour: a long modern data hall of brushed steel and grey concrete in an industrial yard, framed low and wide. Its dark facade is split by a tall central glass routing corridor that glows warm amber from within \u2014 the one lit seam between two unlit server halls, rack silhouettes faint behind the glass \u2014 spilling warm light leftward across the concrete apron. Deep cobalt dusk sky, cable trays along the roofline, a single lit doorway for scale. Wide 16:9 framing, the hall off-centre on the right two-thirds, empty yard and sky on the left third, long-exposure calm, no people, crisp clear air, fine film grain.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T11:41:02+00:00",
+  "overlay": {
+    "kicker": "AI SEARCH COSTS // GROUNDING GATEWAY",
+    "title": "DOORDASH CUT AI SEARCH COSTS 98%",
+    "hook": "The savings live in the seam, not the model \u2014 the bill was a design choice",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 7.08,
+    "target": 4.5,
+    "clutter": 0.151,
+    "region_rgb": [
+      28,
+      60,
+      83
+    ],
+    "binding_rgb": [
+      50,
+      83,
+      100
+    ],
+    "title_lines": [
+      "DOORDASH CUT",
+      "AI SEARCH COSTS",
+      "98%"
+    ],
+    "subject": 0.069,
+    "ink_subject": 0.014,
+    "spike": 0.087,
+    "generated_at": "2026-12-08T11:41:02+00:00"
+  }
+}

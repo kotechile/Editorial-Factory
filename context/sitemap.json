@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:11:56Z",
+  "updated_at": "2026-12-08T11:42:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9229,8 +9229,26 @@
       "public": false
     },
     {
+      "slug": "2026-12-08_doordash-cut-ai-search-costs-98",
+      "title": "DoorDash Cut AI Search Costs 98% \u2014 Wiring, Not Model",
+      "vertical": "enterprise_tech_leadership",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The bill hid inside the call",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
+      "date": "2026-12-08",
+      "public": false
+    },
+    {
       "slug": "2026-12-08_texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
-      "title": "Data Center Interconnection Queue: Texas Cut 300 GW From the Queue. Exchange Died the Same Week.",
+      "title": "Data Center Interconnection Queue: 300 GW Cut, Not Built",
       "vertical": "nhil_infrastructure_ops",
       "primary_keyword": "data center interconnection queue",
       "secondary_keywords": [

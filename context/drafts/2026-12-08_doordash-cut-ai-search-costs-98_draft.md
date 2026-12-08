@@ -24,18 +24,18 @@ DoorDash's team named three costs of that coupling. Two agents asking the same q
 The fix was Decoupled Search Grounding, a shared gateway built on MCP (the Model Context Protocol many agent tools now speak) [1]. The gateway sits between the agents, the reasoning model, and a registry of swappable search providers. Which provider to call, when to fall back, how deep to search, and how to cache — each of those became configuration rather than code [1]. The cache is shared, so it warms faster as more workloads route through it. The reasoning model never changed. The cost still collapsed.
 
 ## By the numbers
-- **98% lower search cost:** The evaluation matched the vendor's built-in search accuracy at a fraction of the price [1]
-- **99.4% cache hit rate:** Warm-cache search cost fell to $0.0045 per 1,000 queries from $0.7385 [1]
+- **98% lower search cost:** The evaluation matched the vendor's built-in search accuracy at a fraction of the price [1].
+- **99.4% cache hit rate:** Warm-cache search cost fell to $0.0045 per 1,000 queries from $0.7385 [1].
 
 <!-- tactical-insight -->
 ## Where this bites
-The teams closest to this problem now treat retrieval depth, the number of evidence results a model sees, as a knob they own [1]. DoorDash measured it on SimpleQA, a short-answer benchmark, so the test set is made of simple questions. Going from 2 results to 6 lifted average accuracy from 78.7% to 84.9%. Pushing to 10 added only 0.6 points more [1]. So depth 6 is an evidence-backed default, with a clear trade against speed or cost.
+The teams closest to this problem now treat retrieval depth, the number of evidence results a model sees, as a knob they own [1]. DoorDash measured it on SimpleQA, a short-answer benchmark built from simple questions. Going from 2 results to 6 lifted average accuracy from 78.7% to 84.9%. Pushing to 10 added only 0.6 points more [1]. So depth 6 is an evidence-backed default, with a clear trade against speed or cost.
 
 The gateway also exposed a behavioural cost nobody budgets for. On HotpotQA, Claude Sonnet 4 running the vendor's search ignored an explicit "answer only" instruction 78.1% of the time [1]. Its answers opened with "Based on the search results…", which broke the parsers downstream. Evidence delivered as a structured tool response did not trigger that [1]. Coding agents are drifting the same way. Mistral's newest agent, Vibe, is pitched at large existing codebases rather than fresh scaffolds [2]. The industry's attention is moving from which model you rent to what sits around it.
 
 <!-- nuanced-takeaway -->
 ## The catch
-This is one production workload, not a law of economics. The evaluation set is DoorDash's own query traffic, and the baseline is one named model-and-vendor pair. The result also leans on third-party search vendors whose prices can move. The team's own words: "the durable result is the interface, not the price point" [1]. Questions needing several steps of reasoning benefit less than simple lookups [1]. And the seam has its own bill — [a shared MCP layer that picks the wrong tools](/your-mcp-mandate-ships-100-wrong-tool-risk/) ships wrong-tool risk on every call, so the control that cut the cost has to be governed like any other production path.
+This is one production workload, not a law of economics. The evaluation set (the slice of traffic the numbers come from) is DoorDash's own query traffic, and the baseline is one named model-and-vendor pair. The result also leans on third-party search vendors whose prices can move. The team's own words: "the durable result is the interface, not the price point" [1]. Questions needing several steps of reasoning benefit less than simple lookups [1]. And the seam has its own bill — [a shared MCP layer that picks the wrong tools](/your-mcp-mandate-ships-100-wrong-tool-risk/) ships wrong-tool risk on every call, so the control that cut the cost has to be governed like any other production path.
 
 ## Sources
 - [1] DoorDash Engineering (Swaroop Chitlur, Sudeep Das), "How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy", 2026-11-30 — https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/
