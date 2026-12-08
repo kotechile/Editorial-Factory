@@ -1,0 +1,118 @@
+{
+  "slug": "where-the-automation-loop-lives",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Smart home hub opened on a closet shelf, copper control loop exposed inside, cabled to a wall switch still mid-flip.",
+      "caption": "The vendor can kill the ring, but the loop inside the house keeps the switch flipping.",
+      "title": "Opened Hub, Local Loop: The Kill-Switch Test",
+      "bytes": 365115,
+      "sha256": "sha256:7e60689054e1795b90b42b46f91b4eef"
+    }
+  ],
+  "style": "component_assembly",
+  "style_label": "Modular component assembly",
+  "style_when": "the story is a single number, rule, gate or shift and restraint is the point \u2014 with no scene to photograph, the frame must still be a real assembly: a modular bay, an unlatched inspection gate, a rack of blades, an interlocking connector",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte modular assembly in a utility closet: an unbranded smart home hub, a bone-white puck housing with a dark unlit status ring, sits open on a painted plywood shelf, its cover unlatched and set aside to reveal a circular copper contact loop on the exposed board inside; beside it a graphite rocker wall-switch module connects by a short cable, paddle mid-flip. One hard key light rakes from the left, throwing long cast shadows right across the shelf; deep pine green drywall behind, brushed steel brackets, matte polymer and painted wood, crisp focus with soft falloff, fine grain. Extreme asymmetry: the hub commands the right third, long shadow and empty shelf filling the left.",
+  "negative_prompt": "Garbled text, random lettering, printed labels, watermarks, logos.",
+  "rationale": "The story is one rule \u2014 where the loop runs decides who owns the house \u2014 and restraint is the point, so a two-part modular assembly states it: dead status ring outside, living copper loop inside, wall switch still connected. Component assembly's matte parts, single raking key light and long cast shadow give the killed-cloud-versus-local-loop tension physical weight in the home's own world.",
+  "cue": "does the switch still flip when the vendor vanishes",
+  "subject": "An unbranded smart home hub opened to show the automation loop inside, beside a connected wall switch on a utility-closet shelf",
+  "core_thesis": "Three smart-home vendors proved that a hub whose control loop runs on the vendor's cloud dies with the vendor, so the only automation that survives is the loop running on hardware inside your house.",
+  "core_conflict": "Cloud-dependent convenience and remote kill-switch authority versus local-first ownership that keeps flipping wall switches after the vendor vanishes.",
+  "composition": "Extreme asymmetry, 16:9: hub assembly commands the right third of the frame, one long cast shadow and empty painted shelf filling the left half as editorial negative space",
+  "alt_text": "Ask The Kill-Switch Question. Smart home hub opened on a closet shelf, copper control loop exposed inside, cabled to a wall switch still",
+  "caption": "Ask The Kill-Switch Question: Revolv, Wink and Insteon proved it \u2014 where the loop runs decides who owns your house.",
+  "title": "Ask The Kill-Switch Question",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {
+    "style": "component_assembly",
+    "model": "nanobanana"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/where-the-automation-loop-lives/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 381482,
+  "sha256": "sha256:738720a422d719b6b272c304f065e2670fb43de92bac306a72770ba1bedc9797",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 381482,
+    "quality": 80,
+    "sha256": "sha256:738720a422d719b6b272c304f065e2670fb43de92bac306a72770ba1bedc9797",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:01a634d6902d07c9511178316f9cf15af2df64f2ef81853dae01024aa836e378",
+  "render_phash": "04060406140404c406240fe431f4632429238c730437005e0038027402c4030c",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An opened white circular smart home hub with its lid removed to reveal a green circuit board, sitting on a painted wooden shelf next to a grey rocker wall switch and a coiled black cable, with a long shadow and empty shelf filling the left side of the frame.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.88,
+    "reason": "The image shows exactly the article's own objects\u2014an unbranded smart home hub opened to expose its internals and a wall switch\u2014matching the ordered composition of hub right, negative space left, and directly supporting the kill-switch headline."
+  },
+  "source_hash": "sha256:8a910a0524adce978ede1b4a7e671142",
+  "source_chars": 3496,
+  "task_id": "4b6d70d02e6a8b1892b0838b27354046",
+  "credits": 18.0,
+  "cost_ms": 20,
+  "provider_url": "https://tempfile.aiquickdraw.com/fa715321/8b3aa4b1955e18b22114aac6f38aa669.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte modular assembly in a utility closet: an unbranded smart home hub, a bone-white puck housing with a dark unlit status ring, sits open on a painted plywood shelf, its cover unlatched and set aside to reveal a circular copper contact loop on the exposed board inside; beside it a graphite rocker wall-switch module connects by a short cable, paddle mid-flip. One hard key light rakes from the left, throwing long cast shadows right across the shelf; deep pine green drywall behind, brushed steel brackets, matte polymer and painted wood, crisp focus with soft falloff, fine grain. Extreme asymmetry: the hub commands the right third, long shadow and empty shelf filling the left.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-08T19:18:27+00:00",
+  "overlay": {
+    "kicker": "SMART HOME HUBS // VENDOR CLOUD DEATH",
+    "title": "ASK THE KILL-SWITCH QUESTION",
+    "hook": "Revolv, Wink and Insteon proved it \u2014 where the loop runs decides who owns your house",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.5,
+    "target": 5.5,
+    "clutter": 0.441,
+    "region_rgb": [
+      47,
+      49,
+      42
+    ],
+    "binding_rgb": [
+      128,
+      124,
+      113
+    ],
+    "title_lines": [
+      "ASK THE",
+      "KILL-SWITCH",
+      "QUESTION"
+    ],
+    "subject": 0.194,
+    "ink_subject": 0.061,
+    "spike": 0.51,
+    "generated_at": "2026-12-08T19:18:27+00:00"
+  }
+}

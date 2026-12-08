@@ -3928,6 +3928,14 @@
   "note": "read at source this run"
  },
  {
+  "host": "www.theregister.com",
+  "url": "https://www.theregister.com/2020/05/11/wink_subscription",
+  "verdict": "fetchable",
+  "as_of": "2026-12-08",
+  "vertical": "smart_home_telemetry",
+  "note": "theregister.com fetches first try with EditorialFactorySourceVerifier/1.0 (200, ~8.8KB plain text); tinkertry.com also (22.7KB). arstechnica.com + theverge.com return empty text / 404 via fetch_source \u2014 for the Revolv/Wi"
+ },
+ {
   "host": "www.thisoldhouse.com",
   "url": "https://www.thisoldhouse.com/heating-cooling/reviews/hvac-maintenance-cost",
   "verdict": "fetchable",

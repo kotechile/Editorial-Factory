@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:07:06Z",
+  "updated_at": "2026-12-08T19:40:41Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9348,6 +9348,27 @@
         "Related reading"
       ],
       "target_persona": "pro_homeowner",
+      "date": "2026-12-08",
+      "public": false
+    },
+    {
+      "slug": "2026-12-08_your-5090-power-bill-7-cents-an-hour",
+      "title": "Your GPU Power Cost: 7.7 Cents an Hour",
+      "vertical": "workstation_compute_economics",
+      "primary_keyword": "GPU power cost",
+      "secondary_keywords": [
+        "local inference electricity cost",
+        "GPU-hour power bill"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why watts were never the decision",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "infra_engineer",
       "date": "2026-12-08",
       "public": false
     },

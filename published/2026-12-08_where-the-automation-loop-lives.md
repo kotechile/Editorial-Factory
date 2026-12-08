@@ -12,9 +12,12 @@ persona: pro_homeowner
 one_big_thing: "Three vendors killed or rented out their customers' smart homes. The lesson is one question: where does the automation loop run when the vendor is gone?"
 date: 2026-12-08
 slug: where-the-automation-loop-lives
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_alt: "Ask The Kill-Switch Question. Smart home hub opened on a closet shelf, copper control loop exposed inside, cabled to a wall switch still"
+image_caption: "Ask The Kill-Switch Question: Revolv, Wink and Insteon proved it — where the loop runs decides who owns your house."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
+image_path: "context/assets/illustrations/where-the-automation-loop-lives/featured.jpg"
+image_style: "component_assembly"
+image_model: "nanobanana"
 ---
 
 <!-- lead -->

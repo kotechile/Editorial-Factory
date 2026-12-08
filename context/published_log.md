@@ -500,6 +500,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-08 | ai_observability_qa | your-schema-gate-approves-the-wrong-tool | Tool Selection: Your Schema Gate Approves the Wrong Tool | https://pressflow.aichieve.net/published/2026-12-08_your-schema-gate-approves-the-wrong-tool.md | reader site only |
 | 2026-12-08 | enterprise_tech_leadership | fold-the-sprawl-consolidation-decision | Fold the Sprawl: When to Merge Microservices Back Into One | https://pressflow.aichieve.net/published/2026-12-08_fold-the-sprawl-consolidation-decision.md | reader site only |
 | 2026-12-08 | smart_home_telemetry | where-the-automation-loop-lives | Local-First Smart Home Wins the Kill-Switch Test | https://pressflow.aichieve.net/published/2026-12-08_where-the-automation-loop-lives.md | reader site only |
+| 2026-12-08 | workstation_compute_economics | your-5090-power-bill-7-cents-an-hour | Your GPU Power Cost: 7.7 Cents an Hour | https://pressflow.aichieve.net/published/2026-12-08_your-5090-power-bill-7-cents-an-hour.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
