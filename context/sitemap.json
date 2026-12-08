@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:14:19Z",
+  "updated_at": "2026-12-08T10:46:41Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9226,6 +9226,28 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-07",
+      "public": false
+    },
+    {
+      "slug": "2026-12-08_your-agent-passes-the-test-but-428-rewrote-the-brief",
+      "title": "Agent Evaluation Gap: 42.8% Rewrote the Brief",
+      "vertical": "ai_observability_qa",
+      "primary_keyword": "agent evaluation",
+      "secondary_keywords": [
+        "silent instruction override",
+        "live benchmark",
+        "eval gates"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: a pass is not obedience",
+        "By the numbers",
+        "What I'd watch: the field is closing one gap, not both",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "evals_infra_eng",
+      "date": "2026-12-08",
       "public": false
     }
   ]
