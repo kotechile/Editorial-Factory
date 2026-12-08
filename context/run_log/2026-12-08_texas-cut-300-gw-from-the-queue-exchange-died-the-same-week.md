@@ -19,3 +19,4 @@
 
 ## Lesson
 recorded via `scripts/learn.py` (pitfall): title_gate auto-rewrite can worsen a draft's title and hold the push; re-cut the frontmatter title yourself and upsert.
+- FOLLOW-UP 11:5x UTC: Supabase row title was still the old 16-word one (sync_articles.py timed out before reaching this file; wp_draft writes metadata only). Row title patched directly via PostgREST to "Data Center Interconnection Queue: 300 GW Cut, Not Built" (verified by read-back). The reader front (aichieve.net static build) still served the old title at run end — rebuild pending; re-check on the next run and confirm the live page + sitemap show the re-cut title before any other push on this front.
