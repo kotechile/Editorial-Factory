@@ -1,0 +1,113 @@
+{
+  "slug": "texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A high-voltage substation's transformer banks and gantries split against a receding data-hall server rack row under hard raking sun.",
+      "caption": "The Texas grid and Exchange Online failed the same week for the same reason \u2014 both queues admitted bulk nobody had audited.",
+      "title": "Split frame: substation gate against the data-hall queue",
+      "bytes": 382649,
+      "sha256": "sha256:3492d7709eaee3135882d28c7fb38612"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Split-screen diptych, 200mm telephoto compression, flat stacked perspective, deep focus throughout. Left half: a high-voltage substation \u2014 transformer banks, galvanised steel gantries and copper busbars under hard low sun raking from the left, deep industrial shadows. Right half: a data hall rack row receding in one-point perspective, steel-blue server cabinets with small amber status lights, bundled cable sheathing overhead, the same hard sunlight slanting through a high window. A clean vertical seam divides the two halves, unified contrast and palette of graphite, oxidised red and steel blue. Crisp clear air, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos",
+  "rationale": "Scale is the story \u2014 293 GW of asks against a 33.3 GW peak, 8.8 times the grid's record \u2014 and telephoto compression is the treatment built to make a reader feel magnitude through stacked industrial layers. The article's own structure pairs two failures in the same week, so a split-screen diptych with a clean seam states the grid leg and the software leg in one frame while keeping both halves inside the site's world.",
+  "cue": "Texas Cut 300 GW From the Queue",
+  "subject": "a high-voltage interconnection substation's transformer banks and gantries split against a receding data-hall server rack row",
+  "core_thesis": "Un-audited bulk is the failure mode on both sides of one November week \u2014 293 GW of unverified data-center power asks against a 33.3 GW grid peak, and a request queue that swallowed Exchange Online \u2014 and the fix is a gate that audits and refuses what it admits.",
+  "core_conflict": "Effectively unlimited paper demand \u2014 interconnection asks nobody has verified, request queues nobody has bounded \u2014 versus finite checked capacity: a grid that peaks at 33.3 GW and servers that drain work at a fixed rate.",
+  "composition": "split-screen diptych with left-right scenario contrast: substation occupying the left half, data-hall rack row the right, divided by a clean vertical seam under one unified light",
+  "alt_text": "Texas Cut 300 GW, Exchange Died. A high-voltage substation's transformer banks and gantries split against a receding data-hall server rack",
+  "caption": "Texas Cut 300 GW, Exchange Died: Two November queues drowned in unchecked bulk \u2014 only one had an auditor.",
+  "title": "Texas Cut 300 GW, Exchange Died",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 403542,
+  "sha256": "sha256:c6e6ac8fa17934ea9d0b4da4fdf080a798439c4634ac827233226cbd16dbf10e",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 403542,
+    "quality": 68,
+    "sha256": "sha256:c6e6ac8fa17934ea9d0b4da4fdf080a798439c4634ac827233226cbd16dbf10e",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:dd9b793507e46945691d4eeee2049045dc43d743871f5c3c23eeddd62980616d",
+  "render_phash": "0585858d658f21af918f958725864b87eb8fc387e78fc7877f83378f0f0f070f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych with a high-voltage electrical substation featuring transformer banks, insulator strings, and steel gantries on the left half, and a receding data-center aisle of dark server rack rows with overhead cable bundles and a bright window at the far end on the right half, divided by a clean vertical seam.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image directly depicts the article's two protagonists\u2014the grid interconnection substation and the data-hall rack row\u2014split as ordered, matching the story's mechanism of power queues versus data-center demand without contradicting any claim."
+  },
+  "source_hash": "sha256:cd698f2b8d5409139216da4560960ce8",
+  "source_chars": 3076,
+  "task_id": "eecb425621240fdb81ec90ff737160b0",
+  "credits": 5.0,
+  "cost_ms": 25,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/eecb425621240fdb81ec90ff737160b0_1796728273617.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Split-screen diptych, 200mm telephoto compression, flat stacked perspective, deep focus throughout. Left half: a high-voltage substation \u2014 transformer banks, galvanised steel gantries and copper busbars under hard low sun raking from the left, deep industrial shadows. Right half: a data hall rack row receding in one-point perspective, steel-blue server cabinets with small amber status lights, bundled cable sheathing overhead, the same hard sunlight slanting through a high window. A clean vertical seam divides the two halves, unified contrast and palette of graphite, oxidised red and steel blue. Crisp clear air, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T11:11:16+00:00",
+  "overlay": {
+    "kicker": "DATA CENTER POWER // QUEUE DISCIPLINE",
+    "title": "TEXAS CUT 300 GW, EXCHANGE DIED",
+    "hook": "Two November queues drowned in unchecked bulk \u2014 only one had an auditor",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.96,
+    "target": 5.5,
+    "clutter": 0.341,
+    "region_rgb": [
+      69,
+      72,
+      75
+    ],
+    "binding_rgb": [
+      107,
+      119,
+      131
+    ],
+    "title_lines": [
+      "TEXAS CUT 300",
+      "GW, EXCHANGE",
+      "DIED"
+    ],
+    "subject": 0.181,
+    "ink_subject": 0.039,
+    "spike": 0.296,
+    "generated_at": "2026-12-08T11:11:16+00:00"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:46:41Z",
+  "updated_at": "2026-12-08T11:11:56Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9226,6 +9226,29 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-07",
+      "public": false
+    },
+    {
+      "slug": "2026-12-08_texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
+      "title": "Data Center Interconnection Queue: Texas Cut 300 GW From the Queue. Exchange Died the Same Week.",
+      "vertical": "nhil_infrastructure_ops",
+      "primary_keyword": "data center interconnection queue",
+      "secondary_keywords": [
+        "Batch Zero audit",
+        "admission control",
+        "queue exhaustion",
+        "capacity planning"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "A queue is not a plan",
+        "What the operator does next",
+        "The same failure, inside your own stack",
+        "The catch",
+        "What each queue held"
+      ],
+      "target_persona": "it_ops_leader",
+      "date": "2026-12-08",
       "public": false
     },
     {
