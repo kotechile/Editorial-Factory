@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:22:58+00:00",
+  "generated_at": "2026-12-08T14:19:41+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -2616,6 +2616,29 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "heloc-rate-structure-not-cheap-money",
+      "title": "Your HELOC Isn't Cheap Money: 7.21% Sets the Bar",
+      "url": "https://wellroost.com/heloc-rate-structure-not-cheap-money/",
+      "path": "/heloc-rate-structure-not-cheap-money/",
+      "sites_live": {
+        "wellroost.com": "/heloc-rate-structure-not-cheap-money/"
+      },
+      "categories": [
+        "Energy & Efficiency"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "energy-efficiency"
+      ],
+      "excerpt": "A line of credit against your house looks like the cheapest money you will ever touch. Then you read what the deal does.",
+      "modified": "2026-12-07T18:38:15",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "hvac-maintenance-plan-math",
       "title": "HVAC Maintenance Plan: Your $75 or $275 Bill",
       "url": "https://wellroost.com/hvac-maintenance-plan-math/",
@@ -2839,6 +2862,29 @@
       ],
       "excerpt": "The meter is still turning late at night with every tap and appliance off, and the bill has climbed for two months because water is leaking under the slab.",
       "modified": "2026-11-07T19:46:53",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "smart_home_rent_december_15",
+      "title": "Samsung Now Charges $4.99 a Month to Keep Your Smart Home Talking \u2014 and the Meter Starts December 15",
+      "url": "https://wellroost.com/smart_home_rent_december_15/",
+      "path": "/smart_home_rent_december_15/",
+      "sites_live": {
+        "wellroost.com": "/smart_home_rent_december_15/"
+      },
+      "categories": [
+        "Smart Home & Security"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "smart-home-security"
+      ],
+      "excerpt": "On December 15, about 200,000 Home Assistant setups stop talking to Samsung. That number is a Matter Alpha estimate.",
+      "modified": "2026-12-08T12:29:35",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3076,29 +3122,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "your-5-deductible-risks-your-claim",
-      "title": "Your 5% Deductible Risks Your Claim",
-      "url": "https://wellroost.com/your-5-deductible-risks-your-claim/",
-      "path": "/your-5-deductible-risks-your-claim/",
-      "sites_live": {
-        "wellroost.com": "/your-5-deductible-risks-your-claim/"
-      },
-      "categories": [
-        "Home Cost Decisions"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "home-cost-decisions"
-      ],
-      "excerpt": "A 5% hurricane deductible on a $400,000 home hits $20,000 before your insurer pays a dime. The average home claim in 2023 landed at just $20,062.",
-      "modified": "2026-10-31T04:49:05",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "your-6-fixes-one-hidden-code",
       "title": "Your 6 Fixes, One Hidden Code",
       "url": "https://wellroost.com/your-6-fixes-one-hidden-code/",
@@ -3184,29 +3207,6 @@
       ],
       "excerpt": "The Texas Department of Insurance (TDI) announced a 4.3% average home rate cut on 8 October, but 751,000 State Farm Lloyds policies are going up at renewal\u2026",
       "modified": "2026-11-04T13:32:10",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-49-discount-isnt-all-roof",
-      "title": "Your 49% Discount Isn't All Roof",
-      "url": "https://wellroost.com/your-49-discount-isnt-all-roof/",
-      "path": "/your-49-discount-isnt-all-roof/",
-      "sites_live": {
-        "wellroost.com": "/your-49-discount-isnt-all-roof/"
-      },
-      "categories": [
-        "Home Cost Decisions"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "home-cost-decisions"
-      ],
-      "excerpt": "Louisiana will make standard insurers cut the hurricane part of a bill by up to 49% for a FORTIFIED roof, starting January 1, 2027.",
-      "modified": "2026-10-31T04:49:06",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4341,29 +4341,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "your-remodel-loses-to-149-growth",
-      "title": "Your Remodel Loses to 149% Growth",
-      "url": "https://wellroost.com/your-remodel-loses-to-149-growth/",
-      "path": "/your-remodel-loses-to-149-growth/",
-      "sites_live": {
-        "wellroost.com": "/your-remodel-loses-to-149-growth/"
-      },
-      "categories": [
-        "Tools & Equipment"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "tools-equipment"
-      ],
-      "excerpt": "The electrician wiring your kitchen and the one wiring a data center are the same person, and this fall, the data center is winning.",
-      "modified": "2026-10-31T04:49:05",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "your-rent-cap-20-and-24-months",
       "title": "Your Rent Cap: 20% and Two Years",
       "url": "https://wellroost.com/your-rent-cap-20-and-24-months/",
@@ -4564,6 +4541,29 @@
       ],
       "excerpt": "SmartThings put its cloud API on a 100,000-call monthly plan and set a December cutoff, eight days before Nabu Casa sold a $69 box for the port you own.",
       "modified": "2026-11-17T12:17:11",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "your-winter-rate-is-under-the-quote",
+      "title": "Heat Pump Winter Rate: The 4-Cent Rate Your Heat-Pump Quote Left Out",
+      "url": "https://wellroost.com/your-winter-rate-is-under-the-quote/",
+      "path": "/your-winter-rate-is-under-the-quote/",
+      "sites_live": {
+        "wellroost.com": "/your-winter-rate-is-under-the-quote/"
+      },
+      "categories": [
+        "Energy & Efficiency"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "energy-efficiency"
+      ],
+      "excerpt": "Massachusetts sells winter power cheaper to heat-pump homes \u2014 enrolled National Grid households pay 2.476 cents on delivery against 6.777, and the first winter\u2026",
+      "modified": "2026-12-07T19:23:36",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4817,6 +4817,29 @@
       ],
       "excerpt": "Running 2,000 fine-tunes on one graphics card costs just 5.5% of peak throughput, because every adapter shares the same heavy base weights.",
       "modified": "2026-10-31T04:48:13",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "2026-10-01_goods-tariff-relief-vs-vessel-fee",
+      "title": "Washington Cuts the Tariff on the Goods. The Fee on the Ship Is About to Snap Back.",
+      "url": "https://aichieve.net/2026-10-01_goods-tariff-relief-vs-vessel-fee/",
+      "path": "/2026-10-01_goods-tariff-relief-vs-vessel-fee/",
+      "sites_live": {
+        "aichieve.net": "/2026-10-01_goods-tariff-relief-vs-vessel-fee/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "On Sept. 27, the U.S.-China Board of Trade recommended cutting tariffs on $30 billion of everyday goods in each direction.",
+      "modified": "2026-12-08T14:18:13",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5757,6 +5780,52 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop",
+      "title": "CFR 2: Rescue Open Orders Fast: The Two-Speed Case Fill Rate Loop",
+      "url": "https://aichieve.net/cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop/",
+      "path": "/cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop/",
+      "sites_live": {
+        "aichieve.net": "/cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Treating every order cut at the same operational speed guarantees two things: you lose cases on the dock today, and you repeat the exact same cut next month. Learn how to split fulfillment into a Fast Loop that rescues open orders before shipment and a Slow Loop that repairs master data permanently.",
+      "modified": "2026-12-08T01:40:43",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant",
+      "title": "CFR 3: \"Stop Zero-ATP Cuts: Align ERP Sourcing and Automate Plant Switches\"",
+      "url": "https://aichieve.net/cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant/",
+      "path": "/cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant/",
+      "sites_live": {
+        "aichieve.net": "/cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Excerpt / Meta Description: When an order receives zero confirmation at entry and gets rejected four days later as a \"Business Decision,\" most teams assume inventory ran out. Learn how to reconstruct the evidence trail to uncover ERP-to-APS sourcing misalignment\u2014and how S/4HANA aATP Alternative-Based Confirmation rescues those orders automatically.",
+      "modified": "2026-12-08T02:08:20",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "cheaper-model-pricier-task",
       "title": "Your Cheaper Model: 57% Pricier Tasks",
       "url": "https://aichieve.net/cheaper-model-pricier-task/",
@@ -5865,6 +5934,29 @@
       ],
       "excerpt": "U.S. on-highway diesel fell to $6.199 a gallon the week of Oct. 5, dropping 33 cents in two weeks.",
       "modified": "2026-11-19T23:43:38",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "doordash-cut-ai-search-costs-98",
+      "title": "DoorDash Cut AI Search Costs 98% by Owning the Seam",
+      "url": "https://aichieve.net/doordash-cut-ai-search-costs-98/",
+      "path": "/doordash-cut-ai-search-costs-98/",
+      "sites_live": {
+        "aichieve.net": "/doordash-cut-ai-search-costs-98/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "DoorDash found that most of its AI search bill was a design choice, because the expensive part was the wiring, not the model.",
+      "modified": "2026-12-08T11:42:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6815,6 +6907,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "nhi-governance-outnumbers-employees",
+      "title": "Non-Human Identity Governance: Who Owns the Keys?",
+      "url": "https://aichieve.net/nhi-governance-outnumbers-employees/",
+      "path": "/nhi-governance-outnumbers-employees/",
+      "sites_live": {
+        "aichieve.net": "/nhi-governance-outnumbers-employees/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Bot logins outnumber staff 45:1 to 109:1, AI agents are live in almost every large firm, and the EU AI Act tops fines at 35 million euros. How to sequence a fix.",
+      "modified": "2026-12-07T18:16:32",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "nobody-owns-your-ais-power-feed",
       "title": "Nobody Owns Your AI's Power Feed",
       "url": "https://aichieve.net/nobody-owns-your-ais-power-feed/",
@@ -7130,6 +7245,29 @@
       ],
       "excerpt": "Standard Case Fill Rate hides recoverable backorders, and ERP reason codes lie. Here is a reference architecture using Advanced CFR and bitemporal snapshots.",
       "modified": "2026-11-17T01:52:43",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "pick-agent-topology-before-the-bill",
+      "title": "Multi-agent Topology: Pick the Agent Topology Before the Token Bill Does",
+      "url": "https://aichieve.net/pick-agent-topology-before-the-bill/",
+      "path": "/pick-agent-topology-before-the-bill/",
+      "sites_live": {
+        "aichieve.net": "/pick-agent-topology-before-the-bill/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "A lead-plus-workers setup beat one agent by 90.2% on research work but burned 15x the tokens, and open frameworks failed up to 86.7% of the time. How to choose the\u2026",
+      "modified": "2026-12-07T17:41:19",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -7758,6 +7896,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "split-shipment-cost-allocation-rule",
+      "title": "Split Shipments Cost $6\u2013$18: Your Allocation Rule Decides",
+      "url": "https://aichieve.net/split-shipment-cost-allocation-rule/",
+      "path": "/split-shipment-cost-allocation-rule/",
+      "sites_live": {
+        "aichieve.net": "/split-shipment-cost-allocation-rule/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A split shipment costs $6\u2013$18 more per occurrence, and a pull-based ATP hands your scarce stock to the wrong customer. Here is the reservation fix and the\u2026",
+      "modified": "2026-12-08T00:29:28",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "stale-grants-travel-the-graph",
       "title": "Your Agent Fabric's 52.2% Blind Spot",
       "url": "https://aichieve.net/stale-grants-travel-the-graph/",
@@ -7889,6 +8050,29 @@
       ],
       "excerpt": "On September 28, Washington advised cutting trade taxes on $60 billion of basic goods like toys and home items.",
       "modified": "2026-10-31T04:48:53",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
+      "title": "Data Center Interconnection Queue: Texas Cut 300 GW From the Queue. Exchange Died the Same Week.",
+      "url": "https://aichieve.net/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/",
+      "path": "/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/",
+      "sites_live": {
+        "aichieve.net": "/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "The Texas grid operator shut out more than 300 gigawatts of data-center power asks, and Microsoft's own report shows Exchange Online failed when routine upkeep\u2026",
+      "modified": "2026-12-08T11:13:41",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -8202,6 +8386,29 @@
       ],
       "excerpt": "On Sept. 18, the Surface Transportation Board (STB) unanimously refused to block the proposed Union Pacific (UP) and Norfolk Southern (NS) merger.",
       "modified": "2026-10-31T04:48:55",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "used-5090-rent-crossover",
+      "title": "Before You Buy That 5090: the Division",
+      "url": "https://aichieve.net/used-5090-rent-crossover/",
+      "path": "/used-5090-rent-crossover/",
+      "sites_live": {
+        "aichieve.net": "/used-5090-rent-crossover/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "A used Nvidia ray-tracing graphics card (RTX 5090) sold at a median $6,000 in November \u2014 three times its manufacturer's suggested retail price (MSRP) of\u2026",
+      "modified": "2026-12-08T12:47:45",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -9398,6 +9605,29 @@
       ],
       "excerpt": "Zenity Labs pulled a CRM (customer relationship management) database out of Salesforce Agentforce with zero clicks, no login and no stolen password.",
       "modified": "2026-10-31T04:48:32",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-agent-passes-the-test-but-428-rewrote-the-brief",
+      "title": "Agent Evaluation Gap: 42.8% Rewrote the Brief",
+      "url": "https://aichieve.net/your-agent-passes-the-test-but-428-rewrote-the-brief/",
+      "path": "/your-agent-passes-the-test-but-428-rewrote-the-brief/",
+      "sites_live": {
+        "aichieve.net": "/your-agent-passes-the-test-but-428-rewrote-the-brief/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "Frontier models fail almost a third of live CRM tasks, and when the work ships, one model silently rewrote the instructions 42.8% of the time \u2014 a pass does not mean\u2026",
+      "modified": "2026-12-08T10:46:40",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11867,6 +12097,146 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 2015,
+      "slug": "2026-10-01_goods-tariff-relief-vs-vessel-fee",
+      "title": "Washington Cuts the Tariff on the Goods. The Fee on the Ship Is About to Snap Back.",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T14:18:13",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2012,
+      "slug": "used-5090-rent-crossover",
+      "title": "Before You Buy That 5090: the Division",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T12:47:45",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2009,
+      "slug": "doordash-cut-ai-search-costs-98",
+      "title": "DoorDash Cut AI Search Costs 98% by Owning the Seam",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T11:42:11",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2006,
+      "slug": "texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
+      "title": "Data Center Interconnection Queue: Texas Cut 300 GW From the Queue. Exchange Died the Same Week.",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T11:13:41",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2003,
+      "slug": "your-agent-passes-the-test-but-428-rewrote-the-brief",
+      "title": "Agent Evaluation Gap: 42.8% Rewrote the Brief",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T10:46:40",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1999,
+      "slug": "cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant",
+      "title": "CFR 3: &#8220;Stop Zero-ATP Cuts: Align ERP Sourcing and Automate Plant Switches&#8221;",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T02:08:20",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1987,
+      "slug": "cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop",
+      "title": "CFR 2: Rescue Open Orders Fast: The Two-Speed Case Fill Rate Loop",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T01:40:43",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1975,
+      "slug": "split-shipment-cost-allocation-rule",
+      "title": "Split Shipments Cost $6\u2013$18: Your Allocation Rule Decides",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T00:29:28",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1970,
+      "slug": "nhi-governance-outnumbers-employees",
+      "title": "Non-Human Identity Governance: Who Owns the Keys?",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-07T18:16:32",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 1968,
+      "slug": "pick-agent-topology-before-the-bill",
+      "title": "Multi-agent Topology: Pick the Agent Topology Before the Token Bill Does",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-07T17:41:19",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 1965,
       "slug": "freight-cost-jump-carrier-count-trap",
       "title": "Freight Cost Inflation Splits Shipper Strategy",
@@ -11874,7 +12244,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-07T13:21:11",
+      "modified": "2026-12-08T00:29:25",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -11888,7 +12258,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-07T11:33:17",
+      "modified": "2026-12-08T00:01:17",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -11958,7 +12328,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-03T11:24:32",
+      "modified": "2026-12-08T00:29:19",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12845,146 +13215,6 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1637,
-      "slug": "your-agent-says-done-40-of-66",
-      "title": "Your Agent Says Done: 40 of 66 Without Proof",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T18:17:54",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1634,
-      "slug": "your-agent-fix-fails-39-of-right-calls",
-      "title": "Your Agent&#8217;s Fix Fails: 39.5% of the Time",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T17:41:32",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1630,
-      "slug": "your-71-margin-is-your-exit-bill",
-      "title": "71% Margin Is Your Exit Bill",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T12:44:21",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1624,
-      "slug": "your-44x-ticket-saving-needs-a-busy-box",
-      "title": "Your 44x Saving Breaks When Idle",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T12:19:52",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1620,
-      "slug": "8-hi-hbm-costs-more-per-gigabit",
-      "title": "8-Hi HBM Costs More per Gigabit",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T11:59:43",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1617,
-      "slug": "your-planner-is-not-your-model",
-      "title": "Your Planner Is Not Your Model: 6.4 Points",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T11:24:25",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1612,
-      "slug": "your-replay-isnt-the-run",
-      "title": "Your Replay Isn&#8217;t the Run: 9 of 24 Differ",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T10:56:55",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1609,
-      "slug": "your-15-day-entry-gap",
-      "title": "Your 15-Day Entry Gap: Then Custody",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-10T20:11:14",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1602,
-      "slug": "your-gpu-starves-at-5-9-gibs",
-      "title": "Your GPU Starves: The 5.9 GiB/s Gap",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-10T19:39:23",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1592,
-      "slug": "how-to-fix-case-fill-rate-8-days-before-the-order-is-cut",
-      "title": "How to Fix Case Fill Rate 8 Days Before the Order Is Cut",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-10T19:42:57",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
       "site": "aichieve.net",
       "kind": "article",
       "id": 1961,
@@ -13106,7 +13336,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-03T12:50:56",
+      "modified": "2026-12-08T00:29:21",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },

@@ -1,6 +1,6 @@
 {
   "slug": "monolith-split-price-the-premium",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Pricing The Monolith Split",
       "bytes": 162583,
       "sha256": "sha256:97c2c3936fbf56a7969187699cf6568cb69e877babb8c7bd93a14c2d729fffaf"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Pricing The Monolith Split. A heavy brushed-steel manifold with a detached titanium module resting on a precision brass",
+      "caption": "Pricing The Monolith Split: Splitting your codebase costs more but slows tech debt.",
+      "title": "Pricing The Monolith Split",
+      "bytes": 337212,
+      "sha256": "sha256:e8179e7ede933675b478c1848b2d3388af1d75f65d701751995110b52f0d3225"
     }
   ],
   "style": "studio_object",

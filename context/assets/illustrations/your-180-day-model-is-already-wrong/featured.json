@@ -1,6 +1,6 @@
 {
   "slug": "your-180-day-model-is-already-wrong",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "NERC-Data-Center-Power-Model",
       "bytes": 2492211,
       "sha256": "sha256:c59b433977cf8be40a3e91997d61b792"
+    },
+    {
+      "revision": 2,
+      "alt_text": "NERC Rules Vs Dynamic Power. Isometric cutaway of a server power distribution bay with glowing dynamic routing pathways.",
+      "caption": "NERC Rules Vs Dynamic Power: New grid rules mandate fixed models for dynamic loads.",
+      "title": "NERC Rules Vs Dynamic Power",
+      "bytes": 1952425,
+      "sha256": "sha256:f08bff088ba029ce41f4b5b5fde1b1895ebfe56f18fa8e780ad8db75bce468e1"
     }
   ],
   "style": "technical_isometric",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-180-day-model-is-already-wrong/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1952425,
-  "sha256": "sha256:f08bff088ba029ce41f4b5b5fde1b1895ebfe56f18fa8e780ad8db75bce468e1",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-180-day-model-is-already-wrong/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 407703,
+  "sha256": "sha256:6843f0747c94555169972a41e7b911b48c4a924eb2ccc296cd5e0d36cc9dc237",
   "source_hash": "sha256:2520df9d742be0f31568bdf65c47451a",
   "source_chars": 6058,
   "task_id": "228f3aca0436ef7661c9a1381d5dbd00",
@@ -62,29 +70,42 @@
     "kicker": "DATA CENTERS // GRID COMPLIANCE",
     "title": "NERC RULES VS DYNAMIC POWER",
     "hook": "New grid rules mandate fixed models for dynamic loads",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": false,
-    "scrim": 105,
-    "contrast": 4.94,
-    "target": 4.5,
-    "clutter": 0.248,
+    "scrim": 150,
+    "contrast": 6.1,
+    "target": 5.5,
+    "clutter": 0.515,
     "region_rgb": [
-      131,
-      135,
-      137
+      172,
+      162,
+      151
     ],
     "binding_rgb": [
-      93,
-      92,
-      88
+      87,
+      61,
+      46
     ],
     "title_lines": [
       "NERC RULES VS",
       "DYNAMIC POWER"
     ],
-    "subject": 0.047,
-    "ink_subject": 0.015,
-    "spike": 0.174,
+    "subject": 0.263,
+    "ink_subject": 0.095,
+    "spike": 0.247,
     "generated_at": "2026-10-20T11:12:48+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 407703,
+    "quality": 60,
+    "sha256": "sha256:6843f0747c94555169972a41e7b911b48c4a924eb2ccc296cd5e0d36cc9dc237",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

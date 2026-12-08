@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:47:47Z",
+  "updated_at": "2026-12-08T17:43:48Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -2777,8 +2777,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-21",
-      "public": true,
-      "url": "https://wellroost.com/your-49-discount-isnt-all-roof/"
+      "public": false
     },
     {
       "slug": "2026-10-21_your-5-deductible-risks-your-claim",
@@ -2796,8 +2795,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-21",
-      "public": true,
-      "url": "https://wellroost.com/your-5-deductible-risks-your-claim/"
+      "public": false
     },
     {
       "slug": "2026-10-21_your-68k-tokens-cost-every-step",
@@ -3099,8 +3097,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-22",
-      "public": true,
-      "url": "https://wellroost.com/your-remodel-loses-to-149-growth/"
+      "public": false
     },
     {
       "slug": "2026-10-22_your-retrieval-misses-57",
@@ -9139,7 +9136,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-07",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/heloc-rate-structure-not-cheap-money/"
     },
     {
       "slug": "2026-12-07_nhi-governance-outnumbers-employees",
@@ -9162,7 +9160,8 @@
       ],
       "target_persona": "enterprise_cai",
       "date": "",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/nhi-governance-outnumbers-employees/"
     },
     {
       "slug": "2026-12-07_pick-agent-topology-before-the-bill",
@@ -9184,7 +9183,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-07",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/pick-agent-topology-before-the-bill/"
     },
     {
       "slug": "2026-12-07_split-shipment-cost-allocation-rule",
@@ -9205,7 +9205,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-07",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/split-shipment-cost-allocation-rule/"
     },
     {
       "slug": "2026-12-07_your-winter-rate-is-under-the-quote",
@@ -9226,7 +9227,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-07",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/your-winter-rate-is-under-the-quote/"
     },
     {
       "slug": "2026-12-08_doordash-cut-ai-search-costs-98",
@@ -9244,7 +9246,8 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/doordash-cut-ai-search-costs-98/"
     },
     {
       "slug": "2026-12-08_smart_home_rent_december_15",
@@ -9262,7 +9265,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/smart_home_rent_december_15/"
     },
     {
       "slug": "2026-12-08_texas-cut-300-gw-from-the-queue-exchange-died-the-same-week",
@@ -9285,7 +9289,8 @@
       ],
       "target_persona": "it_ops_leader",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/"
     },
     {
       "slug": "2026-12-08_used-5090-rent-crossover",
@@ -9303,7 +9308,8 @@
       ],
       "target_persona": "infra_engineer",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/used-5090-rent-crossover/"
     },
     {
       "slug": "2026-12-08_your-agent-passes-the-test-but-428-rewrote-the-brief",
@@ -9320,6 +9326,30 @@
         "The big picture: a pass is not obedience",
         "By the numbers",
         "What I'd watch: the field is closing one gap, not both",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "evals_infra_eng",
+      "date": "2026-12-08",
+      "public": true,
+      "url": "https://aichieve.net/your-agent-passes-the-test-but-428-rewrote-the-brief/"
+    },
+    {
+      "slug": "2026-12-08_your-schema-gate-approves-the-wrong-tool",
+      "title": "Tool Selection: Your Schema Gate Approves the Wrong Tool",
+      "vertical": "ai_observability_qa",
+      "primary_keyword": "tool selection",
+      "secondary_keywords": [
+        "agent evals",
+        "schema regression testing",
+        "tool retrieval",
+        "deterministic QA gates"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
         "The catch",
         "Related reading"
       ],

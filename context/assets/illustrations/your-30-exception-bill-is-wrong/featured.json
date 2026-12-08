@@ -1,6 +1,6 @@
 {
   "slug": "your-30-exception-bill-is-wrong",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "The $30 Exception Myth. An annotated time-and-wage ledger lying on top of a vendor invoice on a dark wooden desk.",
+      "caption": "The $30 Exception Myth: How bad vendor math masks the real cost of broken orders.",
+      "title": "The $30 Exception Myth",
+      "bytes": 406113,
+      "sha256": "sha256:b302ceb4e24214f6e017132d6e5f9571af6e5538c8b32da129c33f556d5914dc"
+    },
+    {
+      "revision": 4,
       "alt_text": "The $30 Exception Myth. An annotated time-and-wage ledger lying on top of a vendor invoice on a dark wooden desk.",
       "caption": "The $30 Exception Myth: How bad vendor math masks the real cost of broken orders.",
       "title": "The $30 Exception Myth",

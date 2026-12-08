@@ -16,7 +16,7 @@ meta_description_source: "derived_from_lead"
 image_path: "context/assets/illustrations/your-24gb-card-is-4gb-short/featured.jpg"
 image_style: "cinematic_still"
 image_model: "flux"
-image_alt: "NVIDIA's 24Gb Label Trap. Massive array of glowing workstation memory modules towering over a single graphics card inside a"
+image_alt: "NVIDIA's 24Gb Label Trap. A wall of glowing copper memory modules fills the frame behind a single graphics card resting on a laptop on a"
 image_caption: "NVIDIA's 24Gb Label Trap: Why a 24GB model needs a 28GB system to actually run."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---

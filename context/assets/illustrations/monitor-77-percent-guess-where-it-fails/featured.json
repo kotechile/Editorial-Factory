@@ -1,6 +1,6 @@
 {
   "slug": "monitor-77-percent-guess-where-it-fails",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Energy Monitor Blind Spots",
       "bytes": 138256,
       "sha256": "sha256:e8617911f02c46ab511e000c913c420d225347baaf5e8a4f894c98cedf0b4a49"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Energy Monitor Blind Spots. An electrical wire with a sensor clamp fraying into a messy tangle in shadow.",
+      "caption": "Energy Monitor Blind Spots: Why appliance breakdowns in your app are often wrong.",
+      "title": "Energy Monitor Blind Spots",
+      "bytes": 284006,
+      "sha256": "sha256:66395fde3197d5811bbc5b0ac0a6a5140ad026c5ce3870b3f1b15ac61f1f7da6"
     }
   ],
   "style": "cinematic_still",

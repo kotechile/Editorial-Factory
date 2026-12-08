@@ -1,6 +1,6 @@
 {
   "slug": "agent-failures-tests-stayed-green",
-  "revision": 15,
+  "revision": 16,
   "history": [
     {
       "revision": 1,
@@ -108,6 +108,14 @@
     },
     {
       "revision": 14,
+      "alt_text": "Why Agent Tests Stay Green. An automated inspection gate shining a green laser on a server module while missing a deep scorch",
+      "caption": "Why Agent Tests Stay Green: Why most agent failures bypass standard green test suites.",
+      "title": "Why Agent Tests Stay Green",
+      "bytes": 262983,
+      "sha256": "sha256:bd635da674dcd81a869b17e2ce8ce561de81654bbaa82a6afd2f939e5b119b3f"
+    },
+    {
+      "revision": 15,
       "alt_text": "Why Agent Tests Stay Green. An automated inspection gate shining a green laser on a server module while missing a deep scorch",
       "caption": "Why Agent Tests Stay Green: Why most agent failures bypass standard green test suites.",
       "title": "Why Agent Tests Stay Green",

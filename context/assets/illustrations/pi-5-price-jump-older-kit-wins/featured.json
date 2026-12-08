@@ -1,6 +1,6 @@
 {
   "slug": "pi-5-price-jump-older-kit-wins",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -36,6 +36,14 @@
     },
     {
       "revision": 5,
+      "alt_text": "Raspberry Pi 5 Price Jump. An older bare circuit board resting next to a sleek modern memory module on a dark slate surface.",
+      "caption": "Raspberry Pi 5 Price Jump: AI memory demand pushes home labs to older hardware.",
+      "title": "Raspberry Pi 5 Price Jump",
+      "bytes": 377627,
+      "sha256": "sha256:ab3aa337ed0e15d9e0f4a06278245d8c5804df4188ec5ecc0fb0503663b19b8c"
+    },
+    {
+      "revision": 6,
       "alt_text": "Raspberry Pi 5 Price Jump. An older bare circuit board resting next to a sleek modern memory module on a dark slate surface.",
       "caption": "Raspberry Pi 5 Price Jump: AI memory demand pushes home labs to older hardware.",
       "title": "Raspberry Pi 5 Price Jump",
