@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:42:12Z",
+  "updated_at": "2026-12-08T12:11:59Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9243,6 +9243,24 @@
         "Related reading"
       ],
       "target_persona": "eng_leader",
+      "date": "2026-12-08",
+      "public": false
+    },
+    {
+      "slug": "2026-12-08_smart_home_rent_december_15",
+      "title": "2026-12-08_smart_home_rent_december_15",
+      "vertical": "smart_home_telemetry",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The bill and the way out shipped in the same week",
+        "By the numbers",
+        "What to do before the 15th",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-08",
       "public": false
     },
