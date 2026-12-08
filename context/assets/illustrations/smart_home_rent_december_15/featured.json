@@ -1,0 +1,123 @@
+{
+  "slug": "smart_home_rent_december_15",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Smart-home hub on a garage floor with its access key half-pulled from its slot and a coin resting beside it on the concrete.",
+      "caption": "The cable stays plugged in, but the key only survives December 15 if the coin is paid.",
+      "title": "Smart hub key half-withdrawn beside a coin on garage concrete",
+      "bytes": 392419,
+      "sha256": "sha256:76d55747085c7d8b3434d28d58ce0941"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Samsung Cuts Off 200,000 Home Assistant Setups. Smart-home hub on a garage floor with its access key half-pulled from its slot and a coin",
+      "caption": "Samsung Cuts Off 200,000 Home Assistant Setups: Free keys die December 15 \u2014 the $4.99 plan, the routines it breaks, and the way out.",
+      "title": "Samsung Cuts Off 200,000 Home Assistant Setups",
+      "bytes": 375726,
+      "sha256": "sha256:a65a4e68327b8f289d47494b9971a353bb24603ec2d555b4e9a1e2bbe2ff783e"
+    }
+  ],
+  "style": "clay_render",
+  "style_label": "Matte 3D render",
+  "style_when": "the news is structural and abstract \u2014 a stack reordered, a layer added, a flow rerouted \u2014 and there is no literal object that carries it, so the idea is stated as a small physical assembly of recognisable parts rather than as bare shapes",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte clay 3D render on the weathered concrete floor of a home garage: a smart-home hub, a rounded bone-white housing with a recessed graphite status ring and a short antenna, sits off-centre in the right third, its patch cable still plugged in and lying slack. From a keyway slot in its side an ochre clay key is half-withdrawn, mid-slide; one ochre coin rests on the concrete in the foreground left. A single hard key light rakes in from the upper left, throwing long cast shadows to the right; deep pine green tints the shadowed concrete. Moulding seams, matte muted surfaces, firm contact shadows, shallow depth of field, fine film grain, extreme asymmetric 16:9 framing with generous negative space above.",
+  "negative_prompt": "Garbled text, random lettering, printed labels, watermarks, logos.",
+  "rationale": "The story turns on an abstract credential \u2014 an access key that expires \u2014 so a small physical assembly of recognisable parts states it better than any photograph could. Clay render gives the key, the hub and the coin tactile weight in the site's own world, a garage floor, and the half-withdrawn key freezes the December 15 cutoff as a decisive moment.",
+  "cue": "loses its keys that day",
+  "subject": "A smart-home hub with its access key half-withdrawn from a keyway slot, a coin on the concrete beside it",
+  "core_thesis": "On December 15, Samsung expires the access keys of any app whose owner has not picked the new $4.99/month plan, severing about 200,000 Home Assistant setups from their appliances unless owners pay or reroute devices to local protocols.",
+  "core_conflict": "A metered cloud tether whose keys can expire versus local-first protocols (Zigbee, Z-Wave, Matter) that need no key and no fee \u2014 pay to keep the credential, or cut the cloud out entirely.",
+  "composition": "Extreme asymmetry: hub commanding the right third on weathered concrete, key sliding out toward the left, long cast shadows and wide negative space above",
+  "alt_text": "Samsung Cuts Off 200,000 Home Assistant Setups. Smart-home hub on a garage floor with its access key half-pulled from its slot and a coin",
+  "caption": "Samsung Cuts Off 200,000 Home Assistant Setups: Free keys die December 15 \u2014 the $4.99 plan, the routines it breaks, and the way out.",
+  "title": "Samsung Cuts Off 200,000 Home Assistant Setups",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 3,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/smart_home_rent_december_15/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 375726,
+  "sha256": "sha256:a65a4e68327b8f289d47494b9971a353bb24603ec2d555b4e9a1e2bbe2ff783e",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 375726,
+    "quality": 76,
+    "sha256": "sha256:a65a4e68327b8f289d47494b9971a353bb24603ec2d555b4e9a1e2bbe2ff783e",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:c1a97508be5c5efa90b57782e5bc86c1c16e39c32137fdc132c5ab438916dc0d",
+  "render_phash": "241c1856e21dff0b7ff29ffadf9ff32f313c099e05f20398001a800320014000",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A white rounded smart-home hub with an antenna and ethernet cable sits on weathered concrete in the right third of the frame, with an orange key half-withdrawn from a slot on its left side and a small orange coin lying on the concrete to the lower left, long shadows and dark negative space filling the upper left.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The hub with its access key sliding out is the article's own mechanism \u2014 Samsung revoking API keys from Home Assistant setups \u2014 so the metaphor depicts the story's protagonist and action directly."
+  },
+  "source_hash": "sha256:9970e473f2320990f7b5c16443ee0d60",
+  "source_chars": 4164,
+  "task_id": "efbba19a47f46ba8bd911b38f8d76581",
+  "credits": 18.0,
+  "cost_ms": 21,
+  "provider_url": "https://tempfile.aiquickdraw.com/9b5cfb02/52e406cee5593ff5ac129653d77d1900.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte clay 3D render on the weathered concrete floor of a home garage: a smart-home hub, a rounded bone-white housing with a recessed graphite status ring and a short antenna, sits off-centre in the right third, its patch cable still plugged in and lying slack. From a keyway slot in its side an ochre clay key is half-withdrawn, mid-slide; one ochre coin rests on the concrete in the foreground left. A single hard key light rakes in from the upper left, throwing long cast shadows to the right; deep pine green tints the shadowed concrete. Moulding seams, matte muted surfaces, firm contact shadows, shallow depth of field, fine film grain, extreme asymmetric 16:9 framing with generous negative space above.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-08T12:26:16+00:00",
+  "overlay": {
+    "kicker": "SMART HOME // CLOUD API PAYWALL",
+    "title": "SAMSUNG CUTS OFF 200,000 HOME ASSISTANT SETUPS",
+    "hook": "Free keys die December 15 \u2014 the $4.99 plan, the routines it breaks, and the way out",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.58,
+    "target": 5.5,
+    "clutter": 0.492,
+    "region_rgb": [
+      62,
+      73,
+      61
+    ],
+    "binding_rgb": [
+      171,
+      158,
+      141
+    ],
+    "title_lines": [
+      "SAMSUNG CUTS",
+      "OFF 200,000 HOME",
+      "ASSISTANT SETUPS"
+    ],
+    "subject": 0.251,
+    "ink_subject": 0.127,
+    "spike": 0.375,
+    "generated_at": "2026-12-08T12:26:16+00:00"
+  }
+}

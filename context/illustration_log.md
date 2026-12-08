@@ -642,3 +642,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-08 | `your-agent-passes-the-test-but-428-rewrote-the-brief` | ai_observability_qa | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-agent-passes-the-test-but-428-rewrote-the-brief/featured.jpg` |
 | 2026-12-08 | `texas-cut-300-gw-from-the-queue-exchange-died-the-same-week` | nhil_infrastructure_ops | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/texas-cut-300-gw-from-the-queue-exchange-died-the-same-week/featured.jpg` |
 | 2026-12-08 | `doordash-cut-ai-search-costs-98` | enterprise_tech_leadership | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/doordash-cut-ai-search-costs-98/featured.jpg` |
+| 2026-12-08 | `smart_home_rent_december_15` | smart_home_telemetry | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/smart_home_rent_december_15/featured.jpg` |

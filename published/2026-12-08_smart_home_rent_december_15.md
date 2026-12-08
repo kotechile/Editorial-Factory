@@ -3,6 +3,13 @@ kind: news
 vertical: smart_home_telemetry
 persona: pro_homeowner
 date: 2026-12-08
+slug: smart_home_rent_december_15
+image_path: "context/assets/illustrations/smart_home_rent_december_15/featured.jpg"
+image_style: "clay_render"
+image_model: "nanobanana"
+image_alt: "Samsung Cuts Off 200,000 Home Assistant Setups. Smart-home hub on a garage floor with its access key half-pulled from its slot and a coin"
+image_caption: "Samsung Cuts Off 200,000 Home Assistant Setups: Free keys die December 15 — the $4.99 plan, the routines it breaks, and the way out."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 meta_description: "On December 15, about 200,000 Home Assistant setups stop talking to Samsung. That number is a Matter Alpha estimate."
 meta_description_source: "derived_from_lead"
 ---
