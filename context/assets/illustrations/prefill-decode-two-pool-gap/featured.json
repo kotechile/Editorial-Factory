@@ -1,6 +1,6 @@
 {
   "slug": "prefill-decode-two-pool-gap",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "The Prefill Decode Split. Two distinct metallic processor modules connected by a glowing amber cable on a dark basalt surface",
+      "caption": "The Prefill Decode Split: Splitting GPU tasks into two pools doubles request rates.",
+      "title": "The Prefill Decode Split",
+      "bytes": 315976,
+      "sha256": "sha256:88d09584d2369eac84964d5b82929d5e337a41024a1526128f4adf6844010a5a"
+    },
+    {
+      "revision": 10,
       "alt_text": "The Prefill Decode Split. Two distinct metallic processor modules connected by a glowing amber cable on a dark basalt surface",
       "caption": "The Prefill Decode Split: Splitting GPU tasks into two pools doubles request rates.",
       "title": "The Prefill Decode Split",
