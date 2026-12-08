@@ -11,3 +11,4 @@
 - Verified live: CMS JSON shows 4 internal hrefs (1 inline + 3 related) + 2 external sources.
 - Note: `run_pipeline.py finish` (no args) exits 1 on stale drafts from 2026-12-04..12-06 in other verticals (missing markers/Sources) — pre-existing, not this article; my draft/final both carry all markers.
 - Illustration: illustration_creator not invoked this run — header image pending.
+- Update: illustration commissioned on 3rd --apply attempt (studio_object/light/arrangement refusals before). Featured media 542 attached to live post 540 via `wp_draft.py --slug smart_home_rent_december_15 --refresh-live` (re-push deliberately, never routine — publish.py skips live posts without it). Live post verified: featured media 542.

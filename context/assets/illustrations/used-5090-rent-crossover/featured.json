@@ -1,0 +1,113 @@
+{
+  "slug": "used-5090-rent-crossover",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A high-end graphics card on a workbench beside a rack row of GPU servers, buy versus rent",
+      "caption": "At three times MSRP on the used market, the card on the left now has to justify itself against 2,500 hours of rented H100 on the right.",
+      "title": "Buy-versus-rent: a 5090 against the rental rack",
+      "bytes": 354369,
+      "sha256": "sha256:114f2fd1a59591ca9b1d96aed24b1fd7"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, split-screen diptych divided by a clean dark vertical seam. Left: a massive unbranded triple-fan graphics card lying flat on a brushed-steel workbench in a dim machine shop, one warm amber work lamp raking from the upper left, a long cast shadow over charcoal concrete. Right: a data hall rack row of GPU server blades behind perforated metal doors, black cable sheathing overhead, cool cobalt status light glowing from the right. One restrained teal-and-amber grade across both halves, 35mm anamorphic wide with soft falloff toward the frame edges, shallow depth of field, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks",
+  "rationale": "The article is a head-to-head buy-versus-rent decision at a decisive pricing moment, which the duality rule renders as a split-screen diptych; cinematic still gives both legs physical presence \u2014 the purchasable card and the rented data hall rack row \u2014 under one restrained teal-and-amber grade. It also rotates the desk away from the recent clay, architectural-night, telephoto and paper frames while keeping the hardware hero unmistakable at card size.",
+  "cue": "Before You Buy That 5090",
+  "subject": "an unbranded high-end triple-fan graphics card on a brushed-steel workbench, split against a data hall rack row of GPU server blades",
+  "core_thesis": "A used RTX 5090 at a $6,000 median \u2014 three times MSRP \u2014 now equals roughly 2,500 GPU-hours of rentable H100 at $2.40 an hour, so the buy-versus-rent crossover has tipped against casual buyers.",
+  "core_conflict": "owned-silicon capital cost versus hourly cloud rental \u2014 one card's street price divided by the cheapest H100 median decides the build, and the rental spread (744 to 2,500 hours) moves that break-even more than any hardware choice does.",
+  "composition": "split-screen diptych with left-right buy-versus-rent contrast \u2014 graphics card on the left, rack row on the right \u2014 divided by a clean vertical boundary seam",
+  "alt_text": "The $6,000 Used 5090 Tilts Buy-Versus-Rent. A high-end graphics card on a workbench beside a rack row of GPU servers, buy versus rent",
+  "caption": "The $6,000 Used 5090 Tilts Buy-Versus-Rent: The card's price rents 2,500 H100 hours \u2014 if your box idles, the cloud wins.",
+  "title": "The $6,000 Used 5090 Tilts Buy-Versus-Rent",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/used-5090-rent-crossover/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 378711,
+  "sha256": "sha256:8c7f7086e31e7c53aff927dca8c2be49140f0b4c37fc1444cabb278a9b383523",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 378711,
+    "quality": 84,
+    "sha256": "sha256:8c7f7086e31e7c53aff927dca8c2be49140f0b4c37fc1444cabb278a9b383523",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:02a443d4309f1ac88c52f278c553e0f0837c8159f45f9665b9be53384a6dbc1e",
+  "render_phash": "864f367e7e713a793e2e0b3e09be59be39ac3cbab5dbe1fbe1ad41bd3b1b3e0d",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych with a single-fan graphics card lying on a brushed-steel workbench under a desk lamp on the left, and a dark data-hall aisle of server racks with cabling and a small blue status display on the right, divided by a vertical seam.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The buy-versus-rent split directly mirrors the article's mechanism \u2014 a consumer graphics card on one side and rented datacenter GPU racks on the other \u2014 even though the card shown is single-fan rather than the ordered triple-fan design."
+  },
+  "source_hash": "sha256:9f3a057c31102f64cdec1392da01ce4f",
+  "source_chars": 5060,
+  "task_id": "12cd4cc813fa91e1d6fc925f94f0d3aa",
+  "credits": 5.0,
+  "cost_ms": 79,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/12cd4cc813fa91e1d6fc925f94f0d3aa_1796734003788.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, split-screen diptych divided by a clean dark vertical seam. Left: a massive unbranded triple-fan graphics card lying flat on a brushed-steel workbench in a dim machine shop, one warm amber work lamp raking from the upper left, a long cast shadow over charcoal concrete. Right: a data hall rack row of GPU server blades behind perforated metal doors, black cable sheathing overhead, cool cobalt status light glowing from the right. One restrained teal-and-amber grade across both halves, 35mm anamorphic wide with soft falloff toward the frame edges, shallow depth of field, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T12:46:51+00:00",
+  "overlay": {
+    "kicker": "USED GPU PRICES // BUY-VERSUS-RENT MATH",
+    "title": "THE $6,000 USED 5090 TILTS BUY-VERSUS-RENT",
+    "hook": "The card's price rents 2,500 H100 hours \u2014 if your box idles, the cloud wins",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 10.11,
+    "target": 4.5,
+    "clutter": 0.163,
+    "region_rgb": [
+      24,
+      39,
+      44
+    ],
+    "binding_rgb": [
+      36,
+      60,
+      62
+    ],
+    "title_lines": [
+      "THE $6,000 USED",
+      "5090 TILTS",
+      "BUY-VERSUS-RENT"
+    ],
+    "subject": 0.059,
+    "ink_subject": 0.008,
+    "spike": 0.051,
+    "generated_at": "2026-12-08T12:46:51+00:00"
+  }
+}
