@@ -498,6 +498,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-08 | smart_home_telemetry | smart_home_rent_december_15 | Samsung Now Charges $4.99 a Month to Keep Your Smart Home Talking — and the Meter Starts December 15 | https://pressflow.aichieve.net/published/2026-12-08_smart_home_rent_december_15.md | reader site only |
 | 2026-12-08 | workstation_compute_economics | used-5090-rent-crossover | Before You Buy That 5090: the Division | https://pressflow.aichieve.net/published/2026-12-08_used-5090-rent-crossover.md | reader site only |
 | 2026-12-08 | ai_observability_qa | your-schema-gate-approves-the-wrong-tool | Tool Selection: Your Schema Gate Approves the Wrong Tool | https://pressflow.aichieve.net/published/2026-12-08_your-schema-gate-approves-the-wrong-tool.md | reader site only |
+| 2026-12-08 | enterprise_tech_leadership | fold-the-sprawl-consolidation-decision | Fold the Sprawl: When to Merge Microservices Back Into One | https://pressflow.aichieve.net/published/2026-12-08_fold-the-sprawl-consolidation-decision.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

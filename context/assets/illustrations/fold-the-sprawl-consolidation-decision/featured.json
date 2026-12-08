@@ -1,0 +1,115 @@
+{
+  "slug": "fold-the-sprawl-consolidation-decision",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Dozens of small cut-paper server silhouettes scattered on one half of a table, folded into a single tall paper monolith on the other.",
+      "caption": "The sprawl's bill arrives in deploy queues and on-call maps; three teams paid it down by folding everything back into one.",
+      "title": "Fold the Sprawl \u2014 paper servers collapsing into one monolith",
+      "bytes": 373710,
+      "sha256": "sha256:2117a675a158f6d89d8a101980de4092"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage on a dark brushed-steel worktable in a server room. Split-screen diptych with a clean vertical seam: left half, a loose field of small hand-cut paper server silhouettes \u2014 thin upright racks with vent-slot lines and tiny indicator cutouts \u2014 scattered with gaps and slight tilts; right half, the same papers folded and fused into one single tall monolithic server tower, its crease lines visible. Hand-torn rag paper with halftone newsprint texture, physical cast shadows beneath each layer, one directional key light raking from the upper left. Palette of charcoal, bone white and one cobalt tile. Top-down flat framing, shallow depth of field at the table edges, fine film grain, generous negative space.",
+  "negative_prompt": "garbled text, random lettering, watermarks, legible print",
+  "rationale": "This is a purely conceptual software-architecture story with no physical facility or machine as protagonist, and the desk's last four headers were photographic or 3D, so a cut-paper collage rotates the medium cleanly. The headline's own verb \u2014 fold \u2014 becomes the craft: scattered paper sprawl is literally folded into one block, and the split-screen states the article's duality (140 services versus 1) without a single word.",
+  "cue": "Fold the Sprawl",
+  "subject": "small cut-paper server silhouettes folded into one single tall monolithic paper server tower on a worktable",
+  "core_thesis": "Folding a sprawl of microservices back into one single service \u2014 as Prime Video, Segment and Stack Overflow each did \u2014 cuts cost and management overhead by an order of magnitude.",
+  "core_conflict": "The per-service ownership tax of distributed sprawl (deploy queues, on-call maps, per-hop serverless fees) versus the economics of one consolidated monolith with clean module boundaries.",
+  "composition": "split-screen diptych with left-right scenario contrast: scattered paper server field left, one folded monolithic server tower right, clean vertical seam, hero commanding the right half off-centre",
+  "alt_text": "When Microservices Fold Back Into One. Dozens of small cut-paper server silhouettes scattered on one half of a table, folded into a single",
+  "caption": "When Microservices Fold Back Into One: When the team is smaller than the estate, the estate stops paying for itself.",
+  "title": "When Microservices Fold Back Into One",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/fold-the-sprawl-consolidation-decision/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 397347,
+  "sha256": "sha256:6cad41ec77e3e15e6a69bcd5cb069fa32094c0e21feed3fa5bf507d1f48209ec",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 397347,
+    "quality": 72,
+    "sha256": "sha256:6cad41ec77e3e15e6a69bcd5cb069fa32094c0e21feed3fa5bf507d1f48209ec",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:f712a5a465e3de037d3bba91d84f2e2ab80d31b38eec06362d97a2ae0b139818",
+  "render_phash": "e672f67efe7ede6fb66f2c7bea7bda7b247b5c7b9579b4dc267c369ec4ce64b3",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych on a dark metal worktable: the left half shows dozens of small cut-paper server silhouettes in grey, black, white and blue scattered in rows, and the right half shows a single tall folded paper server tower standing alone, with blurred server racks in the background.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally depicts many small server units consolidated into one monolithic server tower, matching the article's mechanism of merging microservices back into a single service."
+  },
+  "source_hash": "sha256:a3fe212d22ebfba43bfaca3868657ea9",
+  "source_chars": 5436,
+  "task_id": "624f5d061028a3a0f7945288ed757b36",
+  "credits": 18.0,
+  "cost_ms": 27,
+  "provider_url": "https://tempfile.aiquickdraw.com/fa487ed4/5b44ec6427665a0f37d876311b5a867c.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage on a dark brushed-steel worktable in a server room. Split-screen diptych with a clean vertical seam: left half, a loose field of small hand-cut paper server silhouettes \u2014 thin upright racks with vent-slot lines and tiny indicator cutouts \u2014 scattered with gaps and slight tilts; right half, the same papers folded and fused into one single tall monolithic server tower, its crease lines visible. Hand-torn rag paper with halftone newsprint texture, physical cast shadows beneath each layer, one directional key light raking from the upper left. Palette of charcoal, bone white and one cobalt tile. Top-down flat framing, shallow depth of field at the table edges, fine film grain, generous negative space.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-08T18:39:30+00:00",
+  "overlay": {
+    "kicker": "MICROSERVICES // THE MONOLITH RETURN",
+    "title": "WHEN MICROSERVICES FOLD BACK INTO ONE",
+    "hook": "When the team is smaller than the estate, the estate stops paying for itself",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.58,
+    "target": 5.5,
+    "clutter": 0.363,
+    "region_rgb": [
+      49,
+      55,
+      57
+    ],
+    "binding_rgb": [
+      108,
+      115,
+      121
+    ],
+    "title_lines": [
+      "WHEN",
+      "MICROSERVICES",
+      "FOLD BACK INTO ONE"
+    ],
+    "subject": 0.116,
+    "ink_subject": 0.028,
+    "spike": 0.139,
+    "generated_at": "2026-12-08T18:39:30+00:00"
+  }
+}

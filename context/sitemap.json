@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:43:48Z",
+  "updated_at": "2026-12-08T18:40:08Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9248,6 +9248,24 @@
       "date": "2026-12-08",
       "public": true,
       "url": "https://aichieve.net/doordash-cut-ai-search-costs-98/"
+    },
+    {
+      "slug": "2026-12-08_fold-the-sprawl-consolidation-decision",
+      "title": "Fold Your Microservices: Prime Video Cut Costs 90%",
+      "vertical": "enterprise_tech_leadership",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture:",
+        "By the numbers",
+        "What I'd watch:",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
+      "date": "2026-12-08",
+      "public": false
     },
     {
       "slug": "2026-12-08_smart_home_rent_december_15",

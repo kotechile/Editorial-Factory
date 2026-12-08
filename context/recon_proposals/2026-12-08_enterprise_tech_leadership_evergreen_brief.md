@@ -1,0 +1,35 @@
+# Evergreen Brief: enterprise_tech_leadership — 2026-12-08
+**Archetype:** evergreen
+**Vertical:** enterprise_tech_leadership
+**Persona:** eng_leader
+**Decision the reader is facing:** An engineering leader running a service estate that has outgrown the team (dozens of services, a slow on-ramp for new engineers) must settle: do we keep paying the sprawl, or do we fold services back into fewer, bigger services — and what does the fold cost in cache behavior, deploy coupling and re-test effort? It bites at every planning cycle and every service-boundary review.
+**Durability:** The decision and the decision rule do not expire. The figures are as of their own first-party publication dates: Segment's consolidation data is as of its 2018 post; the Prime Video monitoring-service result is as of the case study's May 2023 publication (read via its archived snapshot); Stack Overflow's fleet figures are as of the February 2016 architecture edition. They are evidence that the consolidation option pays at real scale, not a market price that drifts — and the fold's risks (hot-cache dilution across thousands of processes, single-deploy coupling) are structural, so the reader applies the same rule in 2027 with their own headcount.
+**De-dup:** `2026-10-20_monolith-split-price-the-premium` is this vertical's nearest prior artifact in the last 180 days and it argues the opposite move — when to split a monolith and what the split costs. This brief argues when to fold a service estate back together (Segment's over-140-services consolidation, Prime Video's 90% cost collapse, Stack Overflow's 9-server monolith), a decision the split article never took. The other three primary angles of this vertical were also consumed within the window: `2026-10-06_cloud-repatriation-break-even` (repatriation), `2026-11-24_23-of-26-builds-saved-nothing` (build vs buy), `2026-11-03_your-ai-roi-28-rising-28-stalled` (AI ROI).
+**Thesis:** Microservices are an organizational bet, and when the team is smaller than the estate, folding services back into one deployable is the measured, cheaper move — Segment, Prime Video and Stack Overflow all paid real numbers for it.
+
+**Lead:** From the vertical's own `primary_angles` ("monolith vs microservices") via `context/growth_os/customer-truth.md` Anecdote 2 (a 25-engineer org with 48 microservices on 3 Kubernetes clusters; onboarding took 3 weeks; consolidation into 2 modular monoliths cut deploy cycle time from 4 days to 25 minutes) — the reverse of the angle's published half (`2026-10-20_monolith-split-price-the-premium` covered splitting, and customer-truth Anecdote 2 is about folding back). `context/growth_os/founder-voice.md` §3 supplies the standing position ("Microservices solve organizational scaling problems, not engineering problems… Monoliths with clean boundaries win until you have hundreds of engineers"), used as the hypothesis the figures test. The `eng_leader` persona's `wants` ("concrete numbers, decision frameworks, what to do Monday morning") set the shape: a headcount-versus-service-count rule with the fold's risks priced. GSC is a bonus signal only: `scripts/gsc_analyzer.py --vertical enterprise_tech_leadership` returned 0 high-potential opportunities on 2026-12-08 and never vetoes a good topic.
+
+| # | Source | URL | Retrieved | Figure/claim it supports | Vendor claim or measured? |
+|---|---|---|---|---|---|
+| 1 | Segment (Alex Xu-era engineering blog) — "Goodbye Microservices", 2018 | https://segment.com/blog/goodbye-microservices/ | 2026-12-08 | Over 140 services — "The first item on the list was to consolidate the now over 140 services into a single service. The overhead from managing all of these services was a huge tax on our team." | measured (first-party account of Segment's own pipeline) |
+| 2 | Segment — "Goodbye Microservices", 2018 (same page, shared-library velocity) | https://segment.com/blog/goodbye-microservices/ | 2026-12-08 | 46 shared-library improvements a year — "we made 32 improvements to our shared libraries. One year later, we've made 46 improvements" after the monolith consolidated the code. | measured (first-party count, as of 2018) |
+| 3 | Prime Video Tech — "Scaling up the Prime Video audio/video monitoring service and reducing costs by 90%", May 2023 (archived snapshot) | https://web.archive.org/web/2023/https://www.primevideotech.com/video-streaming/scaling-up-the-prime-video-audio-video-monitoring-service-and-reducing-costs-by-90 | 2026-12-08 | Over 90% infrastructure cost reduction — "Moving our service to a monolith reduced our infrastructure cost by over 90%" after dropping distributed Step Functions/Lambda state transitions for one service. | measured (first-party case study, as of May 2023) |
+| 4 | Nick Craver (Stack Overflow architect) — "Stack Overflow: The Architecture – 2016 Edition", Feb 2016 | https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/ | 2026-12-08 | 9 primary web servers — "The load balancers feed traffic to 9 servers we refer to as 'primary'… web servers", one multi-tenant application serving all Q&A sites. | measured (first-party fleet disclosure, as of 2016) |
+| 5 | Nick Craver — same 2016 edition (peak load evidence) | https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/ | 2026-12-08 | 500,000 concurrent websocket connections — "During peak, we have about 500,000 concurrent websocket connections open", served by the same monolithic application. | measured (first-party peak figure, as of 2016) |
+
+## Candidate topics considered
+| Topic | Usefulness | Durability | Evidence | Actionability | Composite | Verdict |
+|---|---|---|---|---|---|---|
+| Fold the sprawl back: the consolidation decision (this brief) | 9 | 9 | 9 | 9 | 9.0 | **winner** — three first-party measurements on three hosts, persona decision is concrete, distinct from the split-side article |
+| Cloud repatriation, second pass | 8 | 9 | 9 | 8 | 8.5 | dropped — `2026-10-06_cloud-repatriation-break-even` already owns the 37signals figures and the break-even rule; a second pass is a retread |
+| Build vs buy in the AI era, maintenance multiplier | 8 | 9 | 6 | 8 | 7.75 | dropped — `2026-11-24_23-of-26-builds-saved-nothing` published the angle 14 days ago; support beyond it is vendor framing |
+| AI ROI definition work | 8 | 8 | 7 | 8 | 7.75 | dropped — `2026-11-03_your-ai-roi-28-rising-28-stalled` took the survey-definition angle; this vertical's AI decision space is also partly served by the dedicated enterprise_ai verticals |
+| Serverless state-transition pricing (Prime Video leg alone) | 7 | 6 | 8 | 7 | 7.0 | dropped — single-source thesis whose value decays as providers reprice; the figure survives inside the winner, not as its own piece |
+
+## Gate result
+
+## Gate result
+
+<!-- evergreen-gate:start -->
+<!-- evergreen-gate: helper=evergreen_gate.py rows=5 fetched=5 sources=3 hosts=3 decision="sha1:ce1b568e0d" dedup="matched a prior artifact: 2026-10-20_monolith-split-price-th" window_days=180 checked_at=2026-12-08T18:34:04+00:00 -->
+<!-- evergreen-gate:end -->
