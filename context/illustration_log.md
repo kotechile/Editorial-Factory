@@ -646,3 +646,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-08 | `used-5090-rent-crossover` | workstation_compute_economics | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/used-5090-rent-crossover/featured.jpg` |
 | 2026-12-08 | `fold-the-sprawl-consolidation-decision` | enterprise_tech_leadership | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/fold-the-sprawl-consolidation-decision/featured.jpg` |
 | 2026-12-08 | `where-the-automation-loop-lives` | smart_home_telemetry | `component_assembly` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/where-the-automation-loop-lives/featured.jpg` |
+| 2026-12-08 | `your-5090-power-bill-7-cents-an-hour` | workstation_compute_economics | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-5090-power-bill-7-cents-an-hour/featured.jpg` |

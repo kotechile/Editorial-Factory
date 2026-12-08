@@ -14,7 +14,12 @@ date: 2026-12-08
 slug: your-5090-power-bill-7-cents-an-hour
 image_hero: ""
 image_social: ""
-image_alt: ""
+image_alt: "Your GPU Power Costs 7.7 Cents An Hour. A flagship graphics card glowing under load inside an open workstation, backed by compressed rows"
+image_path: "context/assets/illustrations/your-5090-power-bill-7-cents-an-hour/featured.jpg"
+image_style: "long_lens_industry"
+image_model: "flux"
+image_caption: "Your GPU Power Costs 7.7 Cents An Hour: A 575W card bills about $675 a year — duty cycle, not watts, is the real decision."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

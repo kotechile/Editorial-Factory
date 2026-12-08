@@ -1,0 +1,116 @@
+{
+  "slug": "your-5090-power-bill-7-cents-an-hour",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A flagship graphics card glowing under load inside an open workstation, backed by compressed rows of data hall server racks.",
+      "caption": "The electricity line is pocket change \u2014 a flagship card bills 7.7 cents an hour at its cap, so duty cycle and price, not watts, decide local inference.",
+      "title": "Flagship GPU under load against compressed rack row",
+      "bytes": 398115,
+      "sha256": "sha256:e49eb2269e421d38f42491ea6bfb6384"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "200mm telephoto compression across a data hall rack row: an unbranded flagship graphics card stands inside an open workstation chassis on a steel shelf, copper heat pipes catching a hard directional light from the left aisle, a slim black power cord looping to a floor socket. Behind it, rack after rack compresses into stacked overlapping layers of charcoal perforated metal and cable sheathing, crisp to the far wall, one thin row of lit status LEDs glowing on the node against dark racks. Flat compressed perspective, graphite, steel blue and copper palette, brushed steel and polymer textures, extreme asymmetry with the workstation commanding the right third, generous negative space above, deep industrial contrast, fine film grain, no people.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos",
+  "rationale": "The story's real tension is scale economics \u2014 pocket-change power against a 47\u00a2/hour rental market \u2014 and 200mm telephoto compression stages it literally: one owned inference box dwarfed by the compressed rack wall it undercuts. The flat perspective gives the data hall monumental depth while keeping the GPU card the named hero, and long_lens_industry has not been used in the last four headers.",
+  "cue": "bills 7.7 cents per GPU-hour at its cap",
+  "subject": "a flagship graphics card glowing under load inside an open workstation, backed by a telephoto-compressed rack row",
+  "core_thesis": "Electricity never decides the local-inference question: a 575W flagship GPU bills only 7.7 cents per GPU-hour at its cap, so duty cycle and purchase price \u2014 not watts \u2014 are what actually determine whether local inference pays.",
+  "core_conflict": "The trivially cheap electricity line (7.7\u00a2 per GPU-hour, ~$675 a year at 24/7) versus the true cost drivers \u2014 the machine's purchase price and how many hours it actually serves \u2014 set against a rental market charging 47\u00a2 an hour for the same class of silicon.",
+  "composition": "extreme asymmetry \u2014 the open workstation commands the right third with its GPU card as focal point, while the compressed rack row recedes in stacked layers to the left; generous negative space above for the header crop",
+  "alt_text": "Your GPU Power Costs 7.7 Cents An Hour. A flagship graphics card glowing under load inside an open workstation, backed by compressed rows",
+  "caption": "Your GPU Power Costs 7.7 Cents An Hour: A 575W card bills about $675 a year \u2014 duty cycle, not watts, is the real decision.",
+  "title": "Your GPU Power Costs 7.7 Cents An Hour",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "long_lens_industry",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-5090-power-bill-7-cents-an-hour/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 377527,
+  "sha256": "sha256:dcd4aa6151ab7a6d4f99b188d3265d39e7c25d4d915a1504af1465c0511e5e12",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 377527,
+    "quality": 80,
+    "sha256": "sha256:dcd4aa6151ab7a6d4f99b188d3265d39e7c25d4d915a1504af1465c0511e5e12",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:fa0da7066359204f0a8b3fd89dd04dc2ecfae5e0b9e66bed9beeb616d4622137",
+  "render_phash": "3ccf3db73ea70d9f09cf0e4f0def05cf069f04bf056f056f055f016f027f007f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An open desktop PC case with visible cooling fans, copper heat pipes and internal components sits on a metal table with a power cable trailing to the floor, in front of a row of dark server racks with cabling and small indicator lights.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The image shows the article's actual protagonist \u2014 a GPU workstation under load in a data-center context \u2014 matching the ordered frame of an open workstation backed by compressed racks, with no contradicting or off-topic elements."
+  },
+  "source_hash": "sha256:1158de631dacabb90eb85387ba9da77b",
+  "source_chars": 4768,
+  "task_id": "daddcb4f10f29cb65d053426cc6f7276",
+  "credits": 5.0,
+  "cost_ms": 17,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/daddcb4f10f29cb65d053426cc6f7276_1796759700299.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "200mm telephoto compression across a data hall rack row: an unbranded flagship graphics card stands inside an open workstation chassis on a steel shelf, copper heat pipes catching a hard directional light from the left aisle, a slim black power cord looping to a floor socket. Behind it, rack after rack compresses into stacked overlapping layers of charcoal perforated metal and cable sheathing, crisp to the far wall, one thin row of lit status LEDs glowing on the node against dark racks. Flat compressed perspective, graphite, steel blue and copper palette, brushed steel and polymer textures, extreme asymmetry with the workstation commanding the right third, generous negative space above, deep industrial contrast, fine film grain, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T19:55:06+00:00",
+  "overlay": {
+    "kicker": "LOCAL INFERENCE // GPU POWER COST",
+    "title": "YOUR GPU POWER COSTS 7.7 CENTS AN HOUR",
+    "hook": "A 575W card bills about $675 a year \u2014 duty cycle, not watts, is the real decision",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 8.17,
+    "target": 4.5,
+    "clutter": 0.153,
+    "region_rgb": [
+      48,
+      52,
+      57
+    ],
+    "binding_rgb": [
+      67,
+      70,
+      75
+    ],
+    "title_lines": [
+      "YOUR GPU",
+      "POWER COSTS 7.7",
+      "CENTS AN HOUR"
+    ],
+    "subject": 0.037,
+    "ink_subject": 0.004,
+    "spike": 0.0,
+    "generated_at": "2026-12-08T19:55:06+00:00"
+  }
+}
