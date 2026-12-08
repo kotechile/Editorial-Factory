@@ -2968,6 +2968,14 @@
   "note": "own announcement page), `letsencrypt.org/docs/lifetime-migration/`, `security.apple.com`, `sectigo.com`, `globalsign.com`, `ssl.com`, `entrust.com`, `keyfactor.com` and `community.letsencry"
  },
  {
+  "host": "segment.com",
+  "url": "https://segment.com/blog/goodbye-microservices/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-08",
+  "vertical": "enterprise_tech_leadership",
+  "note": "probe 2026-12-08 evergreen run"
+ },
+ {
   "host": "selling-guide.fanniemae.com",
   "url": "",
   "verdict": "fetchable",

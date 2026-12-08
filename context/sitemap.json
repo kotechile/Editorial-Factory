@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:40:08Z",
+  "updated_at": "2026-12-08T19:07:06Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9328,6 +9328,28 @@
       "date": "2026-12-08",
       "public": true,
       "url": "https://aichieve.net/used-5090-rent-crossover/"
+    },
+    {
+      "slug": "2026-12-08_where-the-automation-loop-lives",
+      "title": "$300 Hub, Dead Switch: Ask the Kill-Switch Question",
+      "vertical": "smart_home_telemetry",
+      "primary_keyword": "local-first smart home",
+      "secondary_keywords": [
+        "cloud hub kill-switch",
+        "Home Assistant local control",
+        "smart home vendor shutdown"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Three dead clouds, one failure mode",
+        "By the numbers",
+        "What I'd watch at purchase",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
+      "date": "2026-12-08",
+      "public": false
     },
     {
       "slug": "2026-12-08_your-agent-passes-the-test-but-428-rewrote-the-brief",
