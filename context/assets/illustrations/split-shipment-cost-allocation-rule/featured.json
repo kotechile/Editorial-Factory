@@ -1,0 +1,116 @@
+{
+  "slug": "split-shipment-cost-allocation-rule",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Two shipping cartons on a warehouse packing bench \u2014 one sealed, one open and half-packed \u2014 under a lone work lamp at dusk.",
+      "caption": "An allocation rule that leaks the protected buffer turns one promised order into two boxes \u2014 and two freight bills.",
+      "title": "Two cartons, one order: the split at the packing bench",
+      "bytes": 260322,
+      "sha256": "sha256:ee4cef6b49ea5243c614ded4c19df0b2"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm look, wide frame: end-of-shift in a distribution warehouse, a steel packing bench under one warm caged work lamp raking from the upper left. Two kraft corrugated shipping cartons sit side by side in extreme asymmetry, commanding the right third \u2014 one sealed with packing tape, a strip trailing off its seam, the other open with flaps up, half filled with brown void-fill paper \u2014 a tape gun resting between them. Left of them the rack aisle and open loading bay door dissolve into deep blue dusk, generous negative space. Weathered kraft brown, graphite steel, twilight blue; shallow depth of field, crisp air, fine film grain, no people, no legible labels.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos, readable labels",
+  "rationale": "The article turns on one decisive, filmable moment \u2014 the 4 p.m. order that breaks the buffer and forces the split \u2014 and the split shipment is a physical event with a physical price tag, not an abstract shape. A cinematic still lets the sealed-and-open carton pair carry the who-gets-what tension inside a real warehouse at the hour the leak happens, and the desk's flux slot currently admits only this treatment, which genuinely fits the supply-chain vertical's staging-floor vocabulary.",
+  "cue": "ships as two boxes",
+  "subject": "a single order split into two shipping cartons \u2014 one sealed, one half-packed \u2014 on a warehouse packing bench",
+  "core_thesis": "Your promised service level is set by allocation rules, not inventory: a pull-based ATP silently leaks the protected buffer to whoever orders last, and every resulting split shipment costs $6\u2013$18.",
+  "core_conflict": "A written set-aside for tier-1 accounts versus the system-default pull-based ATP that lets any cheap one-line order draw down the buffer \u2014 the paid promise versus the opportunistic fill, one box versus two.",
+  "composition": "extreme asymmetry: the two cartons command the right third of the wide frame under the raking work lamp, the rack aisle and loading bay door dissolving into blue dusk with generous negative space on the left",
+  "alt_text": "Your Allocation Rule Costs $6\u2013$18 Per Split. Two shipping cartons on a warehouse packing bench \u2014 one sealed, one open and half-packed",
+  "caption": "Your Allocation Rule Costs $6\u2013$18 Per Split: A pull-based ATP hands scarce stock to the wrong customer \u2014 and each split costs $6\u2013$18.",
+  "title": "Your Allocation Rule Costs $6\u2013$18 Per Split",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "cinematic_still",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/split-shipment-cost-allocation-rule/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 340271,
+  "sha256": "sha256:04f06e12d03d034429b8758830f1b56c479f0ccafb9882808d9e340fb4e7d275",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 340271,
+    "quality": 88,
+    "sha256": "sha256:04f06e12d03d034429b8758830f1b56c479f0ccafb9882808d9e340fb4e7d275",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:19682792d67b5b6606731004b6492fb6d2539e561f80cedd5fc6b81c019a9de1",
+  "render_phash": "c1e409cc05cc0dad0dbf18bf08cd08cf08cf18cf0a7b0bf30af70ef30ef80fba",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "Two cardboard cartons on a metal packing bench under a hanging work lamp \u2014 one open with crumpled packing paper inside, one sealed with tape \u2014 beside a tape gun, with warehouse racking and a loading bay door receding into blue dusk on the left.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally shows a single order split into two shipping cartons (one sealed, one half-packed) on a warehouse bench, which is the article's own mechanism \u2014 the split shipment and its cost \u2014 matching the ordered frame."
+  },
+  "source_hash": "sha256:99aaac4b3b108c631a14da131e28e92f",
+  "source_chars": 4999,
+  "task_id": "f1f4690d1c3ee30a12da7ea36472ce1b",
+  "credits": 5.0,
+  "cost_ms": 71,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/f1f4690d1c3ee30a12da7ea36472ce1b_1796689658085.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm look, wide frame: end-of-shift in a distribution warehouse, a steel packing bench under one warm caged work lamp raking from the upper left. Two kraft corrugated shipping cartons sit side by side in extreme asymmetry, commanding the right third \u2014 one sealed with packing tape, a strip trailing off its seam, the other open with flaps up, half filled with brown void-fill paper \u2014 a tape gun resting between them. Left of them the rack aisle and open loading bay door dissolve into deep blue dusk, generous negative space. Weathered kraft brown, graphite steel, twilight blue; shallow depth of field, crisp air, fine film grain, no people, no legible labels.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T00:27:48+00:00",
+  "overlay": {
+    "kicker": "ORDER ALLOCATION // SPLIT SHIPMENT COSTS",
+    "title": "YOUR ALLOCATION RULE COSTS $6\u2013$18 PER SPLIT",
+    "hook": "A pull-based ATP hands scarce stock to the wrong customer \u2014 and each split costs $6\u2013$18",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 7.99,
+    "target": 4.5,
+    "clutter": 0.154,
+    "region_rgb": [
+      43,
+      59,
+      68
+    ],
+    "binding_rgb": [
+      52,
+      74,
+      88
+    ],
+    "title_lines": [
+      "YOUR ALLOCATION",
+      "RULE COSTS",
+      "$6\u2013$18 PER SPLIT"
+    ],
+    "subject": 0.087,
+    "ink_subject": 0.027,
+    "spike": 0.132,
+    "generated_at": "2026-12-08T00:27:48+00:00"
+  }
+}

@@ -12,9 +12,12 @@ secondary_keywords: ["ATP allocation", "order service level"]
 one_big_thing: "Your promised service level is set by allocation rules, not inventory. A split costs $6–$18 per occurrence, and a pull-based ATP silently gives the scarce unit to the customer who isn't paying for it."
 date: 2026-12-07
 slug: split-shipment-cost-allocation-rule
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_alt: "Your Allocation Rule Costs $6–$18 Per Split. Two shipping cartons on a warehouse packing bench — one sealed, one open and half-packed"
+image_caption: "Your Allocation Rule Costs $6–$18 Per Split: A pull-based ATP hands scarce stock to the wrong customer — and each split costs $6–$18."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
+image_path: "context/assets/illustrations/split-shipment-cost-allocation-rule/featured.jpg"
+image_style: "cinematic_still"
+image_model: "flux"
 ---
 
 <!-- lead -->

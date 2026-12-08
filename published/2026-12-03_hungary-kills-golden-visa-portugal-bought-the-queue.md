@@ -17,12 +17,12 @@ sources:
   - https://frederick-capital.com/news/regulation/hungary-guest-investor-repeal-bill-reaches-parliament
   - https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/213-2026-1190370818
   - https://getgoldenvisa.com/portugal-approves-residence-permit-production-funding
-image_path: ""
-image_style: ""
-image_model: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/hungary-kills-golden-visa-portugal-bought-the-queue/featured.jpg"
+image_style: "document_flatlay"
+image_model: "flux"
+image_alt: "Hungary Kills Its Golden Visa, Lisbon Prints. A stapled parliamentary bill and blank residence permit cards flank a brass clock set to"
+image_caption: "Hungary Kills Its Golden Visa, Lisbon Prints: Budapest repeals, Lisbon spends on permits."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

@@ -1,0 +1,116 @@
+{
+  "slug": "finops-meters-ai-33-percent-proved-it-paid",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Amber-lit wall of glass-dome electricity meters spinning on a data hall power panel, feeding a dark unlit server hall.",
+      "caption": "The metering layer got built first: every amp of AI spend is watched, while the hall it feeds has yet to earn its case.",
+      "title": "Metering wall feeding the dark hall",
+      "bytes": 407451,
+      "sha256": "sha256:9941c4a0af05f7e00343140a7a135c35"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still inside a data hall power room: a long wall of glass-dome industrial electricity meters with unmarked bone-white faces, mounted on a brushed-steel panel fed by a bare copper busbar, every meter's aluminium disc caught mid-spin under one amber worklight raking from the left. Thick black cable sheathing runs off the panel's right edge toward a vast unlit hall that swallows the frame's right third in deep teal-blue darkness. Wide anamorphic 35mm look, one-point perspective down the meter wall, meter bank commanding the left two-thirds, clean vertical falloff seam between lit panel and dark hall, mid depth of field, crisp crystalline air, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, numerals, screens, watermarks",
+  "rationale": "The story turns on one decisive state of the enterprise \u2014 governed costs, ungoverned value \u2014 and a wide anamorphic still can hold that split in a single frame: a brilliantly instrumented metering wall against a dark, unmeasured hall. It is the decisive-place treatment, and it deliberately carries no screens, documents or dashboards, so no generated lettering can enter the frame.",
+  "cue": "Cost governance has outrun value governance.",
+  "subject": "a wall of glass-dome electricity meters spinning on a data hall power distribution panel",
+  "core_thesis": "Cost governance has outrun value governance: 98% of FinOps teams now meter AI spend to the token and the team, yet only 33% of enterprises can show their most significant AI program met the business case it was funded on.",
+  "core_conflict": "The metering layer versus the value layer \u2014 near-universal cost observability (98% of teams, up from 31%) against a 33% business-case hit rate, with cloud-savings teams now self-funding AI value creation they cannot measure.",
+  "composition": "Wide one-point perspective down the metering wall: the glowing meter bank commands the left two-thirds, the dark open hall swallows the right third, with a clean vertical falloff seam between the lit panel and the unlit hall",
+  "alt_text": "Cost Governance Outran Value Governance. Amber-lit wall of glass-dome electricity meters spinning on a data hall power panel, feeding a",
+  "caption": "Cost Governance Outran Value Governance: 98% of teams meter AI spend; only 33% of firms met the business case.",
+  "title": "Cost Governance Outran Value Governance",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "cinematic_still",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/finops-meters-ai-33-percent-proved-it-paid/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 396780,
+  "sha256": "sha256:991cdfe95e3efb59c813225b89543bb49f4bf47519b405c7f068b0b1e3d19fbe",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 396780,
+    "quality": 80,
+    "sha256": "sha256:991cdfe95e3efb59c813225b89543bb49f4bf47519b405c7f068b0b1e3d19fbe",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:84ed7f822d4cacbafe141392ab569c5fb064fbb2c7bd14144ad2ad840405c62e",
+  "render_phash": "2b4f678ef796efe67fa60da43ded07ec5fac439c07ae1b8e37ae4f3f1f7f1b7f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A wall of glass-domed analog electricity meters mounted on a metal distribution panel with copper pipework and warm cage lamps, with a dark, unlit data-hall corridor receding to the right.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The banked meters literally depict the metering layer the headline and lead are about, while the dark unlit hall beside them mirrors the unmeasured value side, matching the article's cost-governance-vs-value-governance mechanism."
+  },
+  "source_hash": "sha256:5a1cb1b33ac5cd0f291ac18d6999d188",
+  "source_chars": 5825,
+  "task_id": "943e116caf3c920e9a89edc1d6e012d8",
+  "credits": 5.0,
+  "cost_ms": 64,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/943e116caf3c920e9a89edc1d6e012d8_1796688534392.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still inside a data hall power room: a long wall of glass-dome industrial electricity meters with unmarked bone-white faces, mounted on a brushed-steel panel fed by a bare copper busbar, every meter's aluminium disc caught mid-spin under one amber worklight raking from the left. Thick black cable sheathing runs off the panel's right edge toward a vast unlit hall that swallows the frame's right third in deep teal-blue darkness. Wide anamorphic 35mm look, one-point perspective down the meter wall, meter bank commanding the left two-thirds, clean vertical falloff seam between lit panel and dark hall, mid depth of field, crisp crystalline air, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T00:09:02+00:00",
+  "overlay": {
+    "kicker": "AI FINOPS // THE VALUE GAP",
+    "title": "COST GOVERNANCE OUTRAN VALUE GOVERNANCE",
+    "hook": "98% of teams meter AI spend; only 33% of firms met the business case",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 13.64,
+    "target": 4.5,
+    "clutter": 0.045,
+    "region_rgb": [
+      11,
+      30,
+      33
+    ],
+    "binding_rgb": [
+      13,
+      38,
+      42
+    ],
+    "title_lines": [
+      "COST GOVERNANCE",
+      "OUTRAN VALUE",
+      "GOVERNANCE"
+    ],
+    "subject": 0.014,
+    "ink_subject": 0.001,
+    "spike": 0.0,
+    "generated_at": "2026-12-08T00:09:02+00:00"
+  }
+}

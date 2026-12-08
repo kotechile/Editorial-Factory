@@ -15,12 +15,12 @@ synthesis: true
 sources:
   - https://data.finops.org
   - https://rackspace.com/news/hfs-research-and-rackspace-study-finds-only-one-third-of-enterprises-realize-expected-ai-value
-image_path: ""
-image_style: ""
-image_model: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image_path: "context/assets/illustrations/finops-meters-ai-33-percent-proved-it-paid/featured.jpg"
+image_style: "cinematic_still"
+image_model: "flux"
+image_alt: "Cost Governance Outran Value Governance. Amber-lit wall of glass-dome electricity meters spinning on a data hall power panel, feeding a"
+image_caption: "Cost Governance Outran Value Governance: 98% of teams meter AI spend; only 33% of firms met the business case."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

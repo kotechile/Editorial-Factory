@@ -1,0 +1,116 @@
+{
+  "slug": "freight-cost-jump-carrier-count-trap",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Freight trailers split across a blue-hour loading bay: a row of docked trailers beside one lone trailer under a single worklight.",
+      "caption": "Two camps on one apron: the flexibility of many carriers against the leverage of a single big one.",
+      "title": "Loading bay diptych: many carriers vs one",
+      "bytes": 344410,
+      "sha256": "sha256:10f5a1cfa93bf7fc20a78702b6056fca"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm wide establishing shot of a distribution facility's loading bay at blue hour, split-screen diptych with left-right scenario contrast divided by a vertical concrete column: left half, a row of five unbranded freight trailers backed into open dock doors, amber sodium worklights raking low from the dock wall across wet concrete, marker lamps glowing; right half, one single high-sided trailer alone at one tall dock under a warm floodlight raking from the right. Deep teal-blue dusk sky over corrugated steel walls, weathered orange dock levelers, galvanised door frames, crisp clear air, long cast shadows, motion implied by glowing brake lamps, no people, anamorphic edge falloff, deep staging focus, fine film grain.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos, human faces",
+  "rationale": "The story's spine is a split between two operating bets, so the frame is a split-screen loading bay: a row of many trailers for carrier flexibility against one consolidated trailer for rate leverage. Cinematic dusk staging with teal-blue ambient light and amber worklights makes the freight-cost tension physical, legible at card size, and needs no text to decode.",
+  "cue": "Flexibility and rate leverage are pulling in opposite directions",
+  "subject": "unbranded freight trailers split between a many-door loading bay and a single consolidated dock",
+  "core_thesis": "A 21.6% surge in distribution costs is splitting big shippers into two camps for 2027 \u2014 the 52% adding carriers to buy flexibility and the 38% consolidating for rate leverage \u2014 and neither camp yet knows which bet pays.",
+  "core_conflict": "Flexibility through a wider carrier list (redundant lanes, more handoffs, OTIF risk) versus consolidation under fewer providers (negotiating leverage, concentrated exposure to freight and fuel surges)",
+  "composition": "split-screen diptych with left-right scenario contrast: many docked trailers on the left, one lone trailer on the right, divided by a vertical concrete column seam",
+  "alt_text": "Freight Costs Jump 21.6%, Splitting Shippers. Freight trailers split across a blue-hour loading bay: a row of docked trailers beside one",
+  "caption": "Freight Costs Jump 21.6%, Splitting Shippers: Add carriers for flexibility or consolidate for rate leverage \u2014 no one knows which pays.",
+  "title": "Freight Costs Jump 21.6%, Splitting Shippers",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "cinematic_still",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/freight-cost-jump-carrier-count-trap/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 393155,
+  "sha256": "sha256:077add13c0715bd662493246f5412a2f93becfbb3b9a7b826a0d6f83d31d2b15",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 393155,
+    "quality": 84,
+    "sha256": "sha256:077add13c0715bd662493246f5412a2f93becfbb3b9a7b826a0d6f83d31d2b15",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:74da7263bb97c8573b57ad3877501a4ee5cd19b87cb912b72425ec18f057e4cd",
+  "render_phash": "033f013f013f030f030f210e292e476c276ea26d2179211c218c218c211e214e",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split composition divided by a vertical concrete column: on the left, several white freight trailers are backed into multiple loading-dock doors of a corrugated-metal warehouse at dusk; on the right, a single white trailer is docked alone at one bay of the same building, with wet pavement reflecting the lights.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows the article's mechanism\u2014unbranded freight trailers split between a many-door loading bay and a single consolidated dock\u2014matching the art director's ordered frame and the story's flexibility-versus-consolidation split, with no off-industry or contradictory content."
+  },
+  "source_hash": "sha256:5974484c5a5bf98c00c7e3e3553408ef",
+  "source_chars": 5139,
+  "task_id": "c09fe65a168f30d96c6d659d060f8774",
+  "credits": 5.0,
+  "cost_ms": 49,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/c09fe65a168f30d96c6d659d060f8774_1796689250696.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm wide establishing shot of a distribution facility's loading bay at blue hour, split-screen diptych with left-right scenario contrast divided by a vertical concrete column: left half, a row of five unbranded freight trailers backed into open dock doors, amber sodium worklights raking low from the dock wall across wet concrete, marker lamps glowing; right half, one single high-sided trailer alone at one tall dock under a warm floodlight raking from the right. Deep teal-blue dusk sky over corrugated steel walls, weathered orange dock levelers, galvanised door frames, crisp clear air, long cast shadows, motion implied by glowing brake lamps, no people, anamorphic edge falloff, deep staging focus, fine film grain.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T00:20:58+00:00",
+  "overlay": {
+    "kicker": "FREIGHT COSTS // OTIF RELIABILITY",
+    "title": "FREIGHT COSTS JUMP 21.6%, SPLITTING SHIPPERS",
+    "hook": "Add carriers for flexibility or consolidate for rate leverage \u2014 no one knows which pays",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.77,
+    "target": 4.5,
+    "clutter": 0.22,
+    "region_rgb": [
+      48,
+      53,
+      54
+    ],
+    "binding_rgb": [
+      78,
+      83,
+      79
+    ],
+    "title_lines": [
+      "FREIGHT COSTS",
+      "JUMP 21.6%,",
+      "SPLITTING SHIPPERS"
+    ],
+    "subject": 0.244,
+    "ink_subject": 0.065,
+    "spike": 0.289,
+    "generated_at": "2026-12-08T00:20:58+00:00"
+  }
+}

@@ -12,11 +12,16 @@ one_big_thing: "Distribution costs at J&J Snack Foods jumped 21.6% in a year, wh
 date: 2026-12-07
 slug: freight-cost-jump-carrier-count-trap
 image_featured: ""
-image_alt: ""
+image_alt: "Freight Costs Jump 21.6%, Splitting Shippers. Freight trailers split across a blue-hour loading bay: a row of docked trailers beside one"
 synthesis: true
 sources:
   - https://finance.yahoo.com/markets/stocks/articles/j-j-snack-foods-reports-120000175.html
   - https://www.stgusa.com/news-notices/the-2027-shipper-playbook-5-trends-reshaping-transportation-and-supply-chain-strategies
+image_path: "context/assets/illustrations/freight-cost-jump-carrier-count-trap/featured.jpg"
+image_style: "cinematic_still"
+image_model: "flux"
+image_caption: "Freight Costs Jump 21.6%, Splitting Shippers: Add carriers for flexibility or consolidate for rate leverage — no one knows which pays."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

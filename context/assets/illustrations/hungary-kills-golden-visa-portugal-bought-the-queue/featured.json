@@ -1,0 +1,124 @@
+{
+  "slug": "hungary-kills-golden-visa-portugal-bought-the-queue",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A stapled parliamentary bill and blank residence permit cards flank a brass clock set to midnight on an oak desk.",
+      "caption": "One paper closes the route, one pays to print the queue, and the only thing a pending file can still buy is a date.",
+      "title": "Bill, permit cards and the midnight fee clock \u2014 flat-lay",
+      "bytes": 400315,
+      "sha256": "sha256:088da8b7252c6792b14301e20e358f9e"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Hungary Kills Its Golden Visa, Lisbon Prints. A stapled parliamentary bill and blank residence permit cards flank a brass clock set to",
+      "caption": "Hungary Kills Its Golden Visa, Lisbon Prints: With Budapest repealing and Lisbon spending \u20ac31.35M on permits, the bottleneck is now.",
+      "title": "Hungary Kills Its Golden Visa, Lisbon Prints",
+      "bytes": 379103,
+      "sha256": "sha256:4275f099cd47161b15d692b92eef0475ff3802fb75add60bd6db9a6fd142019a"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Overhead flat-lay photograph on a warm oak home-office desk, split-screen diptych with a clean vertical seam of bare wood down the centre. Left: a thick stapled parliamentary bill in cream paper stock, dog-eared, pages blank, a brick-red wax seal resting beside it. Right: five unbranded blank residence permit cards in bone white and graphite, one slid out of alignment as if handled. On the seam sits a small brass analog clock, unmarked dial, hands at midnight. Soft directional window light from the upper left, evenly diffused, one gentle shadow. 50mm lens, deep focus with slight edge falloff, fine film grain. Palette of bone white, graphite and brick red. No people, no legible text.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story literally turns on two gazette papers \u2014 a bill and a spending authorisation \u2014 so a top-down document still life of the actual artefacts is the honest hero. The split-screen flat-lay states the two opposite ends of the same market, while the brass clock on the seam carries the thesis that the bottleneck moved from money to the clock. Flux renders paper stock, wax and brushed brass with the tactile institutional weight a policy story needs.",
+  "cue": "has moved from money to the clock",
+  "subject": "a stapled parliamentary bill and blank residence permit cards flanking a brass analog clock set to midnight",
+  "core_thesis": "EU residency-by-investment's bottleneck has moved from money to the clock: Hungary's bill kills the guest investor route on 1 January 2027 with only a service fee paid by 31 December shielding a pending file, while Portugal spends \u20ac31.35M producing permits people already paid for.",
+  "core_conflict": "A legislative kill-switch whose only mercy is a small fee receipt dated before the year turns (Hungary's T/1123) versus a state printing contract buying throughput for an already-paid queue (Portugal's \u20ac31.35M authorisation) \u2014 files now live or die by a date, not by capital.",
+  "composition": "Overhead 90-degree top-down flat-lay; split-screen diptych with the stapled bill weighted to the left third, fanned permit cards on the right, brass clock centred on the vertical seam, generous negative space",
+  "alt_text": "Hungary Kills Its Golden Visa, Lisbon Prints. A stapled parliamentary bill and blank residence permit cards flank a brass clock set to",
+  "caption": "Hungary Kills Its Golden Visa, Lisbon Prints: Budapest repeals, Lisbon spends on permits.",
+  "title": "Hungary Kills Its Golden Visa, Lisbon Prints",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {
+    "style": "document_flatlay",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/hungary-kills-golden-visa-portugal-bought-the-queue/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 372553,
+  "sha256": "sha256:5b73163dd7476aad65960dc0de9a1855d2ea4755dbfdc0a7628d3cff7d29817b",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 372553,
+    "quality": 76,
+    "sha256": "sha256:5b73163dd7476aad65960dc0de9a1855d2ea4755dbfdc0a7628d3cff7d29817b",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:25d68323dff6c8775a6ccd24bc594628c2da4be39f0badb00908347babd1d1f3",
+  "render_phash": "feff7cff36ff16df1ebf1fb71fa616a6168f17bd1bdd1bff16ff06ff017f007f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An overhead flat-lay on a wooden surface: a stack of blank papers with a red wax seal on the left, a small brass analog clock face at centre, and a fan of blank grey and white plastic cards on the right, split by a vertical seam in the wood.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.82,
+    "reason": "The image matches the ordered document still life \u2014 sealed bill-like papers, blank permit-style cards, and a clock at the seam \u2014 so the deadline-driven residency-permit story reads correctly even though no text identifies the bill or permits."
+  },
+  "source_hash": "sha256:62176b84e753a5bfba407261387fa400",
+  "source_chars": 6009,
+  "task_id": "b21cdab6a4dcd1785838af0b3d809490",
+  "credits": 5.0,
+  "cost_ms": 13,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/b21cdab6a4dcd1785838af0b3d809490_1796688800928.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Overhead flat-lay photograph on a warm oak home-office desk, split-screen diptych with a clean vertical seam of bare wood down the centre. Left: a thick stapled parliamentary bill in cream paper stock, dog-eared, pages blank, a brick-red wax seal resting beside it. Right: five unbranded blank residence permit cards in bone white and graphite, one slid out of alignment as if handled. On the seam sits a small brass analog clock, unmarked dial, hands at midnight. Soft directional window light from the upper left, evenly diffused, one gentle shadow. 50mm lens, deep focus with slight edge falloff, fine film grain. Palette of bone white, graphite and brick red. No people, no legible text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T00:13:30+00:00",
+  "overlay": {
+    "kicker": "GOLDEN VISAS // CROSS-BORDER RELOCATION",
+    "title": "HUNGARY KILLS ITS GOLDEN VISA, LISBON PRINTS",
+    "hook": "Budapest repeals, Lisbon spends on permits",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.02,
+    "target": 4.5,
+    "clutter": 0.182,
+    "region_rgb": [
+      97,
+      76,
+      61
+    ],
+    "binding_rgb": [
+      126,
+      95,
+      67
+    ],
+    "title_lines": [
+      "HUNGARY KILLS",
+      "ITS GOLDEN VISA,",
+      "LISBON PRINTS"
+    ],
+    "subject": 0.092,
+    "ink_subject": 0.023,
+    "spike": 0.107,
+    "generated_at": "2026-12-08T00:13:30+00:00"
+  }
+}

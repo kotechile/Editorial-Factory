@@ -12,6 +12,12 @@ meta_title: "Everyone Is Buying Agent Control. Almost Nobody Can Use It."
 meta_title_source: "derived_from_title"
 meta_description: "Workday just bought the job of governing AI agents. The same week, survey data showed that fewer than one in five security teams can stop an agent that goes…"
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/agent-governance-bought-not-tested/featured.jpg"
+image_style: "long_lens_industry"
+image_model: "flux"
+image_alt: "Agent Control Bought, Few Can Stop One. Telephoto view of a data hall, endless rack rows alive with cobalt status lights, one small red"
+image_caption: "Agent Control Bought, Few Can Stop One: Workday bought agent oversight the week a survey found only 17.5% of teams can stop one."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

@@ -1,0 +1,116 @@
+{
+  "slug": "agent-governance-bought-not-tested",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Telephoto view of a data hall, endless rack rows alive with cobalt status lights, one small red emergency stop station far down the aisle.",
+      "caption": "Authority is handed out rack by rack; the stop is one small button a long way down the hall.",
+      "title": "Agent authority at scale, the rare stop",
+      "bytes": 398884,
+      "sha256": "sha256:883a3742e0c636cc57ae9cc14e80e618"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "200mm telephoto compression through a data hall: dozens of server rack rows stacked into flat overlapping layers beneath a dark ceiling band of negative space, perforated metal doors and brushed steel frames bristling with small cobalt status lights \u2014 an estate of live machines granted authority. Hard light rakes down from upper-left ceiling fixtures, deep industrial contrast, crisp crystalline air. Far down a graphite aisle, a single emergency stop station \u2014 a red mushroom button on a brushed-steel pedestal \u2014 stands alone, the only red in the frame, tiny against the towering rows. Extreme asymmetric 16:9 framing, the running estate commanding the frame, the lone stop off-centre; charcoal, cobalt, oxidised red; compressed flat depth, fine film grain, no people.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story's revelation is a ratio \u2014 authority handed out everywhere, the stop rare \u2014 and 200mm compression turns that ratio into geometry: flattened, overlapping layers of live racks stacking to the horizon while a single distant stop button shrinks to a red pinpoint. Long-lens scale is the honest way to make 92% versus 17.5% something a reader feels before reading.",
+  "cue": "the stop is rare",
+  "subject": "endless running server rack rows in a data hall with one small, distant emergency stop station",
+  "core_thesis": "Firms now hand AI agents authority at near-universal scale \u2014 92% of bosses would let them act \u2014 while only 17.5% of security staff can stop one on their own, so buying governance as a licensed platform feature is not the same as being able to pull the plug.",
+  "core_conflict": "Mass delegation of agent authority and a booming market for bought oversight vs. the rare, untested operational capability to stop or even trace a live agent \u2014 the gap between owning the rules and running them.",
+  "composition": "Telephoto-compressed asymmetric vista: flat stacked rack layers fill the frame beneath a dark ceiling band of negative space; the lone red emergency stop station sits tiny and off-centre, deep down the aisle",
+  "alt_text": "Agent Control Bought, Few Can Stop One. Telephoto view of a data hall, endless rack rows alive with cobalt status lights, one small red",
+  "caption": "Agent Control Bought, Few Can Stop One: Workday bought agent oversight the week a survey found only 17.5% of teams can stop one.",
+  "title": "Agent Control Bought, Few Can Stop One",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "long_lens_industry",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-governance-bought-not-tested/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 397157,
+  "sha256": "sha256:0cd2da9317165efda2c1d7c2bed68849a2661b0c532e4bb3be0f02dc4172c0a6",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 397157,
+    "quality": 68,
+    "sha256": "sha256:0cd2da9317165efda2c1d7c2bed68849a2661b0c532e4bb3be0f02dc4172c0a6",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:4d31fcc3aee0ec18eec8f50c403b79aae58c72eff7fe7bd08239a613c6177048",
+  "render_phash": "10040222244492bbc2bb02be90ba92bb923a92ba813b817b016a913a133a817b",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dark data-centre aisle between two rows of tall server racks, with a small red emergency stop button on a grey pedestal standing alone in the middle of the aisle under a dark ceiling band.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literalises the article's core mechanism \u2014 a lone, rarely reachable kill switch amid vast automated infrastructure \u2014 matching the ordered frame of endless rack rows with one small emergency stop station."
+  },
+  "source_hash": "sha256:97f23afae8e5e85130a97275148de646",
+  "source_chars": 3058,
+  "task_id": "6af4146b51d3910bf77b7c7e9bf5c4e6",
+  "credits": 5.0,
+  "cost_ms": 23,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/6af4146b51d3910bf77b7c7e9bf5c4e6_1796688003236.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "200mm telephoto compression through a data hall: dozens of server rack rows stacked into flat overlapping layers beneath a dark ceiling band of negative space, perforated metal doors and brushed steel frames bristling with small cobalt status lights \u2014 an estate of live machines granted authority. Hard light rakes down from upper-left ceiling fixtures, deep industrial contrast, crisp crystalline air. Far down a graphite aisle, a single emergency stop station \u2014 a red mushroom button on a brushed-steel pedestal \u2014 stands alone, the only red in the frame, tiny against the towering rows. Extreme asymmetric 16:9 framing, the running estate commanding the frame, the lone stop off-centre; charcoal, cobalt, oxidised red; compressed flat depth, fine film grain, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-08T00:00:13+00:00",
+  "overlay": {
+    "kicker": "AI AGENTS // GOVERNANCE GAP",
+    "title": "AGENT CONTROL BOUGHT, FEW CAN STOP ONE",
+    "hook": "Workday bought agent oversight the week a survey found only 17.5% of teams can stop one",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 7.8,
+    "target": 4.5,
+    "clutter": 0.224,
+    "region_rgb": [
+      49,
+      50,
+      54
+    ],
+    "binding_rgb": [
+      70,
+      73,
+      78
+    ],
+    "title_lines": [
+      "AGENT CONTROL",
+      "BOUGHT, FEW",
+      "CAN STOP ONE"
+    ],
+    "subject": 0.285,
+    "ink_subject": 0.089,
+    "spike": 0.429,
+    "generated_at": "2026-12-08T00:00:13+00:00"
+  }
+}
