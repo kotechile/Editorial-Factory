@@ -1,7 +1,7 @@
 ---
-title: "Data Center Interconnection Queue: Texas Cut 300 GW From the Queue. Exchange Died the Same Week."
+title: "Data Center Interconnection Queue: 300 GW Cut, Not Built"
 vertical: nhil_infrastructure_ops
-meta_title: "Texas Cut 300 GW From the Queue. Exchange Died the Same Week."
+meta_title: "Data Center Interconnection Queue: 300 GW Cut, Not Built"
 meta_description: "The Texas grid operator shut out more than 300 gigawatts of data-center power asks, and Microsoft's own report shows Exchange Online failed when routine upkeep filled a queue faster than servers could drain it. Both failures are bulk that was never admitted."
 primary_keyword: data center interconnection queue
 secondary_keywords: [Batch Zero audit, admission control, queue exhaustion, capacity planning]
