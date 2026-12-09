@@ -503,6 +503,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-08 | workstation_compute_economics | your-5090-power-bill-7-cents-an-hour | Your GPU Power Cost: 7.7 Cents an Hour | https://pressflow.aichieve.net/published/2026-12-08_your-5090-power-bill-7-cents-an-hour.md | reader site only |
 | 2026-12-09 | agentic_resilience_failure | agent-crash-snapshot-recovery-cost | Snapshots Cut Agent Crash Costs 25% | https://pressflow.aichieve.net/published/2026-12-09_agent-crash-snapshot-recovery-cost.md | reader site only |
 | 2026-12-09 | multi_agent_enterprise_fabric | agent-pays-twice-crash-resume | Your Agent Pays Twice: The Fleet-Scale Trap | https://pressflow.aichieve.net/published/2026-12-09_agent-pays-twice-crash-resume.md | reader site only |
+| 2026-12-09 | enterprise_build_vs_buy | vendor-moved-your-billing-unit | The Vendor Moved Your Billing Unit While You Slept | https://pressflow.aichieve.net/published/2026-12-09_vendor-moved-your-billing-unit.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

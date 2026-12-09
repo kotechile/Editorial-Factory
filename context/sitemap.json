@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:18:53Z",
+  "updated_at": "2026-12-09T12:12:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9451,6 +9451,25 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_vendor-moved-your-billing-unit",
+      "title": "25 Apps, One Bill: AWS Rewrites Your Hosting",
+      "vertical": "enterprise_build_vs_buy",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The unit moved",
+        "By the numbers",
+        "Selling the antidote",
+        "The catch",
+        "Related reading",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
       "date": "2026-12-09",
       "public": false
     }
