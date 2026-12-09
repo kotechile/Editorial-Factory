@@ -1,6 +1,6 @@
 {
   "slug": "your-chip-stopped-deciding",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -71,6 +71,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "Non-GPUS Overtake GPUs In China. GPU rack row in isometric cutaway, one accelerator card split into slices feeding separate job trays",
+      "caption": "Non-GPUS Overtake GPUs In China: The chip stopped deciding \u2014 the scheduler above it now sets your cost per token.",
+      "title": "Non-GPUS Overtake GPUs In China",
+      "bytes": 401911,
+      "sha256": "sha256:e5969fba1d63af9af9d11cf6fb0ed7487665225d3d55d6db212be778e9e35d70"
+    },
+    {
+      "revision": 10,
       "alt_text": "Non-GPUS Overtake GPUs In China. GPU rack row in isometric cutaway, one accelerator card split into slices feeding separate job trays",
       "caption": "Non-GPUS Overtake GPUs In China: The chip stopped deciding \u2014 the scheduler above it now sets your cost per token.",
       "title": "Non-GPUS Overtake GPUs In China",

@@ -2880,6 +2880,14 @@
   "note": "he verifier, but the same paper's abstract is citable through RePEc; `research.manchester.ac.uk` (a university repository record carrying the same abstract text \u2014 \"more than 60,000 forecasts"
  },
  {
+  "host": "research.trychroma.com",
+  "url": "https://research.trychroma.com/context-rot",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "agentic_resilience_failure",
+  "note": "2026-12-09: plain HTTP GET works with EditorialFactorySourceVerifier UA; figures ('18 LLMs', distractor findings) in plain text; chart values are images"
+ },
+ {
   "host": "researchgate.net",
   "url": "",
   "verdict": "fetchable",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:08:53Z",
+  "updated_at": "2026-12-09T17:45:02Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -2908,8 +2908,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-22",
-      "public": true,
-      "url": "https://wellroost.com/kill-your-deposit-in-3-days/"
+      "public": false
     },
     {
       "slug": "2026-10-22_one-request-five-actions",
@@ -3229,8 +3228,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-23",
-      "public": true,
-      "url": "https://wellroost.com/your-batterys-745-mw-cliff/"
+      "public": false
     },
     {
       "slug": "2026-10-23_your-carbon-report-skips-2-lines",
@@ -9265,7 +9263,8 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/fold-the-sprawl-consolidation-decision/"
     },
     {
       "slug": "2026-12-08_smart_home_rent_december_15",
@@ -9349,7 +9348,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/where-the-automation-loop-lives/"
     },
     {
       "slug": "2026-12-08_your-5090-power-bill-7-cents-an-hour",
@@ -9370,7 +9370,8 @@
       ],
       "target_persona": "infra_engineer",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-5090-power-bill-7-cents-an-hour/"
     },
     {
       "slug": "2026-12-08_your-agent-passes-the-test-but-428-rewrote-the-brief",
@@ -9416,7 +9417,8 @@
       ],
       "target_persona": "evals_infra_eng",
       "date": "2026-12-08",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-schema-gate-approves-the-wrong-tool/"
     },
     {
       "slug": "2026-12-09_agent-crash-snapshot-recovery-cost",
@@ -9434,7 +9436,8 @@
       ],
       "target_persona": "infra_engineer",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/agent-crash-snapshot-recovery-cost/"
     },
     {
       "slug": "2026-12-09_agent-pays-twice-crash-resume",
@@ -9452,7 +9455,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/agent-pays-twice-crash-resume/"
     },
     {
       "slug": "2026-12-09_gxo-rents-1000-robots",
@@ -9475,6 +9479,25 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-09",
+      "public": true,
+      "url": "https://aichieve.net/gxo-rents-1000-robots/"
+    },
+    {
+      "slug": "2026-12-09_the-error-that-outlives-its-step",
+      "title": "The Error That Outlives Its Step",
+      "vertical": "agentic_resilience_failure",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The evidence says this is built in, not rare",
+        "By the numbers",
+        "The call: trust-and-continue or verify-at-boundary",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "infra_engineer",
+      "date": "2026-12-09",
       "public": false
     },
     {
@@ -9493,7 +9516,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/the-flood-program-goes-dark-thursday/"
     },
     {
       "slug": "2026-12-09_vendor-moved-your-billing-unit",
@@ -9512,7 +9536,8 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/vendor-moved-your-billing-unit/"
     }
   ]
 }

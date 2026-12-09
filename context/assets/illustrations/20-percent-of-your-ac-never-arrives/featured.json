@@ -1,6 +1,6 @@
 {
   "slug": "20-percent-of-your-ac-never-arrives",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "The 20 Percent Duct Leak. A matte clay mechanical assembly of a pristine AC condenser connected to a fractured ventilation",
+      "caption": "The 20 Percent Duct Leak: Why home ducts waste a fifth of your cooling energy.",
+      "title": "The 20 Percent Duct Leak",
+      "bytes": 393776,
+      "sha256": "sha256:542d03ed2dad503db035e6da881bf78bb4cf6b95ce8fe7e9d08997d99814e5a9"
+    },
+    {
+      "revision": 7,
       "alt_text": "The 20 Percent Duct Leak. A matte clay mechanical assembly of a pristine AC condenser connected to a fractured ventilation",
       "caption": "The 20 Percent Duct Leak: Why home ducts waste a fifth of your cooling energy.",
       "title": "The 20 Percent Duct Leak",

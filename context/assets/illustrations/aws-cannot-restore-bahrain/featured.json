@@ -1,6 +1,6 @@
 {
   "slug": "aws-cannot-restore-bahrain",
-  "revision": 16,
+  "revision": 17,
   "history": [
     {
       "revision": 1,
@@ -116,6 +116,14 @@
     },
     {
       "revision": 15,
+      "alt_text": "AWS Cannot Restore Bahrain. Severed modular data storage block resting on concrete, separated from a solitary intact backup d",
+      "caption": "AWS Cannot Restore Bahrain: When a cloud provider declares a region unrecoverable.",
+      "title": "AWS Cannot Restore Bahrain",
+      "bytes": 406726,
+      "sha256": "sha256:a21e08a991505c65872eb72cb0944571b71bfc44da4e0305f964dc6b7766a4b5"
+    },
+    {
+      "revision": 16,
       "alt_text": "AWS Cannot Restore Bahrain. Severed modular data storage block resting on concrete, separated from a solitary intact backup d",
       "caption": "AWS Cannot Restore Bahrain: When a cloud provider declares a region unrecoverable.",
       "title": "AWS Cannot Restore Bahrain",

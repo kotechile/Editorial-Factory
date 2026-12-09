@@ -1,6 +1,6 @@
 {
   "slug": "your-3-0-0-feed-stuck-until-2027",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "DCSA 3.0.0 Platform Seam Clash",
       "bytes": 1574398,
       "sha256": "sha256:92422e66fc44ceccbea37321e8a5d9d5"
+    },
+    {
+      "revision": 2,
+      "alt_text": "3.0.0 Feed Stuck Until 2027. Three distinct modular mechanical inputs misaligned at a central connection bay on a steel",
+      "caption": "3.0.0 Feed Stuck Until 2027: Common fields do not settle which system's clock wins.",
+      "title": "3.0.0 Feed Stuck Until 2027",
+      "bytes": 1086598,
+      "sha256": "sha256:d65af3eb754bf911181190ce0144029752e04f0f6ab75774e32b1a7495d9a9e6"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-3-0-0-feed-stuck-until-2027/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1086598,
-  "sha256": "sha256:d65af3eb754bf911181190ce0144029752e04f0f6ab75774e32b1a7495d9a9e6",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-3-0-0-feed-stuck-until-2027/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 340156,
+  "sha256": "sha256:7051049761fe6b72fbd6dcb8c25c990b7281be555abd0be61c83de2cc7ef8d11",
   "source_hash": "sha256:6cab9fc7b955efb7d1c0faa458dff237",
   "source_chars": 6001,
   "task_id": "3d730f068218b7abf347fbd57f1e2c5e",
@@ -62,29 +70,42 @@
     "kicker": "LOGISTICS DATA // THE 3.0.0 DELAY",
     "title": "3.0.0 FEED STUCK UNTIL 2027",
     "hook": "Common fields do not settle which system's clock wins",
-    "anchor": "bottom-right",
+    "anchor": "top-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 5.52,
+    "scrim": 120,
+    "contrast": 4.88,
     "target": 4.5,
-    "clutter": 0.094,
+    "clutter": 0.128,
     "region_rgb": [
-      82,
-      82,
-      77
+      130,
+      130,
+      125
     ],
     "binding_rgb": [
-      96,
-      95,
-      90
+      147,
+      146,
+      142
     ],
     "title_lines": [
       "3.0.0 FEED STUCK",
       "UNTIL 2027"
     ],
-    "subject": 0.012,
-    "ink_subject": 0.005,
-    "spike": 0.042,
+    "subject": 0.019,
+    "ink_subject": 0.002,
+    "spike": 0.018,
     "generated_at": "2026-10-20T13:13:07+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 340156,
+    "quality": 88,
+    "sha256": "sha256:7051049761fe6b72fbd6dcb8c25c990b7281be555abd0be61c83de2cc7ef8d11",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

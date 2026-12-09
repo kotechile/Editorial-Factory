@@ -1,6 +1,6 @@
 {
   "slug": "your-gpu-landlord-80-wont-survive",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "GPU Landlord Balance Sheet Risk",
       "bytes": 400470,
       "sha256": "sha256:dfc3ba3368020ff72acb19184a7ab72c"
+    },
+    {
+      "revision": 2,
+      "alt_text": "GPU Landlords Will Fail. Endless rows of heavy AI server racks compressed by a telephoto lens, casting deep shadows in a",
+      "caption": "GPU Landlords Will Fail: Why 80% of neocloud providers won't survive the decade.",
+      "title": "GPU Landlords Will Fail",
+      "bytes": 230326,
+      "sha256": "sha256:8156ee25b373ac6f8b6a4924aa74c492012eff94bf53362a52d9328ca8836460"
     }
   ],
   "style": "long_lens_industry",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-gpu-landlord-80-wont-survive/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 230326,
-  "sha256": "sha256:8156ee25b373ac6f8b6a4924aa74c492012eff94bf53362a52d9328ca8836460",
+  "bytes": 400006,
+  "sha256": "sha256:8f27d7b8444b03085c90637aa8c5578b906fa8d361c8c6df2b57356406226618",
   "source_hash": "sha256:92295226a39444a270466d887a80d8ed",
   "source_chars": 5962,
   "task_id": "68ef1f162b8fb2f4734a99ab691d3f7a",
@@ -62,27 +70,40 @@
     "hook": "Why 80% of neocloud providers won't survive the decade",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 45,
-    "contrast": 4.79,
+    "scrim": 120,
+    "contrast": 4.81,
     "target": 4.5,
-    "clutter": 0.107,
+    "clutter": 0.184,
     "region_rgb": [
-      108,
-      115,
-      123
+      99,
+      106,
+      114
     ],
     "binding_rgb": [
-      120,
+      118,
       127,
-      135
+      136
     ],
     "title_lines": [
       "GPU LANDLORDS",
       "WILL FAIL"
     ],
-    "subject": 0.024,
-    "ink_subject": 0.009,
-    "spike": 0.086,
+    "subject": 0.046,
+    "ink_subject": 0.008,
+    "spike": 0.081,
     "generated_at": "2026-10-20T11:46:02+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400006,
+    "quality": 84,
+    "sha256": "sha256:8f27d7b8444b03085c90637aa8c5578b906fa8d361c8c6df2b57356406226618",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

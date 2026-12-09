@@ -16,7 +16,7 @@ meta_description_source: "derived_from_lead"
 image_path: "context/assets/illustrations/your-locks-blind-90-bet/featured.jpg"
 image_style: "editorial_macro"
 image_model: "flux"
-image_alt: "The Smart Lock Network War. Extreme close-up of a brushed-steel smart deadbolt extending from a door edge against a dark"
+image_alt: "The Smart Lock Network War. Extreme close-up of a brushed-steel smart deadbolt extending from the edge of a dark front door, lit from one"
 image_caption: "The Smart Lock Network War: Four definitions of local control for your front door."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---

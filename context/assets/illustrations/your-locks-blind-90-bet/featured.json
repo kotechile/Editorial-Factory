@@ -1,6 +1,6 @@
 {
   "slug": "your-locks-blind-90-bet",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Smart-Lock-Network-Dependency",
       "bytes": 512199,
       "sha256": "sha256:2de7c2c5ff55a63bd920c57e8180ccda"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Extreme close-up of a brushed-steel smart deadbolt extending from the edge of a dark front door, lit from one side.",
+      "caption": "The Smart Lock Network War: Four definitions of local control for your front door.",
+      "title": "The Smart Lock Network War",
+      "bytes": 315088,
+      "sha256": "sha256:28d5380e04188db2a32166b1bc066aac29b9984441919a15b77e7e514dacde49"
     }
   ],
   "style": "editorial_macro",
@@ -27,7 +35,7 @@
   "core_thesis": "A 2027 door lock is a choice between four different meanings of local control, ultimately boiling down to what external network must stay alive for the physical bolt to retract.",
   "core_conflict": "The promise of local hardware autonomy versus the hidden vulnerabilities of hub, cloud, and neighborhood network dependencies.",
   "composition": "Extreme right-weighted asymmetry with deep background blur",
-  "alt_text": "Extreme close-up of a brushed-steel smart deadbolt extending from the edge of a dark front door, lit from one side.",
+  "alt_text": "The Smart Lock Network War. Extreme close-up of a brushed-steel smart deadbolt extending from the edge of a dark front door, lit from one",
   "caption": "The Smart Lock Network War: Four definitions of local control for your front door.",
   "title": "The Smart Lock Network War",
   "credit": "Illustration: Editorial-Factory Intelligence Unit",
@@ -39,8 +47,8 @@
   "local_path": "context/assets/illustrations/your-locks-blind-90-bet/featured.jpg",
   "ext": "jpg",
   "content_type": "image/jpeg",
-  "bytes": 315088,
-  "sha256": "sha256:28d5380e04188db2a32166b1bc066aac29b9984441919a15b77e7e514dacde49",
+  "bytes": 364863,
+  "sha256": "sha256:d8a74c4952cd6bd0692df23e5599614b6d7b7eea420768271f53a0507aed1f08",
   "source_hash": "sha256:92d841f623330a9648caa233da1e8394",
   "source_chars": 5486,
   "task_id": "b096769be163f9a09f970b7b1ab6615e",
@@ -62,27 +70,40 @@
     "hook": "Four definitions of local control for your front door",
     "anchor": "bottom-left",
     "light": true,
-    "scrim": 0,
-    "contrast": 14.11,
+    "scrim": 120,
+    "contrast": 13.47,
     "target": 4.5,
-    "clutter": 0.165,
+    "clutter": 0.213,
     "region_rgb": [
-      20,
-      19,
-      21
+      24,
+      23,
+      25
     ],
     "binding_rgb": [
-      33,
-      31,
-      34
+      37,
+      35,
+      36
     ],
     "title_lines": [
       "THE SMART LOCK",
       "NETWORK WAR"
     ],
-    "subject": 0.038,
-    "ink_subject": 0.018,
-    "spike": 0.119,
+    "subject": 0.07,
+    "ink_subject": 0.017,
+    "spike": 0.116,
     "generated_at": "2026-10-20T12:09:44+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 364863,
+    "quality": 88,
+    "sha256": "sha256:d8a74c4952cd6bd0692df23e5599614b6d7b7eea420768271f53a0507aed1f08",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

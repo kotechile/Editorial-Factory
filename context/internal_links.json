@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:19:41+00:00",
+  "generated_at": "2026-12-09T14:19:50+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -547,7 +547,7 @@
       "category_ids": [],
       "category_slugs": [],
       "excerpt": "Hungary's bill T/1123 would end the guest investor permit on 1 January 2027 \u2014 with one protection: a fee paid by 31 December. Portugal just spent \u20ac31.35M printing\u2026",
-      "modified": "2026-12-03T12:50:56",
+      "modified": "2026-12-08T00:29:21",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1768,82 +1768,6 @@
       "source": "frontend-sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "negotiate-job-offer-with-giniloh-visualizer",
-      "title": "Negotiate Job Offer with Giniloh Visualizer",
-      "url": "https://giniloh.com/negotiate-job-offer-with-giniloh-visualizer/",
-      "path": "/negotiate-job-offer-with-giniloh-visualizer/",
-      "sites_live": {
-        "giniloh.com": "/negotiate-job-offer-with-giniloh-visualizer/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Most candidates fixate on base salary when they negotiate a job offer\u2014but that leaves money on the table. The Giniloh Total Compensation Visualizer transforms the process. You input specific numbers for salary, equity, bonuses, and benefits, then instantly see how different scenarios affect your net worth. Simulate asking for higher salary versus more equity and compare long-term outcomes. This visual representation gives you objective data to justify counteroffers with confidence. Don't accept a deal that undervalues your skills. Before your next call, prepare a TCV visualization to highlight gaps and trade-offs. Discover a step-by-step method to quantitatively compare offers and turn a stressful conversation into a strategic advantage. Learn how to use this tool to negotiate a job offer that reflects your total value and secure the package you deserve.",
-      "modified": "2026-10-31T05:02:53",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "the-blueprint-behind-giniloh-money-flow",
-      "title": "The Blueprint Behind Giniloh Money Flow",
-      "url": "https://giniloh.com/the-blueprint-behind-giniloh-money-flow/",
-      "path": "/the-blueprint-behind-giniloh-money-flow/",
-      "sites_live": {
-        "giniloh.com": "/the-blueprint-behind-giniloh-money-flow/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Imagine taking control of your money flow without the usual spreadsheet headaches or second-guessing every move. That\u2019s exactly what the Giniloh Money Flow Simulator delivers\u2014a risk-free sandbox where you can test your smart money decisions in real time. Instead of hoping your bills line up, you automate cash flow pipelines that sweep surpluses toward debt, savings, or investments while underbalance pulls instantly prevent overdrafts. No more panic, no more guesswork. Based on the Loh-Friction Philosophy, this tool lets you simulate aggressive paydowns, emergency floors, even corporate treasury sweeps, and watch exactly how your money decisions play out before committing a single dollar. With built-in regulatory guardrails like Roth IRA penalty checks, the model stays realistic. Stop leaving your financial momentum on idle\u2014start testing your strategies today and see your money flow work for you.",
-      "modified": "2026-10-31T05:02:53",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "how-to-use-giniloh-to-simulate-automate-and-backtest-frictionless",
-      "title": "Using Giniloh to Simulate, Automate, and Backtest Frictionless Money Flows",
-      "url": "https://giniloh.com/how-to-use-giniloh-to-simulate-automate-and-backtest-frictionless/",
-      "path": "/how-to-use-giniloh-to-simulate-automate-and-backtest-frictionless/",
-      "sites_live": {
-        "giniloh.com": "/how-to-use-giniloh-to-simulate-automate-and-backtest-frictionless/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Mastering your money flows is no longer guesswork. The Giniloh Frictionless Money Flow Simulator lets you configure a real-time cash routing engine on an interactive canvas\u2014click any account node to drag sliders for balances, ceiling limits, and safety floors. Its AI Orchestration Chat establishes automated pipelines, then tests them against macroeconomic scenarios like stagflation or a 2008-style market contraction. You can apply conditional market scripting rules that adjust sweeps when inflation rises or buy dips when the S&P 500 drops. The simulator enforces regulatory guardrails\u2014blocking Roth IRA early withdrawals, settlement delays, and pattern-day-trader limits\u2014so every simulation mirrors reality. Start the automated clock or step day-by-day to watch your cash move according to your logic. Whether in Personal or Enterprise mode, this tool transforms abstract financial planning into a concrete, risk-free sandbox. Stop guessing; start controlling where your money flows before it hits the real world.",
-      "modified": "2026-10-31T05:02:53",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "the-giniloh-money-flow-simulator-explained",
-      "title": "How to Build a Frictionless Wealth Waterfall (And Stop Stressing Over Money)",
-      "url": "https://giniloh.com/the-giniloh-money-flow-simulator-explained/",
-      "path": "/the-giniloh-money-flow-simulator-explained/",
-      "sites_live": {
-        "giniloh.com": "/the-giniloh-money-flow-simulator-explained/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Imagine taking control of your money flow without the usual stress of spreadsheets or guesswork. Our Frictionless Money Flow Simulator changes everything by letting you visualize and test automated cash flow pipelines in real time\u2014before you commit a single dollar. Based on the Loh-Friction Philosophy, it eliminates decision fatigue: surpluses automatically sweep toward debt, savings, or investments, while underbalance pulls instantly retrieve funds to prevent overdrafts. No more manual juggling or retrospective panic. You can simulate real-life scenarios\u2014aggressive debt paydown, emergency floor protection, even corporate treasury sweeps\u2014and see exactly how your smart money decisions play out. With built-in regulatory guardrails (like Roth IRA sweep penalties), the model stays realistic. Start testing your strategies today and stop leaving your momentum on idle.",
-      "modified": "2026-10-31T05:02:54",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
@@ -2685,29 +2609,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "kill-your-deposit-in-3-days",
-      "title": "3 Days to Kill Your Deposit",
-      "url": "https://wellroost.com/kill-your-deposit-in-3-days/",
-      "path": "/kill-your-deposit-in-3-days/",
-      "sites_live": {
-        "wellroost.com": "/kill-your-deposit-in-3-days/"
-      },
-      "categories": [
-        "Tools & Equipment"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "tools-equipment"
-      ],
-      "excerpt": "Sign a remodel contract at your kitchen table, and federal law gives you three days to cancel and take your deposit back.",
-      "modified": "2026-10-31T04:49:04",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "mowers-2cm-dies-under-trees",
       "title": "Mower's 2 cm Dies Under Trees",
       "url": "https://wellroost.com/mowers-2cm-dies-under-trees/",
@@ -2931,6 +2832,52 @@
       ],
       "excerpt": "New tariffs pushed the median solar panel to 38.5 cents per watt, California utility bills rise $6 a month in January, and Louisiana just made roof discounts\u2026",
       "modified": "2026-12-04T10:59:07",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "the-flood-program-goes-dark-thursday",
+      "title": "The Flood Program Goes Dark Thursday. Your Policy Doesn't.",
+      "url": "https://wellroost.com/the-flood-program-goes-dark-thursday/",
+      "path": "/the-flood-program-goes-dark-thursday/",
+      "sites_live": {
+        "wellroost.com": "/the-flood-program-goes-dark-thursday/"
+      },
+      "categories": [
+        "Home Cost Decisions"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-cost-decisions"
+      ],
+      "excerpt": "At 11:59 p.m. on Thursday, December 11, the National Flood Insurance Program (NFIP) \u2014 the federal program that sells almost all flood cover in the United\u2026",
+      "modified": "2026-12-09T13:08:53",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "where-the-automation-loop-lives",
+      "title": "Local-First Smart Home Wins the Kill-Switch Test",
+      "url": "https://wellroost.com/where-the-automation-loop-lives/",
+      "path": "/where-the-automation-loop-lives/",
+      "sites_live": {
+        "wellroost.com": "/where-the-automation-loop-lives/"
+      },
+      "categories": [
+        "Smart Home & Security"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "smart-home-security"
+      ],
+      "excerpt": "Revolv bricked a $300 hub by remote kill-switch, Wink turned ownership into $4.99 monthly rent, and Insteon's cloud died silently. Where the loop runs decides who\u2026",
+      "modified": "2026-12-08T19:07:06",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3621,29 +3568,6 @@
       ],
       "excerpt": "The battery snow aisle carries three prices for roughly one 24-inch promise, and the gap between the cheapest and the dearest is $1,650.99.",
       "modified": "2026-11-22T14:51:27",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-batterys-745-mw-cliff",
-      "title": "Your Battery's 745 MW Cliff",
-      "url": "https://wellroost.com/your-batterys-745-mw-cliff/",
-      "path": "/your-batterys-745-mw-cliff/",
-      "sites_live": {
-        "wellroost.com": "/your-batterys-745-mw-cliff/"
-      },
-      "categories": [
-        "Energy & Efficiency"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "energy-efficiency"
-      ],
-      "excerpt": "On 6 October, home batteries plugged into California's grid pushed a record 745 megawatts (MW) into the evening peak.",
-      "modified": "2026-10-31T04:49:04",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4625,11 +4549,11 @@
         "aichieve.net": "/8-hi-hbm-costs-more-per-gigabit/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Samsung has already sold its 2027 high bandwidth memory (HBM) at a price agreed with customers. Because the shorter 8-Hi stack carries fewer memory dies over\u2026",
       "modified": "2026-11-11T11:59:43",
@@ -4648,11 +4572,11 @@
         "aichieve.net": "/18x-lpddr-isnt-18tbs/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "On 2 November, Qualcomm said its first high bandwidth compute (HBC) chip had run a full memory read and write path in the lab.",
       "modified": "2026-11-04T11:52:46",
@@ -4671,11 +4595,11 @@
         "aichieve.net": "/19-minutes-your-spots-real-bill/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "A spot card hour costs up to 91% less and can vanish on a 30-second warning. Price the hours the job loses, not the hours it rents: save every 19 minutes.",
       "modified": "2026-11-17T19:52:47",
@@ -4717,11 +4641,11 @@
         "aichieve.net": "/23-of-26-builds-saved-nothing/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "The first measured cohort of the AI build-vs-buy reset: 26 documented builds in two weeks, 23 with no saving reported, and zero verified payback reports. Price the\u2026",
       "modified": "2026-11-24T11:42:48",
@@ -4809,11 +4733,11 @@
         "aichieve.net": "/2000-fine-tunes-one-card-55-throughput/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Running 2,000 fine-tunes on one graphics card costs just 5.5% of peak throughput, because every adapter shares the same heavy base weights.",
       "modified": "2026-10-31T04:48:13",
@@ -4901,14 +4825,37 @@
         "aichieve.net": "/agent-audit-trail-not-evidence/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "An agent's log is only proof if it can replay the exact choice.",
       "modified": "2026-10-31T04:48:44",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "agent-crash-snapshot-recovery-cost",
+      "title": "Snapshots Cut Agent Crash Costs 25%",
+      "url": "https://aichieve.net/agent-crash-snapshot-recovery-cost/",
+      "path": "/agent-crash-snapshot-recovery-cost/",
+      "sites_live": {
+        "aichieve.net": "/agent-crash-snapshot-recovery-cost/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Crash-injection tests on TauBench and AppWorld show snapshot recovery is lossless, while no-snapshot recovery costs 22\u201325% more tokens and fails on workloads whose\u2026",
+      "modified": "2026-12-09T10:45:33",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5016,14 +4963,14 @@
         "aichieve.net": "/agent-governance-bought-not-tested/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Workday just bought the job of governing AI agents. The same week, survey data showed that fewer than one in five security teams can stop an agent that goes\u2026",
-      "modified": "2026-12-07T11:33:17",
+      "modified": "2026-12-08T00:01:17",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5039,11 +4986,11 @@
         "aichieve.net": "/agent-identity-missed-the-real-breach/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "On 15 October India's cyber agency put out a Critical alert saying AI agents had read live business records at Indian companies, and that not one of those\u2026",
       "modified": "2026-10-31T04:48:17",
@@ -5116,6 +5063,29 @@
       ],
       "excerpt": "When Chroma engineers tested 18 large language models (LLM) across eight lengths, scores dropped as the prompts grew \u2014 even on simple tasks.",
       "modified": "2026-10-31T04:48:47",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "agent-pays-twice-crash-resume",
+      "title": "Your Agent Pays Twice: The Fleet-Scale Trap",
+      "url": "https://aichieve.net/agent-pays-twice-crash-resume/",
+      "path": "/agent-pays-twice-crash-resume/",
+      "sites_live": {
+        "aichieve.net": "/agent-pays-twice-crash-resume/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "An approved payment ran twice in every counted crash across six agent toolkits, because none of them guards the payment outside the chat.",
+      "modified": "2026-12-09T11:19:06",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5292,11 +5262,11 @@
         "aichieve.net": "/agents-names-not-brakes/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "The industry just built AI agents a passport, but left the brake as an option. The Linux Foundation has named every AI agent that wants a name: its Agent\u2026",
       "modified": "2026-11-23T11:13:32",
@@ -5338,11 +5308,11 @@
         "aichieve.net": "/ai-coding-seats-measure-or-renew/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Two random trials of AI coding seats sit about 75 points apart. In one, GitHub measured a group finishing a task 55.8% faster with its Copilot assistant.",
       "modified": "2026-10-31T04:48:39",
@@ -5361,11 +5331,11 @@
         "aichieve.net": "/ai-incident-clock-4-hours-not-15-days/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "The AI Act's 15-day serious-incident report is the vendor's filing and starts in December 2027. The clocks an enterprise has to meet are 72, 24 and 4 hours.",
       "modified": "2026-10-31T04:48:42",
@@ -5476,11 +5446,11 @@
         "aichieve.net": "/aws-cannot-restore-bahrain/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Amazon Web Services (AWS) cannot give customers their data back from its Middle East (Bahrain) region.",
       "modified": "2026-10-31T04:48:41",
@@ -5499,11 +5469,11 @@
         "aichieve.net": "/azure-control-plane-single-point-of-failure/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "At 10:03 Coordinated Universal Time (UTC) on 29 September 2026, Azure OpenAI Service broke in Sweden Central. It stayed down for six hours.",
       "modified": "2026-10-31T04:48:46",
@@ -5522,11 +5492,11 @@
         "aichieve.net": "/batch-32-kills-your-4-bit-win/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Four-bit weights beat BF16 by 1.95x at batch 1 and 1.16x at batch 32, where FP8 overtakes them. Size the recipe from your batch, not the model card.",
       "modified": "2026-11-11T18:45:17",
@@ -5545,11 +5515,11 @@
         "aichieve.net": "/build-wait-payback-threshold/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "An outside lab ran a standard graphics test on two work chips, where a 32-core chip finished in five and a half minutes and a 64-core chip took exactly four\u2026",
       "modified": "2026-10-31T04:48:39",
@@ -5614,11 +5584,11 @@
         "aichieve.net": "/cap-your-card-at-80/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "At 80% of a decode card's uncapped power draw, a 235-billion-parameter model returned 22.4% more tokens per joule and met its latency target on every\u2026",
       "modified": "2026-10-31T04:48:25",
@@ -5660,11 +5630,11 @@
         "aichieve.net": "/caseproof-stop-signing-3m-warehouse-automation-deals-on-a-vendors/"
       },
       "categories": [
-        "Business Automation & Operations"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "business-automation-operations"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Every year, logistics leaders approve multimillion-dollar robotics deals based on a spreadsheet built by the vendor selling the hardware. But warehouse automation cost is rarely what the quote promises. Hidden maintenance, fully loaded labor, integration fees, and 2026 Section 179 phase-outs can stretch a claimed 14-month payback to 41 months. CaseProof is the buyer-side audit engine that re-runs vendor proposals against your operating reality\u2014normalizing capex, lease, and RaaS bids into one after-tax cash model, attributing every month of payback variance, and flagging unstated lines before you sign. It delivers a payback waterfall, year-by-year cash schedule, ranked confirm-in-writing ledger, and board-ready decision pack in minutes. Before you commit seven figures, audit the math yourself. Launch CaseProof now to see the true warehouse automation cost\u2014for less than ten dollars.",
       "modified": "2026-10-31T05:02:42",
@@ -5795,7 +5765,7 @@
         "supply-chain-operations"
       ],
       "excerpt": "Treating every order cut at the same operational speed guarantees two things: you lose cases on the dock today, and you repeat the exact same cut next month. Learn how to split fulfillment into a Fast Loop that rescues open orders before shipment and a Slow Loop that repairs master data permanently.",
-      "modified": "2026-12-08T01:40:43",
+      "modified": "2026-12-08T22:54:22",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5818,7 +5788,122 @@
         "supply-chain-operations"
       ],
       "excerpt": "Excerpt / Meta Description: When an order receives zero confirmation at entry and gets rejected four days later as a \"Business Decision,\" most teams assume inventory ran out. Learn how to reconstruct the evidence trail to uncover ERP-to-APS sourcing misalignment\u2014and how S/4HANA aATP Alternative-Based Confirmation rescues those orders automatically.",
-      "modified": "2026-12-08T02:08:20",
+      "modified": "2026-12-08T23:15:57",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-4-ghost-skus-are-killing-your-fill-rate",
+      "title": "CFR 4: Ghost SKUs Are Killing Your Fill Rate.",
+      "url": "https://aichieve.net/cfr-4-ghost-skus-are-killing-your-fill-rate/",
+      "path": "/cfr-4-ghost-skus-are-killing-your-fill-rate/",
+      "sites_live": {
+        "aichieve.net": "/cfr-4-ghost-skus-are-killing-your-fill-rate/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "In Part 3 ( Stop Zero-ATP Cuts: Align ERP Sourcing and Automate Plant Switches ), we traced a zero-confirmed order routed to a warehouse the planning system didn't replenish. The fix was spatial: align sourcing rules and let S/4HANA aATP Alternative-Based Confirmation (ABC) switch the order to a stocked plant.",
+      "modified": "2026-12-08T23:13:20",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut",
+      "title": "CFR 5: Fix Network Stock Imbalances Before Overnight Batch Runs Cut Orders",
+      "url": "https://aichieve.net/cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut/",
+      "path": "/cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut/",
+      "sites_live": {
+        "aichieve.net": "/cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A customer order is 100% confirmed, then an overnight Backorder Processing (BOP) run cuts 70% of the volume while a connected warehouse sits on 3\u00d7 its target stock\u2014and the line closes with no reason code at all. Learn how to catch network deployment imbalances before BOP strikes and avoid the \"demand left the bucket\" illusion.",
+      "modified": "2026-12-08T23:21:13",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps",
+      "title": "CFR 6: Trace Factory & Raw Material Cuts Without Falling for Data Traps",
+      "url": "https://aichieve.net/cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps/",
+      "path": "/cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps/",
+      "sites_live": {
+        "aichieve.net": "/cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "When an order is cut with a \"Production Failure\" (PX) code, upstream warehouses end the month at zero inventory, and the factory attainment table shows NULL output, both human analysts and naive AI agents immediately blame the plant. Learn the 7 epistemic guardrails and BOM-tracing rules required to separate missing telemetry from true manufacturing or raw-material failures.",
+      "modified": "2026-12-08T23:26:06",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-7-stop-diagnosing-order-cuts-with-overwritten-data",
+      "title": "CFR 7: Stop Diagnosing Order Cuts With Overwritten Data",
+      "url": "https://aichieve.net/cfr-7-stop-diagnosing-order-cuts-with-overwritten-data/",
+      "path": "/cfr-7-stop-diagnosing-order-cuts-with-overwritten-data/",
+      "sites_live": {
+        "aichieve.net": "/cfr-7-stop-diagnosing-order-cuts-with-overwritten-data/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Why live ERP screens create hindsight bias\u2014and the time-stamped evidence layer that gives leaders a single version of the truth.",
+      "modified": "2026-12-08T22:35:19",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking",
+      "title": "CFR 8: Scale Order Rescue With a Specialist AI Team\u2014Without Risking the ERP",
+      "url": "https://aichieve.net/cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking/",
+      "path": "/cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking/",
+      "sites_live": {
+        "aichieve.net": "/cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A single monolithic LLM prompt cannot parse ERP change logs, prevent SQL version fan-outs, and rescue open orders before Goods Issue at the same time. Blueprint the 3-Pod, 11-Specialist Agent Architecture (A1\u2013A11) over read-only views and a 6-phase rollout roadmap.",
+      "modified": "2026-12-08T22:35:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6087,11 +6172,11 @@
         "aichieve.net": "/facturgate-the-deterministic-pre-send-gate-converter-for-european-e/"
       },
       "categories": [
-        "Business Automation & Operations"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "business-automation-operations"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "European e-invoicing regulations have converted accounts receivable into an uncompromising algorithmic gatekeeper, where a single \u20ac0.01 calculation variance halts cash collection instantly. FacturGate is a deterministic, client-side pre-send validation gate and format converter that intercepts defective invoice payloads, audits them against 223 Schematron business rules and domestic CIUS overlays, balances totals to the exact cent, and emits compliant Factur-X (CII) and UBL 2.1 artifacts before transmissions hit government tax firewalls.",
       "modified": "2026-10-31T05:02:43",
@@ -6133,11 +6218,11 @@
         "aichieve.net": "/fine-tune-fits-48gb/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "In-house fine-tuning \u2014 retraining an open-weights model on your own data \u2014 is gated by one number most buyers never price: memory.",
       "modified": "2026-12-01T19:38:25",
@@ -6156,11 +6241,11 @@
         "aichieve.net": "/fine-tune-vs-rent-by-token/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Hugging Face's guide says you can fine-tune a 33-billion-parameter model on one 24-gigabyte graphics card.",
       "modified": "2026-10-31T04:48:47",
@@ -6186,7 +6271,7 @@
         "ai-stack-tool-tco"
       ],
       "excerpt": "The State of FinOps 2026 put AI spend on 98% of FinOps teams. A Rackspace study put the AI business-case hit rate at 33%. The metering layer outran the value layer.",
-      "modified": "2026-12-03T11:24:32",
+      "modified": "2026-12-08T00:29:19",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6210,6 +6295,29 @@
       ],
       "excerpt": "Atlassian raised cloud prices for Jira and Confluence by 3% to 10% on 13 October.",
       "modified": "2026-10-31T04:48:38",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "fold-the-sprawl-consolidation-decision",
+      "title": "Fold the Sprawl: When to Merge Microservices Back Into One",
+      "url": "https://aichieve.net/fold-the-sprawl-consolidation-decision/",
+      "path": "/fold-the-sprawl-consolidation-decision/",
+      "sites_live": {
+        "aichieve.net": "/fold-the-sprawl-consolidation-decision/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Prime Video cut the cost of one monitoring service by more than 90% by folding it into a single service. Segment gave up on more than 140 services the same\u2026",
+      "modified": "2026-12-08T18:40:07",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6324,7 +6432,7 @@
         "supply-chain-operations"
       ],
       "excerpt": "J&J Snack Foods absorbed a 21.6% distribution-cost surge while 52% of big shippers plan to add carriers. The flexibility-versus-consolidation split every ops leader\u2026",
-      "modified": "2026-12-07T13:21:11",
+      "modified": "2026-12-08T00:29:25",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6432,14 +6540,37 @@
         "aichieve.net": "/gpu-hour-price-set-by-memory/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Cloud provider Nebius raised its hourly rate for an Nvidia H100 chip from $3.85 to $4.50 on October 1, 2026, while pushing the newer B200 to $8.50.",
       "modified": "2026-10-31T04:48:51",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "gxo-rents-1000-robots",
+      "title": "GXO Rents 1,000 Robots \u2014 Your AMR Budget Doesn't",
+      "url": "https://aichieve.net/gxo-rents-1000-robots/",
+      "path": "/gxo-rents-1000-robots/",
+      "sites_live": {
+        "aichieve.net": "/gxo-rents-1000-robots/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "GXO signed a letter of intent for up to 1,000 humanoid robots it will rent, and six days later it committed to deploy proven AMRs. One operator, two capital\u2026",
+      "modified": "2026-12-09T12:41:36",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -6523,13 +6654,9 @@
       "sites_live": {
         "aichieve.net": "/how-to-fix-case-fill-rate-8-days-before-the-order-is-cut/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "Most Case Fill Rate (CFR) reviews operate like a coroner\u2019s office: we wait for the order to die at Post Goods Issue, stamp a generic reason code on the toe tag, and spend next month debating who killed it. What makes this ritual so expensive isn't just that the recorded reason code is usually wrong\u2014it\u2019s that your ERP and planning systems already knew the order was doomed 8 to 30 days before the truck left the dock.",
       "modified": "2026-11-10T19:42:57",
       "live": true,
@@ -6639,11 +6766,11 @@
         "aichieve.net": "/kill-switch-misses-half-your-agents/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "One in three firms watched staff skip the AI approval queue as too slow. The fix that shipped in September misses half the agents it was built to stop.",
       "modified": "2026-10-31T04:48:43",
@@ -6685,11 +6812,11 @@
         "aichieve.net": "/kv-cache-is-the-concurrency-ceiling/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "A graphics processing unit (GPU) serving a 7-billion-parameter model at 16-bit precision holds about 14GB of weights in memory before it answers a single\u2026",
       "modified": "2026-10-31T04:48:44",
@@ -6754,11 +6881,11 @@
         "aichieve.net": "/local-ai-payback-cloud-gpu-spread/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "The graphics processing unit (GPU) that local artificial intelligence (AI) teams actually buy just shot up in price.",
       "modified": "2026-10-31T04:48:46",
@@ -6823,11 +6950,11 @@
         "aichieve.net": "/model-retirement-breaks-audit-trail/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "The shortest artificial intelligence (AI) model retirement notice on the market is 2 weeks, and it breaks your audit trail.",
       "modified": "2026-10-31T04:48:31",
@@ -6846,11 +6973,11 @@
         "aichieve.net": "/monolith-split-price-the-premium/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Splitting your monolith now has a price tag. The split system costs more than 20% extra to build, and it buys technical debt that grows about 90% slower.",
       "modified": "2026-10-31T04:48:28",
@@ -7030,11 +7157,11 @@
         "aichieve.net": "/one-build-costs-81-3-is-compute/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "GitHub ran the bill on its own build fleet, and the machine barely shows. One 92-minute build on an 8-core runner cost $2.94 of compute and $77.94 of\u2026",
       "modified": "2026-11-24T19:45:10",
@@ -7214,11 +7341,11 @@
         "aichieve.net": "/parcelproof-stop-bleeding-28-on-carrier-invoices/"
       },
       "categories": [
-        "Business Automation & Operations"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "business-automation-operations"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Every week, parcel carriers quietly invoice ecommerce brands and 3PLs for phantom dimensional weight, unearned accessorial surcharges, and missed delivery guarantees. By the time accounts payable reviews the billing file, the 21-to-30-day dispute window has already slammed shut. Here is how ParcelProof puts cash back into shippers' accounts by automating carrier invoice reconciliation with deterministic, verifiable proof.",
       "modified": "2026-10-31T05:02:42",
@@ -7236,13 +7363,9 @@
       "sites_live": {
         "aichieve.net": "/part-1-of-8-the-automated-cfr-protection-loop-series/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "Standard Case Fill Rate hides recoverable backorders, and ERP reason codes lie. Here is a reference architecture using Advanced CFR and bitemporal snapshots.",
       "modified": "2026-11-17T01:52:43",
       "live": true,
@@ -7352,11 +7475,11 @@
         "aichieve.net": "/prefill-decode-two-pool-gap/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "One graphics processing unit (GPU) serves about 1.6 requests a second when it runs a 13-billion-parameter model by itself.",
       "modified": "2026-10-31T04:48:37",
@@ -7743,11 +7866,11 @@
         "aichieve.net": "/self-hosted-ai-when-to-buy-vs-rent-gpus/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "For AI developers and deep learning engineers, the decision to invest in a self-hosted AI rig versus renting cloud GPU compute has never been more critical\u2014or more confusing. With rising electricity costs and fluctuating cloud rates, the wrong choice can drain your budget by thousands. The Giniloh GPU Cost Calculator cuts through the noise by delivering a precise break-even analysis based on your actual workload. Using a real-world scenario\u2014a $3,500 local build versus $1.80 per hour cloud GPU\u2014the calculator reveals that most moderate users (12 weekly compute hours) are better off outsourcing. The local rig\u2019s true cost-per-use climbs to $2.60 an hour when factoring in electricity and maintenance, overshadowing the cloud\u2019s $1.80. This data-driven verdict empowers you to avoid costly hardware mistakes and optimize your AI budget without sacrificing performance or control.",
       "modified": "2026-10-31T05:02:51",
@@ -7766,11 +7889,11 @@
         "aichieve.net": "/seven-slices-89-percent-one-card/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Seven slices of one 96 gigabyte card do not buy seven cards. Cut a Hopper card into the smallest Multi-Instance GPU (MIG) profile, and each tenant gets 16\u2026",
       "modified": "2026-11-04T18:48:40",
@@ -7949,13 +8072,9 @@
       "sites_live": {
         "aichieve.net": "/stop-blaming-demand-planning-for-stockouts/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "A 97% Case Fill Rate looks green on a Friday dashboard, yet a single missing SKU still turns Order Fill Rate to 0% and triggers Monday retail chargebacks. Instead of blaming Demand Planning, here is how to uncover the hidden ERP leaks\u2014from overwritten rejection codes to winner-take-all attribution rules\u2014that quietly drain 6% to 10% of annual revenue, and how to fix them without a multi-year overhaul.",
       "modified": "2026-11-06T01:28:47",
       "live": true,
@@ -7973,11 +8092,11 @@
         "aichieve.net": "/stripe-accounting-software-solving-the-payout-black-box-with/"
       },
       "categories": [
-        "Business Automation & Operations"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "business-automation-operations"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "When Stripe deposits funds into your bank account, it lands as a single net lump sum\u2014such as $14,250.40\u2014masking gross billings, interchange fees, customer refunds, and dispute reserves. Booking these net deposits directly as sales understates top-line revenue, conceals operating expenses, and violates statutory accounting standards like ASC 606 and IFRS 15. Meet LedgerLink (https://apps.aichieve.net/ledgerlink)\u2014a specialized, deterministic financial reconciliation utility that automatically decomposes netted Stripe payouts into categorized double-entry General Ledger (GL) journal lines. Strict Mathematical Invariant: The engine (stripeRecon.ts) enforces a zero-tolerance invariant where total debits and credits balance down to the exact cent, flagging any variance immediately. Automated GL Categorization: Cleans and sorts transactions into standard double-entry rows including Revenue, Stripe Fees, Refunds, and Chargebacks. Zero-Trust Privacy: Run calculations locally in your browser via JSON exports, or fetch directly from Stripe using read-only restricted keys (rk_\u2026) while blocking master secret keys (sk_\u2026). Accounting Software & Agent Ready: Generates pre-formatted CSV imports for QuickBooks Online and Xero, and exposes the reconcile_stripe_payout tool via WebMCP for autonomous AI accounting agents.",
       "modified": "2026-10-31T05:02:44",
@@ -8088,11 +8207,11 @@
         "aichieve.net": "/the-agentic-rag-trap/"
       },
       "categories": [
-        "Artificial Intelligence & Future of Work"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "artificial-intelligence-future-of-work"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "RAG agentic AI is rapidly becoming the cornerstone of reliable enterprise AI. As large language models power everything from customer support to strategic analysis, the risk of hallucination and outdated information looms large. Retrieval-Augmented Generation (RAG) solves this by grounding LLMs in real-time, authoritative data\u2014and when combined with agentic workflows, it unlocks autonomous systems that can reason, act, and adapt with unprecedented accuracy. For mid-career professionals, mastering RAG agentic AI isn't just a technical skill; it's a strategic advantage. This article breaks down how RAG works, why it's essential for agentic workflows, and how you can implement it to reduce errors, accelerate decision-making, and future-proof your career. With AI adoption accelerating, the window to gain expertise is narrowing. Discover the practical frameworks and actionable insights that will position you as a leader in the next wave of AI-driven innovation.",
       "modified": "2026-10-31T04:39:25",
@@ -8111,11 +8230,11 @@
         "aichieve.net": "/the-cloud-bill-break-even-when-renting-servers-stops-paying/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "37signals cut its cloud bill from $3.2 million to $1.3 million a year by moving seven apps off Amazon and onto its own gear.",
       "modified": "2026-10-31T05:02:40",
@@ -8355,11 +8474,11 @@
         "aichieve.net": "/two-sparks-cost-3048-more-cable/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Two small Sparks and one cable now hold the 128 gigabytes (GB) of memory Nvidia's $6,950 desk machine holds, for $9,998, and the cable is the part nobody\u2026",
       "modified": "2026-10-31T04:48:14",
@@ -8409,6 +8528,29 @@
       ],
       "excerpt": "A used Nvidia ray-tracing graphics card (RTX 5090) sold at a median $6,000 in November \u2014 three times its manufacturer's suggested retail price (MSRP) of\u2026",
       "modified": "2026-12-08T12:47:45",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "vendor-moved-your-billing-unit",
+      "title": "The Vendor Moved Your Billing Unit While You Slept",
+      "url": "https://aichieve.net/vendor-moved-your-billing-unit/",
+      "path": "/vendor-moved-your-billing-unit/",
+      "sites_live": {
+        "aichieve.net": "/vendor-moved-your-billing-unit/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "On Nov 30, Amazon relaunched Amplify at re:Invent with a pitch aimed at the oldest fear in cloud work: the surprise bill.",
+      "modified": "2026-12-09T12:12:12",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -8562,11 +8704,11 @@
         "aichieve.net": "/you-think-youre-governing-your-agents/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Stolen machine identities just became the top way hackers break into companies.",
       "modified": "2026-10-31T04:48:46",
@@ -8654,11 +8796,11 @@
         "aichieve.net": "/your-8-gib-node-sells-6-1/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "A node's spec sheet overstates what a team can schedule: GKE reserves a quarter of a small node's memory, AKS an eighth, and the kernel throttles the rest.",
       "modified": "2026-11-17T18:46:05",
@@ -8815,11 +8957,11 @@
         "aichieve.net": "/your-15-percent-raise-is-a-price-hike/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Global tech budgets will grow next year mostly because memory costs more than doubled, leaving teams with more money that buys less raw compute.",
       "modified": "2026-10-31T04:48:14",
@@ -8838,11 +8980,11 @@
         "aichieve.net": "/your-24gb-card-is-4gb-short/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Nvidia calls Nemotron 3.5 Bolt its 24-gigabyte (GB) build, but the company's own setup guide requires a 28GB system at minimum.",
       "modified": "2026-10-31T04:48:29",
@@ -8907,11 +9049,11 @@
         "aichieve.net": "/your-32-cards-spend-90-percent-talking/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "In a 32-card budget, the wide tensor-parallel layout took 3.68 to 4.35 times the run time of a layout that kept the split narrow.",
       "modified": "2026-10-31T04:48:10",
@@ -8930,11 +9072,11 @@
         "aichieve.net": "/your-32gb-card-gone/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Nvidia has reportedly stopped making the only consumer graphics card with 32 gigabytes (GB) of video memory.",
       "modified": "2026-10-31T04:48:40",
@@ -9091,11 +9233,11 @@
         "aichieve.net": "/your-68k-tokens-cost-every-step/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Four live traces covering more than 121 million model calls show the median research session growing from about 10K to 68K tokens by the 30th call. A separate\u2026",
       "modified": "2026-10-31T04:48:27",
@@ -9137,11 +9279,11 @@
         "aichieve.net": "/your-90-day-key-is-two-live-keys/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Google's guide for swapping service keys says replace them at least every 90 days, then names the step most teams skip: remove the old one.",
       "modified": "2026-11-02T18:23:31",
@@ -9252,11 +9394,11 @@
         "aichieve.net": "/your-128gb-laptop-2319-memory-bill/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Nvidia's 16 October laptop launch has a hidden price ladder, because a year of memory shortage pushed the average desktop memory price up 88%.",
       "modified": "2026-11-03T13:00:24",
@@ -9413,11 +9555,11 @@
         "aichieve.net": "/your-480gb-card-wont-skip-the-memory-queue/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Intel's new inference card is advertised with up to 480 GB (gigabytes) of memory on partner cards and no high bandwidth memory (HBM) at all.",
       "modified": "2026-10-31T04:48:12",
@@ -9467,6 +9609,29 @@
       ],
       "excerpt": "Your backup fuel has a blind spot, and it is the drums. Twenty-four 55-gallon drums come to 1,320 gallons, the exact ceiling of the federal spill exemption\u2026",
       "modified": "2026-11-17T18:16:44",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-5090-power-bill-7-cents-an-hour",
+      "title": "Your GPU Power Cost: 7.7 Cents an Hour",
+      "url": "https://aichieve.net/your-5090-power-bill-7-cents-an-hour/",
+      "path": "/your-5090-power-bill-7-cents-an-hour/",
+      "sites_live": {
+        "aichieve.net": "/your-5090-power-bill-7-cents-an-hour/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "A 575W flagship GPU running around the clock bills about 7.7 cents per GPU-hour in electricity \u2014 roughly $675 a year \u2014 so duty cycle, not watts, decides whether\u2026",
+      "modified": "2026-12-08T19:55:41",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -9597,11 +9762,11 @@
         "aichieve.net": "/your-agent-obeyed-the-data-left/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Zenity Labs pulled a CRM (customer relationship management) database out of Salesforce Agentforce with zero clicks, no login and no stolen password.",
       "modified": "2026-10-31T04:48:32",
@@ -9735,11 +9900,11 @@
         "aichieve.net": "/your-ai-fine-is-3-percent/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Take a European firm with \u20ac2 billion of sales whose loan-approval agent cannot explain a weekend of rejected files.",
       "modified": "2026-10-31T04:48:16",
@@ -9781,11 +9946,11 @@
         "aichieve.net": "/your-ai-roi-28-rising-28-stalled/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Two surveys of enterprise AI, published a day apart after a year of rising spend, found the same number and read it in opposite ways.",
       "modified": "2026-11-03T11:56:22",
@@ -9804,11 +9969,11 @@
         "aichieve.net": "/your-approval-gate-kills-20/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "AI spend now sits mostly in production, which is cost of revenue, so an approval gate cuts the fifth of the bill that can pause and misses the rest.",
       "modified": "2026-11-17T11:58:57",
@@ -9850,11 +10015,11 @@
         "aichieve.net": "/your-backup-tier-holds-a-365-day-lease/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Your backup tier should be picked by how fast a restore must work, because the real cost is paid when you open the copy, not when you store it.",
       "modified": "2026-11-24T18:39:53",
@@ -9873,11 +10038,11 @@
         "aichieve.net": "/your-boxs-hidden-79-speed-cut/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "A laptop with 128 GB (gigabytes) of memory was bought to end a bill for rented cloud cards. Its models ran at 13.9 tokens a second on native Linux and 65.4\u2026",
       "modified": "2026-11-17T12:53:38",
@@ -10103,11 +10268,11 @@
         "aichieve.net": "/your-chip-stopped-deciding/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Non-GPUs overtook GPUs in China for the first time in the first half of 2026: 1.016 million chips built for specific jobs against 991,000 graphics processing\u2026",
       "modified": "2026-10-31T04:48:38",
@@ -10241,11 +10406,11 @@
         "aichieve.net": "/your-detector-misses-22-of-60/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "A detector that reads one run, however much of that run it reads, misses 22 of 60 agent runs that broke a rule your policy would name.",
       "modified": "2026-11-09T11:40:08",
@@ -10448,11 +10613,11 @@
         "aichieve.net": "/your-gateway-was-malicious-for-104-minutes/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "For 104 minutes on 21 October, the Python Package Index served a booby-trapped build of LiteLLM, the open-source gateway many firms place between agents and\u2026",
       "modified": "2026-11-02T11:21:24",
@@ -10517,11 +10682,11 @@
         "aichieve.net": "/your-gpu-landlord-80-wont-survive/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Your graphics processing unit (GPU) landlord likely will not survive the decade as a standalone firm. Gartner expects more than 80% of neocloud providers\u2026",
       "modified": "2026-10-31T04:48:30",
@@ -10540,11 +10705,11 @@
         "aichieve.net": "/your-gpu-starves-at-5-9-gibs/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "One accelerator wants about 5.9 GiB/s of steady read at benchmark pressure, yet the measured stall survives even a fully cached dataset. Size the feed, not the\u2026",
       "modified": "2026-11-10T19:39:23",
@@ -10678,11 +10843,11 @@
         "aichieve.net": "/your-index-is-the-boundary/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "An embedding is not a fingerprint: 92% of a 32-token chunk comes back from its vector alone, so the index, not the query filter, is the access boundary.",
       "modified": "2026-11-09T18:20:08",
@@ -10747,11 +10912,11 @@
         "aichieve.net": "/your-label-bills-2500-series/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "One line of measuring code can turn a single metric into 2,500 billable series, and that count is the part of the bill nobody budgets for.",
       "modified": "2026-10-31T04:48:13",
@@ -11046,11 +11211,11 @@
         "aichieve.net": "/your-pager-caps-at-2-incidents/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Two incidents per 12-hour shift is the published ceiling for on-call, and at six engineer-hours each it decides how many services one team can own.",
       "modified": "2026-11-10T18:49:02",
@@ -11230,11 +11395,11 @@
         "aichieve.net": "/your-pool-becomes-2000-connections/"
       },
       "categories": [
-        "Mental Models & Strategy"
+        "Autonomous & Agentic Workflows"
       ],
       "category_ids": [],
       "category_slugs": [
-        "mental-models-strategy"
+        "autonomous-agentic-workflows"
       ],
       "excerpt": "Your framework's pool setting becomes 2,000 database connections, because every copy of the app opens its own pool and the server takes about 100 by default.",
       "modified": "2026-11-03T18:44:56",
@@ -11299,11 +11464,11 @@
         "aichieve.net": "/your-render-bill-multiplies-by-22-97/"
       },
       "categories": [
-        "Major Purchases & Assets"
+        "AI Stack & Tool TCO"
       ],
       "category_ids": [],
       "category_slugs": [
-        "major-purchases-assets"
+        "ai-stack-tool-tco"
       ],
       "excerpt": "Cloud transcoding bills the render ladder, not the footage: a six-rung ladder bills eleven output minutes per source minute, $4.95 an hour on AWS's basic tier.",
       "modified": "2026-10-31T04:48:28",
@@ -11514,6 +11679,29 @@
       ],
       "excerpt": "Your sandbox boot is a tax you pay on every run. Four kinds of sandbox \u2014 plain containers, hosted sandboxes, Kubernetes-run containers and cloud servers\u2026",
       "modified": "2026-10-31T04:48:08",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-schema-gate-approves-the-wrong-tool",
+      "title": "Tool Selection: Your Schema Gate Approves the Wrong Tool",
+      "url": "https://aichieve.net/your-schema-gate-approves-the-wrong-tool/",
+      "path": "/your-schema-gate-approves-the-wrong-tool/",
+      "sites_live": {
+        "aichieve.net": "/your-schema-gate-approves-the-wrong-tool/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "Tool-selection accuracy roughly halved across a ~4,000-tool catalog sweep while format errors stayed negligible \u2014 the agent's schema gate is guarding a door that no\u2026",
+      "modified": "2026-12-08T17:43:47",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -12097,6 +12285,174 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 2092,
+      "slug": "gxo-rents-1000-robots",
+      "title": "GXO Rents 1,000 Robots \u2014 Your AMR Budget Doesn&#8217;t",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T12:43:48",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2090,
+      "slug": "vendor-moved-your-billing-unit",
+      "title": "The Vendor Moved Your Billing Unit While You Slept",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T12:12:12",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2087,
+      "slug": "agent-pays-twice-crash-resume",
+      "title": "Your Agent Pays Twice: The Fleet-Scale Trap",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T11:19:06",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2084,
+      "slug": "agent-crash-snapshot-recovery-cost",
+      "title": "Snapshots Cut Agent Crash Costs 25%",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T10:45:33",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2058,
+      "slug": "cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking",
+      "title": "CFR 8: Scale Order Rescue With a Specialist AI Team\u2014Without Risking the ERP",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T22:35:11",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2054,
+      "slug": "cfr-7-stop-diagnosing-order-cuts-with-overwritten-data",
+      "title": "CFR 7: Stop Diagnosing Order Cuts With Overwritten Data",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T22:35:19",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2049,
+      "slug": "cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps",
+      "title": "CFR 6: Trace Factory &#038; Raw Material Cuts Without Falling for Data Traps",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T23:26:06",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2034,
+      "slug": "cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut",
+      "title": "CFR 5: Fix Network Stock Imbalances Before Overnight Batch Runs Cut Orders",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T23:21:13",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2027,
+      "slug": "your-5090-power-bill-7-cents-an-hour",
+      "title": "Your GPU Power Cost: 7.7 Cents an Hour",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T19:55:41",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2025,
+      "slug": "fold-the-sprawl-consolidation-decision",
+      "title": "Fold the Sprawl: When to Merge Microservices Back Into One",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T18:40:07",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2022,
+      "slug": "your-schema-gate-approves-the-wrong-tool",
+      "title": "Tool Selection: Your Schema Gate Approves the Wrong Tool",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T17:43:47",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2021,
+      "slug": "cfr-4-ghost-skus-are-killing-your-fill-rate",
+      "title": "CFR 4: Ghost SKUs Are Killing Your Fill Rate.",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-08T23:13:20",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 2015,
       "slug": "2026-10-01_goods-tariff-relief-vs-vessel-fee",
       "title": "Washington Cuts the Tariff on the Goods. The Fee on the Ship Is About to Snap Back.",
@@ -12174,7 +12530,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T02:08:20",
+      "modified": "2026-12-08T23:15:57",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12188,7 +12544,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T01:40:43",
+      "modified": "2026-12-08T22:54:22",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -13075,146 +13431,6 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1677,
-      "slug": "your-carrier-is-exempt-your-lot-records-arent",
-      "title": "Your Carrier Owes Your Lot Nothing",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T18:44:13",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1672,
-      "slug": "your-200k-prompts-hidden-rate-cliff",
-      "title": "Your 200K Prompt&#8217;s Hidden Rate Cliff",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T18:23:39",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1670,
-      "slug": "idle-host-starved-tools-11-trap",
-      "title": "Idle Host, Starved Tools: Your 11% Trap",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T17:44:41",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1663,
-      "slug": "your-plan-stops-at-the-substation",
-      "title": "Your Plan&#8217;s $21,000 Power Gap",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T13:17:08",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1658,
-      "slug": "your-detour-outlasts-the-gates",
-      "title": "Your Detour Outlasts the Tariff Deadline",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T11:45:08",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1654,
-      "slug": "your-ai-bill-grew-165-you-cut-the-work",
-      "title": "Your AI Bill Grew 1.65%: You Cut the Work",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T11:45:19",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1650,
-      "slug": "your-subagent-is-you",
-      "title": "Your Subagent Is Not a Role: 45 of 45",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T11:08:10",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1647,
-      "slug": "your-robot-adds-a-12260-premium",
-      "title": "Your Robot Adds a $12,260 Trap",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T19:43:59",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1644,
-      "slug": "your-rate-limit-1-39-a-second",
-      "title": "Your Rate Limit&#8217;s Hidden 100x",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T19:11:49",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1640,
-      "slug": "batch-32-kills-your-4-bit-win",
-      "title": "Batch 32 Kills Your 4-Bit Win",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-11T18:45:17",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
       "site": "aichieve.net",
       "kind": "article",
       "id": 1961,
@@ -13463,34 +13679,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-13T11:33:41",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1681,
-      "slug": "move-abroad-still-a-resident-546-days",
-      "title": "Move Abroad, Still a Resident: 546 Days",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T19:50:00",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1660,
-      "slug": "your-bequest-carries-40-tax",
-      "title": "Your Child Inherits a 40% Bill",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T13:29:46",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

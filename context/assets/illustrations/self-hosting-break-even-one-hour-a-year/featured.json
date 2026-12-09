@@ -1,6 +1,6 @@
 {
   "slug": "self-hosting-break-even-one-hour-a-year",
-  "revision": 20,
+  "revision": 21,
   "history": [
     {
       "revision": 1,
@@ -151,6 +151,14 @@
     },
     {
       "revision": 19,
+      "alt_text": "Self-Hosting Breaks Even At 1.26 Hours A Year. A slim mailbox bill on the left, a thick stack of maintenance log sheets with a wristwatch",
+      "caption": "Self-Hosting Breaks Even At 1.26 Hours A Year: Cost is a bad reason to self-host \u2014 your hours cost more than the bill you cancel.",
+      "title": "Self-Hosting Breaks Even At 1.26 Hours A Year",
+      "bytes": 377562,
+      "sha256": "sha256:933b873b025e7cd426fabab55f67d87312fd396be7b81bc3b5c7d0b1e64c4461"
+    },
+    {
+      "revision": 20,
       "alt_text": "Self-Hosting Breaks Even At 1.26 Hours A Year. A slim mailbox bill on the left, a thick stack of maintenance log sheets with a wristwatch",
       "caption": "Self-Hosting Breaks Even At 1.26 Hours A Year: Cost is a bad reason to self-host \u2014 your hours cost more than the bill you cancel.",
       "title": "Self-Hosting Breaks Even At 1.26 Hours A Year",

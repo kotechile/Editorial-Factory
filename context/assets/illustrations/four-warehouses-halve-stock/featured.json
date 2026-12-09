@@ -1,6 +1,6 @@
 {
   "slug": "four-warehouses-halve-stock",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -36,6 +36,14 @@
     },
     {
       "revision": 5,
+      "alt_text": "The Inventory Pooling Myth. Four towering aisles of heavily loaded steel pallet racks converging into a single staging area",
+      "caption": "The Inventory Pooling Myth: Why real networks miss the promised 50% inventory cut.",
+      "title": "The Inventory Pooling Myth",
+      "bytes": 392915,
+      "sha256": "sha256:2641a71296444e82c1caa546404489d771063e33faf4a11d0d2edda37d7c2b1f"
+    },
+    {
+      "revision": 6,
       "alt_text": "The Inventory Pooling Myth. Four towering aisles of heavily loaded steel pallet racks converging into a single staging area",
       "caption": "The Inventory Pooling Myth: Why real networks miss the promised 50% inventory cut.",
       "title": "The Inventory Pooling Myth",
