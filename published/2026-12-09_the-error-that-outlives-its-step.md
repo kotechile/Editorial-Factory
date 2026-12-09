@@ -15,6 +15,12 @@ meta_title: "The Error That Outlives Its Step"
 meta_title_source: "derived_from_title"
 meta_description: "A data-pipeline agent gets an error back from a failed service call at step 4. It writes its own reading of the failure into the shared record — \"the…"
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/the-error-that-outlives-its-step/featured.jpg"
+image_style: "long_lens_industry"
+image_model: "flux"
+image_alt: "The Error That Outlives Its Step. An industrial alarm panel in a dark control room, rows of green status lamps with one amber fault lamp"
+image_caption: "The Error That Outlives Its Step: A misread timeout becomes every later step's fact — no crash, no alarm, wrong report."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

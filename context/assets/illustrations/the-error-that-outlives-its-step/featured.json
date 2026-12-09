@@ -1,0 +1,121 @@
+{
+  "slug": "the-error-that-outlives-its-step",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "An industrial alarm panel in a dark control room, rows of green status lamps with one amber fault lamp burning unattended.",
+      "caption": "Every step reports green, the run reports success \u2014 and one amber lamp holds the misread nobody gated.",
+      "title": "Annunciator panel, one amber step lamp \u2014 the error that outlives its step",
+      "bytes": 291601,
+      "sha256": "sha256:99bf9c8f8ecbf17f7188ff0026ad0351"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Error That Outlives Its Step. An industrial alarm panel in a dark control room, rows of green status lamps with one amber fault lamp",
+      "caption": "The Error That Outlives Its Step: A misread timeout becomes every later step's fact \u2014 no crash, no alarm, wrong report.",
+      "title": "The Error That Outlives Its Step",
+      "bytes": 346514,
+      "sha256": "sha256:385c2f9ad581c04ac63d1c4fd7af7d21cf0f844193a63b5f34c7f19044515f40"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "200mm telephoto compressed view inside a dark control room: a wall-mounted industrial alarm annunciator panel, a grid of square lamp tiles in brushed steel framing, every tile glowing steady green except one amber lamp burning at the left third of the frame, unattended. Foreground console layers and cable sheathing stack and blur toward the right edge, deep charcoal shadows, crisp crystalline air, hard directional light raking from the left, rim highlights on the steel bezels. Palette of graphite, slate grey and safety-green with the lone amber accent. Shallow telephoto depth of field, prominent film grain, no people, wide negative space above the panel, 16:9.",
+  "negative_prompt": "garbled text, random lettering, watermarks, legible numbers, screens with characters",
+  "rationale": "The story is a systemic, operational failure of an agent pipeline, so the hero must sit in an environment a reader recognises \u2014 a control room, the place where a run's success or failure is actually watched. Telephoto compression stacks the monitoring consoles and panel layers to make the relentless wall of green read at card size, with the single amber lamp carrying the whole thesis: nothing crashed, no alarm fired, the report is still wrong. Unlike the rejected printout, the lamp-grid carries no lettering at all, so nothing can render as rubble.",
+  "cue": "Nothing crashed. No alarm fired.",
+  "subject": "an industrial alarm annunciator panel in a control room with one amber fault lamp among steady green step lamps",
+  "core_thesis": "One unverified tool output written into the shared record at step 4 silently steers every downstream step, so the run reports success while the report is wrong \u2014 and the longer the poisoned record grows, the worse the model gets at ever noticing.",
+  "core_conflict": "Trust-and-continue (raw results land in the record for free) versus verify-at-boundary (every tool output is untrusted until a hard check and a re-read replace it) \u2014 cheap default propagation versus disciplined gatekeeping of shared state.",
+  "composition": "heavy asymmetric telephoto compression: the amber lamp at the left third of the frame, stacked foreground console layers falling away to the right, wide negative space above",
+  "alt_text": "The Error That Outlives Its Step. An industrial alarm panel in a dark control room, rows of green status lamps with one amber fault lamp",
+  "caption": "The Error That Outlives Its Step: A misread timeout becomes every later step's fact \u2014 no crash, no alarm, wrong report.",
+  "title": "The Error That Outlives Its Step",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/the-error-that-outlives-its-step/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 346514,
+  "sha256": "sha256:385c2f9ad581c04ac63d1c4fd7af7d21cf0f844193a63b5f34c7f19044515f40",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 346514,
+    "quality": 88,
+    "sha256": "sha256:385c2f9ad581c04ac63d1c4fd7af7d21cf0f844193a63b5f34c7f19044515f40",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:c7cd6728097a656cffdcbe3f1f18b2c1fbb39da34aa77daf6e798aaa80d27a2b",
+  "render_phash": "007900f800fb00fb00f300f491fd01fc0170006710e713e701cf019701ce026e",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dark control room with a wall-mounted industrial annunciator panel of square indicator lamps, mostly glowing green with two amber fault lamps (one near the left third, one mid-panel), beside a blurred console with buttons, a red knob, and cabling in the foreground right.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The image literally shows the ordered metaphor\u2014an alarm annunciator with one amber fault lamp among steady green step lamps in a control room\u2014matching the article's mechanism of a persistent error signal amid otherwise successful steps, with no contradicting or off-industry content."
+  },
+  "source_hash": "sha256:c462542fa52d132f0aad5e0f1df1f6c7",
+  "source_chars": 5476,
+  "task_id": "0cda36caec1a2002a229787a552394c8",
+  "credits": 5.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/0cda36caec1a2002a229787a552394c8_1796839297703.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "200mm telephoto compressed view inside a dark control room: a wall-mounted industrial alarm annunciator panel, a grid of square lamp tiles in brushed steel framing, every tile glowing steady green except one amber lamp burning at the left third of the frame, unattended. Foreground console layers and cable sheathing stack and blur toward the right edge, deep charcoal shadows, crisp crystalline air, hard directional light raking from the left, rim highlights on the steel bezels. Palette of graphite, slate grey and safety-green with the lone amber accent. Shallow telephoto depth of field, prominent film grain, no people, wide negative space above the panel, 16:9.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T18:01:45+00:00",
+  "overlay": {
+    "kicker": "AGENT PIPELINES // POISONED STATE",
+    "title": "THE ERROR THAT OUTLIVES ITS STEP",
+    "hook": "A misread timeout becomes every later step's fact \u2014 no crash, no alarm, wrong report",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.86,
+    "target": 5.5,
+    "clutter": 0.262,
+    "region_rgb": [
+      27,
+      50,
+      42
+    ],
+    "binding_rgb": [
+      82,
+      93,
+      95
+    ],
+    "title_lines": [
+      "THE ERROR THAT",
+      "OUTLIVES ITS",
+      "STEP"
+    ],
+    "subject": 0.274,
+    "ink_subject": 0.106,
+    "spike": 0.496,
+    "generated_at": "2026-12-09T18:01:45+00:00"
+  }
+}
