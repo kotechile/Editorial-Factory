@@ -1,0 +1,121 @@
+{
+  "slug": "agent-pays-twice-crash-resume",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Payment terminal printing a second identical receipt beside the first, fault lamp lit, dark control room and rack lights behind.",
+      "caption": "Every crash run paid twice, because the checkpoint saved the conversation and never guarded the payment.",
+      "title": "Night-shift payment console printing its second identical receipt",
+      "bytes": 375760,
+      "sha256": "sha256:4b23740072bc290cbff4e57a0f73e824"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Agent Crash Recovery Pays Twice. Payment terminal printing a second identical receipt beside the first, fault lamp lit, dark control room",
+      "caption": "Agent Crash Recovery Pays Twice: One lost checkpoint is one duplicate charge \u2014 a hundred-agent fleet multiplies.",
+      "title": "Agent Crash Recovery Pays Twice",
+      "bytes": 400649,
+      "sha256": "sha256:9f0a91ee998d7266c0eedd405091a4e5157a42f3ddefb0678761f12efd14fd97"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still inside a dim transaction control room at night, anamorphic 35mm look with soft falloff and fine film grain. Off-centre right on a brushed-steel counter, an unbranded heavy-duty payment authorization terminal in a perforated-metal housing: one blank thermal receipt already curled on the counter, a second identical receipt still rising from its printer slot, both bone white against graphite shadow. A small weathered-orange fault lamp glows on the console; a warm amber worklight rakes in from the right while cold monitor glow falls from the left, chiaroscuro. Background: a dark rack row of tiny amber status lights, dark unreadable screens, no people, no logos. Asymmetric composition, generous negative space left, shallow depth of field.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, printed words, watermarks",
+  "rationale": "The story turns on one decisive moment \u2014 the resume path re-firing an approved payment \u2014 which is exactly what a cinematic film still holds, and rule 6 bars a macro treatment for a systemic software story. The duplicate receipts are the smoking gun a reader names in three words, and the dark rack row of status lights carries the fleet scale without resorting to generic datacenter clich\u00e9s or circuit traces.",
+  "cue": "Your Agent Pays Twice",
+  "subject": "an unbranded payment authorization terminal printing a second identical receipt beside the first",
+  "core_thesis": "All six tested agent frameworks' own crash-recovery re-ran an approved payment in every one of 140 crash runs, so the exactly-once guarantee must live in the platform fabric \u2014 an idempotent, ledgered guard on the tool itself \u2014 not in any framework's conversation checkpoint.",
+  "core_conflict": "conversation checkpointing (framework resume state that saves the chat) versus outside-world side-effect durability (an idempotency key, ledger or saga bound to the payment tool), with fleet scale multiplying every unguarded approval into a duplicate charge.",
+  "composition": "Asymmetric 16:9 framing: the payment console and its two receipts command the right third on the focal plane; the left two-thirds falls into dark negative space holding the dim rack row of agent status lights.",
+  "alt_text": "Agent Crash Recovery Pays Twice. Payment terminal printing a second identical receipt beside the first, fault lamp lit, dark control room",
+  "caption": "Agent Crash Recovery Pays Twice: One lost checkpoint is one duplicate charge \u2014 a hundred-agent fleet multiplies.",
+  "title": "Agent Crash Recovery Pays Twice",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-pays-twice-crash-resume/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400649,
+  "sha256": "sha256:9f0a91ee998d7266c0eedd405091a4e5157a42f3ddefb0678761f12efd14fd97",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400649,
+    "quality": 84,
+    "sha256": "sha256:9f0a91ee998d7266c0eedd405091a4e5157a42f3ddefb0678761f12efd14fd97",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:b009e54dc6b4da1a6bda32d4052f3fddc04b6a6c7aba91f1316d5bec2d78686e",
+  "render_phash": "b200b4006390333b353b843c243c44a6c4263467c067406710e4046603254445",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A grey metal receipt printer with an amber indicator light sits on a steel counter printing a single curling paper receipt, with a perforated metal enclosure beside it, a monitor and keyboard at right, and a dark server rack with small status lights filling the left background.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.6,
+    "reason": "The frame shows a receipt-printing payment-style terminal beside server racks with status lights, matching the article's payment-and-agent-fleet subject, but only one receipt is visible rather than the two identical receipts that would depict the double-payment mechanism."
+  },
+  "source_hash": "sha256:9ef6d4e1c27487afdac643fab7a0afdb",
+  "source_chars": 4859,
+  "task_id": "1eec98ccc6122f342b22ff087b536dbe",
+  "credits": 5.0,
+  "cost_ms": 19,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/1eec98ccc6122f342b22ff087b536dbe_1796815042801.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still inside a dim transaction control room at night, anamorphic 35mm look with soft falloff and fine film grain. Off-centre right on a brushed-steel counter, an unbranded heavy-duty payment authorization terminal in a perforated-metal housing: one blank thermal receipt already curled on the counter, a second identical receipt still rising from its printer slot, both bone white against graphite shadow. A small weathered-orange fault lamp glows on the console; a warm amber worklight rakes in from the right while cold monitor glow falls from the left, chiaroscuro. Background: a dark rack row of tiny amber status lights, dark unreadable screens, no people, no logos. Asymmetric composition, generous negative space left, shallow depth of field.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T11:17:30+00:00",
+  "overlay": {
+    "kicker": "AGENT FLEETS // EXACTLY-ONCE PAYMENTS",
+    "title": "AGENT CRASH RECOVERY PAYS TWICE",
+    "hook": "One lost checkpoint is one duplicate charge \u2014 a hundred-agent fleet multiplies",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 11.8,
+    "target": 4.5,
+    "clutter": 0.164,
+    "region_rgb": [
+      20,
+      27,
+      31
+    ],
+    "binding_rgb": [
+      28,
+      48,
+      59
+    ],
+    "title_lines": [
+      "AGENT CRASH",
+      "RECOVERY PAYS",
+      "TWICE"
+    ],
+    "subject": 0.103,
+    "ink_subject": 0.028,
+    "spike": 0.195,
+    "generated_at": "2026-12-09T11:17:30+00:00"
+  }
+}

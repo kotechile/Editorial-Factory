@@ -10,6 +10,12 @@ synthesis: true
 sources:
   - https://salahmakboul.github.io/call4agents/leaderboard/
   - https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/
+image_path: "context/assets/illustrations/agent-pays-twice-crash-resume/featured.jpg"
+image_style: "cinematic_still"
+image_model: "flux"
+image_alt: "Agent Crash Recovery Pays Twice. Payment terminal printing a second identical receipt beside the first, fault lamp lit, dark control room"
+image_caption: "Agent Crash Recovery Pays Twice: One lost checkpoint is one duplicate charge — a hundred-agent fleet multiplies."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
