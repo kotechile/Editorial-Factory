@@ -1,0 +1,113 @@
+{
+  "slug": "the-flood-program-goes-dark-thursday",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A flood-sandbagged home at dusk, its front window the only warm light on an otherwise dark street.",
+      "caption": "One window stays lit: existing flood coverage holds even as the program's lights go out Thursday night.",
+      "title": "NFIP Lapse: One Lit Window on a Dark Street",
+      "bytes": 371810,
+      "sha256": "sha256:558cc22698fe2065e3f39c8e75e38cd1"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Deep blue-hour architectural photograph of a modest stucco home with a timber porch, seen from the rain-wet asphalt driveway. The only key light is warm ochre glow from the front bay window, spilling from the right side of the house and raking low across the wet asphalt toward the lower left; the rest of the street stands dark, slate-grey and unlit. A low stack of hessian flood sandbags sits against the garage door. Palette of deep charcoal dusk, slate grey, and warm ochre. 35mm lens, deep depth of field, long-exposure calm, fine film grain, no people. Extreme asymmetry: the lit home holds the right third of the frame, the dark street and empty driveway filling two-thirds as editorial negative space.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, signage, watermarks",
+  "rationale": "The story turns on a precise after-hours moment \u2014 11:59 p.m., lights off \u2014 which is architectural_night's exact register: change after hours, lit windows as the only warm light, long-exposure calm. The site's world is the home, so the policy's continuity is staged as one lit house holding against a street gone dark, with sandbags grounding the flood vertical.",
+  "cue": "The Flood Program Goes Dark Thursday. Your Policy Doesn't.",
+  "subject": "a flood-sandbagged home, one window warm and lit, alone on a street gone dark",
+  "core_thesis": "When the NFIP's legal authority lapses at 11:59 p.m. on December 11, the program's machinery stops \u2014 no new policies, no renewals, borrowing room collapsing from $30.425 billion to $1 billion \u2014 but every policy already in force stays lit, and that asymmetry is the story.",
+  "core_conflict": "Program-wide administrative shutdown versus individual policy continuity \u2014 the federal flood counter closes while in-force coverage keeps paying, and roughly 1,300 home closings a day stall in the gap.",
+  "composition": "extreme asymmetry \u2014 the lit home holds the right third of the frame, its window glow the only light, two-thirds of the frame left as dark street and empty driveway negative space",
+  "alt_text": "Flood Program Goes Dark Thursday. A flood-sandbagged home at dusk, its front window the only warm light on an otherwise dark street.",
+  "caption": "Flood Program Goes Dark Thursday: Your policy survives the lapse \u2014 new sales, renewals, and closings stall.",
+  "title": "Flood Program Goes Dark Thursday",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/the-flood-program-goes-dark-thursday/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 390718,
+  "sha256": "sha256:936ad1b788c78630b8db2e9eea46dc3b7cd6bfd3db9702a0771538f5a9c0a544",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 390718,
+    "quality": 80,
+    "sha256": "sha256:936ad1b788c78630b8db2e9eea46dc3b7cd6bfd3db9702a0771538f5a9c0a544",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:5c27a4c029f3e067c79b8644322f0704c461d1627df2aa29e1472b2ea238cb45",
+  "render_phash": "007300f803fc0f6e0cae24ae318e01ff05370d3f0f9f0fcf0ecf0e8e078e018e",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A single-story suburban house at dusk with sandbags stacked at its base and warm light glowing from its windows, while the wet street, driveway, and neighboring houses around it sit in darkness.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.86,
+    "reason": "The sandbagged home with one lit window on a dark street directly matches the art director's frame and mirrors the article's mechanism \u2014 the flood-insured house that stays covered while the program around it goes dark."
+  },
+  "source_hash": "sha256:1d4f0482640b4bb3b69d67b90c4907b2",
+  "source_chars": 6191,
+  "task_id": "11ca4af1c07f08b01cd8c18624292a06",
+  "credits": 5.0,
+  "cost_ms": 64,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/11ca4af1c07f08b01cd8c18624292a06_1796821667930.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Deep blue-hour architectural photograph of a modest stucco home with a timber porch, seen from the rain-wet asphalt driveway. The only key light is warm ochre glow from the front bay window, spilling from the right side of the house and raking low across the wet asphalt toward the lower left; the rest of the street stands dark, slate-grey and unlit. A low stack of hessian flood sandbags sits against the garage door. Palette of deep charcoal dusk, slate grey, and warm ochre. 35mm lens, deep depth of field, long-exposure calm, fine film grain, no people. Extreme asymmetry: the lit home holds the right third of the frame, the dark street and empty driveway filling two-thirds as editorial negative space.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T13:07:54+00:00",
+  "overlay": {
+    "kicker": "FLOOD INSURANCE // NFIP LAPSE",
+    "title": "FLOOD PROGRAM GOES DARK THURSDAY",
+    "hook": "Your policy survives the lapse \u2014 new sales, renewals, and closings stall",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 8.92,
+    "target": 4.5,
+    "clutter": 0.117,
+    "region_rgb": [
+      28,
+      49,
+      64
+    ],
+    "binding_rgb": [
+      39,
+      67,
+      88
+    ],
+    "title_lines": [
+      "FLOOD PROGRAM",
+      "GOES DARK",
+      "THURSDAY"
+    ],
+    "subject": 0.067,
+    "ink_subject": 0.016,
+    "spike": 0.079,
+    "generated_at": "2026-12-09T13:07:54+00:00"
+  }
+}

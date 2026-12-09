@@ -14,6 +14,12 @@ synthesis: true
 sources:
   - https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/
   - https://www.globenewswire.com/news-release/2026/11/18/3405518/0/en/gxo-announces-accelerated-deployment-of-adaptive-technology-solutions-in-the-u-s.html
+image_path: "context/assets/illustrations/gxo-rents-1000-robots/featured.jpg"
+image_style: "technical_isometric"
+image_model: "nanobanana"
+image_alt: "GXO Rents 1,000 Humanoids, Buys Proven AMRs. A split warehouse floor: one humanoid robot in a gated trial pen beside a deployed fleet of"
+image_caption: "GXO Rents 1,000 Humanoids, Buys Proven AMRs: One operator, six days, two capital policies — rent what's unproven, buy what's proven."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

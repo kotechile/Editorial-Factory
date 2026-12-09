@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:41:38Z",
+  "updated_at": "2026-12-09T13:08:53Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9474,6 +9474,24 @@
         "Related reading"
       ],
       "target_persona": "ops_leader",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_the-flood-program-goes-dark-thursday",
+      "title": "NFIP Lapses December 11 \u2014 Your Policy Still Stands",
+      "vertical": "property_loss_insurance_mitigation",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "How we got to a two-day countdown",
+        "By the numbers",
+        "What people with a date on the calendar are doing",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-09",
       "public": false
     },

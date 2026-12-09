@@ -1,0 +1,115 @@
+{
+  "slug": "gxo-rents-1000-robots",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A split warehouse floor: one humanoid robot in a gated trial pen beside a deployed fleet of wheeled pallet AMRs in rack lanes.",
+      "caption": "One floor, two capital books: the humanoid waits behind a gate while the proven AMRs roll out.",
+      "title": "Split floor: rented humanoid vs owned AMR fleet",
+      "bytes": 391227,
+      "sha256": "sha256:1f7e0d4014298e530bf01270d613e18e"
+    }
+  ],
+  "style": "technical_isometric",
+  "style_label": "Technical isometric cutaway",
+  "style_when": "the article explains how a system, process or stack actually works \u2014 money flows, supply chains, pipelines, an agent assembly line",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Technical isometric cutaway, axonometric, of one warehouse aisle floor as a split-screen diptych divided by a straight split line down the centre. Left half: a single matte grey humanoid warehouse robot standing alone inside a small gated trial pen, one pallet beside it. Right half: six low wheeled pallet AMRs carrying boxed pallets in two lanes between brushed-steel rack rows, their deck edges picked out in safety yellow. Thin consistent line weight, visible depth on rack uprights, trays and connectors, laid over a weathered concrete plant-floor surface, one directional key light raking from the upper left, charcoal and concrete-grey palette with a single safety-yellow accent, generous empty margin, unlabelled.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks",
+  "rationale": "The article's own metaphor is a split line drawn across one floor, so an axonometric cutaway states the thesis literally: two bays, two capital policies, one building. Nano-banana renders the gated-humanoid-versus-AMR-fleet contrast cleanly at card size, and the treatment rotates the desk away from its recent photographic runs.",
+  "cue": "the split line runs where the evidence runs",
+  "subject": "a split-line warehouse floor pitting a lone gated humanoid robot against a deployed fleet of wheeled pallet AMRs in rack lanes",
+  "core_thesis": "GXO is running two capital books on one warehouse floor \u2014 a rental letter of intent for up to 1,000 unproven humanoid robots, and an outright purchase of proven AMRs six days later \u2014 with the rent/buy split running exactly where the evidence runs.",
+  "core_conflict": "Conditional, evidence-gated scaling of unproven humanoid robots whose asset risk sits on the maker's investors (RaaS fees, walk-away rights) versus committed outright deployment of proven pallet AMRs on the operator's own account.",
+  "composition": "split-screen diptych with a straight central split axis: humanoid robot gated in a trial pen on the left, rolling AMR fleet between rack lanes on the right, generous empty margin",
+  "alt_text": "GXO Rents 1,000 Humanoids, Buys Proven AMRs. A split warehouse floor: one humanoid robot in a gated trial pen beside a deployed fleet of",
+  "caption": "GXO Rents 1,000 Humanoids, Buys Proven AMRs: One operator, six days, two capital policies \u2014 rent what's unproven, buy what's proven.",
+  "title": "GXO Rents 1,000 Humanoids, Buys Proven AMRs",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/gxo-rents-1000-robots/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 405329,
+  "sha256": "sha256:0128ef60e4be829e8cc93cf8f0861838469bcf9c529a8bbccfbf0fe74333a32e",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 405329,
+    "quality": 56,
+    "sha256": "sha256:0128ef60e4be829e8cc93cf8f0861838469bcf9c529a8bbccfbf0fe74333a32e",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:fa91b9d3ca71f18b9182b99a1754a7ba38304f29fce958c673ecee4617d6bdf4",
+  "render_phash": "113405349131836536f431d3319bb5adc5e4c9b8d9d9f3d865cc01d8033d067f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An isometric split-screen image with a vertical dividing line: on the left, a lone humanoid robot stands inside a fenced trial pen with a wooden pallet on a concrete warehouse floor; on the right, a fleet of yellow-and-dark wheeled pallet-carrying AMRs moves between metal storage racks stacked with palletized boxes.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.95,
+    "reason": "The image directly depicts the article's own mechanism \u2014 a gated humanoid robot in a trial pen versus a deployed fleet of AMRs in rack lanes \u2014 matching the headline's split between rented humanoids and committed AMRs."
+  },
+  "source_hash": "sha256:dbab780d1810b00d7ca8039f154207df",
+  "source_chars": 5758,
+  "task_id": "af9b9c252524f04e63aa44a591b2df46",
+  "credits": 18.0,
+  "cost_ms": 19,
+  "provider_url": "https://tempfile.aiquickdraw.com/837e02ac/9060465007fd79022cf9d12223bad83e.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Technical isometric cutaway, axonometric, of one warehouse aisle floor as a split-screen diptych divided by a straight split line down the centre. Left half: a single matte grey humanoid warehouse robot standing alone inside a small gated trial pen, one pallet beside it. Right half: six low wheeled pallet AMRs carrying boxed pallets in two lanes between brushed-steel rack rows, their deck edges picked out in safety yellow. Thin consistent line weight, visible depth on rack uprights, trays and connectors, laid over a weathered concrete plant-floor surface, one directional key light raking from the upper left, charcoal and concrete-grey palette with a single safety-yellow accent, generous empty margin, unlabelled.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-09T12:43:05+00:00",
+  "overlay": {
+    "kicker": "WAREHOUSE ROBOTICS // RENT VS. BUY CAPEX",
+    "title": "GXO RENTS 1,000 HUMANOIDS, BUYS PROVEN AMRS",
+    "hook": "One operator, six days, two capital policies \u2014 rent what's unproven, buy what's proven",
+    "anchor": "top-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.59,
+    "target": 4.5,
+    "clutter": 0.174,
+    "region_rgb": [
+      150,
+      149,
+      143
+    ],
+    "binding_rgb": [
+      142,
+      139,
+      134
+    ],
+    "title_lines": [
+      "GXO RENTS 1,000",
+      "HUMANOIDS, BUYS",
+      "PROVEN AMRS"
+    ],
+    "subject": 0.192,
+    "ink_subject": 0.048,
+    "spike": 0.204,
+    "generated_at": "2026-12-09T12:43:05+00:00"
+  }
+}

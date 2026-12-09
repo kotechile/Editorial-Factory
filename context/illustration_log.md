@@ -650,3 +650,5 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-09 | `agent-crash-snapshot-recovery-cost` | agentic_resilience_failure | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/agent-crash-snapshot-recovery-cost/featured.jpg` |
 | 2026-12-09 | `agent-pays-twice-crash-resume` | multi_agent_enterprise_fabric | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/agent-pays-twice-crash-resume/featured.jpg` |
 | 2026-12-09 | `vendor-moved-your-billing-unit` | enterprise_build_vs_buy | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/vendor-moved-your-billing-unit/featured.jpg` |
+| 2026-12-09 | `gxo-rents-1000-robots` | warehouse_automation_robotics_capex | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/gxo-rents-1000-robots/featured.jpg` |
+| 2026-12-09 | `the-flood-program-goes-dark-thursday` | property_loss_insurance_mitigation | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/the-flood-program-goes-dark-thursday/featured.jpg` |

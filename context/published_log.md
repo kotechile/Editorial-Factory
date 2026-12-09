@@ -505,6 +505,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-09 | multi_agent_enterprise_fabric | agent-pays-twice-crash-resume | Your Agent Pays Twice: The Fleet-Scale Trap | https://pressflow.aichieve.net/published/2026-12-09_agent-pays-twice-crash-resume.md | reader site only |
 | 2026-12-09 | enterprise_build_vs_buy | vendor-moved-your-billing-unit | The Vendor Moved Your Billing Unit While You Slept | https://pressflow.aichieve.net/published/2026-12-09_vendor-moved-your-billing-unit.md | reader site only |
 | 2026-12-09 | warehouse_automation_robotics_capex | gxo-rents-1000-robots | GXO Rents 1,000 Robots — Your AMR Budget Doesn't | https://pressflow.aichieve.net/published/2026-12-09_gxo-rents-1000-robots.md | reader site only |
+| 2026-12-09 | property_loss_insurance_mitigation | the-flood-program-goes-dark-thursday | The Flood Program Goes Dark Thursday. Your Policy Doesn't. | https://pressflow.aichieve.net/published/2026-12-09_the-flood-program-goes-dark-thursday.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
