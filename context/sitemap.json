@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:15:33Z",
+  "updated_at": "2026-12-09T19:12:42Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9559,6 +9559,30 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_your-api-dependency-is-an-uninsured-short",
+      "title": "Third-party API Dependency: Your API Dependency Is an Uninsured Short",
+      "vertical": "enterprise_build_vs_buy",
+      "primary_keyword": "third-party API dependency",
+      "secondary_keywords": [
+        "API fallback",
+        "retry budget",
+        "geocoding cache",
+        "service outage penalty",
+        "build vs buy reliability"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "eng_leader",
       "date": "2026-12-09",
       "public": false
     }

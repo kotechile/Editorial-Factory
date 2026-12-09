@@ -801,6 +801,14 @@
  },
  {
   "host": "docs.aws.amazon.com",
+  "url": "https://docs.aws.amazon.com",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "multi_agent_enterprise_fabric",
+  "note": "Quota pages (eb-quota, apigateway limits) carry figures as plain text; lead rows on a figure stated once (500,000 events/s verified clean; bare 10,000 matches nav tokens)."
+ },
+ {
+  "host": "docs.aws.amazon.com",
   "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/spot-interruptions.html",
   "verdict": "unreachable",
   "as_of": "2026-11-17",
@@ -1560,6 +1568,14 @@
   "note": "fetched first try, figure in plain text (2026-11-18 hedged-duplication brief)"
  },
  {
+  "host": "grpc.io",
+  "url": "https://grpc.io",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "multi_agent_enterprise_fabric",
+  "note": "grpc.io/blog/deadlines fetches first try but is qualitative (no numeric token) \u2014 cannot carry an evergreen row."
+ },
+ {
   "host": "gxo.com",
   "url": "https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/",
   "verdict": "fetchable",
@@ -1950,6 +1966,14 @@
   "as_of": "2026-11-05",
   "vertical": "expat_cross_border_relocation",
   "note": "er than given its own row. Unreachable to the verifier on this beat: `justetf.com`, `esma.europa.eu`, `finance.ec.europa.eu`, `centralbank.ie` and `interactivebrokers.com` all answered `unre"
+ },
+ {
+  "host": "kafka.apache.org",
+  "url": "https://kafka.apache.org",
+  "verdict": "no_figures",
+  "as_of": "2026-12-09",
+  "vertical": "multi_agent_enterprise_fabric",
+  "note": "Homepage and /intro carry no throughput figure the matcher can use; skip as an evergreen evidence row."
  },
  {
   "host": "keyfactor.com",
