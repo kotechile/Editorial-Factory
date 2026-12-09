@@ -1560,6 +1560,14 @@
   "note": "fetched first try, figure in plain text (2026-11-18 hedged-duplication brief)"
  },
  {
+  "host": "gxo.com",
+  "url": "https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "warehouse_automation_robotics_capex",
+  "note": "first-party newsroom verified 2026-12-09: GXO/Apptronik LOI release (2026-11-12) fetched full text via web_extract; dateline and LOI terms verbatim on page"
+ },
+ {
   "host": "handbrake.fr",
   "url": "",
   "verdict": "fetchable",

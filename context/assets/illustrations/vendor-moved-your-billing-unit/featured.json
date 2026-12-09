@@ -1,0 +1,115 @@
+{
+  "slug": "vendor-moved-your-billing-unit",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Torn paper invoice slips scattered thick on the left, one pristine bill sheet lying flat on the right, split by a steel rule.",
+      "caption": "A steady bill is now a feature you can buy \u2014 the cap is the product.",
+      "title": "One bill vs many metered slips \u2014 split paper collage",
+      "bytes": 380952,
+      "sha256": "sha256:751a0df42a042757451adb24dbedc5a3"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage laid on the brushed-steel console desk of a dark control room, split-screen diptych divided by a vertical steel straightedge laid across the table. Left half: a chaotic fan of many small torn rag-paper invoice and receipt slips, zigzag torn edges, halftone newsprint texture, several slips flagged with safety-yellow caution tabs, piled dense like metered usage bills. Right half: one single pristine bone-white sheet lying flat and calm with one folded crease, generous empty space around it. Hand-torn paper with visible fibre, physical cast shadows under every layer, one raking key light from the left, muted palette of charcoal graphite, bone white and safety yellow, crisp clean edges, 16:9 landscape.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, printed words, watermarks",
+  "rationale": "This is a pure pricing-paradigm collision with no physical facility to photograph, so paper collage states it in objects a reader names at a glance: many metered slips versus one bill. The split-screen diptych carries the article's own duality \u2014 Amazon's flat capped plan against Cloudflare's silent re-metering \u2014 and breaks the desk's recent run of photographic and macro-industrial frames.",
+  "cue": "25 Apps, One Bill",
+  "subject": "a chaotic fan of torn metered invoice slips beside one pristine single bill sheet",
+  "core_thesis": "Amazon relaunched Amplify selling a steady, capped bill as a product feature \u2014 one plan, no per-seat fees, a $20 spend limit \u2014 pricing the oldest fear in cloud work, the surprise bill, as something you can now buy.",
+  "core_conflict": "Flat, platform-enforced billing (one plan, spend caps) versus usage-based metering that silently re-meters the unit itself and bills storage before the intake quota even runs out.",
+  "composition": "Split-screen diptych with left-right contrast: dense scatter of torn slips filling the left half, one calm sheet in wide negative space on the right, divided by a vertical steel straightedge seam.",
+  "alt_text": "Amazon Flattens Bills, Cloudflare Moves Meters. Torn paper invoice slips scattered thick on the left, one pristine bill sheet lying flat on",
+  "caption": "Amazon Flattens Bills, Cloudflare Moves Meters: A steady cloud bill is now a product you buy, and the unit you're billed by can change.",
+  "title": "Amazon Flattens Bills, Cloudflare Moves Meters",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/vendor-moved-your-billing-unit/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400764,
+  "sha256": "sha256:5fd8c3cf76a81890a2fef9246bc000b2445d9f64a027e22113625ee5f9aa8565",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400764,
+    "quality": 80,
+    "sha256": "sha256:5fd8c3cf76a81890a2fef9246bc000b2445d9f64a027e22113625ee5f9aa8565",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:9add637ce75b8eb6c39efe81951c500fdb266657a961b5251e72248d0bac78e3",
+  "render_phash": "20a100ee2ffb27ff73bf6caf5ebf6cb76eb7d5b797b6e51f511f5d7c3adf00c0",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A pile of torn, blank-edged paper scraps with yellow tape tabs on the left half of a brushed-metal table, a vertical steel ruler dividing the frame, and one folded blank white sheet on the right half, with dark control-panel equipment in the background.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.78,
+    "reason": "The split composition of many torn slips versus one clean sheet divided by a steel straightedge matches the ordered metaphor for many metered bills versus a single consolidated bill, though the papers are blank so no invoice text confirms the billing subject."
+  },
+  "source_hash": "sha256:01bff4a5be79e5231d10fa196fa3bb6b",
+  "source_chars": 5569,
+  "task_id": "946eee7a06b968218f01fca1cc5e40c9",
+  "credits": 18.0,
+  "cost_ms": 44,
+  "provider_url": "https://tempfile.aiquickdraw.com/7de457e8/9e8706cda772622adf3ead4afceba13a.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage laid on the brushed-steel console desk of a dark control room, split-screen diptych divided by a vertical steel straightedge laid across the table. Left half: a chaotic fan of many small torn rag-paper invoice and receipt slips, zigzag torn edges, halftone newsprint texture, several slips flagged with safety-yellow caution tabs, piled dense like metered usage bills. Right half: one single pristine bone-white sheet lying flat and calm with one folded crease, generous empty space around it. Hand-torn paper with visible fibre, physical cast shadows under every layer, one raking key light from the left, muted palette of charcoal graphite, bone white and safety yellow, crisp clean edges, 16:9 landscape.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-09T12:16:04+00:00",
+  "overlay": {
+    "kicker": "CLOUD PRICING // BILL SHOCK",
+    "title": "AMAZON FLATTENS BILLS, CLOUDFLARE MOVES METERS",
+    "hook": "A steady cloud bill is now a product you buy, and the unit you're billed by can change",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 135,
+    "contrast": 5.72,
+    "target": 5.5,
+    "clutter": 0.559,
+    "region_rgb": [
+      98,
+      99,
+      93
+    ],
+    "binding_rgb": [
+      196,
+      197,
+      192
+    ],
+    "title_lines": [
+      "AMAZON FLATTENS",
+      "BILLS, CLOUDFLARE",
+      "MOVES METERS"
+    ],
+    "subject": 0.248,
+    "ink_subject": 0.127,
+    "spike": 0.43,
+    "generated_at": "2026-12-09T12:16:04+00:00"
+  }
+}

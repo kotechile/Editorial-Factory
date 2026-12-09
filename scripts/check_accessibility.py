@@ -52,6 +52,10 @@ COMMON = {
 # the mixed/lowercase test in undefined_acronyms removes most of these generically.
 NOT_ACRONYM = {
     "ENERGY", "STAR",
+    # NYSE ticker used as a brand mark, not an abbreviation (learned 2026-12-09, warehouse
+    # automation vertical): the rewrite kept naming the company and the gate kept reading its
+    # ticker as an undefined specialist acronym.
+    "GXO",
     # SQL / code keywords that appear in caps but are not abbreviations
     "SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "FROM", "WHERE",
     "JOIN", "AND", "OR", "NOT", "NULL", "TRUE", "FALSE", "TABLE", "INTO", "VALUES", "SET",

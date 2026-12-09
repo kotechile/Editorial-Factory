@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:12:12Z",
+  "updated_at": "2026-12-09T12:41:38Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9451,6 +9451,29 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_gxo-rents-1000-robots",
+      "title": "GXO's 1,000-Robot Test: Rent What's Unproven, Buy What Works",
+      "vertical": "warehouse_automation_robotics_capex",
+      "primary_keyword": "your amr budget",
+      "secondary_keywords": [
+        "robotics-as-a-service",
+        "warehouse automation capex",
+        "humanoid robots warehouse",
+        "AMR fleet payback"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Two books, six days",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
       "date": "2026-12-09",
       "public": false
     },

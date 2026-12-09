@@ -17,6 +17,12 @@ meta_title: "25 Apps, One Bill: AWS Rewrites Your Hosting"
 meta_title_source: "derived_from_title"
 meta_description: "On Nov 30, Amazon relaunched Amplify at re:Invent with a pitch aimed at the oldest fear in cloud work: the surprise bill."
 meta_description_source: "derived_from_lead"
+image_path: "context/assets/illustrations/vendor-moved-your-billing-unit/featured.jpg"
+image_style: "paper_collage"
+image_model: "nanobanana"
+image_alt: "Amazon Flattens Bills, Cloudflare Moves Meters. Torn paper invoice slips scattered thick on the left, one pristine bill sheet lying flat on"
+image_caption: "Amazon Flattens Bills, Cloudflare Moves Meters: A steady cloud bill is now a product you buy, and the unit you're billed by can change."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

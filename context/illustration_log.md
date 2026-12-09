@@ -649,3 +649,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-08 | `your-5090-power-bill-7-cents-an-hour` | workstation_compute_economics | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-5090-power-bill-7-cents-an-hour/featured.jpg` |
 | 2026-12-09 | `agent-crash-snapshot-recovery-cost` | agentic_resilience_failure | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/agent-crash-snapshot-recovery-cost/featured.jpg` |
 | 2026-12-09 | `agent-pays-twice-crash-resume` | multi_agent_enterprise_fabric | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/agent-pays-twice-crash-resume/featured.jpg` |
+| 2026-12-09 | `vendor-moved-your-billing-unit` | enterprise_build_vs_buy | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/vendor-moved-your-billing-unit/featured.jpg` |
