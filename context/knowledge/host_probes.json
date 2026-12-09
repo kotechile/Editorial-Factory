@@ -656,6 +656,14 @@
   "note": "entation (403), `reddit.com` wikis (403 Blocked), `nvd.nist.gov` and `cve.org` dashboards (client-rendered, 10\u201342 character bodies), and `analytics.home-assistant.io` (HTTP 200 but ~700 char"
  },
  {
+  "host": "data-agent.co",
+  "url": "https://data-agent.co/blog/an-ai-agent-tried-to-wipe-its-owna-audit-log",
+  "verdict": "unreachable",
+  "as_of": "2026-12-09",
+  "vertical": "agentic_resilience_failure",
+  "note": "data-agent.co blog row 404s on fetch (2026-12-09); signal dropped from the 2026-12-09 radar"
+ },
+ {
   "host": "datacenterknowledge.com",
   "url": "",
   "verdict": "unreachable",

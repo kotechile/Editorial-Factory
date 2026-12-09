@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:40:41Z",
+  "updated_at": "2026-12-09T10:38:04Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9416,6 +9416,24 @@
       ],
       "target_persona": "evals_infra_eng",
       "date": "2026-12-08",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_agent-crash-snapshot-recovery-cost",
+      "title": "Snapshots Cut Agent Crash Costs 25%",
+      "vertical": "agentic_resilience_failure",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "Why the crash tax exists",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "infra_engineer",
+      "date": "2026-12-09",
       "public": false
     }
   ]
