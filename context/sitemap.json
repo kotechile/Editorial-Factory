@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:37:44Z",
+  "updated_at": "2026-12-09T20:12:17Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9473,6 +9473,28 @@
         "Related reading"
       ],
       "target_persona": "ops_leader",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_deductible-break-even-renewal-math",
+      "title": "Home Insurance Deductible: Your Deductible Raise Pays Back in Two Years",
+      "vertical": "property_loss_insurance_mitigation",
+      "primary_keyword": "home insurance deductible",
+      "secondary_keywords": [
+        "raise home insurance deductible",
+        "high vs low deductible",
+        "homeowners insurance premium"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The odds you are betting against",
+        "The division that prices it",
+        "The three checks before you sign",
+        "The reverse case is real",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
       "date": "2026-12-09",
       "public": false
     },

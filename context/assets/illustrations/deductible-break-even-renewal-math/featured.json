@@ -1,0 +1,113 @@
+{
+  "slug": "deductible-break-even-renewal-math",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A suburban house at dusk in gathering rain, wet shingle roofline dark against a slate-grey sky, two windows glowing warm ochre.",
+      "caption": "The raise pays for itself in every year this roofline weathers without a claim.",
+      "title": "Insured home under storm dusk \u2014 the deductible bet",
+      "bytes": 352464,
+      "sha256": "sha256:724f8660947c5e4cb1de1f0b69dc211d"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "A suburban house at blue hour, photographed from the end of its rain-slicked concrete driveway as a storm arrives. The asphalt-shingle roofline glistens dark, gutters catching rim highlights, soaked grey stucco walls; two windows glow warm ochre from inside \u2014 the only warm light \u2014 while cold dusk light rakes in from the left. Deep pine green shrubs at the foundation, slate-grey sky pressing down. 24mm wide lens, deep focus, long-exposure calm, slight low angle lifting the roofline into the sky. Asymmetric framing: house on the right third, empty storm sky filling the upper left. Fine film grain, no people, no text.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks",
+  "rationale": "The decision is signed on paper, but the bet is lived out by the house weathering storm after storm for years \u2014 architectural night gives the insured home the frame after hours, with the break condition ('one wet weekend') written as weather arriving on the roofline. It is also the clean fix for the desk's rejection: no document, no lettering anywhere in the frame.",
+  "cue": "one wet weekend in the wrong year",
+  "subject": "An unbranded suburban house under gathering rain at blue hour, its wet asphalt-shingle roofline and two warm-lit windows commanding the frame",
+  "core_thesis": "Raising the deductible is a bet on claim frequency, not severity \u2014 a $500 increase pays back in two claim-free years at a modest 10% premium cut, unless the new out-of-pocket number is more than the emergency fund can carry.",
+  "core_conflict": "A quiet $250-a-year premium saving against a $25 expected annual claim cost, with the tail risk that one badly timed wet weekend wipes out years of savings and lands on a thinner fund than the raised deductible.",
+  "composition": "Extreme asymmetry \u2014 house on the right third, slight low angle lifting the roofline, empty storm sky filling the upper left with editorial negative space",
+  "alt_text": "Your Deductible Raise Pays Back In Two Years. A suburban house at dusk in gathering rain, wet shingle roofline dark against a slate-grey",
+  "caption": "Your Deductible Raise Pays Back In Two Years: $250 saved a year against $25 in expected claims \u2014 unless one wet weekend comes first.",
+  "title": "Your Deductible Raise Pays Back In Two Years",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/deductible-break-even-renewal-math/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 384839,
+  "sha256": "sha256:7663aa441aeafdcaf4dffa07d4e4b0040c4f16c8329e3c3c402eb447e945c567",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 384839,
+    "quality": 80,
+    "sha256": "sha256:7663aa441aeafdcaf4dffa07d4e4b0040c4f16c8329e3c3c402eb447e945c567",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:0c2428b15ecc180df08fe894a5ae43dfdd1c3eb23524bf55f3251e3e2c7bf307",
+  "render_phash": "33e70387078f078b31831998073e05be063e0676066b06db06fb07bf07b701bf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A suburban house with an asphalt-shingle roof and two warm-lit windows on the right side of the frame, under a dark storm sky with rain falling, a wet driveway in the foreground and empty sky filling the upper left.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image shows exactly the article's protagonist \u2014 an unbranded suburban home with a wet shingle roof at blue hour in rain \u2014 matching the ordered treatment and composition, and the house is the object whose insurance deductible the story prices."
+  },
+  "source_hash": "sha256:ab4a789961ec251096ad255299bdf2a5",
+  "source_chars": 1890,
+  "task_id": "25a47bd1e1cbf4b89131f2354842883a",
+  "credits": 5.0,
+  "cost_ms": 18,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/25a47bd1e1cbf4b89131f2354842883a_1796847081947.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "A suburban house at blue hour, photographed from the end of its rain-slicked concrete driveway as a storm arrives. The asphalt-shingle roofline glistens dark, gutters catching rim highlights, soaked grey stucco walls; two windows glow warm ochre from inside \u2014 the only warm light \u2014 while cold dusk light rakes in from the left. Deep pine green shrubs at the foundation, slate-grey sky pressing down. 24mm wide lens, deep focus, long-exposure calm, slight low angle lifting the roofline into the sky. Asymmetric framing: house on the right third, empty storm sky filling the upper left. Fine film grain, no people, no text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T20:11:26+00:00",
+  "overlay": {
+    "kicker": "HOME INSURANCE // DEDUCTIBLE MATH",
+    "title": "YOUR DEDUCTIBLE RAISE PAYS BACK IN TWO YEARS",
+    "hook": "$250 saved a year against $25 in expected claims \u2014 unless one wet weekend comes first",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 4.55,
+    "target": 4.5,
+    "clutter": 0.154,
+    "region_rgb": [
+      88,
+      113,
+      134
+    ],
+    "binding_rgb": [
+      109,
+      134,
+      156
+    ],
+    "title_lines": [
+      "YOUR DEDUCTIBLE",
+      "RAISE PAYS BACK",
+      "IN TWO YEARS"
+    ],
+    "subject": 0.106,
+    "ink_subject": 0.033,
+    "spike": 0.189,
+    "generated_at": "2026-12-09T20:11:26+00:00"
+  }
+}

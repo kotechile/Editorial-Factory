@@ -656,3 +656,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-09 | `your-agent-chain-has-no-bouncer` | multi_agent_enterprise_fabric | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-agent-chain-has-no-bouncer/featured.jpg` |
 | 2026-12-09 | `your-api-dependency-is-an-uninsured-short` | enterprise_build_vs_buy | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-api-dependency-is-an-uninsured-short/featured.jpg` |
 | 2026-12-09 | `asrs-vs-manual-racking-density-break-even` | warehouse_automation_robotics_capex | `clay_render` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/asrs-vs-manual-racking-density-break-even/featured.jpg` |
+| 2026-12-09 | `deductible-break-even-renewal-math` | property_loss_insurance_mitigation | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/deductible-break-even-renewal-math/featured.jpg` |

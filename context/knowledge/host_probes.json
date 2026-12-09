@@ -1512,6 +1512,14 @@
   "note": ".org/docs/lifetime-migration/`, `security.apple.com`, `sectigo.com`, `globalsign.com`, `ssl.com`, `entrust.com`, `keyfactor.com` and `community.letsencrypt.org`'s short-lived thread shell \u2014"
  },
  {
+  "host": "goasrs.com",
+  "url": "https://goasrs.com/pallet-asrs-systems-guide",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "warehouse_automation_robotics_capex",
+  "note": "fetched clean 2026-12-09; figures cited in the ASRS density brief verified on-page"
+ },
+ {
   "host": "google.github.io",
   "url": "",
   "verdict": "no_figures",
@@ -3552,6 +3560,14 @@
   "note": "curl answers 403 but a browser-UA reader (web_extract) returns the full product page, which is where 'ISO 21423:2026 is not a safety standard' is stated. source_gate reports the 403 as UNVERIFIED, not as a dead citation:"
  },
  {
+  "host": "www.autostoresystem.com",
+  "url": "https://www.autostoresystem.com/insights/the-overlooked-80-why-your-slow-moving-skus-deserve-more-attention",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "warehouse_automation_robotics_capex",
+  "note": "fetched clean 2026-12-09; figures cited in the ASRS density brief verified on-page"
+ },
+ {
   "host": "www.backblaze.com",
   "url": "https://www.backblaze.com/cloud-storage/pricing",
   "verdict": "fetchable",
@@ -3630,6 +3646,14 @@
   "as_of": "2026-10-21",
   "vertical": "enterprise_build_vs_buy",
   "note": "k costless, \"GitHub Actions usage is free for self-hosted runners\"); `www.digitalocean.com/pricing/droplets` (the full ladder as one text line \u2014 `2 GiB 2 vCPUs \u2026 $0.02679 $ 18.00`, `4 GiB 2"
+ },
+ {
+  "host": "www.dnc-automation.com",
+  "url": "https://www.dnc-automation.com/asrs-vs-traditional-racking",
+  "verdict": "fetchable",
+  "as_of": "2026-12-09",
+  "vertical": "warehouse_automation_robotics_capex",
+  "note": "fetched clean 2026-12-09; figures cited in the ASRS density brief verified on-page"
  },
  {
   "host": "www.ecfr.gov",
