@@ -1,0 +1,22 @@
+# Verified Brief: multi_agent_enterprise_fabric — 2026-12-09
+**Angle Type:** Synthesis (scores E=9 A=9 S=9 → 9.0; precedence: beats best single 8.7 by 0.3)
+**Thesis:** The multi-agent fleet arrives at production scale in the same month every major framework's documented crash-resume is measured re-executing the last human-approved action — the exactly-once boundary belongs to the enterprise fabric (saga, idempotency key, compensating transaction), not to any framework's checkpoint.
+
+| # | Signal Leg | Claim | Status | Source URL | Verbatim |
+|---|------------|-------|--------|-----------|----------|
+| A1 | Crash-test leaderboard (Anchor 1, leg A) | With each framework's documented default resume, every crash run made 2 payments — 140 of 140 runs — across six frameworks; every no-crash control paid once (140/140). | VERIFIED | https://salahmakboul.github.io/call4agents/leaderboard/ | "every crash run made 2 payments (140 of 140 runs) and every control run with no crash made 1 (140 of 140)" |
+| A2 | Same leg, counter-test | Same agents with Call4Agents 0.7.3 on the tool: every crash run paid once (180/180) — the guard in the tool, not the framework, is what holds. | VERIFIED | https://salahmakboul.github.io/call4agents/leaderboard/ | "With the same agents and Call4Agents 0.7.3 on the tool, every crash run made 1 payment (180 of 180): the resume stopped instead of paying again; a person decides." |
+| A3 | Same leg, provenance | Measurement date, scope, machine and run-file count. | VERIFIED | https://salahmakboul.github.io/call4agents/leaderboard/ | "545 run files, all published below" (measured 2026-11-30; one machine; rerun 2026-12-01 with the same result) |
+| B1 | Kalzumeus essay (Anchor 2, leg B) | Multiagent coding is a paradigm shift on the scale of LLMs coding. | VERIFIED | https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/ | "I have recently taken to doing it seriously, and feel that multiagent coding is as much of a paradigm shift as LLMs coding." |
+| B2 | Same leg, fleet scale | Production fleet scale today: a hedge fund's internal orchestrator runs dozens of coding agents that talk to each other. | VERIFIED | https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/ | "Grimm puts 2-100+ Claudes in a devbox. They can talk to each other. You can talk to them via a web UI over tmux." |
+| B3 | Same leg, gap admission | The labs have not shipped products around multiagent coordination — early adopters are running it themselves. | VERIFIED | https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/ | "The labs have not yet made good products around multiagent coding." |
+| C1 | Corroboration (not an anchor): orchestration, not the model, is where agents fail | Trace-level audit of 72 attempts: all 15 failures arose in orchestration; correctness ranged 39%–100%; per-task cost spanned ~16× across models. | VERIFIED | https://arxiv.org/abs/2611.41691v1 | "in a trace-level audit of 72 attempts, all 15 failures arose in orchestration … Correctness on the six tasks ranged from 39% to 100% across models. … Per-task cost spanned roughly 16x across models" (arXiv published 30 Nov 2026) |
+
+**Dual-Anchor Gate:** leg A = 3 VERIFIED claims (A1–A3); leg B = 3 VERIFIED claims (B1–B3). Gate passes.
+**Drafter cautions:**
+- The leaderboard's own framing: "A test, not a real incident: stub models, a fake bank (a file), a real process kill." Never describe it as a real-world loss; the claim is about the frameworks' documented resume paths, with counted runs.
+- The six frameworks and versions are pinned in the table; do not generalise beyond them or to releases after 2026-11-30 (the 2026-12-01 rerun shows the same result on newer releases).
+- Kalzumeus essay is dated November 24, 2026 on the page's own byline (HN entry 2026-11-25); use 2026-11-24.
+- The Kalzumeus leg carries a disclosure (Situational Awareness holds a stake in Anthropic; the author holds no AI positions) — attribute the Grimm anecdote as one disclosed company's internal tool, not an industry census.
+- In the article body, never write bare brand acronyms: the accessibility gate refuses 'SDK' and 'ADK' as unglossable. Write 'OpenAI's agents kit', 'Google's agent kit', 'Anthropic's Claude kit', 'Microsoft's agent framework'; the exact package names and versions belong in the ## Sources line only if spelled out — never as bare acronym tokens anywhere in the body.
+- Do not cite prior-edition or out-of-window framework comparisons (e.g. the 19 November 2026 run) as fresh figures.

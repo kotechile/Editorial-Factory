@@ -1,0 +1,113 @@
+{
+  "slug": "agent-crash-snapshot-recovery-cost",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Two tractor-feed printouts on a brushed-steel console: one complete clipped stack, one taller torn stack with a missing section.",
+      "caption": "With a saved snapshot the run comes back whole; without one the agent reprints a quarter of its work and sometimes never lands.",
+      "title": "Conversation snapshot vs lost dialogue, control-room flat-lay",
+      "bytes": 360995,
+      "sha256": "sha256:5209e8c13860a998bcaf60246361f654"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Top-down 90-degree flat-lay photograph, split-screen diptych with left-right scenario contrast, on the brushed-steel console desk of a control room. Left half: one complete fan-folded tractor-feed computer printout, perforated edges crisp and aligned, closed with a small safety-yellow steel clasp. Right half: the same tractor-feed paper as a taller fanned stack with a ragged torn gap mid-fold and loose crumpled sheets drifting apart. Faint grey dot-matrix banding on blank bone-white paper, graphite console surface, a perforated metal vent strip running as the seam between the halves. Even diffused daylight from the left, 50mm, deep focus with both stacks sharp, fine film grain, no people.",
+  "negative_prompt": "garbled text, lettering, numbers, watermarks",
+  "rationale": "This story's protagonist is a record, not a machine, so the document still life is the one available treatment that can put the actual artefact in the frame: the saved conversation snapshot as a printed log. A split-screen diptych makes the crash tax legible as paper, one complete clipped snapshot against a torn, taller stack of re-work, and bone-white sheets on graphite steel read clearly even at card size.",
+  "cue": "a saved conversation snapshot restores a crashed agent perfectly",
+  "subject": "a complete clipped tractor-feed conversation-snapshot printout beside a taller torn printout with a missing section",
+  "core_thesis": "A saved conversation snapshot restores a crashed agent perfectly, while recovery without one costs 22-25% more tokens and fails outright on workloads whose state lives in the dialogue, so snapshot persistence is the cheapest reliability an agent team can buy.",
+  "core_conflict": "State persisted in a saved conversation snapshot versus state that dies with the crashed process, the 22-25% token re-work tax and the 78%-pass failure tail being the price of the second camp.",
+  "composition": "split-screen diptych flat-lay with left-right scenario contrast, two printout stacks divided by a perforated-metal seam",
+  "alt_text": "Snapshots Cut Agent Crash Costs 25%. Two tractor-feed printouts on a brushed-steel console: one complete clipped stack, one taller torn",
+  "caption": "Snapshots Cut Agent Crash Costs 25%: Without a snapshot, agents burn 22\u201325% more tokens and fail on dialogue-only state.",
+  "title": "Snapshots Cut Agent Crash Costs 25%",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-crash-snapshot-recovery-cost/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 403272,
+  "sha256": "sha256:7393738b15912fc70477cbb9283b9a9501c881d8cfe5061e1c76a42f924951df",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 403272,
+    "quality": 84,
+    "sha256": "sha256:7393738b15912fc70477cbb9283b9a9501c881d8cfe5061e1c76a42f924951df",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:a0418766157837018d9408842fa912ec450ed989da2bde98d0b0f08677cb7d91",
+  "render_phash": "fffffe9ffe9e969e969e969f969796979686168b16973496099e079f033d017f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A flat-lay diptych on a grey metal surface: on the left, a complete tractor-feed printout stack with intact perforated edges held by a yellow binder clip; on the right, a taller tractor-feed printout torn in half with a missing section, separated from the left by a perforated metal seam strip.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The intact clipped printout versus the torn printout with a missing section directly visualizes the article's mechanism of a saved snapshot enabling perfect recovery versus lossy recovery without one."
+  },
+  "source_hash": "sha256:b645897b8f811e4cebd03595b78e1101",
+  "source_chars": 4873,
+  "task_id": "75b92a1fa746c08b20b0c4c65369ed4c",
+  "credits": 5.0,
+  "cost_ms": 62,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/75b92a1fa746c08b20b0c4c65369ed4c_1796813072947.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Top-down 90-degree flat-lay photograph, split-screen diptych with left-right scenario contrast, on the brushed-steel console desk of a control room. Left half: one complete fan-folded tractor-feed computer printout, perforated edges crisp and aligned, closed with a small safety-yellow steel clasp. Right half: the same tractor-feed paper as a taller fanned stack with a ragged torn gap mid-fold and loose crumpled sheets drifting apart. Faint grey dot-matrix banding on blank bone-white paper, graphite console surface, a perforated metal vent strip running as the seam between the halves. Even diffused daylight from the left, 50mm, deep focus with both stacks sharp, fine film grain, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T10:44:41+00:00",
+  "overlay": {
+    "kicker": "AGENT RESILIENCE // SNAPSHOT RECOVERY",
+    "title": "SNAPSHOTS CUT AGENT CRASH COSTS 25%",
+    "hook": "Without a snapshot, agents burn 22\u201325% more tokens and fail on dialogue-only state",
+    "anchor": "top-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 5.7,
+    "target": 5.5,
+    "clutter": 0.33,
+    "region_rgb": [
+      172,
+      173,
+      174
+    ],
+    "binding_rgb": [
+      144,
+      145,
+      150
+    ],
+    "title_lines": [
+      "SNAPSHOTS CUT",
+      "AGENT CRASH",
+      "COSTS 25%"
+    ],
+    "subject": 0.127,
+    "ink_subject": 0.038,
+    "spike": 0.294,
+    "generated_at": "2026-12-09T10:44:41+00:00"
+  }
+}

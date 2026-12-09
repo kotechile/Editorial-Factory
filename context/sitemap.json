@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:38:04Z",
+  "updated_at": "2026-12-09T11:14:00Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9433,6 +9433,24 @@
         "Related reading"
       ],
       "target_persona": "infra_engineer",
+      "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-09_agent-pays-twice-crash-resume",
+      "title": "Your Agent Pays Twice: The Fleet-Scale Trap",
+      "vertical": "multi_agent_enterprise_fabric",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The fleet arrives before exactly-once does",
+        "By the numbers",
+        "What to watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ai_architect",
       "date": "2026-12-09",
       "public": false
     }

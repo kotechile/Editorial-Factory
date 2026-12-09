@@ -13,8 +13,12 @@ primary_keyword: ""
 secondary_keywords: []
 image_hero: ""
 image_social: ""
-image_alt: ""
-image_credit: ""
+image_alt: "Snapshots Cut Agent Crash Costs 25%. Two tractor-feed printouts on a brushed-steel console: one complete clipped stack, one taller torn"
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
+image_path: "context/assets/illustrations/agent-crash-snapshot-recovery-cost/featured.jpg"
+image_style: "document_flatlay"
+image_model: "flux"
+image_caption: "Snapshots Cut Agent Crash Costs 25%: Without a snapshot, agents burn 22–25% more tokens and fail on dialogue-only state."
 ---
 
 <!-- lead -->
