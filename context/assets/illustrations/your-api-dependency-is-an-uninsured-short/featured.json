@@ -1,0 +1,115 @@
+{
+  "slug": "your-api-dependency-is-an-uninsured-short",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A lone wire running into a charcoal data-hall silhouette, with a spare coiled cable lying unplugged beside it.",
+      "caption": "The whole operation runs on one wire from outside, and the spare that would save it is still lying on the bench.",
+      "title": "API Dependency: One Wire In, Spare Unwired",
+      "bytes": 386124,
+      "sha256": "sha256:c7c683819b55f8b7663705fd1ccecdb2"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage laid on a brushed-steel bench in a machine shop: a hand-torn charcoal rag-paper silhouette of a compact data hall sits right of centre; one long thin safety-yellow cut-paper wire with a connector at its end runs from the left frame edge across wide empty space into the hall's wall \u2014 the only connection in. In the lower foreground a bone-white coiled spare cable cut from rag paper lies unplugged, its end resting in empty space. One raking light from the upper left throws long cast shadows under each layer, torn edges showing visible paper fibre. Charcoal, bone white and safety-yellow palette; extreme asymmetric composition, generous negative space, crisp cut edges, no legible print.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "This is a conceptual synthesis about a software dependency as an uninsured short \u2014 there is no physical facility or machine to photograph, so an elegant cut-paper silhouette states it, and the article's own line 'one wire comes in from outside' is practically an art-direction note. Paper collage also forecloses the legible-lettering failure that sank the previous invoice frame, since the treatment forbids print entirely, and it breaks the desk's recent run of photographic and isometric treatments.",
+  "cue": "One wire comes in from outside",
+  "subject": "a single cut-paper wire carrying the only connection into a data-hall silhouette, with a spare coiled cable lying unplugged beside it",
+  "core_thesis": "A lone uncached third-party API call in a hot path is an outage option the vendor holds on your behalf, and the fabric that closes it \u2014 retry cap, local cache, second provider \u2014 prices in engineer-days, not vendor dollars.",
+  "core_conflict": "A harmless $0.005-per-call line item versus the $85,000 outage it can cause; uncapped retries past Google's 60-per-minute budget turn the vendor's bad hour into your outage, while the $6,500 fix sits unbuilt.",
+  "composition": "extreme asymmetric 16:9 layout: hall silhouette right of centre, the lone wire running in from the left frame edge across wide empty space, unplugged spare cable coiled in the lower right foreground",
+  "alt_text": "Your API Dependency Is An Uninsured Short. A lone wire running into a charcoal data-hall silhouette, with a spare coiled cable lying",
+  "caption": "Your API Dependency Is An Uninsured Short: Price the retry cap, the cache and the second provider before the outage does the math.",
+  "title": "Your API Dependency Is An Uninsured Short",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-api-dependency-is-an-uninsured-short/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 397567,
+  "sha256": "sha256:1358174b38a8bb153c817de90b9d59db2ee685074c9735c474b26b3f82fce83d",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 397567,
+    "quality": 80,
+    "sha256": "sha256:1358174b38a8bb153c817de90b9d59db2ee685074c9735c474b26b3f82fce83d",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:f1be0fdd6943eac49c86e8d05b4703aad7a303aebe14c2afdbb71b0b5ac6dac3",
+  "render_phash": "c65ac672cc310d313ff1fff4fff4fffcfff4f7f8dff4f3f9e37f4c7ff8fbf3fe",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A cut-paper model of a dark server/data-hall building sits right of centre on a brushed metal surface, with a single yellow cable plugged into its side running out to the left frame edge across empty space, and a coiled white unplugged cable lying in the lower-left foreground.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows the article's mechanism \u2014 one lone wire as the only connection into a data hall, with a spare cable unplugged beside it \u2014 matching the ordered frame and the single-point-of-failure thesis."
+  },
+  "source_hash": "sha256:a48cc6bb7972ad1b6977d876dbd77bbc",
+  "source_chars": 5330,
+  "task_id": "0a64176888eb70a63d60e34cf352ea02",
+  "credits": 18.0,
+  "cost_ms": 24,
+  "provider_url": "https://tempfile.aiquickdraw.com/fcb455bd/082c4cf7efccfc6390cdb0ce3f5880f9.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage laid on a brushed-steel bench in a machine shop: a hand-torn charcoal rag-paper silhouette of a compact data hall sits right of centre; one long thin safety-yellow cut-paper wire with a connector at its end runs from the left frame edge across wide empty space into the hall's wall \u2014 the only connection in. In the lower foreground a bone-white coiled spare cable cut from rag paper lies unplugged, its end resting in empty space. One raking light from the upper left throws long cast shadows under each layer, torn edges showing visible paper fibre. Charcoal, bone white and safety-yellow palette; extreme asymmetric composition, generous negative space, crisp cut edges, no legible print.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-09T19:27:18+00:00",
+  "overlay": {
+    "kicker": "THIRD-PARTY APIS // OUTAGE ECONOMICS",
+    "title": "YOUR API DEPENDENCY IS AN UNINSURED SHORT",
+    "hook": "Price the retry cap, the cache and the second provider before the outage does the math",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 150,
+    "contrast": 6.32,
+    "target": 5.5,
+    "clutter": 0.56,
+    "region_rgb": [
+      120,
+      119,
+      115
+    ],
+    "binding_rgb": [
+      211,
+      210,
+      206
+    ],
+    "title_lines": [
+      "YOUR API",
+      "DEPENDENCY IS AN",
+      "UNINSURED SHORT"
+    ],
+    "subject": 0.185,
+    "ink_subject": 0.066,
+    "spike": 0.215,
+    "generated_at": "2026-12-09T19:27:18+00:00"
+  }
+}

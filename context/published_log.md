@@ -509,6 +509,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-09 | agentic_resilience_failure | the-error-that-outlives-its-step | The Error That Outlives Its Step | https://pressflow.aichieve.net/published/2026-12-09_the-error-that-outlives-its-step.md | reader site only |
 | 2026-12-09 | multi_agent_enterprise_fabric | your-agent-chain-has-no-bouncer | Agent Chain Concurrency: The Knee Does Not Care That It Is an Agent | https://pressflow.aichieve.net/published/2026-12-09_your-agent-chain-has-no-bouncer.md | reader site only |
 | 2026-12-09 | enterprise_build_vs_buy | your-api-dependency-is-an-uninsured-short | Third-party API Dependency: Your API Dependency Is an Uninsured Short | https://pressflow.aichieve.net/published/2026-12-09_your-api-dependency-is-an-uninsured-short.md | reader site only |
+| 2026-12-09 | warehouse_automation_robotics_capex | asrs-vs-manual-racking-density-break-even | ASRS Buys Floor, Not Speed: Your Racking Math | https://pressflow.aichieve.net/published/2026-12-09_asrs-vs-manual-racking-density-break-even.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:12:42Z",
+  "updated_at": "2026-12-09T19:37:44Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9457,6 +9457,24 @@
       "date": "2026-12-09",
       "public": true,
       "url": "https://aichieve.net/agent-pays-twice-crash-resume/"
+    },
+    {
+      "slug": "2026-12-09_asrs-vs-manual-racking-density-break-even",
+      "title": "$800 a Pallet: ASRS Buys Floor, Not Speed",
+      "vertical": "warehouse_automation_robotics_capex",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "Floor area decides it",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
+      "date": "2026-12-09",
+      "public": false
     },
     {
       "slug": "2026-12-09_gxo-rents-1000-robots",

@@ -17,10 +17,11 @@ sources:
   - https://sre.google/sre-book/addressing-cascading-failures/
   - https://onetonline.org/link/summary/15-1252.00
 image_path: "context/assets/illustrations/your-api-dependency-is-an-uninsured-short/featured.jpg"
-image_style: "technical_isometric"
-image_alt: "Your API Dependency Is an Uninsured Short. An isometric cutaway of a service rack wired to one tall outside connection line; beside it, a second smaller line loops through a local cache cabinet and a queue shelf, drawn unlatched."
-image_caption: "Your API Dependency Is an Uninsured Short: one live outside line, no cached answer in the cabinet."
+image_style: "paper_collage"
+image_alt: "Your API Dependency Is An Uninsured Short. A lone wire running into a charcoal data-hall silhouette, with a spare coiled cable lying"
+image_caption: "Your API Dependency Is An Uninsured Short: Price the retry cap, the cache and the second provider before the outage does the math."
 image_credit: "Illustration: Editorial-Factory Intelligence Unit"
+image_model: "nanobanana"
 ---
 
 <!-- lead -->

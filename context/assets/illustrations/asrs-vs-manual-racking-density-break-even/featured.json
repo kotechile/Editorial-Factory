@@ -1,0 +1,115 @@
+{
+  "slug": "asrs-vs-manual-racking-density-break-even",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Low manual pallet racking with a wide forklift aisle beside a tall crane-run ASRS rack with a slim aisle, on weathered concrete.",
+      "caption": "The ASRS premium buys back floor area, not picking speed \u2014 narrow the aisle, raise the rack, and the same plot holds multiples more pallets.",
+      "title": "Clay diorama: manual racking versus ASRS density",
+      "bytes": 378769,
+      "sha256": "sha256:648b49fbb21afdaf4c75c72126fe5096"
+    }
+  ],
+  "style": "clay_render",
+  "style_label": "Matte 3D render",
+  "style_when": "the news is structural and abstract \u2014 a stack reordered, a layer added, a flow rerouted \u2014 and there is no literal object that carries it, so the idea is stated as a small physical assembly of recognisable parts rather than as bare shapes",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Matte clay diorama on a weathered concrete plant floor, split-screen diptych with left-right contrast. Left half: a low manual pallet racking run, three beam levels, fronted by a wide empty forklift aisle that swallows a third of the ground. Right half: a tall ASRS rack face, nine levels of stacked clay pallets, a narrow crane aisle and a mast-like retrieval crane riding an overhead rail. Every part matte clay with moulding seams and deep contact shadows; one directional key light raking from the left, slate grey and safety yellow under a warm amber tone, generous negative space above.",
+  "negative_prompt": "garbled text, random lettering, moulded or embossed characters, watermarks",
+  "rationale": "The whole story is spatial geometry \u2014 aisle width and rack height decide the economics \u2014 so a constructed clay assembly can state both layouts side by side where a single photograph could show only one. Clay_render's recognisable parts (rack uprights, beams, pallets, aisle, crane) make the density contrast legible at card size, and the split-screen diptych carries the manual-versus-ASRS duality the article runs on.",
+  "cue": "Narrow the aisle and raise the rack",
+  "subject": "two clay warehouse racking layouts side by side \u2014 low manual pallet racking with a wide forklift aisle, and a tall crane-run ASRS rack with a slim aisle",
+  "core_thesis": "ASRS costs $300\u2013$800 per pallet position installed versus $50\u2013$150 for manual racking, but the premium buys reclaimed floor area \u2014 the decision turns on lease cost per square meter, not picking speed.",
+  "core_conflict": "capital cost per pallet position versus floor area reclaimed: five times the price per slot set against multiples of density on the same fixed plot",
+  "composition": "Split-screen diptych: low manual racking with a wide empty aisle on the left, tall crane-served ASRS rack on the right, one raking light unifying both halves",
+  "alt_text": "ASRS Buys Floor, Not Speed. Low manual pallet racking with a wide forklift aisle beside a tall crane-run ASRS rack with a slim aisle, on",
+  "caption": "ASRS Buys Floor, Not Speed: Five times the cost per position, repaid in floor area you never had to lease.",
+  "title": "ASRS Buys Floor, Not Speed",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/asrs-vs-manual-racking-density-break-even/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400121,
+  "sha256": "sha256:71eb7b0f887a351c954532b9b3fed60efa5abfee20fbee2f643a3f9d5d698076",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400121,
+    "quality": 72,
+    "sha256": "sha256:71eb7b0f887a351c954532b9b3fed60efa5abfee20fbee2f643a3f9d5d698076",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:b186b3170f53f4ca3388a456554100504522cbd3bbd71f7bdc013cc7bf287279",
+  "render_phash": "3e257e07fe6bfa79f27ae27aa27aa07aa26a9a7a945eac5eca66e67db45bbc1f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych of two matte clay-style warehouse models on concrete bases: on the left, a short two-level manual pallet racking structure with yellow beams and a few pallets, standing on a wide empty floor slab; on the right, a much taller multi-level rack densely packed with pallets, served by a vertical crane mast with a horizontal top rail and a slim aisle in front.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image directly depicts the article's own mechanism \u2014 low manual racking with a wide floor-consuming aisle versus a tall crane-served ASRS rack with a slim aisle \u2014 matching the headline's floor-area-versus-speed framing."
+  },
+  "source_hash": "sha256:6a84679d31af996ccd006a24377421d9",
+  "source_chars": 4887,
+  "task_id": "5ee8b8429661bbca094fead308649ddb",
+  "credits": 18.0,
+  "cost_ms": 20,
+  "provider_url": "https://tempfile.aiquickdraw.com/81a034af/0cc681d23e6f0daa6e90d07afea01795.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Matte clay diorama on a weathered concrete plant floor, split-screen diptych with left-right contrast. Left half: a low manual pallet racking run, three beam levels, fronted by a wide empty forklift aisle that swallows a third of the ground. Right half: a tall ASRS rack face, nine levels of stacked clay pallets, a narrow crane aisle and a mast-like retrieval crane riding an overhead rail. Every part matte clay with moulding seams and deep contact shadows; one directional key light raking from the left, slate grey and safety yellow under a warm amber tone, generous negative space above.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-09T19:36:48+00:00",
+  "overlay": {
+    "kicker": "ASRS CAPEX // DENSITY BREAK-EVEN",
+    "title": "ASRS BUYS FLOOR, NOT SPEED",
+    "hook": "Five times the cost per position, repaid in floor area you never had to lease",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.89,
+    "target": 5.5,
+    "clutter": 0.386,
+    "region_rgb": [
+      131,
+      95,
+      60
+    ],
+    "binding_rgb": [
+      196,
+      144,
+      87
+    ],
+    "title_lines": [
+      "ASRS BUYS",
+      "FLOOR, NOT",
+      "SPEED"
+    ],
+    "subject": 0.191,
+    "ink_subject": 0.038,
+    "spike": 0.248,
+    "generated_at": "2026-12-09T19:36:48+00:00"
+  }
+}
