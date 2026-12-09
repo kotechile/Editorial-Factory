@@ -653,3 +653,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-09 | `gxo-rents-1000-robots` | warehouse_automation_robotics_capex | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/gxo-rents-1000-robots/featured.jpg` |
 | 2026-12-09 | `the-flood-program-goes-dark-thursday` | property_loss_insurance_mitigation | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/the-flood-program-goes-dark-thursday/featured.jpg` |
 | 2026-12-09 | `the-error-that-outlives-its-step` | agentic_resilience_failure | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/the-error-that-outlives-its-step/featured.jpg` |
+| 2026-12-09 | `your-agent-chain-has-no-bouncer` | multi_agent_enterprise_fabric | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-agent-chain-has-no-bouncer/featured.jpg` |

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:02:40Z",
+  "updated_at": "2026-12-09T18:15:33Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9538,6 +9538,29 @@
       "date": "2026-12-09",
       "public": true,
       "url": "https://aichieve.net/vendor-moved-your-billing-unit/"
+    },
+    {
+      "slug": "2026-12-09_your-agent-chain-has-no-bouncer",
+      "title": "Agent Chain Concurrency: The Knee Does Not Care That It Is an Agent",
+      "vertical": "multi_agent_enterprise_fabric",
+      "primary_keyword": "agent chain concurrency",
+      "secondary_keywords": [
+        "admission control",
+        "per-hop deadlines",
+        "agent orchestration",
+        "backpressure",
+        "event bus"
+      ],
+      "h2_topics": [
+        "The big picture:",
+        "By the numbers",
+        "The call",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ai_architect",
+      "date": "2026-12-09",
+      "public": false
     }
   ]
 }

@@ -1,0 +1,113 @@
+{
+  "slug": "your-agent-chain-has-no-bouncer",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Database server shown twice: connection slots jammed and amber on the left, a few green-lit slots with a coiled cable queue on the right.",
+      "caption": "Past the knee, the server that admits a few and queues the rest finishes first.",
+      "title": "Agent-chain concurrency: jammed slots versus the waiting queue",
+      "bytes": 300816,
+      "sha256": "sha256:bd92112cb9622fec1980657f8923b4df"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm wide with soft falloff, of a dark server room rack row at night. Split-screen diptych divided by a clean vertical seam of polished aisle floor: left half, an unbranded rack-mounted database server with every connection slot crammed with a patch cable, status LEDs burning amber, cables snarled into a knot below; right half, the identical server with only a few slots connected and glowing steady green, the remaining cables coiled in a single-file queue on a brushed-steel cable tray. Single practical worklight raking from the left, graphite, amber and green palette, deep shadows, shallow anamorphic depth of field, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, printed labels, legible numbers, watermarks, logos",
+  "rationale": "The article's decision section is an explicit fork \u2014 every job launches at once versus waiting for a slot \u2014 so the split-screen diptych is the honest composition: one server, two regimes, the outcome carried by LED color and cable order rather than a single word. Cinematic still gives the operational story its material world (rack row, brushed steel, cable sheathing, one practical worklight) instead of a product shot, and the frame carries no lettering anywhere, fixing the previous rejection at the root.",
+  "cue": "a synchronous call chain wearing a model",
+  "subject": "an unbranded rack-mounted database server whose connection slots are the story \u2014 every slot crammed and amber on the left, a few green-lit slots beside a coiled queue of waiting patch cables on the right",
+  "core_thesis": "Past the concurrency knee, a database server \u2014 and an agent chain sitting on top of it \u2014 finishes 10,000 transactions sooner running 5\u201320 calls in flight than 500, so throughput is bought with per-hop deadlines, a bounded pool and a queue, not a better model.",
+  "core_conflict": "The intuition that launching every job at once is faster versus the arithmetic that each new in-flight caller past the knee adds a contestant fighting over a fixed 100-slot server, slowing everyone down.",
+  "composition": "split-screen diptych with left-right regime contrast \u2014 swamped all-at-once left, capped-and-queued right, divided by a clean vertical seam of polished aisle floor",
+  "alt_text": "Agent Chains Need Admission Control. Database server shown twice: connection slots jammed and amber on the left, a few green-lit slots with",
+  "caption": "Agent Chains Need Admission Control: Past the concurrency knee, more in-flight calls mean less throughput \u2014 the fix.",
+  "title": "Agent Chains Need Admission Control",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-agent-chain-has-no-bouncer/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 368041,
+  "sha256": "sha256:f942a3723fa473abc6056999303422e6d09480bb34834e79d94b3c6672f4070a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 368041,
+    "quality": 88,
+    "sha256": "sha256:f942a3723fa473abc6056999303422e6d09480bb34834e79d94b3c6672f4070a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:edd5f4bc9a76175f1464558a67ec066d84bf9b3dea2c0571c00f533e1ebe46b2",
+  "render_phash": "4c8c569d76993eb11eb71ecf0e8e0e8f0e8f8e8b0498c01e089f058f078f0e8f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych of an unbranded rack-mounted server: on the left a rack with rows of amber/orange-lit ports and a tangled mass of patch cables spilling onto the floor, on the right a rack with green-lit ports and a neatly coiled queue of cables running along the polished aisle floor, divided by a clean vertical seam.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows the article's own mechanism \u2014 a database server whose connection slots are swamped and amber on the left versus capped, green and queued on the right \u2014 matching the ordered split-screen regime contrast."
+  },
+  "source_hash": "sha256:487fb09743974d9b72c2db9199e12995",
+  "source_chars": 6376,
+  "task_id": "b0e09e652c137c900018c05d2c4e1043",
+  "credits": 5.0,
+  "cost_ms": 52,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/b0e09e652c137c900018c05d2c4e1043_1796840073882.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm wide with soft falloff, of a dark server room rack row at night. Split-screen diptych divided by a clean vertical seam of polished aisle floor: left half, an unbranded rack-mounted database server with every connection slot crammed with a patch cable, status LEDs burning amber, cables snarled into a knot below; right half, the identical server with only a few slots connected and glowing steady green, the remaining cables coiled in a single-file queue on a brushed-steel cable tray. Single practical worklight raking from the left, graphite, amber and green palette, deep shadows, shallow anamorphic depth of field, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-09T18:14:41+00:00",
+  "overlay": {
+    "kicker": "MULTI-AGENT SYSTEMS // ADMISSION CONTROL",
+    "title": "AGENT CHAINS NEED ADMISSION CONTROL",
+    "hook": "Past the concurrency knee, more in-flight calls mean less throughput \u2014 the fix",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 15.4,
+    "target": 4.5,
+    "clutter": 0.072,
+    "region_rgb": [
+      19,
+      21,
+      22
+    ],
+    "binding_rgb": [
+      20,
+      24,
+      27
+    ],
+    "title_lines": [
+      "AGENT CHAINS",
+      "NEED ADMISSION",
+      "CONTROL"
+    ],
+    "subject": 0.083,
+    "ink_subject": 0.013,
+    "spike": 0.053,
+    "generated_at": "2026-12-09T18:14:41+00:00"
+  }
+}

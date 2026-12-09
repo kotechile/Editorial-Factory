@@ -46,6 +46,11 @@ FIGURE_DENSITY_MAX = 45.0  # % of prose sentences carrying a figure
 COMMON = {
     "US", "UK", "EU", "AI", "CEO", "CFO", "COO", "CTO", "GDP", "EPS", "IT", "TV", "PC",
     "OK", "ID", "R&D", "FBI", "CIA", "NASA", "NFL", "Q1", "Q2", "Q3", "Q4", "vs", "etc",
+    # Technical products the frontier rewrite keeps naming by initials (the sources list says
+    # "apigateway", the model writes "API Gateway" / "HTTP call") — both are taught in grade school
+    # computing and read as plain words to the 2026-12-09 agent-fabric reader. Observed 2026-12-09
+    # when the review loop HELD one draft three times on the same two tokens the rewrite itself added.
+    "API", "HTTP", "URL",
 }
 
 # Well-known names written in caps that are NOT acronyms (brands/programs). Kept small;
