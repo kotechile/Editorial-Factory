@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:12:17Z",
+  "updated_at": "2026-12-10T10:40:11Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9581,7 +9581,7 @@
     },
     {
       "slug": "2026-12-09_your-agent-chain-has-no-bouncer",
-      "title": "Agent Chain Concurrency: The Knee Does Not Care That It Is an Agent",
+      "title": "Agent Chain Concurrency: Your Agent Chain Has No Bouncer",
       "vertical": "multi_agent_enterprise_fabric",
       "primary_keyword": "agent chain concurrency",
       "secondary_keywords": [
@@ -9592,7 +9592,7 @@
         "event bus"
       ],
       "h2_topics": [
-        "The big picture:",
+        "The big picture",
         "By the numbers",
         "The call",
         "The catch",
@@ -9624,6 +9624,24 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-10_your-agent-context-124k-token-scaffolding-bill",
+      "title": "Your Agent Context: The 124k-Token Scaffolding Bill",
+      "vertical": "agentic_ai",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: two taxes, one cause",
+        "By the numbers",
+        "What I'd watch: the one-load test",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ai_architect",
+      "date": "2026-12-10",
       "public": false
     }
   ]

@@ -1,0 +1,113 @@
+{
+  "slug": "your-agent-context-124k-token-scaffolding-bill",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A coiled mass of fan-fold computer printout paper dwarfs a single small job card on a dark desk.",
+      "caption": "The tool catalog outweighs the task it serves, and the obvious cut doubles the cache-write bill.",
+      "title": "Token scaffolding bill \u2014 fan-fold printout still life",
+      "bytes": 380904,
+      "sha256": "sha256:fa30785e671aa8f76e0846d7c91abdcb"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Overhead flat-lay photograph on a graphite-laminate desk in a control room, top-down 90-degree view. A heavy coil of continuous-feed computer printout paper \u2014 deep accordion fan-folds, punched tractor-feed edges, faint dot-matrix stippling too fine to read \u2014 spills in from the left edge and fills two-thirds of the frame, its loose end curling toward a single crisp job card lying small and slightly askew in the lower right, an oxidised-red pencil resting across it. Even soft daylight from a high window on the left, gentle shadows pooling under each fold. Muted palette of bone-white paper, graphite grey and oxidised red. 50mm lens, deep focus edge to edge, fine film grain, no people, no legible text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The article's subject is a bill \u2014 a rate structure and a cost per call \u2014 and the headline itself names it, so the document still life is the honest medium. A top-down flat-lay lets sheer paper mass carry the 124k-token weight of the tool catalog, while the dwarfed job card makes the inflation visceral even at card-crop size. Even diffused daylight, muted paper tones and one askew, handled card keep it premium rather than staged.",
+  "cue": "The 124k-Token Scaffolding Bill",
+  "subject": "a heavy coil of continuous-feed printout paper \u2014 the 124,000-token tool catalog as a physical bill \u2014 dwarfing one small job card on a control-room desk",
+  "core_thesis": "A full tool catalog inflates every agent prompt by up to 124,000 tokens, yet the obvious fix \u2014 pruning specs per call \u2014 breaks the prefix cache and doubles cache-write cost, so the bigger prompt carries the smaller bill.",
+  "core_conflict": "Prompt inflation versus cache economics: shrinking context per call destroys the prefix-cache discount, so delete-and-forget pruning multiplied cache-write costs 2x across 1,610 runs while recoverable, search-layer access to the whole catalog held 96.2% accuracy at $0.029 a task.",
+  "composition": "Top-down 90-degree flat-lay with heavy asymmetric mass: the fan-fold printout coil commands the left two-thirds of the frame, the single small job card sits alone in the lower-right third with wide negative space",
+  "alt_text": "The 124K-Token Scaffolding Bill. A coiled mass of fan-fold computer printout paper dwarfs a single small job card on a dark desk.",
+  "caption": "The 124K-Token Scaffolding Bill: Tool lists and memory writes tax every call, and the obvious cut doubles the bill.",
+  "title": "The 124K-Token Scaffolding Bill",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-agent-context-124k-token-scaffolding-bill/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400348,
+  "sha256": "sha256:6dfa532a7075d157997d3a0dc0109e917a3dce1c36dc78da43491939ceac047e",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400348,
+    "quality": 72,
+    "sha256": "sha256:6dfa532a7075d157997d3a0dc0109e917a3dce1c36dc78da43491939ceac047e",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:e98198d5ad587edf39c9548afdccd96c8f8bb639b06cbecea0211e0416f7c1f4",
+  "render_phash": "fefffdbffdbffdbfddbfddbf5d3f553fd57fd55fd14fd0eff48fb58f8b1f8fbf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A top-down flat-lay of a large fan-fold continuous-feed printout covered in dense tabular text occupying the left two-thirds of a grey desk, with a narrow strip of the same perforated paper snaking across to a small white job card lying in the lower-right corner next to a pencil.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The image literalizes the article's own mechanism \u2014 a massive tool-catalog printout dwarfing one small job card \u2014 matching the art direction and the 124k-token-scaffolding headline, though no text is legible to confirm the 'bill' framing."
+  },
+  "source_hash": "sha256:4a401a7c4fef586c887a3b1c4fad4c52",
+  "source_chars": 5581,
+  "task_id": "a266cea1347160c649c7545a71ff5116",
+  "credits": 5.0,
+  "cost_ms": 114,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/a266cea1347160c649c7545a71ff5116_1796899163745.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Overhead flat-lay photograph on a graphite-laminate desk in a control room, top-down 90-degree view. A heavy coil of continuous-feed computer printout paper \u2014 deep accordion fan-folds, punched tractor-feed edges, faint dot-matrix stippling too fine to read \u2014 spills in from the left edge and fills two-thirds of the frame, its loose end curling toward a single crisp job card lying small and slightly askew in the lower right, an oxidised-red pencil resting across it. Even soft daylight from a high window on the left, gentle shadows pooling under each fold. Muted palette of bone-white paper, graphite grey and oxidised red. 50mm lens, deep focus edge to edge, fine film grain, no people, no legible text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-10T10:39:30+00:00",
+  "overlay": {
+    "kicker": "AGENT CONTEXT // TOKEN ECONOMICS",
+    "title": "THE 124K-TOKEN SCAFFOLDING BILL",
+    "hook": "Tool lists and memory writes tax every call, and the obvious cut doubles the bill",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.43,
+    "target": 4.5,
+    "clutter": 0.138,
+    "region_rgb": [
+      74,
+      74,
+      69
+    ],
+    "binding_rgb": [
+      97,
+      96,
+      92
+    ],
+    "title_lines": [
+      "THE 124K-TOKEN",
+      "SCAFFOLDING",
+      "BILL"
+    ],
+    "subject": 0.018,
+    "ink_subject": 0.001,
+    "spike": 0.0,
+    "generated_at": "2026-12-10T10:39:30+00:00"
+  }
+}

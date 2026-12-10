@@ -1,0 +1,554 @@
+{
+ "W0": "2026-11-10",
+ "arxiv": [
+  {
+   "id": "2612.15490v1",
+   "date": "2026-12-09",
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "abs": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate a"
+  },
+  {
+   "id": "2612.15489v1",
+   "date": "2026-12-09",
+   "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+   "abs": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access"
+  },
+  {
+   "id": "2612.15488v1",
+   "date": "2026-12-09",
+   "title": "On the science of autonomous research and discovery I",
+   "abs": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details"
+  },
+  {
+   "id": "2612.15487v1",
+   "date": "2026-12-09",
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "abs": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object"
+  },
+  {
+   "id": "2612.15482v1",
+   "date": "2026-12-09",
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "abs": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040"
+  },
+  {
+   "id": "2612.15480v1",
+   "date": "2026-12-09",
+   "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+   "abs": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS). We compare heat and spin currents with the currents measured by photodetection of the bath, and derive exact relations between them. We study a driven qubit and two coupled qubits in local squeezed thermal baths, and two qubits decaying collectively into a common squeezed bath. In all models the heat current into "
+  },
+  {
+   "id": "2612.15479v1",
+   "date": "2026-12-09",
+   "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+   "abs": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary came"
+  },
+  {
+   "id": "2612.15477v1",
+   "date": "2026-12-09",
+   "title": "An Intrinsically Active Ordered Phase on a Tree",
+   "abs": "We introduce a simple, spatially uniform nonreciprocal majority-vote rule on the Cayley tree that stabilizes long-range order (LRO) that cannot exist in equilibrium. The Ising model on a tree with free boundary conditions, like its one-dimensional counterpart, cannot host LRO in thermal equilibrium because it has no loops, so arbitrarily large domains can be flipped at a finite energy cost. This also limits memory times in both the chain and the tree to at most polynomial in the number of spins $N_s$, with memory loss on the tree driven by fluctuations at its extensive boundary. The possibilit"
+  },
+  {
+   "id": "2612.15470v1",
+   "date": "2026-12-09",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "abs": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn t"
+  },
+  {
+   "id": "2612.15467v1",
+   "date": "2026-12-09",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "abs": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence de"
+  },
+  {
+   "id": "2612.15466v1",
+   "date": "2026-12-09",
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "abs": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alp\u00f6ge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which dete"
+  },
+  {
+   "id": "2612.15465v1",
+   "date": "2026-12-09",
+   "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+   "abs": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&amp;E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adaptation (UDA) framework, CellUDA, to improve cross-dataset cell classification. Built upon the mean-teacher paradigm, our method operates directly on cell-instance embeddings, introducing embedding s"
+  },
+  {
+   "id": "2612.15488v1",
+   "date": "2026-12-09",
+   "title": "On the science of autonomous research and discovery I",
+   "abs": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details"
+  },
+  {
+   "id": "2612.15485v1",
+   "date": "2026-12-09",
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+   "abs": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, pe"
+  },
+  {
+   "id": "2612.15479v1",
+   "date": "2026-12-09",
+   "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+   "abs": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary came"
+  },
+  {
+   "id": "2612.15475v1",
+   "date": "2026-12-09",
+   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "abs": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3) Projecti"
+  },
+  {
+   "id": "2612.15470v1",
+   "date": "2026-12-09",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "abs": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn t"
+  },
+  {
+   "id": "2612.15465v1",
+   "date": "2026-12-09",
+   "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+   "abs": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&amp;E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adaptation (UDA) framework, CellUDA, to improve cross-dataset cell classification. Built upon the mean-teacher paradigm, our method operates directly on cell-instance embeddings, introducing embedding s"
+  },
+  {
+   "id": "2612.15463v1",
+   "date": "2026-12-09",
+   "title": "A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport",
+   "abs": "We propose a Bregman proximal point method with bound identification, called BIPPA, for discrete linearly constrained optimal transport. Its tailored bounded entropy kernel keeps the entries of the transport matrix within their bounds and the slack variables of the inequality side constraints positive through its domain without introducing additional dual variables. BIPPA first applies inexpensive block coordinate updates to all entries and uses the resulting reduced costs to fix entries at zero or at their upper bounds. On the remaining entries, it then solves the proximal subproblems by a Ne"
+  },
+  {
+   "id": "2612.15460v1",
+   "date": "2026-12-09",
+   "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+   "abs": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on tumor classification using deep learning algorithms. For deep learning, CNN and transfer learning approaches use most of the algorithms to achieve good classification performance from MRI images. So, we focused on a deep learning approach t"
+  },
+  {
+   "id": "2612.15453v1",
+   "date": "2026-12-09",
+   "title": "VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling",
+   "abs": "Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. We compared VoltEDA with seven benchmarks using synthetic recordings, experimental heat-pain data (87 participants), and clinical dental-pain data (103 participants). In clean simulations, VoltEDA achieved significantly lower phasic errors than all benchmarks and lower tonic errors than most. The nonlinear third-order model achieved"
+  },
+  {
+   "id": "2612.15446v1",
+   "date": "2026-12-09",
+   "title": "Classical algorithms for quantum many-body systems in equilibrium",
+   "abs": "Predicting the equilibrium properties of quantum many-body systems from its microscopic interactions is a fundamental problem. However, the best previous classical algorithms for general local Hamiltonians took exponential time to estimate the ground-state energy or the partition function. Here, we introduce a unified algorithm framework that can solve both problems in sub-exponential time and polynomial space. Our method tanslates them to trace of paired operators, which can be computed via linear-size tensor network contractions. For systems with extensive interaction strength, we estimate t"
+  },
+  {
+   "id": "2612.15445v1",
+   "date": "2026-12-09",
+   "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+   "abs": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improvin"
+  },
+  {
+   "id": "2612.15440v1",
+   "date": "2026-12-09",
+   "title": "Horizon Branches, Geometry, and Thermodynamics of GEVAG-Kerr Black Holes",
+   "abs": "We investigate the geometrical and thermodynamic properties of Kerr-like black holes in the generalized entropy and varying-$G$ (GEVAG) framework, where modified horizon entropy determines a horizon-defined effective gravitational coupling that enters each stationary Kerr metric as a constant parameter but varies across a family of solutions. For logarithmic entropy corrections, distinct Kerr geometries can arise from identical input parameters, with branch mergers being distinct from geometric extremality, and with markedly different temperatures and Euclidean embeddability properties; in par"
+  },
+  {
+   "id": "2612.15491v1",
+   "date": "2026-12-09",
+   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+   "abs": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training"
+  },
+  {
+   "id": "2612.15490v1",
+   "date": "2026-12-09",
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "abs": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate a"
+  },
+  {
+   "id": "2612.15489v1",
+   "date": "2026-12-09",
+   "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+   "abs": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access"
+  },
+  {
+   "id": "2612.15488v1",
+   "date": "2026-12-09",
+   "title": "On the science of autonomous research and discovery I",
+   "abs": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details"
+  },
+  {
+   "id": "2612.15487v1",
+   "date": "2026-12-09",
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "abs": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object"
+  },
+  {
+   "id": "2612.15486v1",
+   "date": "2026-12-09",
+   "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+   "abs": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution "
+  },
+  {
+   "id": "2612.15485v1",
+   "date": "2026-12-09",
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+   "abs": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, pe"
+  },
+  {
+   "id": "2612.15483v1",
+   "date": "2026-12-09",
+   "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC",
+   "abs": "We prove that every function $f:\\{0,1\\}^n\\to\\{0,1\\}$ admits a multiparty private simultaneous messages (PSM) protocol in which each party holds a single input bit, with communication and randomness $n^{O(\\log n)}$. Such protocols are also known as decomposable randomized encodings (DRE) or information-theoretic garbling schemes (Ishai and Kushilevitz, 2002; Applebaum, 2017). The previous general bound for both resources was $O(n^3 2^{n/2})$ (Beimel, Kushilevitz, and Nissim, 2018). The protocol splits evaluation into a function of a uniform prefix and a low-degree correction. This gives the fol"
+  },
+  {
+   "id": "2612.15482v1",
+   "date": "2026-12-09",
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "abs": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040"
+  },
+  {
+   "id": "2612.15481v1",
+   "date": "2026-12-09",
+   "title": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
+   "abs": "Do the conditions that favor the formation of giant planets also promote the formation of small, close-in planets? We investigated this question using time-series astrometry from Gaia DR4, by searching for outer giant planets around $290$ K-type stars with small transiting planets (or candidates) from TESS, and $2900$ carefully matched control stars. We detected outer giant planet candidates around $2.4$% of the TESS targets and $0.9$% of the control stars, with masses mainly between $1$ and $15 M_\\mathrm{J}$ and orbital separations between $1$ and $4$ AU. The results imply an enhancement in t"
+  },
+  {
+   "id": "2612.15480v1",
+   "date": "2026-12-09",
+   "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+   "abs": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS). We compare heat and spin currents with the currents measured by photodetection of the bath, and derive exact relations between them. We study a driven qubit and two coupled qubits in local squeezed thermal baths, and two qubits decaying collectively into a common squeezed bath. In all models the heat current into "
+  },
+  {
+   "id": "2612.15479v1",
+   "date": "2026-12-09",
+   "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+   "abs": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary came"
+  },
+  {
+   "id": "2612.15489v1",
+   "date": "2026-12-09",
+   "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+   "abs": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access"
+  },
+  {
+   "id": "2612.15488v1",
+   "date": "2026-12-09",
+   "title": "On the science of autonomous research and discovery I",
+   "abs": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details"
+  },
+  {
+   "id": "2612.15487v1",
+   "date": "2026-12-09",
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "abs": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object"
+  },
+  {
+   "id": "2612.15485v1",
+   "date": "2026-12-09",
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+   "abs": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, pe"
+  },
+  {
+   "id": "2612.15482v1",
+   "date": "2026-12-09",
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "abs": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040"
+  },
+  {
+   "id": "2612.15479v1",
+   "date": "2026-12-09",
+   "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+   "abs": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary came"
+  },
+  {
+   "id": "2612.15477v1",
+   "date": "2026-12-09",
+   "title": "An Intrinsically Active Ordered Phase on a Tree",
+   "abs": "We introduce a simple, spatially uniform nonreciprocal majority-vote rule on the Cayley tree that stabilizes long-range order (LRO) that cannot exist in equilibrium. The Ising model on a tree with free boundary conditions, like its one-dimensional counterpart, cannot host LRO in thermal equilibrium because it has no loops, so arbitrarily large domains can be flipped at a finite energy cost. This also limits memory times in both the chain and the tree to at most polynomial in the number of spins $N_s$, with memory loss on the tree driven by fluctuations at its extensive boundary. The possibilit"
+  },
+  {
+   "id": "2612.15475v1",
+   "date": "2026-12-09",
+   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "abs": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3) Projecti"
+  },
+  {
+   "id": "2612.15473v1",
+   "date": "2026-12-09",
+   "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
+   "abs": "We present an update to pylevin that evaluates integrals over products of up to three Bessel functions using Levin's collocation method. Because the method is linear in the integrand, each integral becomes a fixed quadrature rule after the first call. Repeated evaluations on a CPU are two orders of magnitude faster than previously. Via JAX, the exported rules make the integrals differentiable and ready for GPUs. Additionally, we improved convergence. We benchmark pylevin on non-Limber angular power spectra, comparing with SwiftCl, Blast.jl, cloelib, and CCL, using the N5K challenge and version"
+  },
+  {
+   "id": "2612.15470v1",
+   "date": "2026-12-09",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "abs": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn t"
+  },
+  {
+   "id": "2612.15467v1",
+   "date": "2026-12-09",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "abs": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence de"
+  },
+  {
+   "id": "2612.15466v1",
+   "date": "2026-12-09",
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "abs": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alp\u00f6ge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which dete"
+  },
+  {
+   "id": "2612.15489v1",
+   "date": "2026-12-09",
+   "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+   "abs": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access"
+  },
+  {
+   "id": "2612.15488v1",
+   "date": "2026-12-09",
+   "title": "On the science of autonomous research and discovery I",
+   "abs": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details"
+  },
+  {
+   "id": "2612.15487v1",
+   "date": "2026-12-09",
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "abs": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object"
+  },
+  {
+   "id": "2612.15482v1",
+   "date": "2026-12-09",
+   "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+   "abs": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040"
+  },
+  {
+   "id": "2612.15479v1",
+   "date": "2026-12-09",
+   "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+   "abs": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary came"
+  },
+  {
+   "id": "2612.15470v1",
+   "date": "2026-12-09",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "abs": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn t"
+  },
+  {
+   "id": "2612.15466v1",
+   "date": "2026-12-09",
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "abs": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alp\u00f6ge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which dete"
+  },
+  {
+   "id": "2612.15434v1",
+   "date": "2026-12-09",
+   "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+   "abs": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-lu"
+  },
+  {
+   "id": "2612.15425v1",
+   "date": "2026-12-09",
+   "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+   "abs": "Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework "
+  },
+  {
+   "id": "2612.15424v1",
+   "date": "2026-12-09",
+   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+   "abs": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret"
+  },
+  {
+   "id": "2612.15411v1",
+   "date": "2026-12-09",
+   "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+   "abs": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effec"
+  },
+  {
+   "id": "2612.15395v1",
+   "date": "2026-12-09",
+   "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+   "abs": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a limited budget of forward passes to check its work. The second agent receives the edited checkpoint and the same forward-pass budget, and is not told what was hidden. It restored the facts in 10 of 13 c"
+  }
+ ],
+ "hn": [
+  {
+   "date": "2026-12-10",
+   "title": "Finding doom loops in agents' memory in the AI Village",
+   "pts": 2,
+   "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "An agent has a body, a mind and a memory",
+   "pts": 2,
+   "url": "https://textorhq.com/blog/agent-body-mind-memory/"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Can Your Agent's Memory Find the Answer?",
+   "pts": 1,
+   "url": "https://huggingface.co/blog/recall-eval"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Shmem \u2013 open-source memory for coding agents, shareable with your team",
+   "pts": 9,
+   "url": "https://github.com/second-moment-ai/shmem"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
+   "pts": 3,
+   "url": "https://github.com/partite-ai/mesh"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Ormem \u2013 Long-term memory for AI agents, 94% on LongMemEval",
+   "pts": 1,
+   "url": "https://ormem.app/api.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Hydor, keep your agents' memory when you switch models",
+   "pts": 1,
+   "url": "https://github.com/algoprog/hydor"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+   "pts": 1,
+   "url": "https://www.onbox.ing/en"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "pts": 7,
+   "url": "https://github.com/EveningStudy/verre"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: Flyrun Slop Racer",
+   "pts": 1,
+   "url": "https://flyrun.aethersummon.com/"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Show HN: Cerium \u2013 Run Claude Code, Codex, and Cursor in One Thread",
+   "pts": 1,
+   "url": "https://github.com/CeriumHQ/cerium"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Show HN: Context Propagation Test Harness",
+   "pts": 2,
+   "url": "https://contextpropagation.io/"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Show HN: Wakeshift \u2013 Open-Source MCP Events for Claude Code, Codex and More",
+   "pts": 5,
+   "url": "https://github.com/wakeshift/server"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Two Years of MCP Builders",
+   "pts": 1,
+   "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Show HN: Pi-maestro \u2013 spec driven development for Pi",
+   "pts": 1,
+   "url": "https://github.com/emilioSp/pi-maestro"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Show HN: FolioWiki \u2013 LLM wiki in Git with real-time editing and MCP for agents",
+   "pts": 2,
+   "url": "https://github.com/evergreen-it-dev/folio"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: Hydor, keep your agents' memory when you switch models",
+   "pts": 1,
+   "url": "https://github.com/algoprog/hydor"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: openapi-mcp-gateway \u2013 OpenAPI to MCP with per-client OAuth scopes",
+   "pts": 2,
+   "url": "https://github.com/mroops0111/openapi-mcp-gateway"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+   "pts": 15,
+   "url": "https://commonplace-technologies.github.io/kernel/testbed/"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
+   "pts": 2,
+   "url": "https://jaz-lang.ai/"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: Klarish \u2013 Normalized and Simplified English",
+   "pts": 3,
+   "url": "https://github.com/hp6/klarish"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+   "pts": 1,
+   "url": "https://news.ycombinator.com/item?id=50802231"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Show HN: I turned Qwen into an interactive voice agent",
+   "pts": 5,
+   "url": "https://github.com/speakrail/speakrail"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: Self-hosted agent runtime for products without infrastructure overhead",
+   "pts": 1,
+   "url": "https://github.com/blivius/dispach"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: Nexus \u2013 Local runtime for AI agents, now with custom script tools",
+   "pts": 1,
+   "url": "https://github.com/ysunyang4/Nexus"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: Run time cost enforcement for AI coding agents \u2013 Claude Code and Codex",
+   "pts": 1,
+   "url": "https://github.com/dhanushkumarsivaji/kerf-cli"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "pts": 7,
+   "url": "https://github.com/EveningStudy/verre"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Ask HN: Do you still read programming related books?",
+   "pts": 3,
+   "url": "https://news.ycombinator.com/item?id=50798501"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Show HN: Bayang \u2013 discardable agent runtime in the browser",
+   "pts": 1,
+   "url": "https://bayang.adhikasp.id/"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Exo is an open source runtime for agents",
+   "pts": 1,
+   "url": "https://github.com/exoharness/exo"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Show HN: Gojent \u2013 A small typed agent runtime for Go",
+   "pts": 1,
+   "url": "https://gojent.com/"
+  }
+ ],
+ "web": []
+}
