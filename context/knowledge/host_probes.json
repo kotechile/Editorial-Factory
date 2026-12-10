@@ -96,6 +96,14 @@
   "note": "Google model docs expose static .md endpoints (\u2026/docs/models/<model>.md) that carry dated price rows verbatim (\"$2.00 through November 30, 2026. $4.00 starting December 1, 2026\") \u2014 use the .md endpoint when the pricing p"
  },
  {
+  "host": "aichieve.net",
+  "url": "https://aichieve.net/agent-tool-registry-accuracy/",
+  "verdict": "fetchable",
+  "as_of": "2026-12-10",
+  "vertical": "agentic_ai",
+  "note": "aichieve.net reader front returned HTTP 200 for evergreen post 2168 (agent-tool-registry-accuracy) minutes after publish"
+ },
+ {
   "host": "amd.com",
   "url": "",
   "verdict": "unreachable",
@@ -2144,6 +2152,14 @@
   "note": "rnia.public.law` (**a fetchable mirror of the California codes where `leginfo.legislature.ca.gov` answers HTTP 403 to the verifier** \u2014 \u00a7 8811 prints the 5 percent private-works retention cap"
  },
  {
+  "host": "leginfo.legislature.ca.gov",
+  "url": "https://leginfo.legislature.ca.gov",
+  "verdict": "unreachable",
+  "as_of": "2026-12-10",
+  "vertical": "home_ops_execution",
+  "note": "answers HTTP 403 to the verifier; cite the california.public.law/codes/civil_code_section_<num> mirror instead \u2014 fetchable, full statutory text, numbers match"
+ },
+ {
   "host": "legislature.mi.gov",
   "url": "",
   "verdict": "fetchable",
@@ -3166,6 +3182,14 @@
   "as_of": "2026-11-18",
   "vertical": "property_loss_insurance_mitigation",
   "note": "Statute pages return a 1.3 KB navigation shell to the verifier UA (no section text at all), and law.justia.com code pages are unreachable; cite Texas Insurance Code Chapter 551 through tdi.texas.gov guides and iiat.org's"
+ },
+ {
+  "host": "statutes.capitol.texas.gov",
+  "url": "https://statutes.capitol.texas.gov",
+  "verdict": "unreachable",
+  "as_of": "2026-12-10",
+  "vertical": "home_ops_execution",
+  "note": "returns a 1.3 KB navigation shell to the verifier with no section text; cite texas.public.law/statutes/tex._prop._code_section_<num> instead"
  },
  {
   "host": "steelking.com",

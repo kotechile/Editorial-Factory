@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:39:15Z",
+  "updated_at": "2026-12-10T19:07:34Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9695,6 +9695,28 @@
       "date": "2026-12-10",
       "public": true,
       "url": "https://wellroost.com/december-31-deadline-contractor-calendar/"
+    },
+    {
+      "slug": "2026-12-10_lien-waiver-forms-decide-your-risk",
+      "title": "Lien Waiver Forms Decide Your Risk",
+      "vertical": "home_ops_execution",
+      "primary_keyword": "lien waiver forms",
+      "secondary_keywords": [
+        "conditional lien waiver",
+        "unconditional lien waiver",
+        "mechanics lien"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why timing beats wording",
+        "By the numbers",
+        "What to collect at every draw",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
+      "date": "2026-12-10",
+      "public": false
     },
     {
       "slug": "2026-12-10_malaysia-digital-nomad-visa-4-years",
