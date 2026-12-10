@@ -54,6 +54,10 @@ _UNITS = {
     "weeks": r"(?:weeks?)",
     "hours": r"(?:hours?)",
     "money": r"(?:\$|usd|dollars?)",
+    # 2026-12-10: quotas and rates are figures too. The agent-chain piece restated
+    # "500,000 events per second" three times because no unit family covered it.
+    "rate": r"(?:per[-\s]?second|per[-\s]?minute|per[-\s]?hour)",
+    "count": r"(?:events?|transactions?|connections?|calls|requests?|jobs)",
 }
 _FIGURE_RES = [
     (name, re.compile(rf"(?<![\w.]){_NUMBER}[\s-]*{unit}\b", re.I)) for name, unit in _UNITS.items()

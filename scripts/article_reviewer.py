@@ -262,6 +262,27 @@ PRIORITIES, in this order. A lower one never buys the higher one.
    * The glance box is one plain paragraph describing what the article is about — never
      labelled bullets ("**The shift:**" and siblings are retired owner standard 2026-11-20).
 
+8. FRICTION EDITOR (owner, 2026-12-10 — the agent-chain critique). One narrow pass over the whole
+   draft, facts untouched. The failure mode is PUNCHY-INDUCED NONSENSE: asked to be vivid, the model
+   coins phrases that fail a spoken sanity check. Flag and rewrite every sentence that has:
+   * **A broken verb-object pairing** — a noun a verb cannot actually act on. Read each sentence
+     aloud; if the verb-noun pair sounds wrong, write it literally.
+     Bad: "Say the coordinator out loud" -> Good: name the FACT ("A database server finishes the
+     same 10,000 transactions sooner at 20 in flight than at 500").
+   * **An invented idiom or forced cleverness** — never coin "shame number", "X wearing a Y",
+     "the intent shows in the shape", "a parent stops paying for the children".
+     Bad: "reads like a shame number next to a budget built on parallelism"
+     Good: "feels like an artificial cap when you are paying for parallelism".
+   * **Unintroduced jargon or a stat before its context** — a specialized term ("the knee") never
+     appears in a headline or opening sentence before its plain-English explanation, and a
+     provider's quota never appears before the provider is named.
+     Bad: "500,000 events per second is the fixed ingestion quota on a single Amazon event bus"
+     Good: "500,000 events per second is the hard ingestion quota on a single Amazon EventBridge bus".
+   * **A repeated number or takeaway** — each data point or external quota is cited ONCE, in the
+     section where it does its work; later sections refer to it by concept, never re-quote it.
+   * **Meta-commentary about fact-checking** — never write "checked against the December 2026
+     docs" or any audit-log leakage into body copy. Verification lives in the row's metadata.
+
 DO NOT LOSE — the measured facts of this draft. Each line is a figure and the sentence it came from;
 every one must still be made, in your own words:
 {figure_block}

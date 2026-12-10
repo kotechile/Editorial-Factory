@@ -55,7 +55,8 @@ DEFAULT_REGISTRY = {
            "findings are advisory and go back through the rewrite.",
     # Which classes may hold a publish. The prose classes stay advisory: they are heuristics over
     # grammar, and a heuristic that cannot see paraphrase must never reject an article.
-    "hold": ["structure", "bullets", "citations", "jargon", "enumeration", "matrix", "sources"],
+    "hold": ["structure", "bullets", "citations", "jargon", "enumeration", "matrix", "sources",
+             "friction"],
     # Per class, so a rule added later holds only the articles written after it landed.
     "class_enforced_from": {
         "structure": "2026-11-06", "bullets": "2026-11-06", "citations": "2026-11-06",
@@ -63,7 +64,24 @@ DEFAULT_REGISTRY = {
         "sources": "2026-11-07",
         "read_twice": "2026-11-06", "timeline": "2026-11-06", "closing": "2026-11-06",
         "density": "2026-11-07", "dangling": "2026-11-07",
+        # Owner critique of the agent-chain piece, 2026-12-10: future work only, archive grandfathered.
+        "friction": "2026-12-10",
     },
+    # Invented idioms and coined phrases the owner names as reading friction (2026-12-10). Each
+    # entry: the phrase class, a regex matched case-insensitively on the body, and the remedy.
+    "friction_idioms": [
+        {"label": "X wearing a Y", "pattern": r"\b(?:call\s+(?:graph|chain)|chain|pipeline)\s+wearing\s+an?\b",
+         "remedy": "say what it is plainly — \"a series of blocking calls with an LLM inside each step\""},
+        {"label": "shame number", "pattern": r"\b(?:reads?\s+like\s+an?\s+)?shame\s+number\b",
+         "remedy": "write the feeling literally — \"feels like an artificial cap\""},
+        {"label": "the intent shows in the shape", "pattern": r"\bthe\s+intent\s+shows\s+in\s+the\s+shape\b",
+         "remedy": "write the design directly — \"the design is deliberate\""},
+        {"label": "say the X out loud (opening gimmick)",
+         "pattern": r"\bsay\s+(?:the\s+)?[a-z-]+\s+out\s+loud\s+and\s+it\s+sounds\b",
+         "remedy": "state the fact; the drama is in the number, not the stage direction"},
+        {"label": "stops paying for the children", "pattern": r"\bstops?\s+paying\s+for\s+the\s+(?:children|child\s+calls)\b",
+         "remedy": "say the mechanism — \"cancels its child calls\""},
+    ],
     "at_a_glance_max_words": 50,
     "at_a_glance_min_words": 20,
     "bullet_max_words": 25,
@@ -421,6 +439,32 @@ def sources_findings(text: str, reg: dict) -> list[str]:
     return []
 
 
+# ------------------------------------------------------- 3b. friction (owner report 2026-12-10)
+
+def friction_findings(text: str, reg: dict) -> list[str]:
+    """Reading friction the owner flagged on the agent-chain piece (2026-12-10): audit-log
+    meta-commentary in the body copy, invented idioms, and inconsistent heading punctuation.
+    Jargon used before it is defined is the LLM friction pass's job (article_reviewer §8) —
+    no heuristic can see paraphrase, so that check is never mechanical."""
+    body = raw_body(text)
+    out: list[str] = []
+    for sentence in sentences(body):
+        if re.search(r"\b(?:checked|verified|confirmed|re-?checked) against the\b.*\b(?:docs|documentation)\b",
+                     sentence, re.I) or \
+           re.search(r"\bthe\s+(?:December|January|February|March|April|May|June|July|August|September|"
+                     r"October|November|December|current)\s+20\d\d\s+(?:docs|documentation)\b",
+                     sentence, re.I):
+            out.append(f"audit-log leakage in body copy — verification notes belong in the row's "
+                       f"metadata, not the article: \"{_short(sentence)}\"")
+    for entry in reg.get("friction_idioms") or []:
+        if re.search(entry["pattern"], body, re.I):
+            out.append(f"invented idiom \"{entry['label']}\" — {entry['remedy']}")
+    for heading in re.findall(r"^##\s+\S.*?:\s*$", body, re.M):
+        out.append(f"heading carries a trailing colon while the others do not — \"{heading}\" "
+                   f"(pick one style for all ## headings)")
+    return out
+
+
 # ------------------------------------------------------------------------------- 4. prose
 
 def read_twice_findings(text: str) -> list[str]:
@@ -604,6 +648,7 @@ def findings(text: str, *, registry: dict | None = None) -> dict:
         "matrix": matrix_findings(text, reg),
         "sources": sources_findings(text, reg),
         "read_twice": read_twice_findings(body_of(text)),
+        "friction": friction_findings(text, reg),
         "timeline": timeline_findings(text),
         "closing": closing_findings(text),
         "density": density_findings(text, reg),

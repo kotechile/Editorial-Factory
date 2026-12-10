@@ -48,6 +48,10 @@ SMART BREVITY STYLING PRINCIPLES:
    - KEEP DOMAIN TERMS EXACT and gloss them in place: terminal dwell time is how long an import box sits on the dock, never "a round-trip retrieval cycle". Use the source's own method name, not a picture of it.
    - NO COLD CONCEPT IN THE CLOSING: the last paragraph may not introduce a rule, a billing mechanism or a technical concept the body never explained; if it must, carry a 5-10 word inline bridge ("under federal demurrage billing rules, the two 30-day dispute clocks...").
    - ONE CITATION TAG PER SENTENCE (consolidate to the most primary source) and `## Sources` as a vertical list ("1. <publisher> - <url>"), never a run-on paragraph.
+   - THE SPOKEN TEST (owner, 2026-12-10). Every sentence must sound natural read aloud to a sharp colleague: never coin idioms or clever phrases ("shame number", "X wearing a Y", "the intent shows in the shape", "say the coordinator out loud", "a parent stops paying for the children") — write the fact literally; if a verb-noun pair sounds wrong out loud, rewrite it ("buys waiting time and loses work done" -> "adds wait time and lowers throughput").
+   - DEFINE BEFORE SHORTHAND. A specialized term ("the knee") never appears in a headline or opening sentence before its plain-English explanation, and a provider's quota never appears before the provider is named.
+   - VERIFICATION NOTES NEVER IN BODY COPY. Never write "checked against the December 2026 docs" or any fact-checking log in the article; verification lives in metadata, not prose.
+   - EACH DATA POINT ONCE. An external quota or figure is cited in the section where it does its work; later sections refer to it by concept, never re-quote the number.
 4b. SHAPE RULES (gate-enforced by scripts/article_shape.py — these hold a publish):
    - THE OPENING STATES THE STAKES FIRST. Sentence 1 carries at most ONE figure and names WHY the
      change is happening (because / after / driven by / following / amid) before any mechanism,
