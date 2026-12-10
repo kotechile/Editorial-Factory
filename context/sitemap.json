@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:13:21Z",
+  "updated_at": "2026-12-10T17:39:15Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -3284,8 +3284,7 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-10-23",
-      "public": true,
-      "url": "https://wellroost.com/your-nonrenewal-isnt-final-count-120-days/"
+      "public": false
     },
     {
       "slug": "2026-10-23_your-routes-5x-stop-gap",
@@ -3340,8 +3339,7 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-10-24",
-      "public": true,
-      "url": "https://wellroost.com/your-1-acre-mowers-04-acre-trap/"
+      "public": false
     },
     {
       "slug": "2026-10-24_your-250-imager-needs-15-degrees",
@@ -9474,7 +9472,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/asrs-vs-manual-racking-density-break-even/"
     },
     {
       "slug": "2026-12-09_deductible-break-even-renewal-math",
@@ -9496,7 +9495,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/deductible-break-even-renewal-math/"
     },
     {
       "slug": "2026-12-09_gxo-rents-1000-robots",
@@ -9538,7 +9538,8 @@
       ],
       "target_persona": "infra_engineer",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/the-error-that-outlives-its-step/"
     },
     {
       "slug": "2026-12-09_the-flood-program-goes-dark-thursday",
@@ -9600,7 +9601,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-agent-chain-has-no-bouncer/"
     },
     {
       "slug": "2026-12-09_your-api-dependency-is-an-uninsured-short",
@@ -9624,7 +9626,8 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-09",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-api-dependency-is-an-uninsured-short/"
     },
     {
       "slug": "2026-12-10_2027-freight-rates-published-two-clocks",
@@ -9645,6 +9648,29 @@
         "Related reading"
       ],
       "target_persona": "ops_leader",
+      "date": "2026-12-10",
+      "public": true,
+      "url": "https://aichieve.net/2027-freight-rates-published-two-clocks/"
+    },
+    {
+      "slug": "2026-12-10_agent-tool-registry-accuracy",
+      "title": "Your Agent Picks Wrong: 85% to 45% as Tools Grow",
+      "vertical": "agentic_ai",
+      "primary_keyword": "tool registry",
+      "secondary_keywords": [
+        "agent tool selection",
+        "RAG-MCP",
+        "MCP tool design"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the registry sets the ceiling",
+        "By the numbers",
+        "Where teams are moving",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ai_architect",
       "date": "2026-12-10",
       "public": false
     },
@@ -9667,7 +9693,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/december-31-deadline-contractor-calendar/"
     },
     {
       "slug": "2026-12-10_malaysia-digital-nomad-visa-4-years",
@@ -9688,7 +9715,8 @@
       ],
       "target_persona": "cross_border_expat",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/malaysia-digital-nomad-visa-4-years/"
     },
     {
       "slug": "2026-12-10_your-agent-context-124k-token-scaffolding-bill",
@@ -9706,7 +9734,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-agent-context-124k-token-scaffolding-bill/"
     },
     {
       "slug": "2026-12-10_your-model-price-now-comes-with-an-expiry-date",
@@ -9728,7 +9757,8 @@
       ],
       "target_persona": "enterprise_cai",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/your-model-price-now-comes-with-an-expiry-date/"
     }
   ]
 }

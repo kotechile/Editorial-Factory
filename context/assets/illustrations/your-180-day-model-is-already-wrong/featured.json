@@ -1,6 +1,6 @@
 {
   "slug": "your-180-day-model-is-already-wrong",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "NERC Rules Vs Dynamic Power. Isometric cutaway of a server power distribution bay with glowing dynamic routing pathways.",
+      "caption": "NERC Rules Vs Dynamic Power: New grid rules mandate fixed models for dynamic loads.",
+      "title": "NERC Rules Vs Dynamic Power",
+      "bytes": 407703,
+      "sha256": "sha256:6843f0747c94555169972a41e7b911b48c4a924eb2ccc296cd5e0d36cc9dc237"
+    },
+    {
+      "revision": 4,
       "alt_text": "NERC Rules Vs Dynamic Power. Isometric cutaway of a server power distribution bay with glowing dynamic routing pathways.",
       "caption": "NERC Rules Vs Dynamic Power: New grid rules mandate fixed models for dynamic loads.",
       "title": "NERC Rules Vs Dynamic Power",

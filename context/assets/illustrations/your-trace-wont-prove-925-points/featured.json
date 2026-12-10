@@ -1,6 +1,6 @@
 {
   "slug": "your-trace-wont-prove-925-points",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Trace-Claim-Assembly",
       "bytes": 1832741,
       "sha256": "sha256:52f176630643db2fff73c90731d53914"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Why AI Agents Trust Bad Logs. A modular mechanical assembly with a severed connector displaying a green indicator light.",
+      "caption": "Why AI Agents Trust Bad Logs: Models trust flawed records over actual state.",
+      "title": "Why AI Agents Trust Bad Logs",
+      "bytes": 1338237,
+      "sha256": "sha256:405b3075789b7ee2be1410c7c361e4485799e150cd7e92a5e0934dbd3923b521"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-trace-wont-prove-925-points/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1338237,
-  "sha256": "sha256:405b3075789b7ee2be1410c7c361e4485799e150cd7e92a5e0934dbd3923b521",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-trace-wont-prove-925-points/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 392843,
+  "sha256": "sha256:5acf45f758bb1cc6745713e09a9fa638c4868e159e967ca047f7f7ee9a733bdc",
   "source_hash": "sha256:fb510b62f5023ffcdbaac33afdc26e8d",
   "source_chars": 6374,
   "task_id": "5f1fea3ccc3be791960385ccc84ec633",
@@ -62,29 +70,42 @@
     "kicker": "AI OBSERVABILITY // BROKEN TRACES",
     "title": "WHY AI AGENTS TRUST BAD LOGS",
     "hook": "Models trust flawed records over actual state",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": true,
-    "scrim": 0,
-    "contrast": 7.37,
+    "scrim": 120,
+    "contrast": 6.52,
     "target": 4.5,
-    "clutter": 0.085,
+    "clutter": 0.102,
     "region_rgb": [
-      66,
-      63,
-      55
+      72,
+      68,
+      60
     ],
     "binding_rgb": [
-      80,
-      76,
-      67
+      88,
+      84,
+      73
     ],
     "title_lines": [
       "WHY AI AGENTS",
       "TRUST BAD LOGS"
     ],
-    "subject": 0.0,
-    "ink_subject": 0.0,
-    "spike": 0.0,
+    "subject": 0.03,
+    "ink_subject": 0.007,
+    "spike": 0.049,
     "generated_at": "2026-10-20T10:41:17+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 392843,
+    "quality": 84,
+    "sha256": "sha256:5acf45f758bb1cc6745713e09a9fa638c4868e159e967ca047f7f7ee9a733bdc",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

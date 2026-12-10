@@ -1,6 +1,6 @@
 {
   "slug": "model-retirement-breaks-audit-trail",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -36,6 +36,14 @@
     },
     {
       "revision": 5,
+      "alt_text": "Expiring AI Audit Trails. Embossed audit seal on textured paper over-stamped with a harsh red expiration mark.",
+      "caption": "Expiring AI Audit Trails: Short vendor notices erase your AI compliance evidence.",
+      "title": "Expiring AI Audit Trails",
+      "bytes": 400566,
+      "sha256": "sha256:fb3f0255084bd8c4665e3119587aa5928bf77814a81661ad317564c18d258417"
+    },
+    {
+      "revision": 6,
       "alt_text": "Expiring AI Audit Trails. Embossed audit seal on textured paper over-stamped with a harsh red expiration mark.",
       "caption": "Expiring AI Audit Trails: Short vendor notices erase your AI compliance evidence.",
       "title": "Expiring AI Audit Trails",

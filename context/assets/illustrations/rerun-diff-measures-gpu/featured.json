@@ -1,6 +1,6 @@
 {
   "slug": "rerun-diff-measures-gpu",
-  "revision": 5,
+  "revision": 6,
   "history": [
     {
       "revision": 1,
@@ -28,6 +28,14 @@
     },
     {
       "revision": 4,
+      "alt_text": "Hardware Noise In LLM Tests. Identical modular blocks routing into varying output stacks inside a mechanical bay.",
+      "caption": "Hardware Noise In LLM Tests: Why fixed models give different answers on busy chips.",
+      "title": "Hardware Noise In LLM Tests",
+      "bytes": 380798,
+      "sha256": "sha256:5bd89478670b79cb98645ec2ce600bb102d0eb26222d0c1d5410a673be9d8929"
+    },
+    {
+      "revision": 5,
       "alt_text": "Hardware Noise In LLM Tests. Identical modular blocks routing into varying output stacks inside a mechanical bay.",
       "caption": "Hardware Noise In LLM Tests: Why fixed models give different answers on busy chips.",
       "title": "Hardware Noise In LLM Tests",

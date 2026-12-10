@@ -516,6 +516,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-10 | home_ops_execution | december-31-deadline-contractor-calendar | December 31 Contractor Deadlines: Two December 31 Clocks Are Ticking, and Your Contractor Holds Both | https://pressflow.aichieve.net/published/2026-12-10_december-31-deadline-contractor-calendar.md | reader site only |
 | 2026-12-10 | expat_cross_border_relocation | malaysia-digital-nomad-visa-4-years | Malaysia Digital Nomad Visa: 4 Years, 50% Pricier | https://pressflow.aichieve.net/published/2026-12-10_malaysia-digital-nomad-visa-4-years.md | reader site only |
 | 2026-12-10 | demand_sensing_advanced_sop | 2027-freight-rates-published-two-clocks | Your 2027 Freight Rates Are Set: 6.1% and $6,824 | https://pressflow.aichieve.net/published/2026-12-10_2027-freight-rates-published-two-clocks.md | reader site only |
+| 2026-12-10 | agentic_ai | agent-tool-registry-accuracy | Your Tool Registry Decides If Agents Pick Right | https://pressflow.aichieve.net/published/2026-12-10_agent-tool-registry-accuracy.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

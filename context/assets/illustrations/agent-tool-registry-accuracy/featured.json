@@ -1,0 +1,115 @@
+{
+  "slug": "agent-tool-registry-accuracy",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Card-catalog registry in cut paper: dozens of index cards spill across the left, three fetched cards sit ordered on the right.",
+      "caption": "The fix is not a bigger model but a registry that mounts only the few tools the task at hand needs.",
+      "title": "Card-catalog registry diptych: spilled cards vs fetched few",
+      "bytes": 407960,
+      "sha256": "sha256:0abcab6e5ac63fac81b2941b6022de62"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage diptych laid on the brushed-steel desk of a control room, divided by a clean vertical torn-paper seam. Left half: a tall card-catalog cabinet silhouette in charcoal hand-torn rag paper, dozens of blank bone-white index cards cascading and toppling over it in a dense chaotic spill with deep cast shadows. Right half: the same cabinet in calm graphite paper with one drawer slid open, three crisp blank index cards fanned neatly across the surface with copper-tinted edge highlights. One raking light from the upper left crosses both halves, halftone newsprint texture, visible paper fibre, physical shadows under every layer, generous negative space, muted modern editorial palette, no people.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story is a conceptual software-design argument with no physical facility, so a cut-paper silhouette states it cleanly rather than defaulting to a datacenter. A card catalog is the instantly nameable registry, and the split-screen diptych carries the article's two paradigms \u2014 mount-everything versus fetch-on-demand \u2014 in a single glance.",
+  "cue": "Your Tool Registry Decides If Agents Pick Right",
+  "subject": "a card-catalog registry whose one half is buried under dozens of spilled blank index cards while the other half shows a single open drawer and three neatly fetched cards",
+  "core_thesis": "Agent tool-selection accuracy collapses as the tool list grows, and a registry that fetches only the few tools a task needs triples accuracy while cutting prompt tokens by half \u2014 the fix is registry design, not a bigger model.",
+  "core_conflict": "Mounting every tool into the context window multiplies wrong picks and burns the token budget, versus a lookup-style registry that keeps most tools unmounted and lets the model choose among only a few.",
+  "composition": "split-screen diptych with a clean vertical torn-paper seam: dense chaotic left half, sparse ordered right half, hero off-centre, generous negative space",
+  "alt_text": "Tool Registry Design Decides Agent Accuracy. Card-catalog registry in cut paper: dozens of index cards spill across the left, three fetched",
+  "caption": "Tool Registry Design Decides Agent Accuracy: Tool selection falls from 85% to 45% as registries grow \u2014 on-demand mounting triples.",
+  "title": "Tool Registry Design Decides Agent Accuracy",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-tool-registry-accuracy/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 403470,
+  "sha256": "sha256:ba3788d801f2d8bafd63580ab0adbff4e36d0a432ad032ffd62a2d51eee4d72f",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 403470,
+    "quality": 52,
+    "sha256": "sha256:ba3788d801f2d8bafd63580ab0adbff4e36d0a432ad032ffd62a2d51eee4d72f",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:fd3a9ce10178c84bfe70c52c5f1badcdec412ca6330cecfaaf9fc16d66f03536",
+  "render_phash": "fe7ffe7ff87d6c745874985cac1cdc1cd85cd4544c74583cbc7c286dca7ff66f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen paper-collage diptych: on the left, a dark card-catalog cabinet with dozens of blank index cards spilling chaotically out of its drawers; on the right, a gray card-catalog cabinet with one open drawer holding a few neatly stacked cards; the two halves are separated by a vertical torn-paper seam.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally depicts the article's own mechanism \u2014 a registry (card catalog) overwhelmed by too many unordered entries on one side versus a tidy, selectively fetched set on the other \u2014 matching the headline's claim that registry design, not model size, determines agent tool selection."
+  },
+  "source_hash": "sha256:95614abd7c5e30efcfabe9b255ff5853",
+  "source_chars": 4186,
+  "task_id": "a27f420fbbb0db8903e8aa0e86c684dd",
+  "credits": 18.0,
+  "cost_ms": 21,
+  "provider_url": "https://tempfile.aiquickdraw.com/7b6fecc0/519787b14160d4263c93a5e0667ee35c.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage diptych laid on the brushed-steel desk of a control room, divided by a clean vertical torn-paper seam. Left half: a tall card-catalog cabinet silhouette in charcoal hand-torn rag paper, dozens of blank bone-white index cards cascading and toppling over it in a dense chaotic spill with deep cast shadows. Right half: the same cabinet in calm graphite paper with one drawer slid open, three crisp blank index cards fanned neatly across the surface with copper-tinted edge highlights. One raking light from the upper left crosses both halves, halftone newsprint texture, visible paper fibre, physical shadows under every layer, generous negative space, muted modern editorial palette, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-10T17:38:25+00:00",
+  "overlay": {
+    "kicker": "AGENT ENGINEERING // TOOL REGISTRY",
+    "title": "TOOL REGISTRY DESIGN DECIDES AGENT ACCURACY",
+    "hook": "Tool selection falls from 85% to 45% as registries grow \u2014 on-demand mounting triples",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 6.02,
+    "target": 5.5,
+    "clutter": 0.256,
+    "region_rgb": [
+      104,
+      100,
+      96
+    ],
+    "binding_rgb": [
+      141,
+      138,
+      133
+    ],
+    "title_lines": [
+      "TOOL REGISTRY",
+      "DESIGN DECIDES",
+      "AGENT ACCURACY"
+    ],
+    "subject": 0.178,
+    "ink_subject": 0.032,
+    "spike": 0.156,
+    "generated_at": "2026-12-10T17:38:25+00:00"
+  }
+}

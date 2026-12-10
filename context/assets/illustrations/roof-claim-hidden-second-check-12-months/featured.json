@@ -1,6 +1,6 @@
 {
   "slug": "roof-claim-hidden-second-check-12-months",
-  "revision": 9,
+  "revision": 10,
   "history": [
     {
       "revision": 1,
@@ -60,6 +60,14 @@
     },
     {
       "revision": 8,
+      "alt_text": "Roof Claim Second Check. An insurance settlement document and a bank check resting on a dark walnut desk.",
+      "caption": "Roof Claim Second Check: Claiming the withheld depreciation on a roof replacement.",
+      "title": "Roof Claim Second Check",
+      "bytes": 402938,
+      "sha256": "sha256:7dd00e258586b66233e95bf7d1048d32815125921621d626c18283d9632cd0db"
+    },
+    {
+      "revision": 9,
       "alt_text": "Roof Claim Second Check. An insurance settlement document and a bank check resting on a dark walnut desk.",
       "caption": "Roof Claim Second Check: Claiming the withheld depreciation on a roof replacement.",
       "title": "Roof Claim Second Check",

@@ -1,6 +1,6 @@
 {
   "slug": "prior-disclosure-clock-cuts-penalty",
-  "revision": 8,
+  "revision": 9,
   "history": [
     {
       "revision": 1,
@@ -52,6 +52,14 @@
     },
     {
       "revision": 7,
+      "alt_text": "Misclassified Entry Costs. Customs entry paperwork with a prominent red date stamp resting on a dark desk.",
+      "caption": "Misclassified Entry Costs: A wrong tariff code costs up to four times the duty.",
+      "title": "Misclassified Entry Costs",
+      "bytes": 407572,
+      "sha256": "sha256:e8fc9851a677da3995b3a49a58b67258664a94d4ff18277143e8557d1aaeeffd"
+    },
+    {
+      "revision": 8,
       "alt_text": "Misclassified Entry Costs. Customs entry paperwork with a prominent red date stamp resting on a dark desk.",
       "caption": "Misclassified Entry Costs: A wrong tariff code costs up to four times the duty.",
       "title": "Misclassified Entry Costs",

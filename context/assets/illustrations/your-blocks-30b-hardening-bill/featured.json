@@ -1,6 +1,6 @@
 {
   "slug": "your-blocks-30b-hardening-bill",
-  "revision": 9,
+  "revision": 10,
   "history": [
     {
       "revision": 1,
@@ -60,6 +60,14 @@
     },
     {
       "revision": 8,
+      "alt_text": "The $30B Home Hardening Bill. A fire-hardened modern house exterior illuminated by a single warm worklight against a dark",
+      "caption": "The $30B Home Hardening Bill: The $30B retrofit bill lands entirely on homeowners.",
+      "title": "The $30B Home Hardening Bill",
+      "bytes": 406510,
+      "sha256": "sha256:e847f4b2382a2d57bb36763dfca43d7cd2d19333d9a4f437ba5b96d9e783487f"
+    },
+    {
+      "revision": 9,
       "alt_text": "The $30B Home Hardening Bill. A fire-hardened modern house exterior illuminated by a single warm worklight against a dark",
       "caption": "The $30B Home Hardening Bill: The $30B retrofit bill lands entirely on homeowners.",
       "title": "The $30B Home Hardening Bill",

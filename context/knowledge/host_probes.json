@@ -3536,6 +3536,14 @@
   "note": "403 to plain curl"
  },
  {
+  "host": "www.ajot.com",
+  "url": "https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools",
+  "verdict": "fetchable",
+  "as_of": "2026-12-10",
+  "vertical": "demand_sensing_advanced_sop",
+  "note": "ajot.com serves Freightos Weekly Update full text incl. index tables over plain fetch; table-vs-prose discrepancy possible (quote the table)"
+ },
+ {
   "host": "www.anthropic.com",
   "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
   "verdict": "fetchable",

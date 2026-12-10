@@ -1,6 +1,6 @@
 {
   "slug": "your-3-0-0-feed-stuck-until-2027",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "3.0.0 Feed Stuck Until 2027",
       "bytes": 1086598,
       "sha256": "sha256:d65af3eb754bf911181190ce0144029752e04f0f6ab75774e32b1a7495d9a9e6"
+    },
+    {
+      "revision": 3,
+      "alt_text": "3.0.0 Feed Stuck Until 2027. Three distinct modular mechanical inputs misaligned at a central connection bay on a steel",
+      "caption": "3.0.0 Feed Stuck Until 2027: Common fields do not settle which system's clock wins.",
+      "title": "3.0.0 Feed Stuck Until 2027",
+      "bytes": 340156,
+      "sha256": "sha256:7051049761fe6b72fbd6dcb8c25c990b7281be555abd0be61c83de2cc7ef8d11"
     }
   ],
   "style": "component_assembly",

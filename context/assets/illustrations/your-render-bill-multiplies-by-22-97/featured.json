@@ -1,6 +1,6 @@
 {
   "slug": "your-render-bill-multiplies-by-22-97",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Render Multiplier Economics",
       "bytes": 1675087,
       "sha256": "sha256:aff0e767b15db948348b4fbd21159550"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Cloud Transcode Multiplier. Split view of a sprawling multi-tiered modular rack next to a single dense metallic graphics",
+      "caption": "The Cloud Transcode Multiplier: Why render ladders inflate cloud video bills by 11x.",
+      "title": "The Cloud Transcode Multiplier",
+      "bytes": 1138448,
+      "sha256": "sha256:055fbd650f0293f9e7a3f943134e7d6836cb71c0cdb7bd74db221e19a212f518"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/your-render-bill-multiplies-by-22-97/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1138448,
-  "sha256": "sha256:055fbd650f0293f9e7a3f943134e7d6836cb71c0cdb7bd74db221e19a212f518",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-render-bill-multiplies-by-22-97/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 391934,
+  "sha256": "sha256:dafc977777a4e8d226bf49a58e00b4830929ddfcee7f2c030235c461d726b045",
   "source_hash": "sha256:205a4bd2804645e327e51de44239e993",
   "source_chars": 7533,
   "task_id": "84166eacc0c406592fe2416d9bb5d5e7",
@@ -62,29 +70,43 @@
     "kicker": "COMPUTE ECONOMICS // CLOUD TRANSCODING",
     "title": "THE CLOUD TRANSCODE MULTIPLIER",
     "hook": "Why render ladders inflate cloud video bills by 11x",
-    "anchor": "top-right",
+    "anchor": "bottom-right",
     "light": true,
-    "scrim": 45,
-    "contrast": 4.99,
-    "target": 4.5,
-    "clutter": 0.061,
+    "scrim": 120,
+    "contrast": 5.99,
+    "target": 5.5,
+    "clutter": 0.273,
     "region_rgb": [
-      116,
-      117,
-      106
+      109,
+      109,
+      101
     ],
     "binding_rgb": [
-      124,
-      124,
-      114
+      139,
+      139,
+      129
     ],
     "title_lines": [
-      "THE CLOUD TRANSCODE",
+      "THE CLOUD",
+      "TRANSCODE",
       "MULTIPLIER"
     ],
-    "subject": 0.004,
-    "ink_subject": 0.002,
-    "spike": 0.011,
+    "subject": 0.204,
+    "ink_subject": 0.069,
+    "spike": 0.501,
     "generated_at": "2026-10-20T19:40:01+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 391934,
+    "quality": 88,
+    "sha256": "sha256:dafc977777a4e8d226bf49a58e00b4830929ddfcee7f2c030235c461d726b045",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

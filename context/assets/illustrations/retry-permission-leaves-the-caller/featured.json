@@ -1,6 +1,6 @@
 {
   "slug": "retry-permission-leaves-the-caller",
-  "revision": 13,
+  "revision": 14,
   "history": [
     {
       "revision": 1,
@@ -92,6 +92,14 @@
     },
     {
       "revision": 12,
+      "alt_text": "Agents Break Retry Budgets. An industrial inspection gate mechanism blocking modular routing blocks on weathered concrete.",
+      "caption": "Agents Break Retry Budgets: AI models ignore the retry limits that protect networks.",
+      "title": "Agents Break Retry Budgets",
+      "bytes": 397359,
+      "sha256": "sha256:aa031b76ffbd8194f738eb3fd2abc70b4a5357a5cb78d7269e1a6121fd6c2b9b"
+    },
+    {
+      "revision": 13,
       "alt_text": "Agents Break Retry Budgets. An industrial inspection gate mechanism blocking modular routing blocks on weathered concrete.",
       "caption": "Agents Break Retry Budgets: AI models ignore the retry limits that protect networks.",
       "title": "Agents Break Retry Budgets",

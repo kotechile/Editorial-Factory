@@ -1,6 +1,6 @@
 {
   "slug": "answer-field-first-costs-38-points",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "Answer Before Reasoning. Modular mechanical assembly featuring a heavy metal output casing placed in front of sequential",
+      "caption": "Answer Before Reasoning: Why asking for the answer first breaks LLM reasoning.",
+      "title": "Answer Before Reasoning",
+      "bytes": 402497,
+      "sha256": "sha256:54e1539e336653c262a8c6cadaf29613dc13814d4ede45668ab0dd7deac2d188"
+    },
+    {
+      "revision": 7,
       "alt_text": "Answer Before Reasoning. Modular mechanical assembly featuring a heavy metal output casing placed in front of sequential",
       "caption": "Answer Before Reasoning: Why asking for the answer first breaks LLM reasoning.",
       "title": "Answer Before Reasoning",

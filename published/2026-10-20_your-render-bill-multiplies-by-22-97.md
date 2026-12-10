@@ -9,7 +9,7 @@ archetype: evergreen
 evergreen: true
 meta_title: "Your Render Bill Multiplies by 22.97"
 meta_description: "Cloud transcoding bills the render ladder, not the footage: a six-rung ladder bills eleven output minutes per source minute, $4.95 an hour on AWS's basic tier."
-image_path: "context/assets/illustrations/your-render-bill-multiplies-by-22-97/featured.png"
+image_path: "context/assets/illustrations/your-render-bill-multiplies-by-22-97/featured.jpg"
 image_style: "component_assembly"
 image_model: "nanobanana"
 image_alt: "The Cloud Transcode Multiplier. Split view of a sprawling multi-tiered modular rack next to a single dense metallic graphics"

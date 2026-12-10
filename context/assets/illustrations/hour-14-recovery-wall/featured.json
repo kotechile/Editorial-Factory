@@ -1,6 +1,6 @@
 {
   "slug": "hour-14-recovery-wall",
-  "revision": 13,
+  "revision": 14,
   "history": [
     {
       "revision": 1,
@@ -95,6 +95,14 @@
     },
     {
       "revision": 12,
+      "alt_text": "Dock Overtime Is The Real 14-Hour Cost. Tractor-trailer backed into a lit loading bay of a dark distribution dock at blue hour, amber",
+      "caption": "Dock Overtime Is The Real 14-Hour Cost: the 14-hour on-duty window, not the exception budget, sets what a late container costs.",
+      "title": "Dock Overtime Is The Real 14-Hour Cost",
+      "bytes": 393877,
+      "sha256": "sha256:9da9b48d2149929f61f2dcae815f4fb8a26c5bcd984b90a1b9ba0c2031786a7a"
+    },
+    {
+      "revision": 13,
       "alt_text": "Dock Overtime Is The Real 14-Hour Cost. Tractor-trailer backed into a lit loading bay of a dark distribution dock at blue hour, amber",
       "caption": "Dock Overtime Is The Real 14-Hour Cost: the 14-hour on-duty window, not the exception budget, sets what a late container costs.",
       "title": "Dock Overtime Is The Real 14-Hour Cost",

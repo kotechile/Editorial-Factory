@@ -1,6 +1,6 @@
 {
   "slug": "your-tool-surface-is-a-release-surface",
-  "revision": 8,
+  "revision": 9,
   "history": [
     {
       "revision": 1,
@@ -54,6 +54,14 @@
     },
     {
       "revision": 7,
+      "alt_text": "Gateway Injection Risk. A heavy machined inspection gate and slotted routing bay filtering fiber-optic tracks on a brushed",
+      "caption": "Gateway Injection Risk: Gateway design decides your agent's tool injection risk.",
+      "title": "Gateway Injection Risk",
+      "bytes": 390734,
+      "sha256": "sha256:4701325ef3d43c08c4123c982f80cce05752f2a72f01dc6044d7fd0a78a76317"
+    },
+    {
+      "revision": 8,
       "alt_text": "Gateway Injection Risk. A heavy machined inspection gate and slotted routing bay filtering fiber-optic tracks on a brushed",
       "caption": "Gateway Injection Risk: Gateway design decides your agent's tool injection risk.",
       "title": "Gateway Injection Risk",

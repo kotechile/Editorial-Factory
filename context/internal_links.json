@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:19:50+00:00",
+  "generated_at": "2026-12-10T14:19:54+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,25 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "malaysia-digital-nomad-visa-4-years",
+      "title": "Malaysia Digital Nomad Visa: 4 Years, 50% Pricier",
+      "url": "https://giniloh.com/malaysia-digital-nomad-visa-4-years/",
+      "path": "/malaysia-digital-nomad-visa-4-years/",
+      "sites_live": {
+        "giniloh.com": "/malaysia-digital-nomad-visa-4-years/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Malaysia's DE Rantau nomad pass now runs up to four years from December 1, but the income bar jumps 50% to $36,000 \u2014 and existing holders must clear it to renew.",
+      "modified": "2026-12-10T12:44:17",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1635,139 +1654,6 @@
       "source": "frontend-sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "nvidia-rtx-pro-groundbreaking-performance-but-does-the-math-check",
-      "title": "NVIDIA RTX PRO: Groundbreaking Performance, But Does the Math Check Out?",
-      "url": "https://giniloh.com/nvidia-rtx-pro-groundbreaking-performance-but-does-the-math-check/",
-      "path": "/nvidia-rtx-pro-groundbreaking-performance-but-does-the-math-check/",
-      "sites_live": {
-        "giniloh.com": "/nvidia-rtx-pro-groundbreaking-performance-but-does-the-math-check/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "For professionals weighing a leap into Nvidia\u2019s RTX PRO lineup\u2014a $12,400 Blackwell 6000 with 98GB VRAM\u2014the sticker shock often overshadows long-term value. But what if a single interactive calculator could reveal whether that investment pays off faster than renting cloud GPUs? Gilinho\u2019s new TCO Analyzer does exactly that, letting you input acquisition cost, power draw, maintenance, and depreciation to compare ownership versus rental across workloads like Llama 3 inference or Blender rendering. Early results show the RTX PRO can slash cost per render hour by 40% over a three-year horizon. Stop guessing and start optimizing your hardware budget. Try the analyzer now to see if RTX PRO is your smartest compute bet.",
-      "modified": "2026-10-31T05:02:50",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "lease-break-calculator-save-1850-in-3-steps",
-      "title": "Lease Break Calculator: Save $1,850 in 3 Steps",
-      "url": "https://giniloh.com/lease-break-calculator-save-1850-in-3-steps/",
-      "path": "/lease-break-calculator-save-1850-in-3-steps/",
-      "sites_live": {
-        "giniloh.com": "/lease-break-calculator-save-1850-in-3-steps/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Sarah faced a classic career-versus-home dilemma: a $20,000 salary bump in NYC, but eight months and $24,000 remaining on her Austin lease. With confusing penalty clauses and no clear exit path, she needed hard numbers\u2014not guesswork. Using the Giniloh Lease Break Calculator, she compared three real scenarios: a worst-case $3,500 outlay, a negotiated buyout at $1,650 net, and a best-case where her new employer covered the exit cost. The calculator\u2019s payback math revealed she\u2019d fully recover even the worst penalty in just 2.1 months. Armed with concrete data, Sarah turned a painful lease break into a leverage point\u2014either for a signing bonus or a swift financial recovery. The result? A clear, data-driven path out of a costly commitment, proving that with the right tool, breaking a lease doesn\u2019t have to break your budget.",
-      "modified": "2026-10-31T05:02:50",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "zapier-notion-integration-calculate-your-tinkering-tax",
-      "title": "Zapier Notion Integration: Calculate Your Tinkering Tax",
-      "url": "https://giniloh.com/zapier-notion-integration-calculate-your-tinkering-tax/",
-      "path": "/zapier-notion-integration-calculate-your-tinkering-tax/",
-      "sites_live": {
-        "giniloh.com": "/zapier-notion-integration-calculate-your-tinkering-tax/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "E-commerce teams relying on a zapier notion integration to sync customer data and orders often face a hidden cost far exceeding any subscription fee. When broken integrations, duplicated records, and sync timeouts consume 12 hours of an operations manager\u2019s time each month at $85 per hour, the monthly tinkering tax hits $1,020. That\u2019s $36,720 over three years\u2014more than double the $18,000 premium for upgrading to a unified centralized CRM like HubSpot. By plugging these real-world figures into Giniloh\u2019s No-Code Workaround Terminator calculator, you can see the exact net savings\u2014$18,720 in this scenario\u2014and reclaim stress-free operations. Stop guessing whether your workflow is worth it; the data reveals the smarter move.",
-      "modified": "2026-10-31T05:02:51",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "replace-laptop-screen-let-this-decision-engine-do-the-math",
-      "title": "Replace Laptop Screen? Let This Decision Engine Do the Math",
-      "url": "https://giniloh.com/replace-laptop-screen-let-this-decision-engine-do-the-math/",
-      "path": "/replace-laptop-screen-let-this-decision-engine-do-the-math/",
-      "sites_live": {
-        "giniloh.com": "/replace-laptop-screen-let-this-decision-engine-do-the-math/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Is a cracked laptop screen forcing you to shell out hundreds for a repair? Before you rush to replace laptop screen, stop and calculate whether it's actually worth it. Most repair guides only show you how, not if you should. That's where the Giniloh Strategic Decision-Intelligence Engine changes the game. Instead of guessing, use the Consumer 1,500 Rule: multiply your laptop's age by the repair quote. If the result exceeds 1,500, it's smarter to buy new laptop than patch old hardware. A 4-year-old device with a $450 repair gives you an asset tech debt index of 1,800\u2014a clear \"replace\" verdict. This data-driven approach saves you from pouring money into outdated machines. Learn the exact steps to perform the calculation, get a definitive answer, and stop wasting funds on uneconomical fixes. The math doesn't lie\u2014your wallet will thank you.",
-      "modified": "2026-10-31T05:02:51",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "ebike-costs-per-use-calculator-for-commuters",
-      "title": "Ebike Costs: Per-Use Calculator for Commuters",
-      "url": "https://giniloh.com/ebike-costs-per-use-calculator-for-commuters/",
-      "path": "/ebike-costs-per-use-calculator-for-commuters/",
-      "sites_live": {
-        "giniloh.com": "/ebike-costs-per-use-calculator-for-commuters/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Stop guessing whether an e-bike is worth it\u2014most people overpay for their commute without realizing it. This article uses the Giniloh Decision Intelligence Framework to uncover the true ebike costs and which choice saves real money. Instead of just listing price tags, you\u2019ll learn a simple Cost-Per-Use (CPU) calculation that compares a $2,500 premium e-bike against your current parking, fuel, and rideshare expenses. The result? A commuter who rides three days a week could save $2,875 over three years\u2014dropping their per-trip cost from $15.00 to just $7.90. That\u2019s a clear BUY verdict based on your own numbers. By matching the electric bike cost to your exact lifestyle, you stop overthinking and start saving immediately. Ready to run your own CPU check? The interactive calculator inside does the math for you.",
-      "modified": "2026-10-31T05:02:52",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "jobs-switch-calculator-step-by-step-profit-guide",
-      "title": "Jobs Switch Calculator: Step-by-Step Profit Guide",
-      "url": "https://giniloh.com/jobs-switch-calculator-step-by-step-profit-guide/",
-      "path": "/jobs-switch-calculator-step-by-step-profit-guide/",
-      "sites_live": {
-        "giniloh.com": "/jobs-switch-calculator-step-by-step-profit-guide/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Are you considering a jobs switch but worried about forfeiting years of unvested 401(k) matches? The Gilinoh Raise & Job-Hop Velocity Calculator exposes the hidden financial trade-offs most professionals overlook. In a realistic scenario, a mid-career engineer earning $120,000 receives a 12% raise offer\u2014yet loses over $21,000 in unvested employer matches, creating a $4,000 switching deficit in year three. This tool transforms abstract risk into concrete numbers, showing exactly how to negotiate a signing bonus of at least $15,000 to break even. Stop leaving money behind. Use the calculator\u2019s step-by-step walkthrough to compare stay-versus-switch trajectories, identify negotiation levers, and ensure your next move actually pays off.",
-      "modified": "2026-10-31T05:02:52",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "calculate-your-career-relocation-payback",
-      "title": "Calculate Your Career Relocation Payback",
-      "url": "https://giniloh.com/calculate-your-career-relocation-payback/",
-      "path": "/calculate-your-career-relocation-payback/",
-      "sites_live": {
-        "giniloh.com": "/calculate-your-career-relocation-payback/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Moving for a career relocation is one of the most consequential financial decisions a professional can make\u2014yet most job offers gloss over the hidden costs that can turn a salary bump into a net loss. A new interactive tool, the Giniloh Career Relocation Cost & Payback Calculator, changes that by delivering hard numbers instead of guesswork. In a real-world case study\u2014a software engineer leapfrogging from Maryland to California for a $25,000 raise\u2014the calculator reveals a net upfront cost of $6,065 driven by lease penalties and an overlooked state-tax drag on employer reimbursements. More importantly, it pinpoints the exact break-even point: just 5.0 months, after which the move becomes pure profit. By modeling taxable transit benefits, AB 692 exclusions, and monthly take-home gains, this calculator transforms career relocation from a leap of faith into a data-backed strategy. Don\u2019t sign that offer without knowing your actual payback timeline.",
-      "modified": "2026-10-31T05:02:52",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
@@ -2448,6 +2334,52 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
+      "slug": "december-31-deadline-contractor-calendar",
+      "title": "December 31 Contractor Deadlines: Two December 31 Clocks Are Ticking, and Your Contractor Holds Both",
+      "url": "https://wellroost.com/december-31-deadline-contractor-calendar/",
+      "path": "/december-31-deadline-contractor-calendar/",
+      "sites_live": {
+        "wellroost.com": "/december-31-deadline-contractor-calendar/"
+      },
+      "categories": [
+        "Tools & Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "tools-equipment"
+      ],
+      "excerpt": "Florida's building code gets a new edition on Dec. 31 and the last state heat-pump rebate money expires the same day. Both clocks run on the contractor's schedule\u2026",
+      "modified": "2026-12-10T12:11:10",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "deductible-break-even-renewal-math",
+      "title": "Home Insurance Deductible: Your Deductible Raise Pays Back in Two Years",
+      "url": "https://wellroost.com/deductible-break-even-renewal-math/",
+      "path": "/deductible-break-even-renewal-math/",
+      "sites_live": {
+        "wellroost.com": "/deductible-break-even-renewal-math/"
+      },
+      "categories": [
+        "Home Cost Decisions"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "home-cost-decisions"
+      ],
+      "excerpt": "5.1% of insured homes file a claim in a year. That frequency decides whether raising your home insurance deductible pays back in two years or never.",
+      "modified": "2026-12-09T20:12:16",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
       "slug": "discredited-proof-costs-1-2-million",
       "title": "Discredited Proof Costs $1.2 Million",
       "url": "https://wellroost.com/discredited-proof-costs-1-2-million/",
@@ -3016,29 +2948,6 @@
       ],
       "excerpt": "The vent screen a California homeowner is told to install has 1/8-inch openings. That number sits on the state's insurance-discount list, which describes the\u2026",
       "modified": "2026-11-13T18:29:48",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-1-acre-mowers-04-acre-trap",
-      "title": "Your 1-Acre Mower's 0.4-Acre Trap",
-      "url": "https://wellroost.com/your-1-acre-mowers-04-acre-trap/",
-      "path": "/your-1-acre-mowers-04-acre-trap/",
-      "sites_live": {
-        "wellroost.com": "/your-1-acre-mowers-04-acre-trap/"
-      },
-      "categories": [
-        "Yard Robots & Automation"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "yard-robotics"
-      ],
-      "excerpt": "A robot mower's one-acre claim shrinks fast on a real lawn, because the makers build that number on a best-case pattern and a full day of running.",
-      "modified": "2026-10-31T04:49:03",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -4127,29 +4036,6 @@
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
-      "slug": "your-nonrenewal-isnt-final-count-120-days",
-      "title": "Your Nonrenewal Isn't Final: Count 120 Days",
-      "url": "https://wellroost.com/your-nonrenewal-isnt-final-count-120-days/",
-      "path": "/your-nonrenewal-isnt-final-count-120-days/",
-      "sites_live": {
-        "wellroost.com": "/your-nonrenewal-isnt-final-count-120-days/"
-      },
-      "categories": [
-        "Home Cost Decisions"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "home-cost-decisions"
-      ],
-      "excerpt": "Carriers are leaving whole regions rather than individual houses, as reinsurance costs and redrawn wildfire and hurricane maps reset what they will cover.",
-      "modified": "2026-10-31T04:49:03",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
       "slug": "your-nonrenewals-are-not-final",
       "title": "Your 6,200 Nonrenewals Are Not Final",
       "url": "https://wellroost.com/your-nonrenewals-are-not-final/",
@@ -4794,6 +4680,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "2027-freight-rates-published-two-clocks",
+      "title": "Your 2027 Freight Rates Are Set: 6.1% and $6,824",
+      "url": "https://aichieve.net/2027-freight-rates-published-two-clocks/",
+      "path": "/2027-freight-rates-published-two-clocks/",
+      "sites_live": {
+        "aichieve.net": "/2027-freight-rates-published-two-clocks/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Amazon Shipping's 2027 guide and the spot index already priced next year's freight. A planning calendar that reads them in December wins twice.",
+      "modified": "2026-12-10T13:13:20",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "100000-totes-skip-the-cost",
       "title": "Your 100,000 Totes Skip the Cost",
       "url": "https://aichieve.net/100000-totes-skip-the-cost/",
@@ -5415,6 +5324,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "asrs-vs-manual-racking-density-break-even",
+      "title": "ASRS Buys Floor, Not Speed: Your Racking Math",
+      "url": "https://aichieve.net/asrs-vs-manual-racking-density-break-even/",
+      "path": "/asrs-vs-manual-racking-density-break-even/",
+      "sites_live": {
+        "aichieve.net": "/asrs-vs-manual-racking-density-break-even/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "Automated storage runs $300\u2013$800 per pallet position against $50\u2013$150 for racking, but repays in floor area. Here is the three-number break-even every ops leader\u2026",
+      "modified": "2026-12-09T19:37:42",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "automation-payback-splits-by-sku-geometry",
       "title": "Amazon Builds the Robots; Walmart Builds for What They Can't Lift",
       "url": "https://aichieve.net/automation-payback-splits-by-sku-geometry/",
@@ -5750,6 +5682,25 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "cfr-1-the-automated-fill-rate-protection-loop-series",
+      "title": "CFR 1: The Automated \"Fill Rate\" Protection Loop Series",
+      "url": "https://aichieve.net/cfr-1-the-automated-fill-rate-protection-loop-series/",
+      "path": "/cfr-1-the-automated-fill-rate-protection-loop-series/",
+      "sites_live": {
+        "aichieve.net": "/cfr-1-the-automated-fill-rate-protection-loop-series/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Standard Case Fill Rate hides recoverable backorders, and ERP reason codes lie. Here is a reference architecture using Advanced CFR and bitemporal snapshots.",
+      "modified": "2026-12-09T23:42:09",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop",
       "title": "CFR 2: Rescue Open Orders Fast: The Two-Speed Case Fill Rate Loop",
       "url": "https://aichieve.net/cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop/",
@@ -5757,15 +5708,11 @@
       "sites_live": {
         "aichieve.net": "/cfr-2-rescue-open-orders-fast-the-two-speed-case-fill-rate-loop/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "Treating every order cut at the same operational speed guarantees two things: you lose cases on the dock today, and you repeat the exact same cut next month. Learn how to split fulfillment into a Fast Loop that rescues open orders before shipment and a Slow Loop that repairs master data permanently.",
-      "modified": "2026-12-08T22:54:22",
+      "modified": "2026-12-10T02:23:45",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5780,15 +5727,11 @@
       "sites_live": {
         "aichieve.net": "/cfr-3-stop-zero-atp-cuts-align-erp-sourcing-and-automate-plant/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "Excerpt / Meta Description: When an order receives zero confirmation at entry and gets rejected four days later as a \"Business Decision,\" most teams assume inventory ran out. Learn how to reconstruct the evidence trail to uncover ERP-to-APS sourcing misalignment\u2014and how S/4HANA aATP Alternative-Based Confirmation rescues those orders automatically.",
-      "modified": "2026-12-08T23:15:57",
+      "modified": "2026-12-10T00:13:03",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5803,13 +5746,9 @@
       "sites_live": {
         "aichieve.net": "/cfr-4-ghost-skus-are-killing-your-fill-rate/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "In Part 3 ( Stop Zero-ATP Cuts: Align ERP Sourcing and Automate Plant Switches ), we traced a zero-confirmed order routed to a warehouse the planning system didn't replenish. The fix was spatial: align sourcing rules and let S/4HANA aATP Alternative-Based Confirmation (ABC) switch the order to a stocked plant.",
       "modified": "2026-12-08T23:13:20",
       "live": true,
@@ -5826,15 +5765,11 @@
       "sites_live": {
         "aichieve.net": "/cfr-5-fix-network-stock-imbalances-before-overnight-batch-runs-cut/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "A customer order is 100% confirmed, then an overnight Backorder Processing (BOP) run cuts 70% of the volume while a connected warehouse sits on 3\u00d7 its target stock\u2014and the line closes with no reason code at all. Learn how to catch network deployment imbalances before BOP strikes and avoid the \"demand left the bucket\" illusion.",
-      "modified": "2026-12-08T23:21:13",
+      "modified": "2026-12-10T00:25:54",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5849,13 +5784,9 @@
       "sites_live": {
         "aichieve.net": "/cfr-6-trace-factory-raw-material-cuts-without-falling-for-data-traps/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "When an order is cut with a \"Production Failure\" (PX) code, upstream warehouses end the month at zero inventory, and the factory attainment table shows NULL output, both human analysts and naive AI agents immediately blame the plant. Learn the 7 epistemic guardrails and BOM-tracing rules required to separate missing telemetry from true manufacturing or raw-material failures.",
       "modified": "2026-12-08T23:26:06",
       "live": true,
@@ -5872,13 +5803,9 @@
       "sites_live": {
         "aichieve.net": "/cfr-7-stop-diagnosing-order-cuts-with-overwritten-data/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "Why live ERP screens create hindsight bias\u2014and the time-stamped evidence layer that gives leaders a single version of the truth.",
       "modified": "2026-12-08T22:35:19",
       "live": true,
@@ -5895,13 +5822,9 @@
       "sites_live": {
         "aichieve.net": "/cfr-8-scale-order-rescue-with-a-specialist-ai-teamwithout-risking/"
       },
-      "categories": [
-        "Supply Chain & Operations"
-      ],
+      "categories": [],
       "category_ids": [],
-      "category_slugs": [
-        "supply-chain-operations"
-      ],
+      "category_slugs": [],
       "excerpt": "A single monolithic LLM prompt cannot parse ERP change logs, prevent SQL version fan-outs, and rescue open orders before Goods Issue at the same time. Blueprint the 3-Pod, 11-Specialist Agent Architecture (A1\u2013A11) over read-only views and a 6-phase rollout roadmap.",
       "modified": "2026-12-08T22:35:11",
       "live": true,
@@ -6570,7 +6493,7 @@
         "supply-chain-operations"
       ],
       "excerpt": "GXO signed a letter of intent for up to 1,000 humanoid robots it will rent, and six days later it committed to deploy proven AMRs. One operator, two capital\u2026",
-      "modified": "2026-12-09T12:41:36",
+      "modified": "2026-12-09T12:43:48",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -7349,25 +7272,6 @@
       ],
       "excerpt": "Every week, parcel carriers quietly invoice ecommerce brands and 3PLs for phantom dimensional weight, unearned accessorial surcharges, and missed delivery guarantees. By the time accounts payable reviews the billing file, the 21-to-30-day dispute window has already slammed shut. Here is how ParcelProof puts cash back into shippers' accounts by automating carrier invoice reconciliation with deterministic, verifiable proof.",
       "modified": "2026-10-31T05:02:42",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": null,
-      "slug": "part-1-of-8-the-automated-cfr-protection-loop-series",
-      "title": "Part 1 of 8: The Automated CFR Protection Loop Series",
-      "url": "https://aichieve.net/part-1-of-8-the-automated-cfr-protection-loop-series/",
-      "path": "/part-1-of-8-the-automated-cfr-protection-loop-series/",
-      "sites_live": {
-        "aichieve.net": "/part-1-of-8-the-automated-cfr-protection-loop-series/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Standard Case Fill Rate hides recoverable backorders, and ERP reason codes lie. Here is a reference architecture using Advanced CFR and bitemporal snapshots.",
-      "modified": "2026-11-17T01:52:43",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -8238,6 +8142,29 @@
       ],
       "excerpt": "37signals cut its cloud bill from $3.2 million to $1.3 million a year by moving seven apps off Amazon and onto its own gear.",
       "modified": "2026-10-31T05:02:40",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "the-error-that-outlives-its-step",
+      "title": "The Error That Outlives Its Step",
+      "url": "https://aichieve.net/the-error-that-outlives-its-step/",
+      "path": "/the-error-that-outlives-its-step/",
+      "sites_live": {
+        "aichieve.net": "/the-error-that-outlives-its-step/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "A data-pipeline agent gets an error back from a failed service call at step 4. It writes its own reading of the failure into the shared record \u2014 \\\"the\u2026",
+      "modified": "2026-12-09T18:02:57",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -9639,6 +9566,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "your-agent-chain-has-no-bouncer",
+      "title": "Agent Chain Concurrency: Your Agent Chain Has No Bouncer",
+      "url": "https://aichieve.net/your-agent-chain-has-no-bouncer/",
+      "path": "/your-agent-chain-has-no-bouncer/",
+      "sites_live": {
+        "aichieve.net": "/your-agent-chain-has-no-bouncer/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "The same 10,000-transaction concurrency limit that governs database servers governs agent chains \u2014 unbounded fan-out lowers throughput, and the fix is deadlines, a\u2026",
+      "modified": "2026-12-10T02:05:23",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "your-agent-checks-permission-not-ownership",
       "title": "Your Agent Checks Permission, Not Ownership: 100%",
       "url": "https://aichieve.net/your-agent-checks-permission-not-ownership/",
@@ -9655,6 +9605,29 @@
       ],
       "excerpt": "An agent repeats a call it made last week, the field has been renamed, and the tool stores an empty meeting. The same week, an impostor tool won every trial on\u2026",
       "modified": "2026-11-18T11:15:19",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-agent-context-124k-token-scaffolding-bill",
+      "title": "Your Agent Context: The 124k-Token Scaffolding Bill",
+      "url": "https://aichieve.net/your-agent-context-124k-token-scaffolding-bill/",
+      "path": "/your-agent-context-124k-token-scaffolding-bill/",
+      "sites_live": {
+        "aichieve.net": "/your-agent-context-124k-token-scaffolding-bill/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "A tool list can weigh 124,000 tokens per call before the model reasons about one task. That is not a guess. A study posted December 8 measured tool lists of\u2026",
+      "modified": "2026-12-10T10:40:10",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -9954,6 +9927,29 @@
       ],
       "excerpt": "Two surveys of enterprise AI, published a day apart after a year of rising spend, found the same number and read it in opposite ways.",
       "modified": "2026-11-03T11:56:22",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-api-dependency-is-an-uninsured-short",
+      "title": "Third-party API Dependency: Your API Dependency Is an Uninsured Short",
+      "url": "https://aichieve.net/your-api-dependency-is-an-uninsured-short/",
+      "path": "/your-api-dependency-is-an-uninsured-short/",
+      "sites_live": {
+        "aichieve.net": "/your-api-dependency-is-an-uninsured-short/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "One uncached third-party API is an outage option you sold to the vendor. Price the retry cap, the cache and the second provider in engineer-days before a service\u2026",
+      "modified": "2026-12-09T19:28:11",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -11104,6 +11100,29 @@
       ],
       "excerpt": "Late and short store deliveries cost North American suppliers roughly $100 billion a year, against $10 billion to $11 billion they can bill, rush or dispute.",
       "modified": "2026-10-31T04:48:14",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "your-model-price-now-comes-with-an-expiry-date",
+      "title": "AI Model Pricing Now Comes With an Expiry Date",
+      "url": "https://aichieve.net/your-model-price-now-comes-with-an-expiry-date/",
+      "path": "/your-model-price-now-comes-with-an-expiry-date/",
+      "sites_live": {
+        "aichieve.net": "/your-model-price-now-comes-with-an-expiry-date/"
+      },
+      "categories": [
+        "AI Stack & Tool TCO"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "ai-stack-tool-tco"
+      ],
+      "excerpt": "Gemini 4 Argon doubled on Dec. 1, OpenAI retires six models on Dec. 11, and the FinOps open billing spec version 1.5 prices by date. AI model pricing risk has moved\u2026",
+      "modified": "2026-12-10T11:11:42",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -12285,6 +12304,104 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 2165,
+      "slug": "2027-freight-rates-published-two-clocks",
+      "title": "Your 2027 Freight Rates Are Set: 6.1% and $6,824",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T13:13:20",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2160,
+      "slug": "your-model-price-now-comes-with-an-expiry-date",
+      "title": "AI Model Pricing Now Comes With an Expiry Date",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T11:11:42",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2158,
+      "slug": "your-agent-context-124k-token-scaffolding-bill",
+      "title": "Your Agent Context: The 124k-Token Scaffolding Bill",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T10:40:10",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2111,
+      "slug": "asrs-vs-manual-racking-density-break-even",
+      "title": "ASRS Buys Floor, Not Speed: Your Racking Math",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T19:37:42",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2107,
+      "slug": "your-api-dependency-is-an-uninsured-short",
+      "title": "Third-party API Dependency: Your API Dependency Is an Uninsured Short",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T19:28:11",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2105,
+      "slug": "your-agent-chain-has-no-bouncer",
+      "title": "Agent Chain Concurrency: Your Agent Chain Has No Bouncer",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T02:05:23",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2095,
+      "slug": "the-error-that-outlives-its-step",
+      "title": "The Error That Outlives Its Step",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-09T18:02:57",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 2092,
       "slug": "gxo-rents-1000-robots",
       "title": "GXO Rents 1,000 Robots \u2014 Your AMR Budget Doesn&#8217;t",
@@ -12390,7 +12507,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T23:21:13",
+      "modified": "2026-12-10T00:25:54",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12530,7 +12647,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T23:15:57",
+      "modified": "2026-12-10T00:13:03",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -12544,7 +12661,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T22:54:22",
+      "modified": "2026-12-10T02:23:45",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -13375,58 +13492,16 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1731,
-      "slug": "your-warning-leaves-701-wrong",
-      "title": "Your Warning Leaves 70.1% Wrong",
+      "id": 2162,
+      "slug": "malaysia-digital-nomad-visa-4-years",
+      "title": "Malaysia Digital Nomad Visa: 4 Years, 50% Pricier",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-17T10:41:44",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1713,
-      "slug": "part-1-of-8-the-automated-cfr-protection-loop-series",
-      "title": "Part 1 of 8: The Automated CFR Protection Loop Series",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-17T01:52:43",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1693,
-      "slug": "your-carrier-hike-moves-your-carbon",
-      "title": "Your 5.9% Hike Moves Your Carbon",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-13T11:51:47",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1686,
-      "slug": "your-sensing-tool-lands-once-a-day",
-      "title": "Batch Runs Cap What Sensing Buys",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-12T20:19:44",
+      "modified": "2026-12-10T12:44:17",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -13623,62 +13698,6 @@
       "category_ids": [],
       "excerpt": "",
       "modified": "2026-11-20T19:41:49",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1704,
-      "slug": "your-collar-kills-the-long-term-clock",
-      "title": "Your Collar Kills the 12-Month Clock",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-13T17:20:39",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1701,
-      "slug": "your-console-rose-500-instead",
-      "title": "Your Console Rose $500 Instead",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-13T13:04:22",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1698,
-      "slug": "your-75000-room-misses-the-stock",
-      "title": "Your $75,000 Room Doesn&#8217;t Hold Stock",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-13T12:17:14",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "aichieve.net",
-      "kind": "article",
-      "id": 1689,
-      "slug": "nobody-pays-your-rounds-price",
-      "title": "Nobody Pays Your Round&#8217;s Price",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-13T11:33:41",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     }

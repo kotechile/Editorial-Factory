@@ -1,6 +1,6 @@
 {
   "slug": "your-locks-blind-90-bet",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The Smart Lock Network War",
       "bytes": 315088,
       "sha256": "sha256:28d5380e04188db2a32166b1bc066aac29b9984441919a15b77e7e514dacde49"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Smart Lock Network War. Extreme close-up of a brushed-steel smart deadbolt extending from the edge of a dark front door, lit from one",
+      "caption": "The Smart Lock Network War: Four definitions of local control for your front door.",
+      "title": "The Smart Lock Network War",
+      "bytes": 364863,
+      "sha256": "sha256:d8a74c4952cd6bd0692df23e5599614b6d7b7eea420768271f53a0507aed1f08"
     }
   ],
   "style": "editorial_macro",

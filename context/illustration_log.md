@@ -660,3 +660,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-10 | `your-agent-context-124k-token-scaffolding-bill` | agentic_ai | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-agent-context-124k-token-scaffolding-bill/featured.jpg` |
 | 2026-12-10 | `december-31-deadline-contractor-calendar` | home_ops_execution | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/december-31-deadline-contractor-calendar/featured.jpg` |
 | 2026-12-10 | `malaysia-digital-nomad-visa-4-years` | expat_cross_border_relocation | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/malaysia-digital-nomad-visa-4-years/featured.jpg` |
+| 2026-12-10 | `agent-tool-registry-accuracy` | agentic_ai | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/agent-tool-registry-accuracy/featured.jpg` |
