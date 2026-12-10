@@ -88,6 +88,14 @@
   "note": "Google Gemini API rate card: plain fetch returns full pricing tables including expiry-dated promo rows and sibling model prices; the primary of record for any Google token price."
  },
  {
+  "host": "ai.google.dev",
+  "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon.md",
+  "verdict": "fetchable",
+  "as_of": "2026-12-10",
+  "vertical": "enterprise_ai_finops",
+  "note": "Google model docs expose static .md endpoints (\u2026/docs/models/<model>.md) that carry dated price rows verbatim (\"$2.00 through November 30, 2026. $4.00 starting December 1, 2026\") \u2014 use the .md endpoint when the pricing p"
+ },
+ {
   "host": "amd.com",
   "url": "",
   "verdict": "unreachable",

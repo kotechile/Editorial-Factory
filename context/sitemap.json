@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:11:42Z",
+  "updated_at": "2026-12-10T12:11:11Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9624,6 +9624,27 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-10_december-31-deadline-contractor-calendar",
+      "title": "Dec. 31, 2026: Two Deadlines, One Contractor",
+      "vertical": "home_ops_execution",
+      "primary_keyword": "December 31 contractor deadlines",
+      "secondary_keywords": [
+        "Florida 9th Edition building code",
+        "heat pump rebate deadline 2026",
+        "placed in service rule"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "One shared calendar",
+        "Three contract clauses to sign",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "pro_homeowner",
+      "date": "2026-12-10",
       "public": false
     },
     {

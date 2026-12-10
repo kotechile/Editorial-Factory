@@ -1,0 +1,113 @@
+{
+  "slug": "december-31-deadline-contractor-calendar",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A heat-pump condenser still on its pallet on a driveway at dusk, warmed by light from an open garage under a deepening blue-hour sky.",
+      "caption": "The rebate reads the day the unit actually runs, so the one still on its pallet is money waiting on the crew's calendar.",
+      "title": "Heat-pump condenser on pallet, driveway at blue hour",
+      "bytes": 391644,
+      "sha256": "sha256:525b5322cf03723f09328fc2f391e75d"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm wide, deep focus, fine film grain. A residential driveway at blue-hour twilight on the year's last day: an unbranded heat-pump condenser unit still strapped to a timber pallet on the concrete, its round fan grille catching a rim highlight, a coiled copper line-set and drop cloth beside it. Warm ochre worklight spills from the open garage on the left, raking across the galvanised steel cabinet; cold slate-grey twilight fills the rest of the frame, charcoal roofline and deepening sky above. Extreme asymmetry: the unit sits low on the right third, garage glow on the left, generous dark sky as negative space. No people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story turns on one decisive moment \u2014 the last daylight of December 31 \u2014 and a cinematic still can hold exactly that: the rebate machine bought but not yet running while the day dies. Blue-hour cold against warm garage worklight states the two-clocks tension without a single legible date, and the driveway keeps the frame inside the homeowner's world.",
+  "cue": "Your Contractor Holds Both",
+  "subject": "an unbranded heat-pump condenser unit still strapped to its pallet",
+  "core_thesis": "A building-code edition switch and the last state heat-pump rebate money both land on December 31, 2026, and both are decided by the contractor's filing and install dates, not the homeowner's signature date.",
+  "core_conflict": "The homeowner's signature date versus the crew's calendar \u2014 the filing date and the placed-in-service date are the only dates the code office and the rebate form read, and both collide with the December 31 boundary.",
+  "composition": "Extreme asymmetry: the pallet-strapped heat-pump condenser sits low on the right third, warm garage light raking in from the left third, darkening twilight sky above as editorial negative space.",
+  "alt_text": "Two December 31 Deadlines, One Contractor. A heat-pump condenser still on its pallet on a driveway at dusk, warmed by light from an open",
+  "caption": "Two December 31 Deadlines, One Contractor: The code edition switch and the last heat-pump rebate money both hinge on your crew's.",
+  "title": "Two December 31 Deadlines, One Contractor",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/december-31-deadline-contractor-calendar/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 374862,
+  "sha256": "sha256:30afa256bea6fabd045edc56bd3d422780f69309eda47e13ba956d5cd0bf6e33",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 374862,
+    "quality": 80,
+    "sha256": "sha256:30afa256bea6fabd045edc56bd3d422780f69309eda47e13ba956d5cd0bf6e33",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:da9c28e0be3ea6479cb5f8c5fa15a75ac5e1f421b57a62e2ca18d6469d9f7024",
+  "render_phash": "86ff41ff187f463f59075dc7584f5a4e126fb64e124f014d0d3c0c3e005f003f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An unbranded heat-pump condenser unit strapped with bands to a wooden pallet sits on a concrete driveway at twilight, with a coil of copper refrigerant tubing and a cloth beside it, an open garage with warm interior light and stored items in the background, and a darkening sky above.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image shows exactly the article's protagonist object \u2014 an unbranded, pallet-strapped heat-pump condenser awaiting installation \u2014 matching the art director's ordered frame and the story's heat-pump rebate/code-deadline subject."
+  },
+  "source_hash": "sha256:a1a59bc15b551195273e08a0addb41ac",
+  "source_chars": 6484,
+  "task_id": "f2046cbf89b7588936f9c6feade1ece9",
+  "credits": 5.0,
+  "cost_ms": 25,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/f2046cbf89b7588936f9c6feade1ece9_1796904618369.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm wide, deep focus, fine film grain. A residential driveway at blue-hour twilight on the year's last day: an unbranded heat-pump condenser unit still strapped to a timber pallet on the concrete, its round fan grille catching a rim highlight, a coiled copper line-set and drop cloth beside it. Warm ochre worklight spills from the open garage on the left, raking across the galvanised steel cabinet; cold slate-grey twilight fills the rest of the frame, charcoal roofline and deepening sky above. Extreme asymmetry: the unit sits low on the right third, garage glow on the left, generous dark sky as negative space. No people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-10T12:10:22+00:00",
+  "overlay": {
+    "kicker": "BUILDING CODE // HEAT-PUMP REBATE EXPIRY",
+    "title": "TWO DECEMBER 31 DEADLINES, ONE CONTRACTOR",
+    "hook": "The code edition switch and the last heat-pump rebate money both hinge on your crew's",
+    "anchor": "top-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 7.01,
+    "target": 4.5,
+    "clutter": 0.221,
+    "region_rgb": [
+      46,
+      37,
+      29
+    ],
+    "binding_rgb": [
+      114,
+      69,
+      28
+    ],
+    "title_lines": [
+      "TWO DECEMBER",
+      "31 DEADLINES,",
+      "ONE CONTRACTOR"
+    ],
+    "subject": 0.208,
+    "ink_subject": 0.08,
+    "spike": 0.316,
+    "generated_at": "2026-12-10T12:10:22+00:00"
+  }
+}
