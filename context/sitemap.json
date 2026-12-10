@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:40:11Z",
+  "updated_at": "2026-12-10T11:11:42Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9641,6 +9641,28 @@
         "Related reading"
       ],
       "target_persona": "ai_architect",
+      "date": "2026-12-10",
+      "public": false
+    },
+    {
+      "slug": "2026-12-10_your-model-price-now-comes-with-an-expiry-date",
+      "title": "AI Model Pricing Now Comes With an Expiry Date",
+      "vertical": "enterprise_ai_finops",
+      "primary_keyword": "AI model pricing",
+      "secondary_keywords": [
+        "FinOps open billing spec",
+        "Gemini 4 Argon price increase",
+        "OpenAI deprecations"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why rate cards now expire",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "enterprise_cai",
       "date": "2026-12-10",
       "public": false
     }

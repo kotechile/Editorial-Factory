@@ -1,0 +1,30 @@
+# Signals: enterprise_ai_finops — 2026-12-10
+**Window:** 2026-11-10 → 2026-12-10
+**Queries run:** 4 (web fan-out over model price lists, deprecation pages, FinOps standards releases, tokenizer documentation; publisher-date checks on every row)
+
+| # | Signal | Source URL | Date | Figure/Claim | Angle | Intensity |
+|---|--------|-----------|------|--------------|-------|-----------|
+| 1 | Gemini 4 Argon and Carbon API prices doubled on 2026-12-01 | https://ai.google.dev/gemini-api/docs/pricing (price list updated 2026-10-22, change effective 2026-12-01; secondary confirmations: licenseware.io/gemini-api-price-increase-december-2026, toolmindsai.com/gemini-4-price-increase-december-2026 of 2026-12-06) | 2026-12-01 (effective) | Gemini 4 Argon and Carbon input $2.00 → $4.00 per 1M tokens, output $10.00 → $20.00, cached input $0.10 → $0.20, Priority $3.60/$18 → $7.20/$36 — a clean 100% on both sides of the bill; the models launched in November at introductory $2/$10 with the rise scheduled. Next on the same list: Gemini 3.8 Flash and 3.6 Flash double from $0.75/$3.75 to $1.50/$7.50 on 2027-01-01. Gemini 4 Neon ($3/$15) and Hydrogen ($1.50/$7.50) held | intro price expiry: the cheap frontier rate was contractual, not structural | 90 |
+| 2 | OpenAI shuts down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on 2026-12-11 | https://platform.openai.com/docs/deprecations (page carries the shutdown table and named replacements; secondary: solangle.com/gpt-5-o3-shutdown-december-11-2026-migration-guide.html, artificialwatch.com/wire/openai-changes-replacements-for-december-11-gpt-5-o3-shutdown read 2026-11-07→11-16) | 2026-12-11 (effective; page on record since mid-2026, reminders emailed 2026-11-11) | Six models retire in one day. Official replacements re-price most legs upward: gpt-5-mini $0.25/$2 → gpt-6.1-terra $1/$5 (input 4×, output 2.5×); gpt-5-nano $0.05/$0.40 → gpt-6-luna $0.10/$0.50 (input 2×); gpt-5 $1.25/$10 → gpt-6.2-sol $2/$10 (input +60%, output flat); o3 $2/$8 → $2/$10. Note: the replacement names were themselves swapped in November (from gpt-5.6* to gpt-6.1/6.2) without moving the date — replacements are volatile even when the deadline is not | the forced-migration bill: retirement dates as pricing events | 88 |
+| 3 | FOCUS 1.5 ratified 2026-12-03 — first open billing spec with native AI cost fields | https://github.com/FinOps-Open-Cost-And-Usage-Specification (v1.5 release, ratified 2026-12-03; secondary: coworker.ai/blog/ai-finops read 2026-12-06, somaai.earth/ai-footprint/guides/focus-1-5-ai-token-billing updated 2026-12-05) | 2026-12-03 (ratified); FinOps Foundation announcement scheduled 2026-12-10 | Adds model identity, input/output and cached/uncached token separation, requester attribution, and a Price Sheet dataset separating consumption logs from vendor list prices — the first standardized way to audit effective discount rates. FOCUS 1.0–1.4 (June 2024–June 2026) carried no model identity or token count. It standardizes provider-issued data only: internal team attribution still requires gateway-side tags | the accounting layer catches up exactly as prices start expiring | 85 |
+| 4 | Anthropic's new tokenizer (Claude 4.7+) bills ~30% more tokens for the same text | https://docs.anthropic.com (release notes + migration guide + token counting page; quoted verbatim: "1.0–1.35× more tokens depending on content type", "~30% more tokens" per the migration guide; developer measurement by Simon Willison 2026-04 recorded 1.46× on an identical system prompt) | 2026-04 published, still live and load-bearing in Dec 2026; verification reads 2026-10-19 | Price per token is unchanged but the number of tokens per word rises 1.0–1.35×. A 20% price cut on a model with the new tokenizer costs ~4% more, not less. Cheaper rate ≠ cheaper bill: the tokenizer is a third variable alongside rate and volume | unit-of-measure risk: prices compare only when the tokenizer does | 78 |
+
+**Dating note:** Row 1 is effective in-window (2026-12-01) on the vendor's own dated price list. Row 2 takes effect 2026-12-11 (tomorrow) with the deprecation page on record through November. Row 3 is a ratified-in-window standard (2026-12-03) with its public announcement landing today. Row 4 is an older primary documentation (2026-04) still in force — used as the tokenizer multiplier, not as a headline signal; its freshness is declared here rather than smuggled.
+
+## Dated background (context, not rows)
+- FinOps Foundation FOCUS v1.4 (ratified 2026-06-04) — the version without AI fields; baseline for row 3.
+- Google Gemini 2.5 family retirement (2026-12-01, auto-routing to 3.8 Flash / 3.5 Flash-Lite) — same-day as row 1; corroborates the retirement-calendar pattern.
+- Anthropic Claude Sonnet 4.5 retirement 2026-11-30 ($3/$15 → $2/$10 Sonnet 5.5) — corroborates row 2's pattern.
+
+**No-repeat check:** 2026-12-03 "Prompt Caching: Your Prompt Layout Costs 30x More" (caching economics), 2026-12-03 "AI FinOps: 98% Meter AI. What About the Value" (State of FinOps 98% figure), 2026-11-26 "Your Pilot Needs a Scorecard: 95% Fail" (MIT pilot stats). This brief reuses none of those figures; its spine is the dated price calendar + the new accounting standard.
+
+## Candidate Synthesis Pairs
+
+<!-- synthesis-seed:start -->
+<!-- pair-seeding: helper=synthesize_topics.py rows=4 candidates=0 heuristic=- window=2026-11-10..2026-12-10 -->
+> Advisory: mechanical pre-filter only. The Judge (`skills/virality_judge.md` §2.5) owns the collision vector
+> and the >= 8 publish gate. `emergence_heuristic` is a hint, not a score; it cannot clear any gate.
+> Seeded mechanically from this file's own rows by `python3 scripts/synthesize_topics.py --seed <this file>`; re-run it after adding or removing a signal row. The Judge scores the rows and writes the collision vector per `skills/virality_judge.md` §2.5.
+
+_No mechanically valid pair. That is a legitimate answer, not a failure: the Judge may still find a synthesis this token layer cannot see._
+<!-- synthesis-seed:end -->
