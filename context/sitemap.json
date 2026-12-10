@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:41:31Z",
+  "updated_at": "2026-12-10T13:13:21Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9624,6 +9624,28 @@
       ],
       "target_persona": "eng_leader",
       "date": "2026-12-09",
+      "public": false
+    },
+    {
+      "slug": "2026-12-10_2027-freight-rates-published-two-clocks",
+      "title": "Your 2027 Freight Rates Are Set: 6.1% and $6,824",
+      "vertical": "demand_sensing_advanced_sop",
+      "primary_keyword": "2027 freight rates",
+      "secondary_keywords": [
+        "freight budget",
+        "demand sensing",
+        "S&OP planning"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The rates moved before the plan did",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "ops_leader",
+      "date": "2026-12-10",
       "public": false
     },
     {
