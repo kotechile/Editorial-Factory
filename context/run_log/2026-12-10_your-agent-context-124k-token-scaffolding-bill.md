@@ -1,0 +1,10 @@
+# Run log — agentic_ai news — 2026-12-10
+
+**Gate:** generation_gate.py news/agentic_ai → OK (exit 0).
+**Radar:** 15 queries (5 arXiv API, 5 HN Algolia date-filtered, 5 web). 6 in-window signals ≥60, written to context/recon_proposals/2026-12-10_agentic_ai_signals.md. All three anchors' figures verified against fetched arxiv.org/html bodies (2612.12523, 2612.14626, 2612.12493).
+**Seed:** `synthesize_topics.py --seed` → `rows=6 candidates=0` (legitimate; shared axis is a contested resource, not archetype tokens). Judge asserted S1 ⨂ S2+S3 under §2.5. Composite 8.4 → PROCEED (Emergence 9 / Dual Authority 8.5 / Tension 8).
+**Article:** "Your Agent Context: The 124k-Token Scaffolding Bill" — MCP tool-catalog bloat (124k tokens/request, 2× cache-write cost across 1,610 Claude Code sessions) ⨂ memory write tax (22.3% write tokens) ⨂ recoverable compression (pointer beats delete-and-forget on 4/4 long-horizon tests) + AI Village doom-loop leg (188 moments, zero rule retractions, substack host → 2-host floor).
+**Review:** 3 runs. R1: invented citations, Flesch 35.5, CB/SWE acronyms. R2: Flesch 36.3, SWE reintroduced by rewrite from verified-brief vocabulary → patched brief naming. R3 draft pre-simplified (est. Flesch 60.9) → ACCEPTED (final Flesch 51.9, hard=0).
+**Gate:** first pass held on shape (no inline internal link), critic (enumeration "two taxes", duplicate date), sources (1 host < 2 floor). Fixed: added AI Village substack source with verified 188-moment figure, numbered the two taxes, removed duplicate Dec 8, added 2 inline internal links (/agent-tool-count-ceiling/, /prompt-caching-layout-economics/) and mirrored the [4] paragraph into the draft for review_audit. **All gates pass.**
+**Publish:** post 2158 (status publish), vertical term 14, kind tag news, featured media 2157, Supabase row 571e7ecc-9237-49b6-ab39-5fe9e8c6a4ae, sitemap refreshed, auto-deploy pushed.
+**Note:** `run_pipeline.py finish` exits 1 on pre-existing 12-06 drafts from other verticals (missing markers) — sweep is global, not per-run; left untouched (grandfathered).
