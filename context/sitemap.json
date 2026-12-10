@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:07:34Z",
+  "updated_at": "2026-12-10T19:37:34Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9695,6 +9695,26 @@
       "date": "2026-12-10",
       "public": true,
       "url": "https://wellroost.com/december-31-deadline-contractor-calendar/"
+    },
+    {
+      "slug": "2026-12-10_dual-resident-form-8833-1000-fine",
+      "title": "Dual Resident? File Form 8833 or Pay $1,000",
+      "vertical": "expat_cross_border_relocation",
+      "primary_keyword": "form 8833",
+      "secondary_keywords": [
+        "treaty tie-breaker",
+        "dual tax residency",
+        "dual-resident taxpayer"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The four-test ladder",
+        "Where the ladder bites",
+        "The catch"
+      ],
+      "target_persona": "",
+      "date": "2026-12-10",
+      "public": false
     },
     {
       "slug": "2026-12-10_lien-waiver-forms-decide-your-risk",

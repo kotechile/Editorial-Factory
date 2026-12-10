@@ -1,0 +1,113 @@
+{
+  "slug": "dual-resident-form-8833-1000-fine",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A brick duplex at blue hour, one residence's windows glowing warm while the mirrored other half stands dark.",
+      "caption": "Two homes, one person: the treaty ladder decides which residence keeps its light on.",
+      "title": "Half-lit duplex: two residences, one tiebreaker",
+      "bytes": 377720,
+      "sha256": "sha256:5e123f98ce719a217ee71d7cf16872a4"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Blue-hour architectural photograph of a brick duplex home at the end of an empty driveway, twin front doors side by side. Warm amber window light glows from inside the left residence and spills across the driveway, while the mirrored right half of the house stands completely dark. 24mm architecture lens, straight verticals, deep depth of field, long-exposure stillness. Deep blue, warm amber and brick red palette; weathered brick, painted wood sills; fine film grain. Wide 16:9 framing, the facade divided by the shared party wall, generous dusk sky above the roofline. No people, no text, no house numbers, no logos.",
+  "negative_prompt": "garbled text, random lettering, watermarks",
+  "rationale": "The ladder's decisive first test is the permanent home 'actually open to you', and no hour states openness like night: the lit half is the winning residence, the dark half the losing claim. Architectural night carries the two-claims-one-winner duality inside a single long-exposure frame with zero text risk, rotating the desk away from document close-ups after the lettering rejection. The party wall becomes the literal tiebreaker seam in the composition.",
+  "cue": "The winner takes the residence.",
+  "subject": "a brick duplex home bisected by its party wall, one residence's windows glowing warm, the mirrored other dark",
+  "core_thesis": "When two countries' laws both claim you as a tax resident, a four-test treaty ladder awards the residence to exactly one \u2014 and failing to disclose that claim on Form 8833 costs $1,000 per miss.",
+  "core_conflict": "Two national tax statutes claiming the same person at once versus a single treaty tiebreaker that must force one sole residence \u2014 with a priced disclosure step that punishes silence.",
+  "composition": "Symmetrical twin facade bisected by the shared party wall as a split axis: left half glowing warm and lived-in, right half dark, with generous blue negative space above the roofline",
+  "alt_text": "Dual Residency'S Form 8833 Disclosure Rule. A brick duplex at blue hour, one residence's windows glowing warm while the mirrored other half",
+  "caption": "Dual Residency'S Form 8833 Disclosure Rule: Two countries claim you \u2014 the treaty picks one, and silence costs $1,000 a time.",
+  "title": "Dual Residency'S Form 8833 Disclosure Rule",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/dual-resident-form-8833-1000-fine/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 396039,
+  "sha256": "sha256:860de06382966a7a281daddf873943f9dc857091d6d604839f8fd3fd6820528a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 396039,
+    "quality": 80,
+    "sha256": "sha256:860de06382966a7a281daddf873943f9dc857091d6d604839f8fd3fd6820528a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:cffc455cd61e29b791060a793e6c9d2e64a4069a7025ed0df8fc843bce16c1ac",
+  "render_phash": "03ff03ff037f033f633be2e9c1d44dc19bd8999b149f0b3f0fef0d7f093f009f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A symmetrical brick duplex at dusk, bisected by a central brick chimney/party wall, with the left residence's windows and door glowing warm yellow and the right residence dark, under a deep blue evening sky with a concrete driveway in front.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally realizes the art director's ordered frame \u2014 a brick duplex split by its party wall with one half lit and lived-in and the mirrored half dark \u2014 a coherent visual metaphor for dual tax residency where a dividing line assigns one home to one side, matching the article's tie-breaker subject."
+  },
+  "source_hash": "sha256:a814799b04240e78df1e9d19167f16ab",
+  "source_chars": 4137,
+  "task_id": "91b693cbec6ac362fb7b15dd4dfb2f16",
+  "credits": 5.0,
+  "cost_ms": 15,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/91b693cbec6ac362fb7b15dd4dfb2f16_1796931395735.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Blue-hour architectural photograph of a brick duplex home at the end of an empty driveway, twin front doors side by side. Warm amber window light glows from inside the left residence and spills across the driveway, while the mirrored right half of the house stands completely dark. 24mm architecture lens, straight verticals, deep depth of field, long-exposure stillness. Deep blue, warm amber and brick red palette; weathered brick, painted wood sills; fine film grain. Wide 16:9 framing, the facade divided by the shared party wall, generous dusk sky above the roofline. No people, no text, no house numbers, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-10T19:36:45+00:00",
+  "overlay": {
+    "kicker": "EXPAT TAX // TREATY TIE-BREAKERS",
+    "title": "DUAL RESIDENCY'S FORM 8833 DISCLOSURE RULE",
+    "hook": "Two countries claim you \u2014 the treaty picks one, and silence costs $1,000 a time",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 7.65,
+    "target": 4.5,
+    "clutter": 0.153,
+    "region_rgb": [
+      37,
+      50,
+      58
+    ],
+    "binding_rgb": [
+      66,
+      75,
+      84
+    ],
+    "title_lines": [
+      "DUAL RESIDENCY'S",
+      "FORM 8833",
+      "DISCLOSURE RULE"
+    ],
+    "subject": 0.148,
+    "ink_subject": 0.029,
+    "spike": 0.149,
+    "generated_at": "2026-12-10T19:36:45+00:00"
+  }
+}
