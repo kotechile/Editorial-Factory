@@ -1,0 +1,113 @@
+{
+  "slug": "variability-stops-where-you-put-the-buffer",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A marked warehouse floor position holding a stacked buffer of identical palletized components, compressed rack rows receding behind.",
+      "caption": "A stock cushion placed at the right point in the parts tree stops the swing where a sharper forecast never could.",
+      "title": "Marked Buffer Position, Warehouse Aisle",
+      "bytes": 397538,
+      "sha256": "sha256:416d0fda799959deb803a81cc2d51aaf"
+    }
+  ],
+  "style": "long_lens_industry",
+  "style_label": "Compressed telephoto industry",
+  "style_when": "scale is the story \u2014 a port, a refinery, a data centre hall, a rail yard, a skyline of cranes \u2014 and the reader needs to feel how big it is",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "200mm telephoto industrial photograph of a deep warehouse aisle, compression flattening receding rows of galvanised steel racking into dense stacked layers of uniform cartons. In the foreground-left third, the hero: a deliberate stock cushion \u2014 a neat column of identical shrink-wrapped pallet loads of one chosen component standing inside a floor position outlined in safety-yellow tape, long shadow raking across polished concrete. Hard directional daylight from a high loading-bay opening on the left, crisp clear air, deep industrial contrast. Palette of concrete grey, safety yellow and weathered orange. Extreme asymmetric framing with generous headroom above the racks, fine film grain, no people, no text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks, brand logos",
+  "rationale": "The story is a structural, positional claim about a supply network, so it needs a real facility, not a studio sweep or an illegible document. A 200mm compressed view renders the multi-layer parts tree as stacked rack depth while a single marked floor position makes 'where you put the buffer' the legible hero at card size \u2014 a document flatlay would bury the point in unreadable print, and a macro would strip the environment that makes a decoupling point readable.",
+  "cue": "Variability Stops Where You Put the Buffer",
+  "subject": "a deliberately placed stock cushion \u2014 a marked buffer position holding a stack of identical palletized parts in a warehouse aisle",
+  "core_thesis": "Demand variability is stopped not by a better forecast but by a decoupling buffer deliberately positioned in the bill of materials \u2014 the 41% shorter lead time at 18% less stock depends on where the buffers sit, not on the arithmetic that sizes them.",
+  "core_conflict": "Forecast-accuracy spend versus structural buffer placement \u2014 a noisy, error-inheriting parts flow above the cushion against a calm supply plan below it, with only a deliberately placed stock cushion breaking the chain.",
+  "composition": "extreme asymmetry: the marked buffer stack commands the left third against telephoto-compressed rack layers, long cast shadow, generous headroom",
+  "alt_text": "Variability Stops Where You Put The Buffer. A marked warehouse floor position holding a stacked buffer of identical palletized components",
+  "caption": "Variability Stops Where You Put The Buffer: A 41% lead-time cut at 18% less stock \u2014 the win sits in buffer placement, not forecasts.",
+  "title": "Variability Stops Where You Put The Buffer",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/variability-stops-where-you-put-the-buffer/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 401759,
+  "sha256": "sha256:c3d06f042407384872b0d4eb194d08b52ab9ea4d60a30ad3cf87b7a65c28eaa9",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 401759,
+    "quality": 68,
+    "sha256": "sha256:c3d06f042407384872b0d4eb194d08b52ab9ea4d60a30ad3cf87b7a65c28eaa9",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:fc30f28cbefc9e78b4a3418753fe3b06c9e6f6cff1b1a9378686a73597611b15",
+  "render_phash": "833ed4c5971ffdf2f98ff5ff364d3ddffdeff9fff9cffcfff83f9e0f87e3c3fe",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A single shrink-wrapped pallet stacked with identical grey industrial parts sits on a yellow-marked floor position in the left foreground of a warehouse aisle, with tall racks of boxed stock receding behind it and a long shadow cast across the concrete floor.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image shows exactly the article's protagonist\u2014a deliberately placed, marked buffer stack of identical palletized parts in a warehouse\u2014so a reader would recognize the decoupling-buffer story from the headline."
+  },
+  "source_hash": "sha256:3994b92add2ffbe74644dcdd36a0969a",
+  "source_chars": 3833,
+  "task_id": "0c8d006f9f9c360a2f0d64af1c5f14ae",
+  "credits": 5.0,
+  "cost_ms": 16,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/0c8d006f9f9c360a2f0d64af1c5f14ae_1796933390783.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "200mm telephoto industrial photograph of a deep warehouse aisle, compression flattening receding rows of galvanised steel racking into dense stacked layers of uniform cartons. In the foreground-left third, the hero: a deliberate stock cushion \u2014 a neat column of identical shrink-wrapped pallet loads of one chosen component standing inside a floor position outlined in safety-yellow tape, long shadow raking across polished concrete. Hard directional daylight from a high loading-bay opening on the left, crisp clear air, deep industrial contrast. Palette of concrete grey, safety yellow and weathered orange. Extreme asymmetric framing with generous headroom above the racks, fine film grain, no people, no text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-10T20:09:59+00:00",
+  "overlay": {
+    "kicker": "ADVANCED S&OP // DECOUPLING BUFFERS",
+    "title": "VARIABILITY STOPS WHERE YOU PUT THE BUFFER",
+    "hook": "A 41% lead-time cut at 18% less stock \u2014 the win sits in buffer placement, not forecasts",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.5,
+    "target": 5.5,
+    "clutter": 0.324,
+    "region_rgb": [
+      91,
+      91,
+      88
+    ],
+    "binding_rgb": [
+      149,
+      134,
+      77
+    ],
+    "title_lines": [
+      "VARIABILITY",
+      "STOPS WHERE YOU",
+      "PUT THE BUFFER"
+    ],
+    "subject": 0.24,
+    "ink_subject": 0.064,
+    "spike": 0.446,
+    "generated_at": "2026-12-10T20:09:59+00:00"
+  }
+}
