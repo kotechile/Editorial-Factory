@@ -1,0 +1,121 @@
+{
+  "slug": "malaysia-digital-nomad-visa-4-years",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A graphite residence-pass booklet with an embossed gold seal resting on blurred bank statements and invoices on an oak desk.",
+      "caption": "The pass got longer; the paperwork under it got heavier.",
+      "title": "Malaysia nomad pass macro: longer visa, higher income bar",
+      "bytes": 366637,
+      "sha256": "sha256:18b892cce56157722a5860c30add4305"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier. A graphite residence-pass booklet with an embossed gold seal resting on blurred bank",
+      "caption": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier: DE Rantau now runs four years, but the $36,000 income bar hits renewals of passes.",
+      "title": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier",
+      "bytes": 381425,
+      "sha256": "sha256:a67f3de886a5c7c325fe8edd2170d644db9a6bf51e61dc8c6df79ddbc547678a"
+    }
+  ],
+  "style": "editorial_macro",
+  "style_label": "Editorial macro",
+  "style_when": "the story turns on one physical thing \u2014 a part, a material, a component, a document \u2014 and what that thing costs, contains or crosses a border is the news",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "100mm macro photograph, razor-sharp focal plane on the embossed ochre foil seal of a closed graphite passport-style residence pass, lying off-centre on the right third of a warm oak home-office desk. Beneath it a fanned stack of bone-white bank statements and invoices falls out of focus toward the lower left, one sheet crumpled at the corner as if rejected. Low window light rakes from the left, catching the seal's relief and the paper grain, deep falloff into soft shadow above with generous editorial negative space. Palette of bone white, graphite and warm oak with an ochre foil accent. Tactile paper stock, shallow depth of field, fine film grain, no people, no legible text, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks",
+  "rationale": "The story literally turns on a border-crossing document whose new cost is the news, so a 100mm macro on the pass itself \u2014 resting on the income paperwork it must now clear \u2014 states the raise-the-bar, keep-the-stay trade in one tactile frame. The tight focal plane, raking window light and embossed seal give a nameable hero while looking nothing like the recent top-down document flatlay.",
+  "cue": "the income floor jumps 50%",
+  "subject": "an embossed nomad residence pass resting on a freelancer's income paperwork",
+  "core_thesis": "Malaysia doubled its nomad pass runway to four years while lifting the tech income floor 50% to $36,000 \u2014 a longer welcome sold at a higher price of admission, re-tested at every renewal.",
+  "core_conflict": "Longer-stay certainty versus a raised income bar \u2014 the four-year headline is the marketing while the $36,000 floor is the policy, and the new bar reaches renewals of passes already held.",
+  "composition": "extreme asymmetry: pass on the right third, focal plane locked on its embossed seal, paperwork receding out of focus to the lower left with blurred negative space above",
+  "alt_text": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier. A graphite residence-pass booklet with an embossed gold seal resting on blurred bank",
+  "caption": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier: DE Rantau now runs four years, but the $36,000 income bar hits renewals of passes.",
+  "title": "Malaysia'S Nomad Visa \u2014 4 Years, 50% Pricier",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/malaysia-digital-nomad-visa-4-years/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 381425,
+  "sha256": "sha256:a67f3de886a5c7c325fe8edd2170d644db9a6bf51e61dc8c6df79ddbc547678a",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 381425,
+    "quality": 84,
+    "sha256": "sha256:a67f3de886a5c7c325fe8edd2170d644db9a6bf51e61dc8c6df79ddbc547678a",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:793101befcc03af3d60d241ff751e4486a42087eb51c60b9e8ad6c669c9a246a",
+  "render_phash": "c100064008c033046600ca101b101318930885a19189919994c398c7da1ec05d",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A grey passport-style booklet with a gold embossed circular seal lies on the right side of a wooden desk atop a fanned stack of white printed documents that recede out of focus to the lower left.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The image shows an embossed residence-pass booklet resting on income paperwork exactly as the article's subject (a nomad visa pass and its income threshold) requires, with no contradicting or off-topic content."
+  },
+  "source_hash": "sha256:9c466644b27bfd56e5760a21fc620488",
+  "source_chars": 3957,
+  "task_id": "89dc5dfd9bdee7b9dfff3425f1c27c69",
+  "credits": 5.0,
+  "cost_ms": 40,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/89dc5dfd9bdee7b9dfff3425f1c27c69_1796906607000.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "100mm macro photograph, razor-sharp focal plane on the embossed ochre foil seal of a closed graphite passport-style residence pass, lying off-centre on the right third of a warm oak home-office desk. Beneath it a fanned stack of bone-white bank statements and invoices falls out of focus toward the lower left, one sheet crumpled at the corner as if rejected. Low window light rakes from the left, catching the seal's relief and the paper grain, deep falloff into soft shadow above with generous editorial negative space. Palette of bone white, graphite and warm oak with an ochre foil accent. Tactile paper stock, shallow depth of field, fine film grain, no people, no legible text, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-10T12:43:29+00:00",
+  "overlay": {
+    "kicker": "MALAYSIA // DIGITAL NOMAD VISA",
+    "title": "MALAYSIA'S NOMAD VISA \u2014 4 YEARS, 50% PRICIER",
+    "hook": "DE Rantau now runs four years, but the $36,000 income bar hits renewals of passes",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.95,
+    "target": 5.5,
+    "clutter": 0.284,
+    "region_rgb": [
+      142,
+      128,
+      109
+    ],
+    "binding_rgb": [
+      188,
+      166,
+      143
+    ],
+    "title_lines": [
+      "MALAYSIA'S NOMAD",
+      "VISA \u2014 4 YEARS,",
+      "50% PRICIER"
+    ],
+    "subject": 0.155,
+    "ink_subject": 0.035,
+    "spike": 0.194,
+    "generated_at": "2026-12-10T12:43:29+00:00"
+  }
+}

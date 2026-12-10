@@ -10,6 +10,12 @@ persona: cross_border_expat
 one_big_thing: "Malaysia's digital nomad visa now runs four years instead of two, but the income floor jumps 50% and the new bar reaches renewals of passes already held."
 date: 2026-12-10
 slug: malaysia-digital-nomad-visa-4-years
+image_path: "context/assets/illustrations/malaysia-digital-nomad-visa-4-years/featured.jpg"
+image_style: "editorial_macro"
+image_model: "flux"
+image_alt: "Malaysia'S Nomad Visa — 4 Years, 50% Pricier. A graphite residence-pass booklet with an embossed gold seal resting on blurred bank"
+image_caption: "Malaysia'S Nomad Visa — 4 Years, 50% Pricier: DE Rantau now runs four years, but the $36,000 income bar hits renewals of passes."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->
