@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:11:11Z",
+  "updated_at": "2026-12-10T12:41:31Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9644,6 +9644,27 @@
         "Related reading"
       ],
       "target_persona": "pro_homeowner",
+      "date": "2026-12-10",
+      "public": false
+    },
+    {
+      "slug": "2026-12-10_malaysia-digital-nomad-visa-4-years",
+      "title": "Malaysia Digital Nomad Visa: 4 Years, 50% Pricier",
+      "vertical": "expat_cross_border_relocation",
+      "primary_keyword": "Malaysia digital nomad visa",
+      "secondary_keywords": [
+        "DE Rantau Nomad Pass",
+        "digital nomad visa four years"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The trade Malaysia just made",
+        "By the numbers",
+        "Where this bites",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "cross_border_expat",
       "date": "2026-12-10",
       "public": false
     },
