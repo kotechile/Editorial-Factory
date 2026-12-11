@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:10:49Z",
+  "updated_at": "2026-12-11T11:13:27Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9820,6 +9820,28 @@
       "date": "2026-12-10",
       "public": true,
       "url": "https://aichieve.net/your-model-price-now-comes-with-an-expiry-date/"
+    },
+    {
+      "slug": "2026-12-11_anthropic-tender-23-cents",
+      "title": "Anthropic Tender Offer Paid 23 Cents",
+      "vertical": "career_velocity_equity_engineering",
+      "primary_keyword": "Anthropic tender offer",
+      "secondary_keywords": [
+        "employee tender offer",
+        "IPO price",
+        "equity liquidity"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture: the caps that set the outcome",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "equity_career_strategist",
+      "date": "2026-12-11",
+      "public": false
     }
   ]
 }

@@ -1,0 +1,113 @@
+{
+  "slug": "anthropic-tender-23-cents",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A steel filing cabinet at dusk with one drawer pulled open a sliver, warm lamplight on the paper files inside, the rest shut in shadow.",
+      "caption": "Only a sliver of the stack ever made it out \u2014 the caps, not the market, set what sellers took home.",
+      "title": "Filing cabinet drawer open a sliver \u2014 tender caps",
+      "bytes": 251755,
+      "sha256": "sha256:600a45b0014c995b12a1890e093ec4ab"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Cinematic film still, anamorphic 35mm with edge falloff, of a home office at blue hour. A charcoal-grey steel filing cabinet stands against a painted wall on the right third of the frame; one drawer is pulled open a hand's width, cream paper stock in hanging files inside catching warm amber lamplight raking in from the lower left, the remaining drawers flush shut in deep shadow. A slate-blue sliver of window light and a warm oak floor edge fill the wide negative space to the left. Crisp atmospheric depth, shallow falloff, fine film grain, quiet and still, no people, no lettering anywhere.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos, labels, legible print",
+  "rationale": "The story is a locked-out moment in household finance: equity that could only partially leave, at a price someone else set. A cinematic still lets the drawer's narrow opening carry the 20% cap as pure physical tension \u2014 a warm sliver of access against a shut steel mass \u2014 with no lettering anywhere, unlike the rejected certificate folio. It stages the decision in the reader's own world, a home office at dusk, per the site's household-money setting.",
+  "cue": "the caps \u2014 not the market \u2014 set your outcome",
+  "subject": "a steel filing-cabinet drawer stopped a fraction of its run, paper stock inside \u2014 the sale cap made physical",
+  "core_thesis": "Anthropic's tender sellers were paid at a $350B company-set valuation \u2014 about 23% of the near-$1.5T IPO price \u2014 and a median 20% cap on how much they could sell, so the caps, not the market, decided their outcome.",
+  "core_conflict": "The company's pre-set price cap and volume cap, both written before the public market had a say, versus the employee's one chance to diversify concentrated equity on her own timing.",
+  "composition": "extreme asymmetry: cabinet on the right third, drawer sliver glowing, two-thirds of the frame holding dark negative space",
+  "alt_text": "Anthropic Tender Paid 23 Cents On The Dollar. A steel filing cabinet at dusk with one drawer pulled open a sliver, warm lamplight on the",
+  "caption": "Anthropic Tender Paid 23 Cents On The Dollar: A $350B price cap and a 20% sale cap \u2014 not the market \u2014 set what tender sellers got.",
+  "title": "Anthropic Tender Paid 23 Cents On The Dollar",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/anthropic-tender-23-cents/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 329001,
+  "sha256": "sha256:82281035c1b49b687c8fe375e3f9cb7464b9da39ff4919072702e85c6bca2a7b",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 329001,
+    "quality": 88,
+    "sha256": "sha256:82281035c1b49b687c8fe375e3f9cb7464b9da39ff4919072702e85c6bca2a7b",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:321b045138e5544bc489e9fd85d43ed471153243bb50d2123a22aa05b97014ac",
+  "render_phash": "8ffe8fde8fde82fe80bf80bf403f403dc0dbc0f7c07fc0bfc0b7801f049f079f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A dark steel filing cabinet stands on the right side of the frame with one drawer pulled partially open, revealing rows of paper file folders inside, while the left two-thirds of the frame is empty dark wall and floor.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The partially opened drawer holding restricted paper stock physically embodies the article's mechanism \u2014 the sale cap that limited how much employees could sell \u2014 matching the art director's ordered frame exactly."
+  },
+  "source_hash": "sha256:18378ddaec4128a2924134f31f58ba48",
+  "source_chars": 6525,
+  "task_id": "2ac712eed83465c85dffb4965a266385",
+  "credits": 5.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/2ac712eed83465c85dffb4965a266385_1796987574421.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Cinematic film still, anamorphic 35mm with edge falloff, of a home office at blue hour. A charcoal-grey steel filing cabinet stands against a painted wall on the right third of the frame; one drawer is pulled open a hand's width, cream paper stock in hanging files inside catching warm amber lamplight raking in from the lower left, the remaining drawers flush shut in deep shadow. A slate-blue sliver of window light and a warm oak floor edge fill the wide negative space to the left. Crisp atmospheric depth, shallow falloff, fine film grain, quiet and still, no people, no lettering anywhere.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-11T11:13:00+00:00",
+  "overlay": {
+    "kicker": "EMPLOYEE EQUITY // SECONDARY SALE CAPS",
+    "title": "ANTHROPIC TENDER PAID 23 CENTS ON THE DOLLAR",
+    "hook": "A $350B price cap and a 20% sale cap \u2014 not the market \u2014 set what tender sellers got",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.38,
+    "target": 4.5,
+    "clutter": 0.152,
+    "region_rgb": [
+      31,
+      37,
+      42
+    ],
+    "binding_rgb": [
+      58,
+      61,
+      68
+    ],
+    "title_lines": [
+      "ANTHROPIC TENDER",
+      "PAID 23 CENTS ON",
+      "THE DOLLAR"
+    ],
+    "subject": 0.041,
+    "ink_subject": 0.008,
+    "spike": 0.065,
+    "generated_at": "2026-12-11T11:13:00+00:00"
+  }
+}

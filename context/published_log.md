@@ -520,6 +520,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-10 | home_ops_execution | lien-waiver-forms-decide-your-risk | Lien Waiver Forms Decide Your Risk | https://pressflow.aichieve.net/published/2026-12-10_lien-waiver-forms-decide-your-risk.md | reader site only |
 | 2026-12-10 | expat_cross_border_relocation | dual-resident-form-8833-1000-fine | Dual Resident? File Form 8833 or Pay $1,000 | https://pressflow.aichieve.net/published/2026-12-10_dual-resident-form-8833-1000-fine.md | reader site only |
 | 2026-12-10 | demand_sensing_advanced_sop | variability-stops-where-you-put-the-buffer | Variability Stops Where You Put the Buffer | https://pressflow.aichieve.net/published/2026-12-10_variability-stops-where-you-put-the-buffer.md | reader site only |
+| 2026-12-11 | career_velocity_equity_engineering | anthropic-tender-23-cents | Anthropic Tender Offer Paid 23 Cents | https://pressflow.aichieve.net/published/2026-12-11_anthropic-tender-23-cents.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 
