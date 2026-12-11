@@ -666,3 +666,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-11 | `anthropic-tender-23-cents` | career_velocity_equity_engineering | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/anthropic-tender-23-cents/featured.jpg` |
 | 2026-12-11 | `battery-doesnt-move-trade-in-quote` | consumer_asset_repair_replace_tco | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/battery-doesnt-move-trade-in-quote/featured.jpg` |
 | 2026-12-11 | `your-30-day-83b-bet-prepay-or-vest` | career_velocity_equity_engineering | `paper_collage` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/your-30-day-83b-bet-prepay-or-vest/featured.jpg` |
+| 2026-12-11 | `9-cent-espresso-shot-cost-per-use` | consumer_asset_repair_replace_tco | `studio_object` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/9-cent-espresso-shot-cost-per-use/featured.jpg` |

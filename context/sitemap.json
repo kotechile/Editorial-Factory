@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:37:02Z",
+  "updated_at": "2026-12-11T19:42:12Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9823,6 +9823,27 @@
       "date": "2026-12-10",
       "public": true,
       "url": "https://aichieve.net/your-model-price-now-comes-with-an-expiry-date/"
+    },
+    {
+      "slug": "2026-12-11_9-cent-espresso-shot-cost-per-use",
+      "title": "Espresso Machine Cost Per Shot: 9 Cents",
+      "vertical": "consumer_asset_repair_replace_tco",
+      "primary_keyword": "espresso machine cost per shot",
+      "secondary_keywords": [
+        "cost per use",
+        "espresso machine worth it"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "How the model adds up",
+        "By the numbers",
+        "What I'd watch before you buy",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-11",
+      "public": false
     },
     {
       "slug": "2026-12-11_anthropic-tender-23-cents",
