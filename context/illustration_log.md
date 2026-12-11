@@ -664,3 +664,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-10 | `dual-resident-form-8833-1000-fine` | expat_cross_border_relocation | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/dual-resident-form-8833-1000-fine/featured.jpg` |
 | 2026-12-10 | `variability-stops-where-you-put-the-buffer` | demand_sensing_advanced_sop | `long_lens_industry` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/variability-stops-where-you-put-the-buffer/featured.jpg` |
 | 2026-12-11 | `anthropic-tender-23-cents` | career_velocity_equity_engineering | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/anthropic-tender-23-cents/featured.jpg` |
+| 2026-12-11 | `battery-doesnt-move-trade-in-quote` | consumer_asset_repair_replace_tco | `document_flatlay` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/battery-doesnt-move-trade-in-quote/featured.jpg` |

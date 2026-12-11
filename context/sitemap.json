@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:13:27Z",
+  "updated_at": "2026-12-11T12:51:37Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9840,6 +9840,28 @@
         "Related reading"
       ],
       "target_persona": "equity_career_strategist",
+      "date": "2026-12-11",
+      "public": false
+    },
+    {
+      "slug": "2026-12-11_battery-doesnt-move-trade-in-quote",
+      "title": "Battery Replacement Vs Trade In: Your Battery Repair Is Worth Nothing at Trade-In",
+      "vertical": "consumer_asset_repair_replace_tco",
+      "primary_keyword": "battery replacement vs trade in",
+      "secondary_keywords": [
+        "iPhone battery replacement cost",
+        "trade-in value battery health",
+        "repair or replace phone"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "What I'd watch",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "systems_tinkerer_pro",
       "date": "2026-12-11",
       "public": false
     }

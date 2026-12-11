@@ -1,0 +1,113 @@
+{
+  "slug": "battery-doesnt-move-trade-in-quote",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "An opened smartphone with a fresh battery beside an identical phone packed in a trade-in box on a wooden table.",
+      "caption": "The repair market and the exit market have stopped talking to each other \u2014 a fresh battery pays only on the phone you keep.",
+      "title": "Fresh battery beside trade-in box",
+      "bytes": 400014,
+      "sha256": "sha256:a9f73c2eb4e97d15325fc2caa39e86e4"
+    }
+  ],
+  "style": "document_flatlay",
+  "style_label": "Document still life",
+  "style_when": "the story is regulatory or contractual \u2014 a filing, a mandate, a rate notice, a certificate, a purchase order that changed the economics",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Overhead flat-lay on a warm oak kitchen table, split-screen diptych divided by a clean vertical seam of blank paper stock. Left half: an unbranded graphite smartphone with its back cover off, a fresh silver-wrapped battery cell resting beside it, a slim screwdriver rolled slightly out of line. Right half: the same phone packed snug in an open cardboard trade-in box, a folded blank quote sheet tucked beside it. Soft even window daylight from the left, bone white, graphite and warm oak palette, 50mm lens from directly above, crisp edge-to-edge focus, fine film grain, no people.",
+  "negative_prompt": "garbled text, random lettering, numbers, watermarks, logos",
+  "rationale": "The story is desk arithmetic between two documents \u2014 a repair estimate and a trade-in quote \u2014 so a top-down flat-lay puts both paths on one household surface. The split-screen diptych states the 'vs' in the headline: the battery that pays $4 a month on the kept phone, and the exit that refuses to pay for it. Even diffused window light and muted paper tones keep the frame quiet, editorial, and legible at card size.",
+  "cue": "the repair pays only if you keep the phone",
+  "subject": "An opened smartphone with a fresh replacement battery beside a matching phone packed in a trade-in box",
+  "core_thesis": "A $99 battery swap costs about $4 a month against $19 to upgrade, but Apple, Samsung and the big buyback sites pay nothing extra for a fresh battery \u2014 so the repair only pays on the phone you keep.",
+  "core_conflict": "The repair market and the exit market have stopped talking to each other: the battery service that makes a kept phone cheap is worth close to nothing at the buyback counter, because refurbishers replace cells at scale far cheaper than you can.",
+  "composition": "Top-down split-screen diptych, left half the opened phone under repair, right half the boxed phone for trade-in, divided by a clean vertical seam with generous negative space",
+  "alt_text": "A New Battery Adds Nothing At Trade-In. An opened smartphone with a fresh battery beside an identical phone packed in a trade-in box on a",
+  "caption": "A New Battery Adds Nothing At Trade-In: Repair runs $4 a month against $19 to upgrade \u2014 but only if you keep the phone.",
+  "title": "A New Battery Adds Nothing At Trade-In",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/battery-doesnt-move-trade-in-quote/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 366927,
+  "sha256": "sha256:252744618e4580674ee43bdabdd47afb9ed37e8631503e64b2401a66fe26409b",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 366927,
+    "quality": 80,
+    "sha256": "sha256:252744618e4580674ee43bdabdd47afb9ed37e8631503e64b2401a66fe26409b",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:94ff3b4fc2b7c1f555923e8a45bdc7234b7d130117b22c620915889e343d77f5",
+  "render_phash": "bde7f9ffc5fff9c739e7f9e7f9e779e771e771c731e719c705bf05bf01bf11bf",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A top-down split-screen diptych: on the left, a disassembled smartphone back cover, a loose replacement battery, and a precision screwdriver on a white surface; on the right, an intact smartphone lying inside an open cardboard trade-in box next to a white paper insert on a wooden surface.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image literally depicts the article's own mechanism \u2014 a phone opened for a battery repair on one side and a phone packed for trade-in on the other \u2014 matching the art director's ordered frame and the headline's repair-versus-trade-in comparison."
+  },
+  "source_hash": "sha256:73c2c86d7bf72fa6bc98d0792386075d",
+  "source_chars": 5023,
+  "task_id": "7d05ec3bb6186e78f3e15ba582b83553",
+  "credits": 5.0,
+  "cost_ms": 208,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/7d05ec3bb6186e78f3e15ba582b83553_1796993457510.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Overhead flat-lay on a warm oak kitchen table, split-screen diptych divided by a clean vertical seam of blank paper stock. Left half: an unbranded graphite smartphone with its back cover off, a fresh silver-wrapped battery cell resting beside it, a slim screwdriver rolled slightly out of line. Right half: the same phone packed snug in an open cardboard trade-in box, a folded blank quote sheet tucked beside it. Soft even window daylight from the left, bone white, graphite and warm oak palette, 50mm lens from directly above, crisp edge-to-edge focus, fine film grain, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-11T12:51:01+00:00",
+  "overlay": {
+    "kicker": "DEVICE REPAIR // TRADE-IN VALUES",
+    "title": "A NEW BATTERY ADDS NOTHING AT TRADE-IN",
+    "hook": "Repair runs $4 a month against $19 to upgrade \u2014 but only if you keep the phone",
+    "anchor": "bottom-left",
+    "light": false,
+    "scrim": 120,
+    "contrast": 6.02,
+    "target": 5.5,
+    "clutter": 0.297,
+    "region_rgb": [
+      196,
+      196,
+      192
+    ],
+    "binding_rgb": [
+      177,
+      176,
+      172
+    ],
+    "title_lines": [
+      "A NEW BATTERY",
+      "ADDS NOTHING AT",
+      "TRADE-IN"
+    ],
+    "subject": 0.17,
+    "ink_subject": 0.069,
+    "spike": 0.358,
+    "generated_at": "2026-12-11T12:51:01+00:00"
+  }
+}
