@@ -1,5 +1,5 @@
 ---
-title: "Battery Replacement Vs Trade In: Your Battery Repair Is Worth Nothing at Trade-In"
+title: "Your Battery Repair Is Worth Nothing at Trade-In"
 vertical: consumer_asset_repair_replace_tco
 kind: news
 archetype: news
