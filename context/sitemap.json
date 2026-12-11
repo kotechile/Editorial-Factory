@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:56:06Z",
+  "updated_at": "2026-12-11T18:37:02Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -3376,8 +3376,7 @@
       ],
       "target_persona": "homeowner_pro",
       "date": "2026-10-24",
-      "public": true,
-      "url": "https://wellroost.com/your-heated-mat-costs-50-times-the-blower/"
+      "public": false
     },
     {
       "slug": "2026-10-24_your-home-servers-45-day-patch-gap",
@@ -9672,7 +9671,8 @@
       ],
       "target_persona": "ai_architect",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/agent-tool-registry-accuracy/"
     },
     {
       "slug": "2026-12-10_december-31-deadline-contractor-calendar",
@@ -9714,7 +9714,8 @@
       ],
       "target_persona": "",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/dual-resident-form-8833-1000-fine/"
     },
     {
       "slug": "2026-12-10_lien-waiver-forms-decide-your-risk",
@@ -9736,7 +9737,8 @@
       ],
       "target_persona": "pro_homeowner",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://wellroost.com/lien-waiver-forms-decide-your-risk/"
     },
     {
       "slug": "2026-12-10_malaysia-digital-nomad-visa-4-years",
@@ -9777,7 +9779,8 @@
       ],
       "target_persona": "ops_leader",
       "date": "2026-12-10",
-      "public": false
+      "public": true,
+      "url": "https://aichieve.net/variability-stops-where-you-put-the-buffer/"
     },
     {
       "slug": "2026-12-10_your-agent-context-124k-token-scaffolding-bill",
@@ -9841,7 +9844,8 @@
       ],
       "target_persona": "equity_career_strategist",
       "date": "2026-12-11",
-      "public": false
+      "public": true,
+      "url": "https://giniloh.com/anthropic-tender-23-cents/"
     },
     {
       "slug": "2026-12-11_battery-doesnt-move-trade-in-quote",
@@ -9862,6 +9866,28 @@
         "Related reading"
       ],
       "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-11",
+      "public": false
+    },
+    {
+      "slug": "2026-12-11_your-30-day-83b-bet-prepay-or-vest",
+      "title": "Your 83(b) Election: A 30-Day Bet You Can't Reopen",
+      "vertical": "career_velocity_equity_engineering",
+      "primary_keyword": "83(b) election",
+      "secondary_keywords": [
+        "409A value",
+        "restricted stock",
+        "startup equity offer"
+      ],
+      "h2_topics": [
+        "At a glance",
+        "Why the clock is one-way",
+        "By the numbers",
+        "Where I'd watch the spread",
+        "The catch",
+        "Related reading"
+      ],
+      "target_persona": "equity_career_strategist",
       "date": "2026-12-11",
       "public": false
     }

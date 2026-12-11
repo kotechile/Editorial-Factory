@@ -1,6 +1,6 @@
 {
   "slug": "your-render-bill-multiplies-by-22-97",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "The Cloud Transcode Multiplier",
       "bytes": 1138448,
       "sha256": "sha256:055fbd650f0293f9e7a3f943134e7d6836cb71c0cdb7bd74db221e19a212f518"
+    },
+    {
+      "revision": 3,
+      "alt_text": "The Cloud Transcode Multiplier. Split view of a sprawling multi-tiered modular rack next to a single dense metallic graphics",
+      "caption": "The Cloud Transcode Multiplier: Why render ladders inflate cloud video bills by 11x.",
+      "title": "The Cloud Transcode Multiplier",
+      "bytes": 391934,
+      "sha256": "sha256:dafc977777a4e8d226bf49a58e00b4830929ddfcee7f2c030235c461d726b045"
     }
   ],
   "style": "component_assembly",

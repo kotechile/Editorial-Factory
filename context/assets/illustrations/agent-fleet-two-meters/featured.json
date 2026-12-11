@@ -1,6 +1,6 @@
 {
   "slug": "agent-fleet-two-meters",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Agent Framework Host Load",
       "bytes": 2153435,
       "sha256": "sha256:584e2503c3adb1660cba1835326c7286"
+    },
+    {
+      "revision": 2,
+      "alt_text": "The Unbudgeted Host Meter. A massive engineered base block supporting a tiny upper module on a concrete floor.",
+      "caption": "The Unbudgeted Host Meter: The hidden 39x cost gap inside your AI agent framework.",
+      "title": "The Unbudgeted Host Meter",
+      "bytes": 1583892,
+      "sha256": "sha256:ba7f9d858e7e9b9e66180fd744c0f660fbf0fd4a518778017227d4f408ce9c8a"
     }
   ],
   "style": "clay_render",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 3,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/agent-fleet-two-meters/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1583892,
-  "sha256": "sha256:ba7f9d858e7e9b9e66180fd744c0f660fbf0fd4a518778017227d4f408ce9c8a",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-fleet-two-meters/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 406782,
+  "sha256": "sha256:f5381a46fe883e23073a081938afe693fd42295916a6faa6cd20ecb3bb2257d1",
   "source_hash": "sha256:98f232424d1638300d18ff8dc70e3855",
   "source_chars": 6252,
   "task_id": "90a7abfe3beb6175e46201fe614a1b54",
@@ -62,29 +70,43 @@
     "kicker": "MULTI-AGENT SYSTEMS // HOST COSTS",
     "title": "THE UNBUDGETED HOST METER",
     "hook": "The hidden 39x cost gap inside your AI agent framework",
-    "anchor": "top-right",
-    "light": false,
-    "scrim": 75,
-    "contrast": 4.95,
-    "target": 4.5,
-    "clutter": 0.093,
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.87,
+    "target": 5.5,
+    "clutter": 0.287,
     "region_rgb": [
-      136,
-      130,
-      111
+      55,
+      53,
+      44
     ],
     "binding_rgb": [
-      126,
-      119,
-      101
+      115,
+      110,
+      91
     ],
     "title_lines": [
-      "THE UNBUDGETED",
+      "THE",
+      "UNBUDGETED",
       "HOST METER"
     ],
-    "subject": 0.083,
-    "ink_subject": 0.056,
-    "spike": 0.193,
+    "subject": 0.29,
+    "ink_subject": 0.222,
+    "spike": 0.346,
     "generated_at": "2026-10-21T11:12:03+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 406782,
+    "quality": 76,
+    "sha256": "sha256:f5381a46fe883e23073a081938afe693fd42295916a6faa6cd20ecb3bb2257d1",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

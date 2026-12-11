@@ -1,6 +1,6 @@
 {
   "slug": "your-hidden-quantity-gap",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "OTIF Falls On Missing Units. A partially empty industrial storage bay in a vast warehouse setting.",
+      "caption": "OTIF Falls On Missing Units: Missing units drive the OTIF drop as stock buffers thin.",
+      "title": "OTIF Falls On Missing Units",
+      "bytes": 406858,
+      "sha256": "sha256:80680a40b4116d1bed94d30e05fef4517a684e7dd7f8fdede604c7a2019b815d"
+    },
+    {
+      "revision": 7,
       "alt_text": "OTIF Falls On Missing Units. A partially empty industrial storage bay in a vast warehouse setting.",
       "caption": "OTIF Falls On Missing Units: Missing units drive the OTIF drop as stock buffers thin.",
       "title": "OTIF Falls On Missing Units",

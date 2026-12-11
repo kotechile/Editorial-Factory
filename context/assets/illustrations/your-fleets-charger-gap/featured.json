@@ -1,6 +1,6 @@
 {
   "slug": "your-fleets-charger-gap",
-  "revision": 10,
+  "revision": 11,
   "history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
     },
     {
       "revision": 9,
+      "alt_text": "The Depot Charger Gap. Industrial service panel and charging cable connected to an electric delivery van at a depot at night.",
+      "caption": "The Depot Charger Gap: Depot power limits set the true cost of electric fleets.",
+      "title": "The Depot Charger Gap",
+      "bytes": 403302,
+      "sha256": "sha256:4f58b1e4c10c8f90bc4c9c3681ca8efb91198aeeaa2938db2ae7c7839afaf631"
+    },
+    {
+      "revision": 10,
       "alt_text": "The Depot Charger Gap. Industrial service panel and charging cable connected to an electric delivery van at a depot at night.",
       "caption": "The Depot Charger Gap: Depot power limits set the true cost of electric fleets.",
       "title": "The Depot Charger Gap",

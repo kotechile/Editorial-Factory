@@ -522,6 +522,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-10 | demand_sensing_advanced_sop | variability-stops-where-you-put-the-buffer | Variability Stops Where You Put the Buffer | https://pressflow.aichieve.net/published/2026-12-10_variability-stops-where-you-put-the-buffer.md | reader site only |
 | 2026-12-11 | career_velocity_equity_engineering | anthropic-tender-23-cents | Anthropic Tender Offer Paid 23 Cents | https://pressflow.aichieve.net/published/2026-12-11_anthropic-tender-23-cents.md | reader site only |
 | 2026-12-11 | consumer_asset_repair_replace_tco | battery-doesnt-move-trade-in-quote | Your Battery Repair Is Worth Nothing at Trade-In | https://pressflow.aichieve.net/published/2026-12-11_battery-doesnt-move-trade-in-quote.md | reader site only |
+| 2026-12-11 | career_velocity_equity_engineering | your-30-day-83b-bet-prepay-or-vest | Your 83(b) Election: A 30-Day Bet You Can't Reopen | https://pressflow.aichieve.net/published/2026-12-11_your-30-day-83b-bet-prepay-or-vest.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

@@ -1,0 +1,115 @@
+{
+  "slug": "your-30-day-83b-bet-prepay-or-vest",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A nearly spent paper hourglass casts its shadow across a torn paper stock certificate and pen nib on an oak table.",
+      "caption": "File inside the window and the bet is priced at today's cheap 409A value; let the sand run out and every tranche is taxed at its future price.",
+      "title": "83(b): hourglass over the grant certificate",
+      "bytes": 365627,
+      "sha256": "sha256:d059fa9a6238b175cef5417149eb8a26"
+    }
+  ],
+  "style": "paper_collage",
+  "style_label": "Editorial paper collage",
+  "style_when": "the article is a purely conceptual synthesis or policy dilemma where no physical facility, machine, or supply chain exists, and an elegant abstract paper silhouette states the idea. Never reach for paper collage when the story describes physical manufacturing, freight, energy, hardware, or heavy infrastructure \u2014 use cinematic still or telephoto industry instead",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Editorial cut-paper collage arranged on a warm oak kitchen table. A tall hourglass silhouette cut from matte charcoal paper stands on the right third, its ochre sand nearly run through, one thin stream still falling. Lying flat beneath it, a bone-white stock-certificate silhouette with scalloped border, blank face and a wax-seal disc \u2014 hand-torn rag paper with visible fibre and halftone newsprint texture \u2014 its corner pinned under the hourglass base. A small graphite fountain pen-nib cut-out rests across the certificate low on the left. One raking light from the upper left throws long physical cast shadows linking the layers; palette of bone white, graphite and ochre on warm oak; wide asymmetric 16:9 framing with generous empty table margin upper-left.",
+  "negative_prompt": "garbled text, random lettering, legible words, numbers, watermark",
+  "rationale": "The 83(b) story is a pure policy dilemma with no facility, machine or supply chain \u2014 exactly the case paper_collage exists for. A nearly spent hourglass casting its shadow across a grant certificate and pen nib states the one-way 30-day window in one glance, with no lettering needed to be legible. It also keeps the desk's rotation varied after four photographic headers.",
+  "cue": "A 30-Day Bet You Can't Reopen",
+  "subject": "a nearly spent paper hourglass standing over a torn paper stock-certificate silhouette for the grant, a pen-nib cut-out across it, on a kitchen table",
+  "core_thesis": "The \u00a783(b) election is a one-way, 30-day bet: pay ordinary-income tax now on today's cheap 409A value and start the capital-gains clock at grant, or default to salary-rate tax on every vesting tranche at its higher future price \u2014 and the window never reopens.",
+  "core_conflict": "Tax on today's near-zero 409A value versus ordinary-income tax on each tranche at its vesting-date price, decided inside a single 30-day filing window with no extension, no reopen.",
+  "composition": "Wide 16:9 asymmetric collage: the tall hourglass silhouette commands the right third, the certificate layer lies flat beneath its long cast shadow, the pen nib sits low-left, generous empty rag-paper margin upper-left.",
+  "alt_text": "The 83(B) Election'S 30-DAY Bet. A nearly spent paper hourglass casts its shadow across a torn paper stock certificate and pen nib on an",
+  "caption": "The 83(B) Election'S 30-DAY Bet: Pay tax on today's 409A price or on every tranche at vest \u2014 the window never reopens.",
+  "title": "The 83(B) Election'S 30-DAY Bet",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-30-day-83b-bet-prepay-or-vest/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 409389,
+  "sha256": "sha256:e24ad2ba88425b093b33bad27693f3b0ffebe05afc0a78bdcf21214e38fbc651",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 409389,
+    "quality": 84,
+    "sha256": "sha256:e24ad2ba88425b093b33bad27693f3b0ffebe05afc0a78bdcf21214e38fbc651",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:0baa7685bacd269b423ef68466d924fe2a0994a11bdb9dd16263d3f4e2a7ba5b",
+  "render_phash": "f8a7fe21efb3f7e3ffedffed7fff3f33383100b9037101f902dc04ce093f807f",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A paper-collage hourglass with gold sand standing on a wooden table over a blank certificate-like paper with a wax seal, a pen-nib cut-out lying at lower left, and a long cast shadow across the paper.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.85,
+    "reason": "The hourglass over a certificate with a pen nib directly visualizes the article's 30-day one-way filing window on a stock grant, matching the ordered frame's subject even though no text is legible."
+  },
+  "source_hash": "sha256:297b142c57f82745d2966a5f5e459c28",
+  "source_chars": 4202,
+  "task_id": "3741c33de89800e95efbd874cac90571",
+  "credits": 18.0,
+  "cost_ms": 21,
+  "provider_url": "https://tempfile.aiquickdraw.com/ada4e05f/9116655280db0698c4834c8b41f2b5ed.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Editorial cut-paper collage arranged on a warm oak kitchen table. A tall hourglass silhouette cut from matte charcoal paper stands on the right third, its ochre sand nearly run through, one thin stream still falling. Lying flat beneath it, a bone-white stock-certificate silhouette with scalloped border, blank face and a wax-seal disc \u2014 hand-torn rag paper with visible fibre and halftone newsprint texture \u2014 its corner pinned under the hourglass base. A small graphite fountain pen-nib cut-out rests across the certificate low on the left. One raking light from the upper left throws long physical cast shadows linking the layers; palette of bone white, graphite and ochre on warm oak; wide asymmetric 16:9 framing with generous empty table margin upper-left.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-11T18:36:19+00:00",
+  "overlay": {
+    "kicker": "STARTUP EQUITY // TAX ELECTIONS",
+    "title": "THE 83(B) ELECTION'S 30-DAY BET",
+    "hook": "Pay tax on today's 409A price or on every tranche at vest \u2014 the window never reopens",
+    "anchor": "top-right",
+    "light": true,
+    "scrim": 135,
+    "contrast": 6.04,
+    "target": 5.5,
+    "clutter": 0.46,
+    "region_rgb": [
+      148,
+      112,
+      74
+    ],
+    "binding_rgb": [
+      223,
+      182,
+      130
+    ],
+    "title_lines": [
+      "THE 83(B)",
+      "ELECTION'S",
+      "30-DAY BET"
+    ],
+    "subject": 0.211,
+    "ink_subject": 0.108,
+    "spike": 0.24,
+    "generated_at": "2026-12-11T18:36:19+00:00"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:19:54+00:00",
+  "generated_at": "2026-12-11T14:19:59+00:00",
   "site_source": "context/frontends.json, CMS base per domain from public.vertical_sites",
   "sites": {
     "giniloh.com": {
@@ -377,6 +377,44 @@
       "category_slugs": [],
       "excerpt": "Model net cash flow, Beckham Law tax savings, US FEIE/FTC options, corporate tax equalization, and 5-year wealth impact for international relocations.",
       "modified": "",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "anthropic-tender-23-cents",
+      "title": "Anthropic Tender Offer Paid 23 Cents",
+      "url": "https://giniloh.com/anthropic-tender-23-cents/",
+      "path": "/anthropic-tender-23-cents/",
+      "sites_live": {
+        "giniloh.com": "/anthropic-tender-23-cents/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "Anthropic's $350B tender valuation was about 23% of its $1.5T IPO price. Here is how the price cap and the 20% sale cap stacked up for employees and ex-employees\u2026",
+      "modified": "2026-12-11T11:13:26",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": null,
+      "slug": "dual-resident-form-8833-1000-fine",
+      "title": "Dual Resident? File Form 8833 or Pay $1,000",
+      "url": "https://giniloh.com/dual-resident-form-8833-1000-fine/",
+      "path": "/dual-resident-form-8833-1000-fine/",
+      "sites_live": {
+        "giniloh.com": "/dual-resident-form-8833-1000-fine/"
+      },
+      "categories": [],
+      "category_ids": [],
+      "category_slugs": [],
+      "excerpt": "When two countries both claim you as a tax resident, a treaty tie-breaker picks one \u2014 and you must disclose it on Form 8833 or face a $1,000 fine per miss.",
+      "modified": "2026-12-10T19:37:33",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -1578,82 +1616,6 @@
       "source": "frontend-sitemap"
     },
     {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "beyond-the-emergency-fund-how-to-build-a-frictionless-wealth",
-      "title": "Beyond the Emergency Fund: How to Build a Frictionless Wealth-Protection System",
-      "url": "https://giniloh.com/beyond-the-emergency-fund-how-to-build-a-frictionless-wealth/",
-      "path": "/beyond-the-emergency-fund-how-to-build-a-frictionless-wealth/",
-      "sites_live": {
-        "giniloh.com": "/beyond-the-emergency-fund-how-to-build-a-frictionless-wealth/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Imagine your checking account drops to $500 after an unexpected car repair\u2014but within hours, an automatic sweep from your savings restores your floor, no manual intervention required. That\u2019s the power of the Giniloh Frictionless Money Flow Simulator, a hands-on tool that lets you practice real-life financial shocks in a risk-free environment. The emergency expense scenario, a core feature, demonstrates how setting a $1,500 checking floor paired with a $15,000 high-yield savings account triggers an automated rescue when an unplanned bill hits. You can run the simulation yourself using AI chat commands or manual UI configuration, then watch the cyan flow path and audit trail log confirm every transfer. This isn\u2019t static advice\u2014it\u2019s a live, repeatable drill that trains your system to protect against financial shocks and avoid high-interest debt, giving you confidence when real emergencies strike.",
-      "modified": "2026-10-31T05:02:47",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "simulate-a-frictionless-liquidity-sweep-in-giniloh",
-      "title": "Simulate a Frictionless Liquidity Sweep in Giniloh",
-      "url": "https://giniloh.com/simulate-a-frictionless-liquidity-sweep-in-giniloh/",
-      "path": "/simulate-a-frictionless-liquidity-sweep-in-giniloh/",
-      "sites_live": {
-        "giniloh.com": "/simulate-a-frictionless-liquidity-sweep-in-giniloh/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Let\u2019s cut to the chase: a liquidity sweep isn\u2019t just random market noise\u2014it\u2019s where institutional players deliberately spike prices through stop-loss clusters to grab trapped liquidity. If you\u2019ve ever watched your stop get hit only for the market to reverse immediately, you\u2019ve seen one. Most traders never learn to spot them, let alone simulate scenarios before risking real capital. That\u2019s where this guide changes everything. You\u2019ll not only learn how to identify buy-side and sell-side sweeps using swing highs and lows, but you\u2019ll also get hands-on with the Giniloh Frictionless Money Flow Simulator\u2014a tool that lets you configure accounts, set up automated cash pipelines via natural language CLI, and step through daily clocks to watch sweeps unfold in real time. No more guessing. By the end, you\u2019ll have a repeatable, actionable framework to anticipate liquidity grabs and safeguard your positions.",
-      "modified": "2026-10-31T05:02:49",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "smart-ways-to-invest-an-extra-500-a-day",
-      "title": "Smart Ways to Invest an Extra $500 a Day",
-      "url": "https://giniloh.com/smart-ways-to-invest-an-extra-500-a-day/",
-      "path": "/smart-ways-to-invest-an-extra-500-a-day/",
-      "sites_live": {
-        "giniloh.com": "/smart-ways-to-invest-an-extra-500-a-day/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Imagine your income suddenly surges to $500 a day, your emergency fund is fully stocked at $15,000, and you carry zero high-interest debt. Where does every extra dollar go? The giniloh Money Flow Simulator answers that question with stunning clarity, turning abstract financial planning into a visual, real-time cascade. By simply setting your income and account ceilings\u2014via an AI chat command or a few clicks\u2014you watch surplus cash automatically bypass saturated reserves and flow into tax-advantaged accounts like your 401k, HSA, and Roth IRA. The true power emerges when these hit their annual limits; then, without any manual intervention, every remaining dollar dynamically overflows into a taxable brokerage account. With an audit trail logging each \u201coverbalance sweep,\u201d this simulation transforms a theoretical pay raise into a specific, actionable roadmap for wealth acceleration. It\u2019s not just a chart\u2014it\u2019s a live demonstration of how to make every surge work harder, before you ever see a real paycheck.",
-      "modified": "2026-10-31T05:02:49",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": null,
-      "slug": "best-ai-proof-jobs-in-a-changing-market",
-      "title": "Best AI Proof Jobs in a Changing Market",
-      "url": "https://giniloh.com/best-ai-proof-jobs-in-a-changing-market/",
-      "path": "/best-ai-proof-jobs-in-a-changing-market/",
-      "sites_live": {
-        "giniloh.com": "/best-ai-proof-jobs-in-a-changing-market/"
-      },
-      "categories": [],
-      "category_ids": [],
-      "category_slugs": [],
-      "excerpt": "Worried robots are coming for your paycheck? You\u2019re not alone\u2014but the real story is far more hopeful. This guide cuts through the scare headlines to reveal exactly where smart, sustainable career opportunities exist right now. We\u2019ve curated a list of true ai proof jobs\u2014roles in healthcare, skilled trades, and cybersecurity that not only survive automation but thrive because of human judgment and empathy. You\u2019ll get specific, money-making data on projected growth (the BLS says wind turbine technicians, for instance, will grow 44% by 2032), real salary ranges from active job listings, and a simple self-assessment quiz to identify your own most resilient path. Plus, we name companies hiring today and the niche job boards they use. Stop worrying and start planning\u2014your secure career is closer than you think.",
-      "modified": "2026-10-31T05:02:50",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
       "site": "wellroost.com",
       "kind": "article",
       "id": null,
@@ -2534,6 +2496,29 @@
       ],
       "excerpt": "Home insurance now beats the property-tax bill in two-thirds of U.S. counties, by 14% on average, according to a Bloomberg Intelligence study published on\u2026",
       "modified": "2026-11-02T12:23:26",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "wellroost.com",
+      "kind": "article",
+      "id": null,
+      "slug": "lien-waiver-forms-decide-your-risk",
+      "title": "Lien Waiver Forms Decide Your Risk",
+      "url": "https://wellroost.com/lien-waiver-forms-decide-your-risk/",
+      "path": "/lien-waiver-forms-decide-your-risk/",
+      "sites_live": {
+        "wellroost.com": "/lien-waiver-forms-decide-your-risk/"
+      },
+      "categories": [
+        "Tools & Equipment"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "tools-equipment"
+      ],
+      "excerpt": "The four statutory lien waiver forms decide whether your paid renovation can still be liened. Learn which form to sign before payment clears and which to refuse\u2026",
+      "modified": "2026-12-10T19:07:34",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -3753,29 +3738,6 @@
       ],
       "excerpt": "A heat pump quote priced at exactly 7.5 HSPF2 (heating seasonal performance factor, version 2 \u2014 the federal test of how much heat a unit delivers per unit of\u2026",
       "modified": "2026-11-23T18:43:38",
-      "live": true,
-      "source": "frontend-sitemap"
-    },
-    {
-      "site": "wellroost.com",
-      "kind": "article",
-      "id": null,
-      "slug": "your-heated-mat-costs-50-times-the-blower",
-      "title": "Your Mat Costs 50 Blower Charges",
-      "url": "https://wellroost.com/your-heated-mat-costs-50-times-the-blower/",
-      "path": "/your-heated-mat-costs-50-times-the-blower/",
-      "sites_live": {
-        "wellroost.com": "/your-heated-mat-costs-50-times-the-blower/"
-      },
-      "categories": [
-        "Outdoor Power & Snow Equipment"
-      ],
-      "category_ids": [],
-      "category_slugs": [
-        "outdoor-power-equipment"
-      ],
-      "excerpt": "The pitch for a heated snow mat is its running cost, quoted by HeatTrak as about $0.18 an hour. My read is that the hourly figure, and the $1.80 it becomes\u2026",
-      "modified": "2026-10-31T04:49:02",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -5094,6 +5056,29 @@
       "site": "aichieve.net",
       "kind": "article",
       "id": null,
+      "slug": "agent-tool-registry-accuracy",
+      "title": "Your Tool Registry Decides If Agents Pick Right",
+      "url": "https://aichieve.net/agent-tool-registry-accuracy/",
+      "path": "/agent-tool-registry-accuracy/",
+      "sites_live": {
+        "aichieve.net": "/agent-tool-registry-accuracy/"
+      },
+      "categories": [
+        "Autonomous & Agentic Workflows"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "autonomous-agentic-workflows"
+      ],
+      "excerpt": "Benchmarks show tool selection falling from 85% at 5 tools to 45% at 20. Fetch-on-demand mounting triples accuracy and halves prompt tokens.",
+      "modified": "2026-12-10T17:39:14",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
       "slug": "agent-writes-stale-basis",
       "title": "Your Agent's 84,000-Write Mistake",
       "url": "https://aichieve.net/agent-writes-stale-basis/",
@@ -5826,7 +5811,7 @@
       "category_ids": [],
       "category_slugs": [],
       "excerpt": "A single monolithic LLM prompt cannot parse ERP change logs, prevent SQL version fan-outs, and rescue open orders before Goods Issue at the same time. Blueprint the 3-Pod, 11-Specialist Agent Architecture (A1\u2013A11) over read-only views and a 6-phase rollout roadmap.",
-      "modified": "2026-12-08T22:35:11",
+      "modified": "2026-12-11T02:12:56",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -8455,6 +8440,29 @@
       ],
       "excerpt": "A used Nvidia ray-tracing graphics card (RTX 5090) sold at a median $6,000 in November \u2014 three times its manufacturer's suggested retail price (MSRP) of\u2026",
       "modified": "2026-12-08T12:47:45",
+      "live": true,
+      "source": "frontend-sitemap"
+    },
+    {
+      "site": "aichieve.net",
+      "kind": "article",
+      "id": null,
+      "slug": "variability-stops-where-you-put-the-buffer",
+      "title": "Variability Stops Where You Put the Buffer",
+      "url": "https://aichieve.net/variability-stops-where-you-put-the-buffer/",
+      "path": "/variability-stops-where-you-put-the-buffer/",
+      "sites_live": {
+        "aichieve.net": "/variability-stops-where-you-put-the-buffer/"
+      },
+      "categories": [
+        "Supply Chain & Operations"
+      ],
+      "category_ids": [],
+      "category_slugs": [
+        "supply-chain-operations"
+      ],
+      "excerpt": "A forecast does not stop variability. It only names it. When a planner asks where demand error turns into stockouts, overtime and rushed freight, the answer\u2026",
+      "modified": "2026-12-10T20:10:48",
       "live": true,
       "source": "frontend-sitemap"
     },
@@ -12304,6 +12312,34 @@
     {
       "site": "giniloh.com",
       "kind": "article",
+      "id": 2174,
+      "slug": "variability-stops-where-you-put-the-buffer",
+      "title": "Variability Stops Where You Put the Buffer",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T20:10:48",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
+      "id": 2168,
+      "slug": "agent-tool-registry-accuracy",
+      "title": "Your Tool Registry Decides If Agents Pick Right",
+      "url": "",
+      "categories": [],
+      "category_ids": [],
+      "excerpt": "",
+      "modified": "2026-12-10T17:39:14",
+      "live": false,
+      "reason": "published in the CMS but absent from the frontend sitemap"
+    },
+    {
+      "site": "giniloh.com",
+      "kind": "article",
       "id": 2165,
       "slug": "2027-freight-rates-published-two-clocks",
       "title": "Your 2027 Freight Rates Are Set: 6.1% and $6,824",
@@ -12465,7 +12501,7 @@
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-12-08T22:35:11",
+      "modified": "2026-12-11T02:12:56",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
@@ -13436,58 +13472,30 @@
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1746,
-      "slug": "your-hidden-461-double-counts",
-      "title": "Your Hidden 461 Double Counts",
+      "id": 2179,
+      "slug": "anthropic-tender-23-cents",
+      "title": "Anthropic Tender Offer Paid 23 Cents",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-17T13:18:29",
+      "modified": "2026-12-11T11:13:26",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },
     {
-      "site": "giniloh.com",
+      "site": "aichieve.net",
       "kind": "article",
-      "id": 1743,
-      "slug": "your-boxs-hidden-79-speed-cut",
-      "title": "Your Box&#8217;s Hidden 79% Speed Cut: Rent Is the Audit",
+      "id": 2171,
+      "slug": "dual-resident-form-8833-1000-fine",
+      "title": "Dual Resident? File Form 8833 or Pay $1,000",
       "url": "",
       "categories": [],
       "category_ids": [],
       "excerpt": "",
-      "modified": "2026-11-17T12:53:38",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1738,
-      "slug": "your-approval-gate-kills-20",
-      "title": "Your Approval Gate Kills 20%: The Bill Moved Into Margin",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-17T11:58:57",
-      "live": false,
-      "reason": "published in the CMS but absent from the frontend sitemap"
-    },
-    {
-      "site": "giniloh.com",
-      "kind": "article",
-      "id": 1734,
-      "slug": "your-check-sees-0086ms-not-40",
-      "title": "Your Check Sees 0.086ms, Not 40",
-      "url": "",
-      "categories": [],
-      "category_ids": [],
-      "excerpt": "",
-      "modified": "2026-11-17T11:19:01",
+      "modified": "2026-12-10T19:37:33",
       "live": false,
       "reason": "published in the CMS but absent from the frontend sitemap"
     },

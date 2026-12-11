@@ -1,6 +1,6 @@
 {
   "slug": "your-exception-log-owes-5-years",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "Exception Log Retention. An overhead flat-lay of overlapping institutional documents and carrier scans resting on a steel",
+      "caption": "Exception Log Retention: Why joined records demand a five-year data hold.",
+      "title": "Exception Log Retention",
+      "bytes": 286062,
+      "sha256": "sha256:bc5c78e9f019633a38c6653450215e1f3f7891926ba08e541376bf8d53a8aad1"
+    },
+    {
+      "revision": 4,
       "alt_text": "Exception Log Retention. An overhead flat-lay of overlapping institutional documents and carrier scans resting on a steel",
       "caption": "Exception Log Retention: Why joined records demand a five-year data hold.",
       "title": "Exception Log Retention",

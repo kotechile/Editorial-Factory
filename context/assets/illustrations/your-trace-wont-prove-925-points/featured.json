@@ -1,6 +1,6 @@
 {
   "slug": "your-trace-wont-prove-925-points",
-  "revision": 3,
+  "revision": 4,
   "history": [
     {
       "revision": 1,
@@ -17,6 +17,14 @@
       "title": "Why AI Agents Trust Bad Logs",
       "bytes": 1338237,
       "sha256": "sha256:405b3075789b7ee2be1410c7c361e4485799e150cd7e92a5e0934dbd3923b521"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Why AI Agents Trust Bad Logs. A modular mechanical assembly with a severed connector displaying a green indicator light.",
+      "caption": "Why AI Agents Trust Bad Logs: Models trust flawed records over actual state.",
+      "title": "Why AI Agents Trust Bad Logs",
+      "bytes": 392843,
+      "sha256": "sha256:5acf45f758bb1cc6745713e09a9fa638c4868e159e967ca047f7f7ee9a733bdc"
     }
   ],
   "style": "component_assembly",

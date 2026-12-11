@@ -1,6 +1,6 @@
 {
   "slug": "your-75000-btu-tank-venting-trap",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "The 75,000-Btu Venting Trap. A large modern condensing water heater with thick white PVC venting pipes in a dimly lit",
+      "caption": "The 75,000-Btu Venting Trap: Ending cheap like-for-like gas heater replacements.",
+      "title": "The 75,000-Btu Venting Trap",
+      "bytes": 405994,
+      "sha256": "sha256:3a30b2526e33d1bf63791607051863cd1948faf247ec1f1bb4447db59c942711"
+    },
+    {
+      "revision": 7,
       "alt_text": "The 75,000-Btu Venting Trap. A large modern condensing water heater with thick white PVC venting pipes in a dimly lit",
       "caption": "The 75,000-Btu Venting Trap: Ending cheap like-for-like gas heater replacements.",
       "title": "The 75,000-Btu Venting Trap",

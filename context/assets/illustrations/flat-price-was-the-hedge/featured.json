@@ -1,6 +1,6 @@
 {
   "slug": "flat-price-was-the-hedge",
-  "revision": 16,
+  "revision": 17,
   "history": [
     {
       "revision": 1,
@@ -116,6 +116,14 @@
     },
     {
       "revision": 15,
+      "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
+      "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
+      "title": "The New Cost Of Software",
+      "bytes": 404927,
+      "sha256": "sha256:02a4b2aa724cf38fe9ad5e7f70be5364142aa19738aa1e2fd739f69563562608"
+    },
+    {
+      "revision": 16,
       "alt_text": "The New Cost Of Software. Split-screen diptych contrasting a cloud billing module and a server memory bank on concrete.",
       "caption": "The New Cost Of Software: Flat-rate pricing ends as memory and SaaS costs jump.",
       "title": "The New Cost Of Software",

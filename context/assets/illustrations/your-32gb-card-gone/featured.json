@@ -1,6 +1,6 @@
 {
   "slug": "your-32gb-card-gone",
-  "revision": 14,
+  "revision": 15,
   "history": [
     {
       "revision": 1,
@@ -103,6 +103,14 @@
     },
     {
       "revision": 13,
+      "alt_text": "NVIDIA Ends Its Only 32Gb Consumer Card. Graphics card taken apart on a brushed-steel bench, GPU die ringed by memory modules beside its",
+      "caption": "NVIDIA Ends Its Only 32Gb Consumer Card: The die goes to an 84GB pro card, and memory now sets the price to build or rent.",
+      "title": "NVIDIA Ends Its Only 32Gb Consumer Card",
+      "bytes": 380679,
+      "sha256": "sha256:eec8f951ea6a9d126765c9c18dcc3549fb287036872f622b068e33711f09d533"
+    },
+    {
+      "revision": 14,
       "alt_text": "NVIDIA Ends Its Only 32Gb Consumer Card. Graphics card taken apart on a brushed-steel bench, GPU die ringed by memory modules beside its",
       "caption": "NVIDIA Ends Its Only 32Gb Consumer Card: The die goes to an 84GB pro card, and memory now sets the price to build or rent.",
       "title": "NVIDIA Ends Its Only 32Gb Consumer Card",

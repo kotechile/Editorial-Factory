@@ -1,6 +1,6 @@
 {
   "slug": "agent-writes-stale-basis",
-  "revision": 2,
+  "revision": 3,
   "history": [
     {
       "revision": 1,
@@ -9,6 +9,14 @@
       "title": "Agent-Premise-Commit-Gate",
       "bytes": 1666067,
       "sha256": "sha256:c2489a72ac1244094fdbdb9f52409b39"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Fixing Stale Agent Writes. A modular mechanical inspection gate checking aligned verification pins on a brushed steel",
+      "caption": "Fixing Stale Agent Writes: Rechecking decision premises stops invalid agent writes.",
+      "title": "Fixing Stale Agent Writes",
+      "bytes": 1139974,
+      "sha256": "sha256:311688a533cc637e837ee5428c99a869a625500e1d11aebe1a7e44cb007867f0"
     }
   ],
   "style": "component_assembly",
@@ -35,12 +43,12 @@
   "director": "gemini-3.1-pro-preview",
   "director_attempts": 2,
   "pinned": {},
-  "file": "featured.png",
-  "local_path": "context/assets/illustrations/agent-writes-stale-basis/featured.png",
-  "ext": "png",
-  "content_type": "image/png",
-  "bytes": 1139974,
-  "sha256": "sha256:311688a533cc637e837ee5428c99a869a625500e1d11aebe1a7e44cb007867f0",
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/agent-writes-stale-basis/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 373958,
+  "sha256": "sha256:57bfff691616749e06d52a4a60fd99fae23c16aff0fbe849258afd769cad8b34",
   "source_hash": "sha256:499fccf18258ebcc21f0e8b539d20b7c",
   "source_chars": 5278,
   "task_id": "5f67a926461b48c91b962f4448ac8af5",
@@ -62,29 +70,42 @@
     "kicker": "ENTERPRISE AI // SHARED STATE",
     "title": "FIXING STALE AGENT WRITES",
     "hook": "Rechecking decision premises stops invalid agent writes",
-    "anchor": "top-left",
+    "anchor": "bottom-left",
     "light": false,
-    "scrim": 30,
-    "contrast": 4.7,
+    "scrim": 120,
+    "contrast": 4.53,
     "target": 4.5,
-    "clutter": 0.118,
+    "clutter": 0.178,
     "region_rgb": [
-      158,
-      158,
-      155
+      155,
+      156,
+      157
     ],
     "binding_rgb": [
-      142,
-      142,
-      142
+      130,
+      130,
+      130
     ],
     "title_lines": [
       "FIXING STALE",
       "AGENT WRITES"
     ],
-    "subject": 0.006,
-    "ink_subject": 0.002,
-    "spike": 0.019,
+    "subject": 0.031,
+    "ink_subject": 0.005,
+    "spike": 0.039,
     "generated_at": "2026-10-21T18:08:34+00:00"
+  },
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 373958,
+    "quality": 88,
+    "sha256": "sha256:57bfff691616749e06d52a4a60fd99fae23c16aff0fbe849258afd769cad8b34",
+    "filename_rule": "<slug>-featured.jpg"
   }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "your-24gb-card-is-4gb-short",
-  "revision": 5,
+  "revision": 6,
   "history": [
     {
       "revision": 1,
@@ -28,6 +28,14 @@
     },
     {
       "revision": 4,
+      "alt_text": "NVIDIA's 24Gb Label Trap. A wall of glowing copper memory modules fills the frame behind a single graphics card resting on a laptop on a",
+      "caption": "NVIDIA's 24Gb Label Trap: Why a 24GB model needs a 28GB system to actually run.",
+      "title": "NVIDIA's 24Gb Label Trap",
+      "bytes": 396483,
+      "sha256": "sha256:116835213ca93108c836e3eae5b50261adc714e6ba1ac2cb46311d11f1d34a3d"
+    },
+    {
+      "revision": 5,
       "alt_text": "NVIDIA's 24Gb Label Trap. A wall of glowing copper memory modules fills the frame behind a single graphics card resting on a laptop on a",
       "caption": "NVIDIA's 24Gb Label Trap: Why a 24GB model needs a 28GB system to actually run.",
       "title": "NVIDIA's 24Gb Label Trap",

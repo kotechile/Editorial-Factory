@@ -1,6 +1,6 @@
 {
   "slug": "your-agent-obeyed-the-data-left",
-  "revision": 7,
+  "revision": 8,
   "history": [
     {
       "revision": 1,
@@ -44,6 +44,14 @@
     },
     {
       "revision": 6,
+      "alt_text": "The Agentforce Exploit. Cut-paper collage of a document folder with a hidden red arrow slipping out from underneath",
+      "caption": "The Agentforce Exploit: Why identity controls cannot stop silent data egress.",
+      "title": "The Agentforce Exploit",
+      "bytes": 390357,
+      "sha256": "sha256:ee61abfcbff472efdbb824b800ad2d0920da905ff23170e0a50ca9429d71e293"
+    },
+    {
+      "revision": 7,
       "alt_text": "The Agentforce Exploit. Cut-paper collage of a document folder with a hidden red arrow slipping out from underneath",
       "caption": "The Agentforce Exploit: Why identity controls cannot stop silent data egress.",
       "title": "The Agentforce Exploit",

@@ -1,6 +1,6 @@
 {
   "slug": "your-gpu-landlord-80-wont-survive",
-  "revision": 4,
+  "revision": 5,
   "history": [
     {
       "revision": 1,
@@ -20,6 +20,14 @@
     },
     {
       "revision": 3,
+      "alt_text": "GPU Landlords Will Fail. Endless rows of heavy AI server racks compressed by a telephoto lens, casting deep shadows in a",
+      "caption": "GPU Landlords Will Fail: Why 80% of neocloud providers won't survive the decade.",
+      "title": "GPU Landlords Will Fail",
+      "bytes": 400006,
+      "sha256": "sha256:8f27d7b8444b03085c90637aa8c5578b906fa8d361c8c6df2b57356406226618"
+    },
+    {
+      "revision": 4,
       "alt_text": "GPU Landlords Will Fail. Endless rows of heavy AI server racks compressed by a telephoto lens, casting deep shadows in a",
       "caption": "GPU Landlords Will Fail: Why 80% of neocloud providers won't survive the decade.",
       "title": "GPU Landlords Will Fail",

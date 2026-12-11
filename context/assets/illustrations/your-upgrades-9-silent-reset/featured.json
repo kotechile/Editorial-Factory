@@ -1,6 +1,6 @@
 {
   "slug": "your-upgrades-9-silent-reset",
-  "revision": 6,
+  "revision": 7,
   "history": [
     {
       "revision": 1,
@@ -36,6 +36,14 @@
     },
     {
       "revision": 5,
+      "alt_text": "The Silent HELOC Reset. Two contrasting financial documents overlapping on a dark wooden desk.",
+      "caption": "The Silent HELOC Reset: Monthly rate resets silently inflate home upgrade costs.",
+      "title": "The Silent HELOC Reset",
+      "bytes": 313875,
+      "sha256": "sha256:8f7bcb6bd7696b6206c8e5b0c80e6835db7d9e654bcd7f04efdf5c31b133b1a1"
+    },
+    {
+      "revision": 6,
       "alt_text": "The Silent HELOC Reset. Two contrasting financial documents overlapping on a dark wooden desk.",
       "caption": "The Silent HELOC Reset: Monthly rate resets silently inflate home upgrade costs.",
       "title": "The Silent HELOC Reset",

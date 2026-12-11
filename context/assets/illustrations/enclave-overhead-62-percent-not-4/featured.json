@@ -1,6 +1,6 @@
 {
   "slug": "enclave-overhead-62-percent-not-4",
-  "revision": 8,
+  "revision": 9,
   "history": [
     {
       "revision": 1,
@@ -52,6 +52,14 @@
     },
     {
       "revision": 7,
+      "alt_text": "True GPU Enclave Overhead. Four shielded server blades on a plinth, with one lagged copper conduit bending away.",
+      "caption": "True GPU Enclave Overhead: Why confidential GPUs cost up to 62.8% throughput.",
+      "title": "True GPU Enclave Overhead",
+      "bytes": 389769,
+      "sha256": "sha256:96e1b5970956503472696c3cccfc2732653678069728cc8be50fab9003064070"
+    },
+    {
+      "revision": 8,
       "alt_text": "True GPU Enclave Overhead. Four shielded server blades on a plinth, with one lagged copper conduit bending away.",
       "caption": "True GPU Enclave Overhead: Why confidential GPUs cost up to 62.8% throughput.",
       "title": "True GPU Enclave Overhead",
