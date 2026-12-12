@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:42:12Z",
+  "updated_at": "2026-12-12T06:16:58Z",
   "articles": [
     {
       "slug": "2026-09-21_mcp-skills-extension",
@@ -9910,6 +9910,23 @@
       ],
       "target_persona": "equity_career_strategist",
       "date": "2026-12-11",
+      "public": false
+    },
+    {
+      "slug": "2026-12-12_connected-home-three-currencies",
+      "title": "The Connected Home Charges Three Currencies",
+      "vertical": "personal_microeconomics_tinkering_tax",
+      "primary_keyword": "",
+      "secondary_keywords": [],
+      "h2_topics": [
+        "At a glance",
+        "The big picture",
+        "By the numbers",
+        "What I watch",
+        "The catch"
+      ],
+      "target_persona": "systems_tinkerer_pro",
+      "date": "2026-12-12",
       "public": false
     }
   ]

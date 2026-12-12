@@ -1,0 +1,113 @@
+{
+  "slug": "connected-home-three-currencies",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Smart garage door camera glowing above a closed garage door, beside a home automation hub with its remote-access light switched off.",
+      "caption": "Two doors into the same house, and in one week both of them came with a bill.",
+      "title": "Connected home garage: licensed camera and switched-off hub",
+      "bytes": 290631,
+      "sha256": "sha256:120ad5fbc197c50ae83cfbe0e5850e78"
+    }
+  ],
+  "style": "cinematic_still",
+  "style_label": "Cinematic still",
+  "style_when": "the article describes one decisive moment or place \u2014 a yard at dawn, a control room, a shutdown line, a handover \u2014 that a film still could hold",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Wide anamorphic film still of a double-bay residential garage at blue hour, split-screen diptych divided by a central painted wall pillar. Left bay: a compact smart garage door opener camera mounted on the ceiling rail above a closed slate-grey sectional door, its small amber status ring glowing, a blank sheet of paper stock taped to the door. Right bay: a small home automation hub on a warm oak shelf, its indicator dark, ethernet cable unplugged and coiled beside a USB stick. Single warm worklight raking from the far left, cold blue dusk leaking under the doors, charcoal concrete floor, bone white walls, amber accents, 35mm anamorphic falloff, fine film grain, no people, no logos.",
+  "negative_prompt": "garbled text, random lettering, legible words, numbers, watermarks, logos",
+  "rationale": "The article is one decisive week at one decisive place \u2014 your own garage \u2014 and 'two doors into the same house' is a built-in diptych that a cinematic anamorphic still can hold in a single frame. Blue-hour dusk with one practical worklight gives the toll-gate mood of remote access cut while you are away, and keeps both hardware protagonists \u2014 the watching garage camera and the darkened hub \u2014 nameable at a glance.",
+  "cue": "There is no free path into your own garage",
+  "subject": "a glowing smart garage door opener camera above a closed garage door, beside a switched-off home automation hub on a shelf",
+  "core_thesis": "Both doors into the connected home now collect a toll \u2014 myQ charges rights by calling bought hardware 'licensed, not sold', and the self-hosted path charges upkeep hours the moment you skip a patch \u2014 so there is no free path into your own garage.",
+  "core_conflict": "Ownership versus control: purchased hardware governed as a licensed service claiming what the camera sees, against self-hosted autonomy that survives only through unpaid patch labor \u2014 cloud rent in rights and dollars versus an upkeep debt paid in hours.",
+  "composition": "split-screen diptych with left-right scenario contrast divided by a central painted wall pillar, hero objects held on the upper thirds of each half",
+  "alt_text": "The Connected Home Charges Three Currencies. Smart garage door camera glowing above a closed garage door, beside a home automation hub with",
+  "caption": "The Connected Home Charges Three Currencies: Cash, patch labor, and footage rights \u2014 there is no free path into your own garage.",
+  "title": "The Connected Home Charges Three Currencies",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/connected-home-three-currencies/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 361394,
+  "sha256": "sha256:81eae6ffe7d2d6218a2e4d777db3bb3c6459fee9421565a169860398b472549d",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 361394,
+    "quality": 88,
+    "sha256": "sha256:81eae6ffe7d2d6218a2e4d777db3bb3c6459fee9421565a169860398b472549d",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:ae8b9ec93687376b471db3356ffc4755b1ba52e94d0fe5d93e99847cb4c9560c",
+  "render_phash": "067f067f90ff5cfffcddf4dddcda9cd29cdd14dd04dd04df04df4cef99671973",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A split-screen diptych of two closed grey garage doors divided by a central white pillar: the left half shows a ceiling-mounted garage door opener unit with a small orange indicator light above the door, which has a blank sheet of paper taped to it, while the right half shows a small wooden shelf holding a white home-automation hub device with a coiled cable and a small sensor beside it.",
+    "legible_text": "\"\"",
+    "on_topic": true,
+    "confidence": 0.82,
+    "reason": "The frame depicts exactly the article's two protagonists\u2014a smart garage door opener (myQ) and a home automation hub (Home Assistant/Nabu Casa)\u2014in the ordered diptych, with no contradicting or off-topic elements, though the blank taped paper and absence of any readable branding slightly weaken the specificity."
+  },
+  "source_hash": "sha256:33cbe60ae5c27aae424967af29683c71",
+  "source_chars": 5510,
+  "task_id": "25de89e684b6afeb28588ea4381befcd",
+  "credits": 5.0,
+  "cost_ms": 49,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/25de89e684b6afeb28588ea4381befcd_1797056178443.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Wide anamorphic film still of a double-bay residential garage at blue hour, split-screen diptych divided by a central painted wall pillar. Left bay: a compact smart garage door opener camera mounted on the ceiling rail above a closed slate-grey sectional door, its small amber status ring glowing, a blank sheet of paper stock taped to the door. Right bay: a small home automation hub on a warm oak shelf, its indicator dark, ethernet cable unplugged and coiled beside a USB stick. Single warm worklight raking from the far left, cold blue dusk leaking under the doors, charcoal concrete floor, bone white walls, amber accents, 35mm anamorphic falloff, fine film grain, no people, no logos.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-12T06:16:23+00:00",
+  "overlay": {
+    "kicker": "SMART HOME // THE TINKERING TAX",
+    "title": "THE CONNECTED HOME CHARGES THREE CURRENCIES",
+    "hook": "Cash, patch labor, and footage rights \u2014 there is no free path into your own garage",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.24,
+    "target": 4.5,
+    "clutter": 0.189,
+    "region_rgb": [
+      50,
+      62,
+      76
+    ],
+    "binding_rgb": [
+      50,
+      63,
+      79
+    ],
+    "title_lines": [
+      "THE CONNECTED",
+      "HOME CHARGES",
+      "THREE CURRENCIES"
+    ],
+    "subject": 0.118,
+    "ink_subject": 0.018,
+    "spike": 0.298,
+    "generated_at": "2026-12-12T06:16:23+00:00"
+  }
+}

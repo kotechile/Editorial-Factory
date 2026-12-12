@@ -31,7 +31,14 @@ from illustration_creator import parse_json_object  # noqa: E402
 
 SKILL = ROOT / "skills" / "fact_check.md"
 RECON = ROOT / "context" / "recon_proposals"
-EXCERPT_CHARS = 7000          # per source, into the grading prompt
+EXCERPT_CHARS = 90000          # per source, into the grading prompt
+
+def _excerpt(text: str) -> str:
+    """Head+tail window so mid-document sections survive truncation."""
+    if len(text) <= EXCERPT_CHARS:
+        return text
+    half = EXCERPT_CHARS // 2
+    return text[:half] + "\n[... excerpt elided ...]\n" + text[-half:]
 MAX_SOURCES = 8
 
 
@@ -78,7 +85,7 @@ def fetch_all(urls: list[str]) -> dict[str, dict]:
         res = source_gate.fetch(u)
         text = res.get("text", "")
         pages[u] = {"status": res.get("status"), "http": res.get("http", ""),
-                    "text": text[:EXCERPT_CHARS], "truncated": len(text) > EXCERPT_CHARS}
+                    "text": _excerpt(text), "truncated": len(text) > EXCERPT_CHARS}
         print(f"  fetched {u} → {res.get('status')} {res.get('http', '')} "
               f"({len(text)} chars)" + (" TRUNCATED" if pages[u]['truncated'] else ""))
     return pages
