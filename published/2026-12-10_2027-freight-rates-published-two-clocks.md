@@ -14,6 +14,12 @@ synthesis: true
 sources:
   - https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/
   - https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools
+image_path: "context/assets/illustrations/2027-freight-rates-published-two-clocks/featured.jpg"
+image_style: "technical_isometric"
+image_model: "nanobanana"
+image_alt: "Your 2027 Freight Rates Are Already Set. Freight routing bay: parcel and container lanes converge on a latched gatehouse."
+image_caption: "Your 2027 Freight Rates Are Already Set: The 6.1% and the $6,824 were public this month; plans that price freight once miss both."
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

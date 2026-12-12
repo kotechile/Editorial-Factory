@@ -1,0 +1,134 @@
+{
+  "slug": "2027-freight-rates-published-two-clocks",
+  "revision": 4,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A freight routing bay where parcel conveyor and container quay lanes converge on a gatehouse with its gate latched shut.",
+      "caption": "The parcel guide and the ocean index both printed in December; a budget that prices freight once a year will carry neither number.",
+      "title": "2027 freight rates: two lanes, one latched annual gate",
+      "bytes": 372803,
+      "sha256": "sha256:90cc7f65c92323e00d4889a74f950512"
+    },
+    {
+      "revision": 2,
+      "alt_text": "Your 2027 Freight Rates Are Already Set. A freight routing bay where parcel conveyor and container quay lanes converge on a gatehouse with",
+      "caption": "Your 2027 Freight Rates Are Already Set: The 6.1% and the $6,824 were public this month; plans that price freight once miss both.",
+      "title": "Your 2027 Freight Rates Are Already Set",
+      "bytes": 400058,
+      "sha256": "sha256:65a21a7b3e7e31f5cbee7c46640deeac3aa62afbf3f1d91cb77eaec390e34a6c"
+    },
+    {
+      "revision": 3,
+      "alt_text": "Your 2027 Freight Rates Are Already Set. Freight routing bay: parcel and container lanes converge on a latched gatehouse.",
+      "caption": "Your 2027 Freight Rates Are Already Set: The 6.1% and the $6,824 were public this month; plans that price freight once miss both.",
+      "title": "Your 2027 Freight Rates Are Already Set",
+      "bytes": 400058,
+      "sha256": "sha256:65a21a7b3e7e31f5cbee7c46640deeac3aa62afbf3f1d91cb77eaec390e34a6c"
+    }
+  ],
+  "style": "technical_isometric",
+  "style_label": "Technical isometric cutaway",
+  "style_when": "the article explains how a system, process or stack actually works \u2014 money flows, supply chains, pipelines, an agent assembly line",
+  "model": "nano-banana-pro",
+  "model_key": "nanobanana",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Clean isometric cutaway, technical drawing style, axonometric projection, laid on a brushed-steel workbench surface. It depicts a freight routing bay at a container terminal: two lanes enter from the left \u2014 a parcel loading-bay conveyor with stacked parcel trays and modules, and a quay lane of stacked forty-foot containers under a small gantry \u2014 both converging on one gatehouse in the right third, its bar gate latched shut. Flat muted palette of slate grey and bone white line work, single weathered-orange accent on the containers and trays; thin consistent line weight, visible depth in racks and trays. One directional key light raking from the upper left. Asymmetric convergence framing, generous empty margin, unlabelled, no text.",
+  "negative_prompt": "garbled text, random lettering, legible numbers, watermarks, logos",
+  "rationale": "This is a systems story about two price clocks feeding one frozen planning cadence, and an axonometric cutaway is the treatment built to show exactly that flow-versus-gate mechanics. The two-lane convergence states the article's own duality (parcel guide plus ocean index) against the latched annual plan, and the forced rotation also rules out the four photographic treatments the desk just used.",
+  "cue": "The rates moved before the plan did",
+  "subject": "a two-lane freight yard \u2014 parcel sortation conveyor and container-quay stacks \u2014 converging on one gatehouse with its bar gate latched shut",
+  "core_thesis": "The two numbers that will own the 2027 freight budget \u2014 the 6.1% parcel guide and the $6,824 ocean spot rate \u2014 were published in December, before most annual plans read either one.",
+  "core_conflict": "Two freight price clocks (carrier service guides and the spot container index) that print weeks ahead of the money moving, versus an annual budget cadence that prices freight once at sign-off and carries neither number.",
+  "composition": "asymmetric convergence: two freight lanes enter from the left and compress toward a latched gatehouse in the right third, generous empty margin",
+  "alt_text": "Your 2027 Freight Rates Are Already Set. Freight routing bay: parcel and container lanes converge on a latched gatehouse.",
+  "caption": "Your 2027 Freight Rates Are Already Set: The 6.1% and the $6,824 were public this month; plans that price freight once miss both.",
+  "title": "Your 2027 Freight Rates Are Already Set",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {
+    "style": "technical_isometric",
+    "model": "nanobanana"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/2027-freight-rates-published-two-clocks/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 400058,
+  "sha256": "sha256:65a21a7b3e7e31f5cbee7c46640deeac3aa62afbf3f1d91cb77eaec390e34a6c",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 400058,
+    "quality": 76,
+    "sha256": "sha256:65a21a7b3e7e31f5cbee7c46640deeac3aa62afbf3f1d91cb77eaec390e34a6c",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:be228f4da3f53aa100d55f3c8a5a3f9a1bdad5592c1b3194c181b0d9237c94a8",
+  "render_phash": "47ff8f3f3f3f7a5f72dfd8b3dca56685337b1bf309bc2f961f9c4ff947f363fe",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "An isometric cutaway diorama of a freight yard in which a parcel-sortation conveyor line with stacked boxes on the left and a container-quay area with stacked shipping containers and a gantry crane behind it both run toward a gatehouse on the right whose barred gate is closed shut.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.9,
+    "reason": "The image literally shows the article's mechanism \u2014 parcel and container freight lanes converging on a latched gatehouse, visualizing rates already set and locked before the planning calendar arrives \u2014 matching the art director's ordered frame."
+  },
+  "source_hash": "sha256:052e36b65c2a6b60d7397e493d33bf0c",
+  "source_chars": 4729,
+  "task_id": "5c475092dcbebcadf6aa03074c3e6e43",
+  "credits": 18.0,
+  "cost_ms": 18,
+  "provider_url": "https://tempfile.aiquickdraw.com/71563a48/7dc30b8d0b729c3920d25f8e56313bb0.png",
+  "provider_request": {
+    "model": "nano-banana-pro",
+    "input": {
+      "prompt": "Clean isometric cutaway, technical drawing style, axonometric projection, laid on a brushed-steel workbench surface. It depicts a freight routing bay at a container terminal: two lanes enter from the left \u2014 a parcel loading-bay conveyor with stacked parcel trays and modules, and a quay lane of stacked forty-foot containers under a small gantry \u2014 both converging on one gatehouse in the right third, its bar gate latched shut. Flat muted palette of slate grey and bone white line work, single weathered-orange accent on the containers and trays; thin consistent line weight, visible depth in racks and trays. One directional key light raking from the upper left. Asymmetric convergence framing, generous empty margin, unlabelled, no text.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K",
+      "image_input": [],
+      "output_format": "png"
+    }
+  },
+  "generated_at": "2026-12-12T00:17:32+00:00",
+  "overlay": {
+    "kicker": "FREIGHT RATES // DEMAND SENSING",
+    "title": "YOUR 2027 FREIGHT RATES ARE ALREADY SET",
+    "hook": "The 6.1% and the $6,824 were public this month; plans that price freight once miss both",
+    "anchor": "top-right",
+    "light": false,
+    "scrim": 120,
+    "contrast": 4.64,
+    "target": 4.5,
+    "clutter": 0.178,
+    "region_rgb": [
+      142,
+      145,
+      146
+    ],
+    "binding_rgb": [
+      120,
+      123,
+      128
+    ],
+    "title_lines": [
+      "YOUR 2027",
+      "FREIGHT RATES",
+      "ARE ALREADY SET"
+    ],
+    "subject": 0.184,
+    "ink_subject": 0.039,
+    "spike": 0.25,
+    "generated_at": "2026-12-12T00:17:32+00:00"
+  }
+}
