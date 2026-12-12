@@ -12,14 +12,18 @@ one_big_thing: "Gemini 4 Argon doubled on Dec. 1, OpenAI retires six models on D
 date: 2026-12-10
 slug: your-model-price-now-comes-with-an-expiry-date
 image:
-image_alt:
-image_caption:
+image_alt: "AI Model Prices Now Come With Expiry Dates. A torn price tag on a GPU rack blade, its stub ripped away, in amber light."
+image_caption: "AI Model Prices Now Come With Expiry Dates: Rates doubled Dec. 1, six models retire Dec. 11 — pricing risk moved to the calendar."
 synthesis: true
 sources:
   - https://ai.google.dev/gemini-api/docs/models/gemini-4-argon.md
   - https://platform.openai.com/docs/deprecations
   - https://focus.finops.org/focus-1-5-release-scope
   - https://docs.anthropic.com/en/docs/about-claude/pricing.md
+image_path: "context/assets/illustrations/your-model-price-now-comes-with-an-expiry-date/featured.jpg"
+image_style: "editorial_macro"
+image_model: "flux"
+image_credit: "Illustration: Editorial-Factory Intelligence Unit"
 ---
 
 <!-- lead -->

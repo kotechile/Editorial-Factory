@@ -1,0 +1,124 @@
+{
+  "slug": "your-model-price-now-comes-with-an-expiry-date",
+  "revision": 3,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "Torn kraft price tag wired to a GPU rack blade, its stub ripped away, amber data-hall lights blurred behind.",
+      "caption": "The rate card now changes on a published date, and the torn stub is the price your budget no longer gets to keep.",
+      "title": "Torn price tag on a GPU rack blade \u2014 pricing with an expiry date",
+      "bytes": 382341,
+      "sha256": "sha256:764639894065b113811300146a069ed9"
+    },
+    {
+      "revision": 2,
+      "alt_text": "AI Model Prices Now Come With Expiry Dates. A torn price tag on a GPU rack blade, its stub ripped away, in amber light.",
+      "caption": "AI Model Prices Now Come With Expiry Dates: Rates doubled Dec. 1, six models retire Dec. 11 \u2014 pricing risk moved to the calendar.",
+      "title": "AI Model Prices Now Come With Expiry Dates",
+      "bytes": 408537,
+      "sha256": "sha256:13a2550d164a8fa5e4c4257c8c57918381aa6eef7ce9251436954198d74fee55"
+    }
+  ],
+  "style": "editorial_macro",
+  "style_label": "Editorial macro",
+  "style_when": "the story turns on one physical thing \u2014 a part, a material, a component, a document \u2014 and what that thing costs, contains or crosses a border is the news",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Extreme close-up macro photograph in a data hall rack row: a heavy kraft price tag wired through a reinforced eyelet to the perforated brushed-steel face of a GPU server blade, its lower stub cleanly torn away, the ragged torn edge curled and razor-sharp in the focal plane. A faint ruled table grid ghosted across the paper, no lettering. 100mm macro lens, shallow depth of field, the rack row and small amber status lights falling into soft bokeh behind. One soft directional light raking from the upper left, dust caught on the paper fibres, manila kraft, graphite and amber palette, fine film grain. Hero tag commanding the left third, generous empty rack falling away to the right, no people.",
+  "negative_prompt": "garbled lettering, random characters, legible numbers, watermark, logo",
+  "rationale": "The story turns on one artefact \u2014 the rate card \u2014 and the new thing it carries: a date. A 100mm macro holds the reader on a torn price tag wired to the compute it prices, so the thesis is legible in one gesture: this price expired. The rack row and amber status lights fall into bokeh behind, keeping the enterprise-AI environment in frame without lapsing into a generic server-room shot.",
+  "cue": "AI model pricing is a contract with an expiry date.",
+  "subject": "a torn kraft price tag wired to a GPU rack blade in a data hall",
+  "core_thesis": "AI model pricing is no longer a stable rate but a contract with an expiry date: Gemini's card doubled overnight on Dec. 1, OpenAI retires six models on Dec. 11, and FinOps billing spec v1.5 now records prices together with the dates they apply.",
+  "core_conflict": "A budget line treated as a fixed rate versus a price list that changes on published dates \u2014 the retirement is documented while the replacement's bill is not, and the accounting layer able to track dated prices only arrived in the same month.",
+  "composition": "extreme asymmetry: razor-sharp torn tag commanding the left third, rack row dissolving into bokeh with generous negative space to the right",
+  "alt_text": "AI Model Prices Now Come With Expiry Dates. A torn price tag on a GPU rack blade, its stub ripped away, in amber light.",
+  "caption": "AI Model Prices Now Come With Expiry Dates: Rates doubled Dec. 1, six models retire Dec. 11 \u2014 pricing risk moved to the calendar.",
+  "title": "AI Model Prices Now Come With Expiry Dates",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 1,
+  "pinned": {
+    "style": "editorial_macro",
+    "model": "flux"
+  },
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/your-model-price-now-comes-with-an-expiry-date/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 408537,
+  "sha256": "sha256:13a2550d164a8fa5e4c4257c8c57918381aa6eef7ce9251436954198d74fee55",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 408537,
+    "quality": 84,
+    "sha256": "sha256:13a2550d164a8fa5e4c4257c8c57918381aa6eef7ce9251436954198d74fee55",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:4df55530d4a617881b6396faccea33458397af2e21dff5280668546d09957ec5",
+  "render_phash": "5a475e4756471247064706450645074507450745364536651641066306471a47",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A torn kraft paper price tag wired through a metal eyelet hangs in sharp focus on the left of the frame, attached to a perforated server rack in a data hall, with a row of server cabinets receding into heavy bokeh and negative space on the right; the tag bears a faint printed grid table with tiny column headers and a jagged torn lower edge.",
+    "legible_text": "",
+    "on_topic": true,
+    "confidence": 0.82,
+    "reason": "The torn price tag wired to a GPU rack directly embodies the article's mechanism\u2014AI model pricing as an expiring contract attached to the hardware\u2014though the tag's table text is too faint to confirm any date or rate details."
+  },
+  "source_hash": "sha256:aae129af9a4a569fb528dbdcbbf94124",
+  "source_chars": 6420,
+  "task_id": "9c0ce2377d65f0880fd6606cabf73c7c",
+  "credits": 5.0,
+  "cost_ms": 22,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/9c0ce2377d65f0880fd6606cabf73c7c_1797034777295.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Extreme close-up macro photograph in a data hall rack row: a heavy kraft price tag wired through a reinforced eyelet to the perforated brushed-steel face of a GPU server blade, its lower stub cleanly torn away, the ragged torn edge curled and razor-sharp in the focal plane. A faint ruled table grid ghosted across the paper, no lettering. 100mm macro lens, shallow depth of field, the rack row and small amber status lights falling into soft bokeh behind. One soft directional light raking from the upper left, dust caught on the paper fibres, manila kraft, graphite and amber palette, fine film grain. Hero tag commanding the left third, generous empty rack falling away to the right, no people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-12T00:19:42+00:00",
+  "overlay": {
+    "kicker": "AI FINOPS // EXPIRING MODEL PRICES",
+    "title": "AI MODEL PRICES NOW COME WITH EXPIRY DATES",
+    "hook": "Rates doubled Dec. 1, six models retire Dec. 11 \u2014 pricing risk moved to the calendar",
+    "anchor": "bottom-right",
+    "light": true,
+    "scrim": 120,
+    "contrast": 5.84,
+    "target": 5.5,
+    "clutter": 0.279,
+    "region_rgb": [
+      85,
+      84,
+      80
+    ],
+    "binding_rgb": [
+      133,
+      129,
+      120
+    ],
+    "title_lines": [
+      "AI MODEL PRICES",
+      "NOW COME WITH",
+      "EXPIRY DATES"
+    ],
+    "subject": 0.162,
+    "ink_subject": 0.032,
+    "spike": 0.143,
+    "generated_at": "2026-12-12T00:19:42+00:00"
+  }
+}
