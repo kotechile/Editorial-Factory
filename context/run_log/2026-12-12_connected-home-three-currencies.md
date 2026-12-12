@@ -1,0 +1,7 @@
+# Run log: 2026-12-12 personal_microeconomics_tinkering_tax (news)
+Gate: generation_gate OK at 06:00 UTC. Radar: 8 queries (home_lifestyle_intel MCP, HN Algolia x5, web x2) -> 11 signal rows, all publisher-dated; seeder rows=11 candidates=0 (advisory) - recorded.
+Judge: adopted pair #1 (myQ ToS grab, Ars 2026-12-11) x #3 (HA 2026.12.2 patch + Link shutdown, 2026-12-11): E8 A8.5 S8.2 -> 8.2 >= 8.
+Fact-check hold log: Ars 403s plain fetches -> leg A re-sourced to primary: live myQ 2027 ToS (myq.com/terms-of-use-2027, "licensed, not sold" / "To become effective 1/6/27; last revised 12/10/26") + Wayback 2026-12-01 snapshot (pre-revision irrevocable license). Brief verifier PASS after brief_verifier.py EXCERPT_CHARS raised 7000 -> 90000 with head+tail window (mid-document ToS sections were elided at 7k).
+Review: 5 attempts, final ACCEPTED (flesch 50.6). Gate: shape/critic/voice/publish_gate all ok after splitting double citation tags, shortening At a glance to <50 words, unifying heading style, adding WHY to lead and one inline internal link (/self-hosting-break-even-one-hour-a-year/).
+Publish: CMS post 2196 (publish) https://cms.giniloh.com/wp-json/wp/v2/posts/2196, Supabase row a77d0f89-12b7-4019-98bb-35185786ed9e, sitemap refreshed, auto-deploy pushed. Verified: status=publish, inline internal link present in CMS content. Front index still 404 at run end - static rebuild pending deploy (CMS is source of truth; check next run).
+Lessons: see scripts/learn.py entries (host arstechnica 403; pitfall: ToS/mid-document quotes vs excerpt windows).

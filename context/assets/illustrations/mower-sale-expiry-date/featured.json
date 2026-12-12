@@ -1,0 +1,113 @@
+{
+  "slug": "mower-sale-expiry-date",
+  "revision": 2,
+  "history": [
+    {
+      "revision": 1,
+      "alt_text": "A robotic lawn mower docked on a home driveway at blue hour, rim-lit by warm house windows under a deep slate-blue dusk sky.",
+      "caption": "The record discount is a clock: the cheapest robot mower ever listed sits in the last light of a legal window that closes in January.",
+      "title": "Robot mower at blue hour on a home driveway",
+      "bytes": 360480,
+      "sha256": "sha256:2076c299c729d178584cd6ad0e06feaf"
+    }
+  ],
+  "style": "architectural_night",
+  "style_label": "Lit architecture at dusk",
+  "style_when": "the story is about change after hours \u2014 automation displacing shifts, a market open all night, capacity running while people sleep",
+  "model": "flux-2/pro-text-to-image",
+  "model_key": "flux",
+  "model_note": "",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "prompt": "Architectural photograph at blue hour, wide 16:9: a modern suburban home whose warm amber windows glow from the left of frame, a single warm light source against deep slate-blue dusk. On the asphalt driveway in the right foreground, off-centre, an unbranded robotic lawn mower rests docked at its charging station \u2014 low rounded matte housing, two chunky drive wheels, small front caster \u2014 its edges rim-lit by the window glow from the left. 35mm lens, deep focus, long-exposure calm, clean painted-timber geometry of the house against the last band of fading light. Palette: deep blue, warm amber, graphite. Quiet end-of-day editorial mood, generous breathing room. Fine film grain. No people.",
+  "negative_prompt": "garbled text, random lettering, watermarks, logos",
+  "rationale": "Architectural_night turns the story's governing metaphor \u2014 a legal sunset \u2014 into literal dusk over the hero machine in the reader's own yard. Blue-hour calm with the lit windows as the only warm source carries the quiet end-of-an-era mood of a clearance that regulation will not refill, while keeping the robot mower unmistakably the protagonist rather than burying it under paperwork.",
+  "cue": "The $630 Mower Sale Has a Legal Expiry Date",
+  "subject": "an unbranded robotic lawn mower docked at its charging station on a residential driveway at blue hour, rim-lit by warm house windows",
+  "core_thesis": "The record $630 robot-mower discount and Husqvarna's 1,000-office-job cut are one price war read from opposite ends \u2014 a clearance of grandfathered stock that the FCC cutoff and the EU's January 19 anti-dumping decision will never allow to be restocked, so the sale itself carries a legal expiry date.",
+  "core_conflict": "Brands slashing prices to empty shelves before regulation closes the window, versus an incumbent cutting 1,000 office jobs as the demand it counted on evaporates \u2014 timed clearance against a shrinking cost base.",
+  "composition": "extreme asymmetry \u2014 the glowing house fills the left third, the docked robot mower commands the right foreground, deep dusk sky as negative space above",
+  "alt_text": "The $630 Mower Sale Has A Legal Expiry Date. A robotic lawn mower docked on a home driveway at blue hour, rim-lit by warm house windows",
+  "caption": "The $630 Mower Sale Has A Legal Expiry Date: Fire-sale prices are a race to clear shelves before the FCC cutoff and EU tariffs bite.",
+  "title": "The $630 Mower Sale Has A Legal Expiry Date",
+  "credit": "Illustration: Editorial-Factory Intelligence Unit",
+  "depicts_real_brand": false,
+  "director": "z-ai/glm-5.3",
+  "director_attempts": 2,
+  "pinned": {},
+  "file": "featured.jpg",
+  "local_path": "context/assets/illustrations/mower-sale-expiry-date/featured.jpg",
+  "ext": "jpg",
+  "content_type": "image/jpeg",
+  "bytes": 386117,
+  "sha256": "sha256:b6259e827e3087290f7f8d88358e49b5cc3ac29c587d377179df5ceb80561877",
+  "delivery": {
+    "standard": "2026-10-24",
+    "format": "JPEG",
+    "progressive": true,
+    "color_space": "sRGB",
+    "width": 2400,
+    "height": 1350,
+    "aspect": 1.7778,
+    "bytes": 386117,
+    "quality": 84,
+    "sha256": "sha256:b6259e827e3087290f7f8d88358e49b5cc3ac29c587d377179df5ceb80561877",
+    "filename_rule": "<slug>-featured.jpg"
+  },
+  "render_sha256": "sha256:625505c08d099f5bd7d2d84ee1884f41804161da98a551f00b1a8247ce405f07",
+  "render_phash": "10ff04ff017f68ff6cff5e1f4c9f0e2f299f235f009f0139007900d000eb0577",
+  "review": {
+    "ok": true,
+    "problems": [],
+    "depicts": "A grey robotic lawn mower sits docked at its small charging station on a paved residential driveway at dusk, with a warmly lit modern house filling the left side of the frame and a deep blue evening sky above.",
+    "legible_text": "\"",
+    "on_topic": true,
+    "confidence": 0.93,
+    "reason": "The image shows exactly the article's protagonist \u2014 a robot mower at its dock on a residential driveway \u2014 rendered in the ordered dusk-lit composition, with no contradicting industry or generic filler."
+  },
+  "source_hash": "sha256:318f63da18aadefa58b896e5fcbe7e16",
+  "source_chars": 4157,
+  "task_id": "e7a3dbe08a6e4db9dd2603a5254483da",
+  "credits": 5.0,
+  "cost_ms": 17,
+  "provider_url": "https://tempfile.aiquickdraw.com/a2/e7a3dbe08a6e4db9dd2603a5254483da_1797072090655.jpg",
+  "provider_request": {
+    "model": "flux-2/pro-text-to-image",
+    "input": {
+      "prompt": "Architectural photograph at blue hour, wide 16:9: a modern suburban home whose warm amber windows glow from the left of frame, a single warm light source against deep slate-blue dusk. On the asphalt driveway in the right foreground, off-centre, an unbranded robotic lawn mower rests docked at its charging station \u2014 low rounded matte housing, two chunky drive wheels, small front caster \u2014 its edges rim-lit by the window glow from the left. 35mm lens, deep focus, long-exposure calm, clean painted-timber geometry of the house against the last band of fading light. Palette: deep blue, warm amber, graphite. Quiet end-of-day editorial mood, generous breathing room. Fine film grain. No people.\n\nDo not include: people, faces, hands, garbled text, random lettering, numbers, signage, watermarks, UI, logos.",
+      "aspect_ratio": "16:9",
+      "resolution": "1K"
+    }
+  },
+  "generated_at": "2026-12-12T10:41:39+00:00",
+  "overlay": {
+    "kicker": "ROBOT MOWERS // ANTI-DUMPING DEADLINE",
+    "title": "THE $630 MOWER SALE HAS A LEGAL EXPIRY DATE",
+    "hook": "Fire-sale prices are a race to clear shelves before the FCC cutoff and EU tariffs bite",
+    "anchor": "bottom-left",
+    "light": true,
+    "scrim": 120,
+    "contrast": 9.2,
+    "target": 4.5,
+    "clutter": 0.134,
+    "region_rgb": [
+      39,
+      51,
+      61
+    ],
+    "binding_rgb": [
+      50,
+      63,
+      82
+    ],
+    "title_lines": [
+      "THE $630 MOWER",
+      "SALE HAS A LEGAL",
+      "EXPIRY DATE"
+    ],
+    "subject": 0.06,
+    "ink_subject": 0.013,
+    "spike": 0.091,
+    "generated_at": "2026-12-12T10:41:39+00:00"
+  }
+}

@@ -184,6 +184,14 @@
   "note": "probed 2026-12-11; curl 403 but web_extract 200"
  },
  {
+  "host": "arstechnica.com",
+  "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+  "verdict": "unreachable",
+  "as_of": "2026-12-12",
+  "vertical": "personal_microeconomics_tinkering_tax",
+  "note": "403s plain fetches (source_gate/brief_verifier) but extracts fully via the web-extract path; corroborate every load-bearing Ars quote at a fetchable primary (vendor live page or Wayback snapshot) before the brief verifie"
+ },
+ {
   "host": "articles.brick.tech",
   "url": "https://articles.brick.tech",
   "verdict": "fetchable",

@@ -525,6 +525,7 @@ list a file that is not there. Rows are appended in publish order, not re-sorted
 | 2026-12-11 | career_velocity_equity_engineering | your-30-day-83b-bet-prepay-or-vest | Your 83(b) Election: A 30-Day Bet You Can't Reopen | https://pressflow.aichieve.net/published/2026-12-11_your-30-day-83b-bet-prepay-or-vest.md | reader site only |
 | 2026-12-11 | consumer_asset_repair_replace_tco | 9-cent-espresso-shot-cost-per-use | Espresso Machine Cost Per Shot: 9 Cents | https://pressflow.aichieve.net/published/2026-12-11_9-cent-espresso-shot-cost-per-use.md | reader site only |
 | 2026-12-12 | personal_microeconomics_tinkering_tax | connected-home-three-currencies | The Connected Home Charges Three Currencies | https://pressflow.aichieve.net/published/2026-12-12_connected-home-three-currencies.md | reader site only |
+| 2026-12-12 | yard_robotics | mower-sale-expiry-date | The $630 Mower Sale Has a Legal Expiry Date | https://pressflow.aichieve.net/published/2026-12-12_mower-sale-expiry-date.md | reader site only |
 
 > Withdrawn 2026-10-01 by founder request: 5 articles removed from `published/` (and their draft/final pairs) — `ai-price-volatility-build-vs-buy-maintenance-tax`, `nvidia-hugging-face-moat`, `rollback-breaks-execution-continuity`, `temporal-durable-execution-12-55b`, `unfi-warehouse-automation-capex`. Rows above were removed to keep the "no row without a file" invariant; the full content remains in this repository's history.
 

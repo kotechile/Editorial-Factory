@@ -670,3 +670,4 @@ back-to-back; `featured.json` beside each image holds the full brief.
 | 2026-12-12 | `2027-freight-rates-published-two-clocks` | demand_sensing_advanced_sop | `technical_isometric` | nanobanana | 16:9 | 1K | 18 | `context/assets/illustrations/2027-freight-rates-published-two-clocks/featured.jpg` |
 | 2026-12-12 | `your-model-price-now-comes-with-an-expiry-date` | enterprise_ai_finops | `editorial_macro` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/your-model-price-now-comes-with-an-expiry-date/featured.jpg` |
 | 2026-12-12 | `connected-home-three-currencies` | personal_microeconomics_tinkering_tax | `cinematic_still` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/connected-home-three-currencies/featured.jpg` |
+| 2026-12-12 | `mower-sale-expiry-date` | yard_robotics | `architectural_night` | flux | 16:9 | 1K | 5 | `context/assets/illustrations/mower-sale-expiry-date/featured.jpg` |
